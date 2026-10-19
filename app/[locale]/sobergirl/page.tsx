@@ -1,3 +1,4 @@
+import StoreBadges from '@/components/StoreBadges';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -10,7 +11,7 @@ const PAGE_URL = 'https://shipailab.com/sobergirl';
 export const metadata: Metadata = {
   title: 'Sober Girl: Sobriety Tracker & Sober Days Counter App',
   description:
-    'Free sobriety tracker and sober days counter for women. Track your sober streak and money saved, get craving SOS help, and journal privately. On Android now, iPhone coming soon.',
+    'Free sobriety tracker and sober days counter for women. Track your sober streak and money saved, get craving SOS help, and journal privately. On iPhone and Android.',
   keywords: [
     'sobriety tracker app',
     'sober days counter',
@@ -150,7 +151,7 @@ const faqs = [
   },
   {
     q: 'Is Sober Girl available on iPhone?',
-    a: 'Coming soon. Sober Girl is live on Google Play for Android now, and the App Store version is on its way.',
+    a: 'Yes. Sober Girl is on the App Store for iPhone and on Google Play for Android.',
   },
 ];
 
@@ -894,25 +895,7 @@ export default function SoberGirlPage() {
             one sober day at a time.
           </p>
           <div className="sg-hero-ctas">
-            <a
-              href={PLAY_STORE_URL}
-              className="sg-btn-primary"
-              target="_blank"
-              rel="noopener noreferrer"
-              id="hero-cta-play"
-              style={{ fontSize: 17, padding: '14px 28px' }}
-            >
-              ▶ Get it on Google Play
-            </a>
-            {APP_STORE_URL ? (
-              <a href={APP_STORE_URL} className="sg-btn-ghost" target="_blank" rel="noopener noreferrer" id="hero-cta-appstore">
-                🍎 App Store
-              </a>
-            ) : (
-              <span className="sg-btn-ghost" aria-disabled="true" style={{ borderStyle: 'dashed', cursor: 'not-allowed', opacity: 0.8 }} id="hero-cta-appstore-soon">
-                🍎 App Store · Coming soon
-              </span>
-            )}
+            <StoreBadges playUrl={PLAY_STORE_URL} appStoreUrl={APP_STORE_URL || undefined} />
             <a href="#features" className="sg-btn-ghost" id="hero-cta-features">
               See what&apos;s inside ↓
             </a>
@@ -941,8 +924,8 @@ export default function SoberGirlPage() {
             <span className="sg-stat-label">Private</span>
           </div>
           <div className="sg-stat">
-            <span className="sg-stat-num">Android</span>
-            <span className="sg-stat-label">iPhone coming soon</span>
+            <span className="sg-stat-num">iOS</span>
+            <span className="sg-stat-label">and Android</span>
           </div>
           <div className="sg-stat">
             <span className="sg-stat-num">∞</span>
@@ -1151,27 +1134,10 @@ export default function SoberGirlPage() {
         <section className="sg-cta-section">
           <h2 className="sg-cta-title">Today is day one.</h2>
           <p className="sg-cta-sub">
-            Get Sober Girl on Google Play and start your streak. For free. Right now. iPhone is coming soon.
+            Get Sober Girl on the App Store or Google Play and start your streak. For free. Right now.
           </p>
           <div className="sg-cta-actions">
-            <a
-              href={PLAY_STORE_URL}
-              className="sg-btn-white"
-              target="_blank"
-              rel="noopener noreferrer"
-              id="bottom-cta-play"
-            >
-              ▶ Get it on Google Play
-            </a>
-            {APP_STORE_URL ? (
-              <a href={APP_STORE_URL} className="sg-btn-white-ghost" target="_blank" rel="noopener noreferrer" id="bottom-cta-appstore">
-                🍎 App Store
-              </a>
-            ) : (
-              <span className="sg-btn-white-ghost" aria-disabled="true" style={{ borderStyle: 'dashed', cursor: 'not-allowed' }} id="bottom-cta-appstore-soon">
-                🍎 App Store · Coming soon
-              </span>
-            )}
+            <StoreBadges playUrl={PLAY_STORE_URL} appStoreUrl={APP_STORE_URL || undefined} />
             <a href="mailto:integrateopenai@gmail.com" className="sg-btn-white-ghost" id="bottom-cta-contact">
               Contact us
             </a>

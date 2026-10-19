@@ -12,6 +12,9 @@ const ROOT = path.resolve('.');
 const require = createRequire(import.meta.url);
 const jiti = require('jiti')(ROOT + '/', { alias: { '@': ROOT } });
 const { PSEO_ARTICLES } = jiti('./data/sobergirl/pseo/index.ts');
+const { DE_ARTICLES } = jiti('./data/sobergirl/de.ts');
+// DE_ONLY=1 draws just the German guides' hero and OG images and leaves every other file untouched.
+const DE_ONLY = process.env.DE_ONLY === '1';
 
 const OUT = path.resolve('public/sobergirl');
 const FIG = path.join(OUT, 'pseo');
@@ -957,7 +960,7 @@ function wrap(text, max) {
   return [...lines, cur];
 }
 const hero = (art, label) => svg(1200, 630, `${bg(1200, 630)}<g transform="translate(${600 - 300 * 1.05} ${315 - 270 * 1.05}) scale(1.05)">${art}</g>`, label);
-const og = (a, art) => {
+const og = (a, art, tagline = 'Sourced guides from the Sober Girl team') => {
   const title = a.metaTitle.split(/[:(]/)[0].trim();
   const lines = wrap(title, 17).slice(0, 4);
   const size = lines.length > 3 ? 52 : 60;
@@ -965,13 +968,13 @@ const og = (a, art) => {
   const kicker = a.kicker.toUpperCase();
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">${bg(1200, 630)}
 <rect x="72" y="118" width="${kicker.length * 15 + 36}" height="38" rx="19" fill="${C.plumTint}"/>${txt(90, 144, kicker, { size: 17, weight: 800, ls: 2.5, fill: C.plum })}
-${text}${txt(150, 560, 'sober girl', { size: 30, font: SERIF, fill: C.plum })}${txt(150, 590, 'Sourced guides from the Sober Girl team', { size: 18, weight: 400, fill: C.plumSoft })}
+${text}${txt(150, 560, 'sober girl', { size: 30, font: SERIF, fill: C.plum })}${txt(150, 590, tagline, { size: 18, weight: 400, fill: C.plumSoft })}
 <g transform="translate(640 110) scale(0.9)">${art}</g></svg>`;
 };
 
 const icon = await sharp(path.resolve('public/sobergirl-icon.png')).resize(64, 64).png().toBuffer();
 let figures = 0;
-for (const a of PSEO_ARTICLES) {
+for (const a of DE_ONLY ? [] : PSEO_ARTICLES) {
   const artFn = HERO_ART[a.slug];
   if (!artFn) throw new Error(`No hero art for ${a.slug}`);
   const art = artFn();
@@ -987,4 +990,13 @@ for (const a of PSEO_ARTICLES) {
     figures++;
   }
 }
-console.log(`Wrote ${PSEO_ARTICLES.length} heroes, ${PSEO_ARTICLES.length} OG images and ${figures} figures`);
+// German guides reuse the art of their English twin; the OG title and tagline are German.
+for (const a of DE_ARTICLES) {
+  const artFn = HERO_ART[a.enSlug];
+  if (!artFn) throw new Error(`No hero art for ${a.slug} (enSlug ${a.enSlug})`);
+  const art = artFn();
+  fs.writeFileSync(path.join(OUT, `${a.slug}-hero.svg`), hero(art, a.heroAlt));
+  const png = await sharp(Buffer.from(og(a, art, 'Ratgeber mit Quellen vom Sober-Girl-Team'))).png().toBuffer();
+  await sharp(png).composite([{ input: icon, left: 72, top: 538 }]).png({ compressionLevel: 9 }).toFile(path.join(OUT, `${a.slug}-og.png`));
+}
+console.log(DE_ONLY ? `Wrote ${DE_ARTICLES.length} German heroes and OG images` : `Wrote ${PSEO_ARTICLES.length} heroes, ${PSEO_ARTICLES.length} OG images and ${figures} figures, plus ${DE_ARTICLES.length} German`);

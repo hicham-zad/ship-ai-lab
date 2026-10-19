@@ -3,6 +3,8 @@ export interface Source {
   publisher: string;
   url: string;
   note?: string;
+  /** German version of the note, shown on German guides. Required for every source a German guide cites. */
+  noteDe?: string;
 }
 
 // Every external claim on a Sober Girl guide cites one of these. Retrieved 2026-10-06.
@@ -28,12 +30,14 @@ export const SOURCES: Record<string, Source> = {
     publisher: 'Mehta G, Macdonald S, Cronberg A, et al. BMJ Open 2018;8:e020673',
     url: 'https://doi.org/10.1136/bmjopen-2017-020673',
     note: 'Observational study. 94 people who chose to abstain for a month and 47 who kept drinking.',
+    noteDe: 'Beobachtungsstudie: 94 Menschen, die einen Monat verzichteten, und 47, die weiter tranken.',
   },
   acuk: {
     title: 'The evidence behind the Dry January challenge: benefits and long-term impact',
     publisher: 'Alcohol Change UK, summarising evaluations by Dr Richard de Visser, University of Sussex',
     url: 'https://alcoholchange.org.uk/help-and-support/managing-your-drinking/dry-january/about-dry-january/the-evidence-behind-the-dry-january-challenge-benefits-and-long-term-impact',
     note: 'Self-reported results from people who signed up to Dry January, not a controlled trial.',
+    noteDe: 'Selbstauskünfte von Menschen, die sich für den Dry January angemeldet hatten, keine kontrollierte Studie.',
   },
   acukAbout: {
     title: 'About Dry January',
@@ -273,11 +277,40 @@ export const SOURCES: Record<string, Source> = {
     publisher: 'MedlinePlus (US National Library of Medicine), reviewed 1 January 2025',
     url: 'https://medlineplus.gov/ency/article/000766.htm',
   },
+  munsterman: {
+    title: 'Biochemical Effects on the Liver of 1 Month of Alcohol Abstinence in Moderate Alcohol Consumers',
+    publisher: 'Munsterman ID, Groefsema MM, Weijers G, et al. Alcohol and Alcoholism 2018;53(4):435-438',
+    url: 'https://pubmed.ncbi.nlm.nih.gov/29726886/',
+    note: 'Healthy moderate drinkers. GGT fell after one month without alcohol and returned to baseline once they drank again.',
+    noteDe: 'Gesunde, moderate Trinker. GGT sank nach einem Monat ohne Alkohol und stieg wieder, als sie erneut tranken.',
+  },
+  kethawath: {
+    title: 'Trajectory of liver function tests during the initial alcohol detoxification period: A preliminary analysis',
+    publisher: 'Kethawath SM, Jain R, Dhawan A, Sarkar S. Indian Journal of Psychiatry 2020;62(2):225-226 (research letter)',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7197820/',
+    note: '25 men in inpatient alcohol detox, liver tests on days 1, 5 and 10. Small preliminary study.',
+    noteDe: '25 Männer im stationären Alkoholentzug, Leberwerte an Tag 1, 5 und 10. Kleine vorläufige Studie.',
+  },
+  durazzo: {
+    title: 'Regional cortical thickness recovery with extended abstinence after treatment in those with alcohol use disorder',
+    publisher: 'Durazzo TC, Stephens LH, Meyerhoff DJ. Alcohol 2023;114:51-60',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10902196/',
+    note: 'MRI study of people treated for alcohol use disorder, scanned at about 1 week, 1 month and 7.3 months of abstinence. Small sample at the last scan (40).',
+    noteDe: 'MRT-Studie mit Menschen nach einer Behandlung wegen Alkoholerkrankung, untersucht nach etwa 1 Woche, 1 Monat und 7,3 Monaten Abstinenz. Kleine Stichprobe beim letzten Termin (40).',
+  },
+  bioeg: {
+    title: 'Sucht & Drogen Hotline',
+    publisher: 'Bundesinstitut für Öffentliche Gesundheit (BIÖG)',
+    url: 'https://www.bioeg.de/service/infotelefone/sucht-drogen-hotline/',
+    note: '01806 313031, daily 8:00 to 24:00, 0.20 EUR per call. Checked 19 October 2026.',
+    noteDe: '01806 313031, täglich 8 bis 24 Uhr, 0,20 € pro Anruf. Geprüft am 19. Oktober 2026.',
+  },
   niaaaRecovery: {
     title: 'NIAAA Recovery Research Definitions',
     publisher: 'NIAAA',
     url: 'https://www.niaaa.nih.gov/research/niaaa-recovery-from-alcohol-use-disorder/definitions',
     note: 'Research definitions for remission and recovery from alcohol use disorder, with duration bands.',
+    noteDe: 'Forschungsdefinitionen für Remission und Genesung bei Alkoholerkrankung, mit Zeitstufen.',
   },
   lally: {
     title: 'How are habits formed: Modelling habit formation in the real world',

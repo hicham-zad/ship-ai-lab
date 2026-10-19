@@ -3,8 +3,11 @@ import locations from '@/data/locations';
 import { localizedSeoPages } from '@/data/localized-seo';
 import { gccCities } from '@/data/gcc-cities';
 import { FEATURES as PCOS_FEATURES } from '@/data/pcos/features';
+import { FEATURES as MK_FEATURES } from '@/data/measure-kit/features';
+import { FEATURES as EC_FEATURES } from '@/data/examen-civique/features';
 import { ARTICLES as SOBERGIRL_ARTICLES } from '@/data/sobergirl/articles';
-import { updatedOf } from '@/data/sobergirl/config';
+import { articleUrl, updatedOf } from '@/data/sobergirl/config';
+import { DE_ARTICLES } from '@/data/sobergirl/de';
 import { routing } from '@/i18n/routing';
 import { generateLanguageAlternates, getLocalizedUrl } from '@/lib/seo';
 
@@ -72,10 +75,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: '/examen-civique/privacy-policy', priority: 0.2 },
         { path: '/examen-civique/terms-of-service', priority: 0.2 },
         { path: '/fr/examen-civique', priority: 0.7 },
+        ...EC_FEATURES.en.map((f) => ({ path: `/examen-civique/${f.slug}`, priority: 0.8, updated: '2026-10-16' })),
+        ...EC_FEATURES.fr.map((f) => ({ path: `/fr/examen-civique/${f.slug}`, priority: 0.8, updated: '2026-10-16' })),
         { path: '/fr/examen-civique/support', priority: 0.3 },
         { path: '/fr/examen-civique/privacy-policy', priority: 0.2 },
         { path: '/fr/examen-civique/terms-of-service', priority: 0.2 },
         { path: '/measure-kit', priority: 0.7 },
+        ...MK_FEATURES.map((f) => ({ path: `/measure-kit/${f.slug}`, priority: 0.8, updated: '2026-10-16' })),
         { path: '/measure-kit/support', priority: 0.3 },
         { path: '/measure-kit/privacy-policy', priority: 0.2 },
         { path: '/measure-kit/terms-of-service', priority: 0.2 },
@@ -115,5 +121,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.9,
     }));
 
-    return [...homeRoutes, ...englishRoutes, ...locationRoutes, ...seoRoutes, ...gccRoutes];
+    // 6. Sober Girl guides written in German, paired with their English page via hreflang (both entries carry the pair).
+    const sgDeRoutes = DE_ARTICLES.map((a) => {
+        const languages: Record<string, string> = { de: articleUrl(a) };
+        const en = SOBERGIRL_ARTICLES.find((e) => e.slug === a.enSlug);
+        if (en) {
+            languages.en = articleUrl(en);
+            const enRoute = englishRoutes.find((r) => r.url === languages.en);
+            if (enRoute) Object.assign(enRoute, { alternates: { languages: { ...languages } } });
+        }
+        return {
+            url: articleUrl(a),
+            lastModified: new Date(updatedOf(a)),
+            changeFrequency: 'monthly' as const,
+            priority: 0.8,
+            alternates: { languages },
+        };
+    });
+
+    return [...homeRoutes, ...englishRoutes, ...locationRoutes, ...seoRoutes, ...gccRoutes, ...sgDeRoutes];
 }

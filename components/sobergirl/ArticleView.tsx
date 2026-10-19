@@ -2,7 +2,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { ARTICLES, type Article, type Block, type Shot } from '@/data/sobergirl/articles';
-import { SG_BASE, SG_SITE, SG_UPDATED, playUrlFor, updatedOf } from '@/data/sobergirl/config';
+import { SG_BASE, SG_SITE, SG_UPDATED, articleUrl, playUrlFor, updatedOf } from '@/data/sobergirl/config';
+import { DE_ARTICLES } from '@/data/sobergirl/de';
 import { SOURCES } from '@/data/sobergirl/sources';
 import Chart, { chartSourceId } from './Charts';
 import LiveCounter from './LiveCounter';
@@ -12,8 +13,39 @@ import SobrietyCalendar from './SobrietyCalendar';
 import StoreButtons from './StoreButtons';
 import { SG_ARTICLE_CSS } from './styles';
 
-function formatDate(iso: string) {
-  return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', {
+// Interface text per page language. German pages are written in German; the app itself is English for now.
+const UI = {
+  en: {
+    quick: 'Quick answer', by: 'By the Sober Girl team at ShipAI Lab', updated: 'Updated', cited: (n: number) => `${n} sources cited`,
+    noSources: 'No external sources needed', notAdvice: 'General information, not medical advice', toc: 'In this guide',
+    faq: 'Frequently asked questions', sources: 'Sources', related: 'Keep reading',
+    method: 'Every figure above links to the source it came from, and we label self-reported and observational results as such. Where we could not find a source we trust, the page says so instead of filling the gap. Sober Girl is made by ShipAI Lab and this is not medical advice. Sources were checked on 6 October 2026. If you spot an error, email us at integrateopenai@gmail.com.',
+    methodTitle: 'How we write these.', ctaTitle: 'Today is day one.',
+    cta: 'Sober Girl is a private sobriety tracker for women, on iPhone and Android: day counter, money saved, craving SOS and a tree that grows with you. Free to start.',
+    sticky: 'Track it in Sober Girl. Free to start.', getApp: 'Get the app', stickyLabel: 'Get the Sober Girl app',
+    support: 'Support', privacy: 'Privacy', terms: 'Terms', sourceN: (n: number) => `Source ${n}`,
+    fitGood: 'A good fit if you', fitNot: 'Not the right fit if you',
+    fitYes: ['use an iPhone or an Android phone', 'want a private tracker, with your journal kept on your device', 'want a day counter, money saved and a daily check-in in one calm place', 'want a Craving SOS with a breathing exercise and a 10-minute timer', 'want to start free and add Plus only if you need the journal, insights or milestone cards'],
+    fitNo: ['want a community feed, live coaching or an AI chat', 'want a structured multi-week education program', 'need medical help for heavy drinking or withdrawal. An app is not treatment, so see the safety notes above'],
+  },
+  de: {
+    quick: 'Kurze Antwort', by: 'Vom Sober-Girl-Team bei ShipAI Lab', updated: 'Aktualisiert', cited: (n: number) => `${n} Quellen`,
+    noSources: 'Keine externen Quellen nötig', notAdvice: 'Allgemeine Informationen, keine medizinische Beratung', toc: 'In diesem Artikel',
+    faq: 'Häufige Fragen', sources: 'Quellen', related: 'Weiterlesen',
+    method: 'Jede Zahl oben verlinkt auf die Quelle, aus der sie stammt, und Selbstauskünfte oder Beobachtungsstudien sind als solche gekennzeichnet. Wo wir keine Quelle gefunden haben, der wir vertrauen, steht das auf der Seite, statt die Lücke zu füllen. Sober Girl wird von ShipAI Lab entwickelt, und dies ist keine medizinische Beratung. Quellen geprüft am 19. Oktober 2026. Wenn dir ein Fehler auffällt, schreib uns an integrateopenai@gmail.com.',
+    methodTitle: 'So schreiben wir.', ctaTitle: 'Heute ist Tag eins.',
+    cta: 'Sober Girl ist eine private App für Frauen, die ohne Alkohol leben wollen, für iPhone und Android: Tageszähler, gespartes Geld, Craving-SOS und ein Baum, der mit dir wächst. Kostenlos starten. Die App ist derzeit auf Englisch.',
+    sticky: 'Zähl deine Tage mit Sober Girl. Kostenlos.', getApp: 'App holen', stickyLabel: 'Die Sober-Girl-App holen',
+    support: 'Hilfe', privacy: 'Datenschutz', terms: 'Nutzungsbedingungen', sourceN: (n: number) => `Quelle ${n}`,
+    fitGood: 'Passt gut, wenn du', fitNot: 'Passt eher nicht, wenn du',
+    fitYes: ['ein iPhone oder ein Android-Handy nutzt', 'eine private App willst, bei der dein Tagebuch auf deinem Gerät bleibt', 'Tageszähler, gespartes Geld und einen täglichen Check-in an einem ruhigen Ort willst', 'einen Craving-SOS mit Atemübung und 10-Minuten-Timer willst', 'kostenlos starten und Plus nur für Tagebuch, Auswertungen oder Meilenstein-Karten nehmen willst'],
+    fitNo: ['eine App auf Deutsch brauchst, denn Sober Girl ist derzeit auf Englisch', 'eine Community, Live-Coaching oder einen KI-Chat suchst', 'ärztliche Hilfe bei starkem Trinken oder Entzug brauchst. Eine App ist keine Behandlung, siehe die Sicherheitshinweise oben'],
+  },
+};
+const ui = (a: Article) => UI[a.lang ?? 'en'];
+
+function formatDate(iso: string, lang: 'en' | 'de' = 'en') {
+  return new Date(iso + 'T00:00:00Z').toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -23,8 +55,8 @@ function formatDate(iso: string) {
 
 function renderInline(text: string, article: Article): ReactNode[] {
   const out: ReactNode[] = [];
-  // [[id]] cites a source, [text](/sobergirl/slug) links to another page, **bold**, *italic*.
-  const re = /\[\[(\w+)\]\]|\[([^\[\]]+)\]\((\/sobergirl[a-z0-9/-]*)\)|\*\*(.+?)\*\*|\*(.+?)\*/g;
+  // [[id]] cites a source, [text](/sobergirl/slug) or [text](/de/sobergirl/slug) links to another page, **bold**, *italic*.
+  const re = /\[\[(\w+)\]\]|\[([^\[\]]+)\]\((\/(?:de\/)?sobergirl[a-z0-9/-]*)\)|\*\*(.+?)\*\*|\*(.+?)\*/g;
   let last = 0;
   let m: RegExpExecArray | null;
   let i = 0;
@@ -35,7 +67,7 @@ function renderInline(text: string, article: Article): ReactNode[] {
       if (n === 0) throw new Error(`Uncited source id "${m[1]}" in ${article.slug}`);
       out.push(
         <sup key={i++}>
-          <a href={`#src-${n}`} aria-label={`Source ${n}`}>[{n}]</a>
+          <a href={`#src-${n}`} aria-label={ui(article).sourceN(n)}>[{n}]</a>
         </sup>,
       );
     } else if (m[2]) {
@@ -111,33 +143,24 @@ function renderBlock(b: Block, k: number, article: Article): ReactNode {
             <strong>{b.title}</strong>
             <p>{b.x}</p>
           </div>
-          <StoreButtons campaign={`${article.slug}-inline`} />
+          <StoreButtons campaign={`${article.slug}-inline`} lang={article.lang} />
         </aside>
       );
-    case 'fit':
+    case 'fit': {
+      const t = ui(article);
       return (
         <div key={k} className="sga-fit">
           <div className="sga-fit-col good">
-            <strong>A good fit if you</strong>
-            <ul>
-              <li>use an Android phone (the iPhone app is coming soon)</li>
-              <li>want a private tracker, with your journal kept on your device</li>
-              <li>want a day counter, money saved and a daily check-in in one calm place</li>
-              <li>want a Craving SOS with a breathing exercise and a 10-minute timer</li>
-              <li>want to start free and add Plus only if you need the journal, insights or milestone cards</li>
-            </ul>
+            <strong>{t.fitGood}</strong>
+            <ul>{t.fitYes.map((x) => <li key={x}>{x}</li>)}</ul>
           </div>
           <div className="sga-fit-col not">
-            <strong>Not the right fit if you</strong>
-            <ul>
-              <li>need it on an iPhone today (the App Store version is coming soon)</li>
-              <li>want a community feed, live coaching or an AI chat</li>
-              <li>want a structured multi-week education program</li>
-              <li>need medical help for heavy drinking or withdrawal. An app is not treatment, so see the safety notes above</li>
-            </ul>
+            <strong>{t.fitNot}</strong>
+            <ul>{t.fitNo.map((x) => <li key={x}>{x}</li>)}</ul>
           </div>
         </div>
       );
+    }
   }
 }
 
@@ -167,13 +190,14 @@ function figuresOf(a: Article) {
 }
 
 export function articleJsonLd(a: Article) {
-  const url = `${SG_BASE}/${a.slug}`;
+  const url = articleUrl(a);
   const figures = figuresOf(a);
   return {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'Article',
+        inLanguage: a.lang ?? 'en',
         headline: a.h1,
         description: a.metaDescription,
         image: [
@@ -232,13 +256,24 @@ export function articleJsonLd(a: Article) {
 }
 
 export default function ArticleView({ article }: { article: Article }) {
+  const t = ui(article);
+  const de = article.lang === 'de';
   const related = article.related
-    .map((s) => ARTICLES.find((x) => x.slug === s))
+    .map((s) => (de ? DE_ARTICLES : ARTICLES).find((x) => x.slug === s))
     .filter((x): x is Article => Boolean(x));
 
   // Screenshots sit after the first section that holds the inline app prompt, or after the first section.
   const ctaIndex = article.sections.findIndex((s) => s.blocks.some((b) => b.t === 'cta'));
   const shotsIndex = ctaIndex === -1 ? 0 : ctaIndex;
+  // On tool pages the tool sits right under the intro line, above the quick answer, hero and contents, so it is visible without scrolling on a phone.
+  const toolFirst = article.sections[0]?.blocks.some((b) => ['sobcalc', 'counter', 'calc', 'sobcal'].includes(b.t)) ?? false;
+  const renderSection = (s: Article['sections'][number], si: number) => (
+    <section key={s.id} id={s.id}>
+      <h2>{s.h2}</h2>
+      {s.blocks.map((b, i) => renderBlock(b, i, article))}
+      {article.shots && si === shotsIndex && <Shots shots={article.shots} />}
+    </section>
+  );
 
   return (
     <>
@@ -251,12 +286,12 @@ export default function ArticleView({ article }: { article: Article }) {
             <span>sober girl</span>
           </Link>
           <div className="sga-nav-links">
-            {ARTICLES.slice(0, 3).map((a) => (
+            {!de && ARTICLES.slice(0, 3).map((a) => (
               <Link key={a.slug} href={`/sobergirl/${a.slug}`}>{a.kicker === 'Comparison' ? 'Compare apps' : a.slug === 'sobriety-milestones' ? 'Milestones' : 'Sober October'}</Link>
             ))}
-            <Link href="/sobergirl/support">Support</Link>
+            <Link href="/sobergirl/support">{t.support}</Link>
           </div>
-          <a href={playUrlFor(`${article.slug}-nav`)} className="sga-btn" target="_blank" rel="noopener noreferrer">Get the app</a>
+          <a href={playUrlFor(`${article.slug}-nav`)} className="sga-btn" target="_blank" rel="noopener noreferrer">{t.getApp}</a>
         </nav>
 
         <main className="sga-wrap">
@@ -266,40 +301,35 @@ export default function ArticleView({ article }: { article: Article }) {
           <span className="sga-kicker">{article.kicker}</span>
           <h1>{article.h1}</h1>
           <p className="sga-dek">{article.dek}</p>
-          <section className="sga-quick" aria-label="Quick answer">
-            <strong>Quick answer</strong>
+          {toolFirst && <div className="sga-body">{renderSection(article.sections[0], 0)}</div>}
+          <section className="sga-quick" aria-label={t.quick}>
+            <strong>{t.quick}</strong>
             <p>{renderInline(article.quickAnswer, article)}</p>
           </section>
           <div className="sga-meta">
-            By the Sober Girl team at ShipAI Lab · Updated {formatDate(updatedOf(article))} · {article.sources.length > 0 ? `${article.sources.length} sources cited` : (article.metaNote ?? 'No external sources needed')} · General information, not medical advice
+            {t.by} · {t.updated} {formatDate(updatedOf(article), article.lang)} · {article.sources.length > 0 ? t.cited(article.sources.length) : (article.metaNote ?? t.noSources)} · {t.notAdvice}
           </div>
 
           <div className="sga-hero">
             <img src={`/sobergirl/${article.slug}-hero.svg`} alt={article.heroAlt} width={1200} height={630} fetchPriority="high" />
           </div>
 
-          <nav className="sga-toc" aria-label="Contents">
-            <strong>In this guide</strong>
+          <nav className="sga-toc" aria-label={t.toc}>
+            <strong>{t.toc}</strong>
             <ol>
               {article.sections.map((s) => (
                 <li key={s.id}><a href={`#${s.id}`}>{s.h2}</a></li>
               ))}
-              <li><a href="#faq">Frequently asked questions</a></li>
-              {article.sources.length > 0 && <li><a href="#sources">Sources</a></li>}
+              <li><a href="#faq">{t.faq}</a></li>
+              {article.sources.length > 0 && <li><a href="#sources">{t.sources}</a></li>}
             </ol>
           </nav>
 
           <div className="sga-body">
-            {article.sections.map((s, si) => (
-              <section key={s.id} id={s.id}>
-                <h2>{s.h2}</h2>
-                {s.blocks.map((b, i) => renderBlock(b, i, article))}
-                {article.shots && si === shotsIndex && <Shots shots={article.shots} />}
-              </section>
-            ))}
+            {article.sections.map((s, si) => (toolFirst && si === 0 ? null : renderSection(s, si)))}
 
             <section id="faq" className="sga-faq">
-              <h2>Frequently asked questions</h2>
+              <h2>{t.faq}</h2>
               {article.faqs.map((f) => (
                 <details key={f.q}>
                   <summary>{f.q}</summary>
@@ -310,54 +340,54 @@ export default function ArticleView({ article }: { article: Article }) {
 
             {article.sources.length > 0 && (
             <section id="sources" className="sga-sources">
-              <h2>Sources</h2>
+              <h2>{t.sources}</h2>
               <ol>
                 {article.sources.map((id, i) => {
                   const s = SOURCES[id];
                   return (
                     <li key={id} id={`src-${i + 1}`}>
-                      <a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a>. {s.publisher}.{s.note ? ` ${s.note}` : ''}
+                      <a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a>. {s.publisher}.{(de ? s.noteDe : s.note) ? ` ${de ? s.noteDe : s.note}` : ''}
                     </li>
                   );
                 })}
               </ol>
               <p className="sga-method">
-                <strong>How we write these.</strong> Every figure above links to the source it came from, and we label self-reported and observational results as such. Where we could not find a source we trust, the page says so instead of filling the gap. Sober Girl is made by ShipAI Lab and this is not medical advice. Sources were checked on 6 October 2026. If you spot an error, email us at integrateopenai@gmail.com.
+                <strong>{t.methodTitle}</strong> {t.method}
               </p>
             </section>
             )}
 
             {related.length > 0 && (
               <>
-                <h2>Keep reading</h2>
+                <h2>{t.related}</h2>
                 <div className="sga-related">
                   {related.map((r) => (
-                    <Link key={r.slug} href={`/sobergirl/${r.slug}`}>{r.h1}</Link>
+                    <Link key={r.slug} href={`${de ? '/de' : ''}/sobergirl/${r.slug}`}>{r.h1}</Link>
                   ))}
                 </div>
               </>
             )}
 
             <div className="sga-cta">
-              <h2>Today is day one.</h2>
-              <p>Sober Girl is a private sobriety tracker for women, on Android now and coming soon to iPhone: day counter, money saved, craving SOS and a tree that grows with you. Free to start.</p>
-              <StoreButtons light campaign={`${article.slug}-footer`} />
+              <h2>{t.ctaTitle}</h2>
+              <p>{t.cta}</p>
+              <StoreButtons light campaign={`${article.slug}-footer`} lang={article.lang} />
             </div>
           </div>
         </main>
 
-        <div className="sga-sticky" role="complementary" aria-label="Get the Sober Girl app">
-          <span>Track it in Sober Girl. Free to start.</span>
-          <a href={playUrlFor(`${article.slug}-sticky`)} className="sga-btn" target="_blank" rel="noopener noreferrer">Get the app</a>
+        <div className="sga-sticky" role="complementary" aria-label={t.stickyLabel}>
+          <span>{t.sticky}</span>
+          <a href={playUrlFor(`${article.slug}-sticky`)} className="sga-btn" target="_blank" rel="noopener noreferrer">{t.getApp}</a>
         </div>
 
         <footer className="sga-foot">
           <div className="sga-foot-in">
             <div>
               <Link href="/sobergirl">Sober Girl</Link>
-              <Link href="/sobergirl/support">Support</Link>
-              <Link href="/sobergirl/privacy-policy">Privacy</Link>
-              <Link href="/sobergirl/terms-of-service">Terms</Link>
+              <Link href="/sobergirl/support">{t.support}</Link>
+              <Link href="/sobergirl/privacy-policy">{t.privacy}</Link>
+              <Link href="/sobergirl/terms-of-service">{t.terms}</Link>
             </div>
             <div>© {new Date().getFullYear()} Ship AI Solutions, LLC</div>
           </div>

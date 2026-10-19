@@ -15,6 +15,9 @@ const SUBDOMAIN_FILES = ['/robots.txt', '/sitemap.xml', '/llms.txt'];
 // shipailab.com/ksef/x and /<locale>/ksef/x → ksef.shipailab.com/x, so each page has one URL.
 const SECTION_ON_MAIN = new RegExp(`^(?:/(?:${routing.locales.join('|')}))?/(${Object.keys(SUBDOMAIN_APPS).join('|')})(/.*)?$`);
 
+// Sections whose pages are not translated by next-intl. Sober Girl's few German guides set their own hreflang tags.
+const ENGLISH_ONLY = new RegExp(`^(?:/(?:${routing.locales.join('|')}))?/(?:measure-kit|pcos|examen-civique|sobergirl)(?:/|$)`);
+
 export default function proxy(request: NextRequest) {
     const host = request.headers.get('host') ?? '';
     if (host.startsWith('www.')) {
@@ -52,7 +55,11 @@ export default function proxy(request: NextRequest) {
         return NextResponse.redirect(`https://${section[1]}.shipailab.com${section[2] ?? '/'}`, 308);
     }
 
-    return intlMiddleware(request);
+    const response = intlMiddleware(request);
+    // English-only sections still render under other locale prefixes (canonical points at the English URL).
+    // next-intl would advertise those copies as translations in a Link header, so drop it for these sections.
+    if (ENGLISH_ONLY.test(pathname)) response.headers.delete('link');
+    return response;
 }
 
 export const config = {

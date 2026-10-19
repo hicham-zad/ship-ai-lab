@@ -68,7 +68,7 @@ const F = {
   },
   sobergirl: {
     price: 'Core tools free. Plus adds the journal, mood insights and shareable milestone cards. Price shown in the app',
-    devices: 'Android, on Google Play, listed as "Drink Less: Alcohol Free Days" [[playSoberGirl]]. iPhone coming soon',
+    devices: 'Android, on Google Play, listed as "Drink Less: Alcohol Free Days" [[playSoberGirl]]. iPhone, on the App Store',
     rating: 'Too new to have ratings on the listing [[playSoberGirl]]. We do not rate ourselves',
     privacy: 'Your streak, reason and journal stay on your phone. Google Play: no data shared with third parties [[playSoberGirl]]',
   },
@@ -169,7 +169,7 @@ const ROWS: CompareRow[] = [
           { t: 'h3', x: 'If you want something quieter, made for women: Sober Girl' },
           {
             t: 'p',
-            x: 'Sober Girl is a calm daily companion: a day counter, money saved, a daily check-in, a Craving SOS with a breathing exercise and a 10-minute timer, and a tree that grows as you stay sober. It has no feed, no groups and no AI chat. It is on Android now, with iPhone coming soon.',
+            x: 'Sober Girl is a calm daily companion: a day counter, money saved, a daily check-in, a Craving SOS with a breathing exercise and a 10-minute timer, and a tree that grows as you stay sober. It has no feed, no groups and no AI chat. It is on iPhone and Android.',
           },
         ],
       },
@@ -275,7 +275,7 @@ const ROWS: CompareRow[] = [
           { t: 'h3', x: 'For a quiet tracker with a craving tool: Sober Girl' },
           {
             t: 'p',
-            x: 'Sober Girl is free to start, with a day counter, money saved, a one-tap daily check-in and a Craving SOS with a 4-7-8 breathing exercise and a 10-minute timer. It has no lessons and no coaching. It is on Android now, iPhone coming soon.',
+            x: 'Sober Girl is free to start, with a day counter, money saved, a one-tap daily check-in and a Craving SOS with a 4-7-8 breathing exercise and a 10-minute timer. It has no lessons and no coaching. It is on iPhone and Android.',
           },
         ],
       },
@@ -727,7 +727,7 @@ const ROWS: CompareRow[] = [
     h1: 'Sober Girl vs I Am Sober: an honest comparison',
     dek: 'We make Sober Girl, so we tried to write this the way we would want a competitor to write about us: facts from the listings, and a clear section on when I Am Sober is the better choice.',
     quickAnswer:
-      'Sober Girl and I Am Sober are both sober day trackers with money saved and milestones. I Am Sober is the established choice: 4.9 from 189K App Store ratings, iPhone, Apple Watch, Mac and Android, with a daily pledge, groups and cloud backup in Sober Plus [[asIAmSober]] [[playIAmSober]]. Sober Girl, which we make, is newer and narrower: a calm, private tracker for women, on Android now with iPhone coming soon, with a Craving SOS, a daily mood check-in and a growing tree, and no community or groups [[playSoberGirl]].',
+      'Sober Girl and I Am Sober are both sober day trackers with money saved and milestones. I Am Sober is the established choice: 4.9 from 189K App Store ratings, iPhone, Apple Watch, Mac and Android, with a daily pledge, groups and cloud backup in Sober Plus [[asIAmSober]] [[playIAmSober]]. Sober Girl, which we make, is newer and narrower: a calm, private tracker for women, on iPhone and Android, with a Craving SOS, a daily mood check-in and a growing tree, and no community or groups [[playSoberGirl]].',
     keywords: ['sober girl vs i am sober', 'i am sober vs sober girl', 'sober girl app review', 'sober girl or i am sober'],
     heroAlt: 'A bloom-marked app card beside a classic counter card, with a balance between them',
     other: 'I Am Sober',
@@ -792,9 +792,9 @@ const ROWS: CompareRow[] = [
       },
     ],
     faqs: [
-      { q: 'Is Sober Girl better than I Am Sober?', a: 'Not overall. I Am Sober is more established, on more devices and has community features. Sober Girl is quieter, private by design and made for women, but is Android only for now.' },
+      { q: 'Is Sober Girl better than I Am Sober?', a: 'Not overall. I Am Sober is more established, on more devices and has community features. Sober Girl is quieter, private by design and made for women, and on iPhone and Android.' },
       { q: 'Is Sober Girl free?', a: 'Yes, the core tools are free: day counter, money saved, check-in, Craving SOS, milestones and the tree. Plus adds the journal, insights and shareable milestone cards.' },
-      { q: 'Is Sober Girl on iPhone?', a: 'Not yet. It is on Android through Google Play, and the iPhone version is coming soon.' },
+      { q: 'Is Sober Girl on iPhone?', a: 'Yes. It is on the App Store for iPhone and on Google Play for Android.' },
       { q: 'Can I move from I Am Sober to Sober Girl?', a: 'Yes. Set the same sober date in Sober Girl under Settings, then "Sober since". Your count carries over; journal entries do not.' },
     ],
     related: ['sober-girl-app', 'i-am-sober-alternative', 'sober-app-for-women'],

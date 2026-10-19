@@ -216,7 +216,7 @@ export const GOLDEN_ARTICLES: Article[] = [
             t: 'ol',
             items: [
               '**Bookmark this page** after entering your date. The date goes into the address, on your device only.',
-              '**Use the app.** Sober Girl keeps your date on your phone with no account, adds a daily check-in, a Craving SOS, money saved and the badges above. It is free to start, on Android now, with iPhone coming soon.',
+              '**Use the app.** Sober Girl keeps your date on your phone with no account, adds a daily check-in, a Craving SOS, money saved and the badges above. It is free to start, on iPhone and Android.',
               '**Write it down.** A date on a calendar or in a notes app is a counter. The number is just arithmetic.',
             ],
           },
@@ -226,7 +226,7 @@ export const GOLDEN_ARTICLES: Article[] = [
     faqs: [
       { q: 'How does a sobriety counter work?', a: 'It subtracts your sober date and time from the current time and shows the difference in days, hours, minutes and seconds. The one on this page updates every second and stores nothing on a server.' },
       { q: 'Does this counter save my sober date?', a: 'Not on a server. If you bookmark the page after entering your date, the date is kept in the web address on your own device.' },
-      { q: 'Is there a free sobriety counter app?', a: 'Yes. Sober Girl’s counter, money saved, daily check-in, Craving SOS and milestone badges are free. It is on Android now, with iPhone coming soon.' },
+      { q: 'Is there a free sobriety counter app?', a: 'Yes. Sober Girl’s counter, money saved, daily check-in, Craving SOS and milestone badges are free. It is on iPhone and Android.' },
       { q: 'What should I do if I slip and my counter has to restart?', a: 'Many people restart the count and keep a separate total of alcohol-free days. Our guide on lapse vs relapse explains why a slip is not the end of your progress.' },
       { q: 'Which day is day one?', a: 'Most people count from the first full day without a drink. Either convention works if you are consistent.' },
     ],

@@ -56,6 +56,10 @@ export interface Article {
   shots?: Shot[];
   /** ISO date the page was last changed. Falls back to SG_UPDATED. Feeds the sitemap lastmod and the Article dates. */
   updated?: string;
+  /** Page language. Unset means English; 'de' pages live at /de/sobergirl/<slug> (data/sobergirl/de.ts). */
+  lang?: 'de';
+  /** The English page on the same topic. The two are linked as hreflang alternates. */
+  enSlug?: string;
 }
 
 // Inline citation syntax: [[sourceId]] renders as a numbered link to the source list.
@@ -72,7 +76,7 @@ export const ARTICLES: Article[] = [
     h1: 'Best sober tracker apps in 2026: which one for which person',
     dek: 'Six apps compared on what each is best for, what it costs and where it runs. Facts come from store listings, dated and linked, with a plain summary of what the research says about apps.',
     quickAnswer:
-      'The best sober tracker app depends on the job. I Am Sober has the widest reach (4.9 from 189K App Store ratings) and runs on iPhone and Android [[asIAmSober]]. Try Dry is free with no ads and suits cutting down or a month off [[asTryDry]]. Reframe is a structured 160-day program from $13.99 a month [[asReframe]]. Sunflower adds an AI sponsor [[asSunflower]]. Sober: Sobriety Tracker handles several substances [[asSober]]. Sober Girl, which we make, is a private tracker for women, on Android now with iPhone coming soon. Prices are from US listings retrieved 6 October 2026.',
+      'The best sober tracker app depends on the job. I Am Sober has the widest reach (4.9 from 189K App Store ratings) and runs on iPhone and Android [[asIAmSober]]. Try Dry is free with no ads and suits cutting down or a month off [[asTryDry]]. Reframe is a structured 160-day program from $13.99 a month [[asReframe]]. Sunflower adds an AI sponsor [[asSunflower]]. Sober: Sobriety Tracker handles several substances [[asSober]]. Sober Girl, which we make, is a private tracker for women, on iPhone and Android. Prices are from US listings retrieved 6 October 2026.',
     kicker: 'Comparison',
     keywords: [
       'best sober tracker app',
@@ -146,7 +150,7 @@ export const ARTICLES: Article[] = [
                 'Sober Girl',
                 'A calm, private tracker for women: day counter, money saved, daily check-in, Craving SOS and a growing tree',
                 'Core tools free. Plus adds the journal, mood insights and shareable milestone cards. Price shown in the app',
-                'Android, on Google Play. iPhone coming soon',
+                'iPhone (App Store) and Android (Google Play)',
                 'Not shown here. We do not rate ourselves',
               ],
             ],
@@ -185,7 +189,7 @@ export const ARTICLES: Article[] = [
           { t: 'h3', x: 'Best for a quiet, private tracker for women: Sober Girl' },
           {
             t: 'p',
-            x: 'Sober Girl is designed for women who want a quiet daily companion: a day counter, money saved, Craving SOS with a breathing exercise and a 10-minute timer, and a tree that grows as you stay sober. The journal stays on your device. It is on Android now with an iPhone version coming soon, it has no coaching and no community feed, and as a newer app it lacks the track record of the others.',
+            x: 'Sober Girl is designed for women who want a quiet daily companion: a day counter, money saved, Craving SOS with a breathing exercise and a 10-minute timer, and a tree that grows as you stay sober. The journal stays on your device. It is on iPhone and Android, it has no coaching and no community feed, and as a newer app it lacks the track record of the others.',
           },
           {
             t: 'p',
@@ -598,7 +602,7 @@ export const ARTICLES: Article[] = [
           { t: 'h3', x: 'Sober Girl (ours)' },
           {
             t: 'p',
-            x: 'A private tracker, on Android now and coming soon to iPhone, with a day counter, money saved, craving SOS and a tree that grows as you go. Core tools are free. We make it, so see our full comparison for how it differs from the others.',
+            x: 'A private tracker, on iPhone and Android, with a day counter, money saved, craving SOS and a tree that grows as you go. Core tools are free. We make it, so see our full comparison for how it differs from the others.',
           },
         ],
       },
@@ -776,7 +780,7 @@ export const ARTICLES: Article[] = [
       },
       {
         q: 'Do I need an app to be sober curious?',
-        a: 'No, but a tracker makes the experiment concrete by showing the days and money saved. Sober Girl is a free option built around that, on Android now and coming soon to iPhone.',
+        a: 'No, but a tracker makes the experiment concrete by showing the days and money saved. Sober Girl is a free option built around that, on iPhone and Android.',
       },
     ],
     related: ['sobriety-milestones', 'sober-october', 'best-sober-tracker-apps'],
@@ -788,7 +792,7 @@ export const ARTICLES: Article[] = [
     updated: '2026-10-13',
     metaTitle: 'Is Reframe Free? Reframe App Cost and Free Trial (2026)',
     metaDescription:
-      'What the Reframe, I Am Sober, Sunflower and Sober apps cost, taken from their App Store listings and dated, plus how to cancel a subscription.',
+      'Reframe is free to download with a 7-day trial, then $13.99 a month or $79.99 a year (US App Store). I Am Sober, Sunflower and Sober prices too, and how to cancel.',
     h1: 'Is the Reframe app free? Reframe and I Am Sober costs, compared',
     dek: 'Both apps are free to download, but both charge for the full experience. Here are the prices from each App Store listing, dated, and how to avoid paying for something you did not mean to.',
     quickAnswer:
@@ -883,7 +887,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Sober Girl’s day counter, money saved, daily check-in, Craving SOS and tree are free, with Plus adding the journal, mood insights and shareable milestone cards. It is on Android now, with an iPhone version coming soon. For a longer comparison, read our guide to the best sober tracker apps. If you are worried about your drinking, an app is not treatment: the SAMHSA National Helpline (1-800-662-4357) is free, confidential and open 24/7 [[samhsa]].',
+            x: 'Sober Girl’s day counter, money saved, daily check-in, Craving SOS and tree are free, with Plus adding the journal, mood insights and shareable milestone cards. It is on iPhone and Android. For a longer comparison, read our guide to the best sober tracker apps. If you are worried about your drinking, an app is not treatment: the SAMHSA National Helpline (1-800-662-4357) is free, confidential and open 24/7 [[samhsa]].',
           },
         ],
       },
@@ -1152,7 +1156,7 @@ export const ARTICLES: Article[] = [
     h1: 'Is there a sober app for women? What exists and what to look for',
     dek: 'Most sobriety apps are built for everyone. Here is what is available for women, the numbers that explain why it matters, and an honest look at the options.',
     quickAnswer:
-      'Most sobriety apps are built for everyone, and we found few designed specifically for women. Women-specific support mostly exists outside apps: Women for Sobriety is a nonprofit founded in 1975 that runs free weekly meetings for women [[wfs]]. Sober Girl, which we make, is a tracker designed for women, on Android now with iPhone coming soon. It has no community or coaching, and it has not been tested in a trial.',
+      'Most sobriety apps are built for everyone, and we found few designed specifically for women. Women-specific support mostly exists outside apps: Women for Sobriety is a nonprofit founded in 1975 that runs free weekly meetings for women [[wfs]]. Sober Girl, which we make, is a tracker designed for women, on iPhone and Android. It has no community or coaching, and it has not been tested in a trial.',
     kicker: 'Guide',
     keywords: ['sober app for women', 'sobriety app for women', 'best sobriety app for women', 'quit drinking app for women', 'alcohol free app for women', 'sober girl app'],
     heroAlt: 'A phone card with a bloom on its screen, surrounded by soft circles',
@@ -1225,7 +1229,7 @@ export const ARTICLES: Article[] = [
               ],
               [
                 'Sober Girl',
-                'A private tracker with a day counter, money saved, daily check-in, Craving SOS and a growing tree. The journal stays on your device. Android now, iPhone coming soon',
+                'A private tracker with a day counter, money saved, daily check-in, Craving SOS and a growing tree. The journal stays on your device. iPhone and Android',
                 'Yes, designed for women',
               ],
             ],
@@ -1262,7 +1266,7 @@ export const ARTICLES: Article[] = [
     faqs: [
       {
         q: 'Is there a sober app made for women?',
-        a: 'Most sobriety apps are general. Sober Girl is a tracker designed for women, on Android now and coming soon to iPhone. Women-specific support also exists as programs, such as Women for Sobriety.',
+        a: 'Most sobriety apps are general. Sober Girl is a tracker designed for women, on iPhone and Android. Women-specific support also exists as programs, such as Women for Sobriety.',
       },
       {
         q: 'What is Women for Sobriety?',
@@ -1293,7 +1297,7 @@ export const ARTICLES: Article[] = [
     h1: 'Sober Girl app: features, price, privacy and platforms',
     dek: 'A plain fact sheet on the Sober Girl app: what it does, what is free, how it treats your data, where it runs and what it is not.',
     quickAnswer:
-      'Sober Girl is a private sobriety tracker for women, made by ShipAI Lab (Ship AI Solutions, LLC). It counts sober days and money saved, has a daily check-in, a Craving SOS with a breathing exercise and a 10-minute timer, milestone badges and a tree that grows as you stay sober. Core tools are free; Plus adds the private journal, mood insights and shareable milestone cards. It is on Google Play for Android now, and an iPhone version is coming soon.',
+      'Sober Girl is a private sobriety tracker for women, made by ShipAI Lab (Ship AI Solutions, LLC). It counts sober days and money saved, has a daily check-in, a Craving SOS with a breathing exercise and a 10-minute timer, milestone badges and a tree that grows as you stay sober. Core tools are free; Plus adds the private journal, mood insights and shareable milestone cards. It is on the App Store for iPhone and on Google Play for Android.',
     kicker: 'Fact sheet',
     keywords: ['sober girl app', 'sober girl sobriety app', 'sober girl app review', 'is sober girl app free'],
     heroAlt: 'The Sober Girl bloom mark inside a rounded app icon with four feature chips around it',
@@ -1309,7 +1313,7 @@ export const ARTICLES: Article[] = [
             rows: [
               ['What it is', 'A private sobriety tracker for women'],
               ['Made by', 'ShipAI Lab (Ship AI Solutions, LLC)'],
-              ['Platforms', 'Android, on Google Play. iPhone coming soon'],
+              ['Platforms', 'iPhone (App Store) and Android (Google Play)'],
               ['Name on Google Play', 'Drink Less: Alcohol Free Days'],
               ['Price', 'Core tools free. Plus is an optional upgrade. Prices are shown in the app'],
               ['Privacy', 'Your journal, streak and personal reasons stay on your device and are not synced or shared'],
@@ -1383,7 +1387,6 @@ export const ARTICLES: Article[] = [
               '**Not treatment.** If you drink heavily or feel unwell when you stop, speak to a doctor first.',
               '**No community feed, coaching or AI chat.** It is a quiet, private tracker.',
               '**Not tested in a trial.** We are not aware of a published trial of Sober Girl, so we do not claim it helps people drink less.',
-              '**Not on iPhone yet.** The App Store version is coming soon.',
             ],
           },
           {
@@ -1404,7 +1407,7 @@ export const ARTICLES: Article[] = [
       },
       {
         q: 'Is Sober Girl on iPhone?',
-        a: 'Not yet. It is on Google Play for Android now, and the iPhone version is coming soon.',
+        a: 'Yes. It is on the App Store for iPhone and on Google Play for Android.',
       },
       {
         q: 'Who makes Sober Girl?',
@@ -1495,7 +1498,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'A calendar and a pen work. If you want an app, two kinds exist. Apps that count units and drinks suit cutting down: Try Dry is free, with no ads, and tracks units, calories and money, with drinking goals and dry-day streaks [[asTryDry]]. Day counters suit stretches of alcohol-free days: Sober Girl counts your days and money saved, with a daily check-in, on Android now and iPhone coming soon. For a full comparison, see our guide to the best sober tracker apps.',
+            x: 'A calendar and a pen work. If you want an app, two kinds exist. Apps that count units and drinks suit cutting down: Try Dry is free, with no ads, and tracks units, calories and money, with drinking goals and dry-day streaks [[asTryDry]]. Day counters suit stretches of alcohol-free days: Sober Girl counts your days and money saved, with a daily check-in, on iPhone and Android. For a full comparison, see our guide to the best sober tracker apps.',
           },
         ],
       },
@@ -1532,14 +1535,14 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'sobriety-calculator',
-    updated: '2026-10-13',
+    updated: '2026-10-19',
     metaTitle: 'Sobriety Calculator: How Many Days Sober Am I?',
     metaDescription:
       'Free sobriety date calculator. Enter your last drink date to see days sober, weeks, months, money saved and your next milestone. Runs in your browser and stores nothing.',
     h1: 'Sobriety calculator: how many days sober are you?',
-    dek: 'Enter the date of your last drink. See your days, weeks and months sober, what you have saved, and when your next milestone falls.',
+    dek: 'Enter the date of your last drink. See your days sober, the same time in years, months and days, your next milestones with their dates, and a card you can share.',
     quickAnswer:
-      'To work out how many days sober you are, count the days from the date of your last drink to today. Enter that date below to see your days, weeks, whole months and complete years, an optional money-saved total, and your next milestone. It runs in your browser and nothing you enter is stored or sent anywhere. Counting conventions vary, so this calculator counts whole days since the date you enter.',
+      'To work out how many days sober you are, count the whole days from the date of your last drink to today. Enter that date below to see your total days, the same time as years, months and days, your hours, an optional money-saved total and the dates of your next three milestones. It runs in your browser and nothing you enter is stored or sent anywhere. Counting conventions vary, so this calculator counts whole days since the date you enter.',
     kicker: 'Tool',
     metaNote: 'A calculator, no external sources needed',
     keywords: ['sobriety calculator', 'sobriety date calculator', 'days sober calculator', 'sober date calculator', 'how many days sober', 'how many days sober am i', 'how many days have i been sober', 'sober days counter', 'sobriety days calculator', 'aa sobriety calculator'],
@@ -1560,8 +1563,11 @@ export const ARTICLES: Article[] = [
             items: [
               '**Days.** The number of whole calendar days between your sobriety date and today. If your last drink was yesterday, you are on day 1.',
               '**Weeks and months.** Weeks are days divided by seven. Months are whole calendar months, so a date on the 31st rolls to the last day of shorter months.',
+              '**Years, months and days.** Whole calendar months from your date, then the days left over. From 1 January 2025, 400 days is 1 year, 1 month and 4 days.',
+              '**Hours.** Your days times 24, counted from midnight at the start of your date. For a clock that ticks every second, use the [sobriety counter](/sobergirl/sobriety-counter).',
               '**Money saved.** Your weekly spend divided by seven, times your days. Use an honest average of what you really spent, not your best week.',
-              '**Milestones.** The markers are ours (1 day, 1 week, 30 days, 60, 90, 6 months, 9 months, 1 year and beyond). They are a reason to pause and notice, not a clinical schedule.',
+              '**Milestones.** The markers are ours (1 day, 1 week, 2 weeks, 30, 60, 90 and 100 days, 6 and 9 months, 1 year, 18 months, 1,000 days and beyond). They are a reason to pause and notice, not a clinical schedule.',
+              '**Sharing.** The share text and the milestone card are made in your browser. The bookmark link keeps your date after the # in the web address, a part that browsers do not send to any server.',
             ],
           },
         ],
@@ -1582,7 +1588,9 @@ export const ARTICLES: Article[] = [
               ['[90 days](/sobergirl/90-days-sober), about 3 months', '90', 'about 13'],
               ['[100 days](/sobergirl/100-days-sober)', '100', 'about 14'],
               ['[6 months](/sobergirl/6-months-sober)', '181 to 184', 'about 26'],
+              ['200 days', '200', 'about 28.5 (6 months and about 2.5 weeks)'],
               ['[1 year](/sobergirl/1-year-sober)', '365 or 366', 'about 52'],
+              ['500 days', '500', 'about 71 (1 year, 4 months and about 2 weeks)'],
               ['[2 years](/sobergirl/2-years-sober)', '730 or 731', 'about 104'],
               ['1,000 days', '1,000', 'about 143 (about 2 years and 9 months)'],
               ['[5 years](/sobergirl/5-years-sober)', '1,826 or 1,827', 'about 261'],
@@ -1606,7 +1614,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'A calculator is a snapshot. Sober Girl is a private tracker for women that keeps the count for you, with money saved, a daily check-in, Craving SOS and milestone badges. It is on Android now, and an iPhone version is coming soon. For what research does and does not say about each stage, read our guide to sobriety milestones.',
+            x: 'A calculator is a snapshot. Sober Girl is a private tracker for women that keeps the count for you, with money saved, a daily check-in, Craving SOS and milestone badges. It is on iPhone and Android. For what research does and does not say about each stage, read our guide to sobriety milestones.',
           },
         ],
       },
@@ -1631,6 +1639,18 @@ export const ARTICLES: Article[] = [
       {
         q: 'What counts as my sobriety date?',
         a: 'Most people use the date of their last drink. Pick one convention and keep to it, because consistency matters more than which one you choose.',
+      },
+      {
+        q: 'How many months is 200 days sober?',
+        a: 'About 6 months and 2 to 3 weeks. Six calendar months are 181 to 184 days, so 200 days is 6 months plus 16 to 19 days, depending on which months your count spans. The calculator gives the exact split for your date.',
+      },
+      {
+        q: 'Should you count days of sobriety?',
+        a: 'It is your choice. A visible count makes milestones easy to notice and mark. If a reset after a slip would feel discouraging, keep a second number too, such as total alcohol-free days this year, as described under "What if you slip?" above.',
+      },
+      {
+        q: 'Can I share or save my count?',
+        a: 'Yes. Use "Share my count" for a line of text, "Download a milestone card" for a square image, or "Copy bookmark link" to come back to your count later. All three are made in your browser.',
       },
       {
         q: 'Does this calculator store my date?',
@@ -2816,7 +2836,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Sober Girl is a private tracker for women with a day counter, money saved, a daily check-in and milestone badges, on Android now with iPhone coming soon. For other options, see our comparison of the best sober tracker apps.',
+            x: 'Sober Girl is a private tracker for women with a day counter, money saved, a daily check-in and milestone badges, on iPhone and Android. For other options, see our comparison of the best sober tracker apps.',
           },
         ],
       },
@@ -2850,7 +2870,7 @@ export const ARTICLES: Article[] = [
     slug: 'how-much-alcohol-is-too-much-for-women',
     metaTitle: 'How Much Alcohol Is Too Much for a Woman? NIAAA Limits',
     metaDescription:
-      'What counts as a standard drink, how NIAAA defines binge and heavy drinking for women, what the NHS advises, and how to count your own week.',
+      'For women, NIAAA calls 4 or more drinks (shots, glasses of wine or beers) in about two hours binge drinking, and 8 or more a week heavy drinking. NHS limits too.',
     h1: 'How much alcohol is too much for a woman?',
     dek: 'The numbers in official guidance are lower for women than for men, and they are easy to miscount. Here are the definitions from NIAAA and the NHS, and how to count your own week.',
     quickAnswer:
@@ -3652,7 +3672,7 @@ ARTICLES.push(...PSEO_ARTICLES);
 /** Which source each chart cites. Charts.tsx holds the data; this keeps numbering in sync. */
 export const CHART_SOURCE: Record<string, string> = { gallup: 'gallup', bmj: 'bmj', dryjan: 'acuk' };
 
-function citedIds(a: Article): string[] {
+export function citedIds(a: Article): string[] {
   const seen: string[] = [];
   const add = (t: string) => {
     for (const m of t.matchAll(/\[\[(\w+)\]\]/g)) if (!seen.includes(m[1])) seen.push(m[1]);
@@ -3686,7 +3706,7 @@ for (const a of ARTICLES) {
       {
         t: 'cta',
         title: 'A calm, private place to count your days',
-        x: 'Sober Girl is an app for women, on Android now and coming soon to iPhone: a day counter, money saved, a daily check-in, Craving SOS and a tree that grows as you stay sober. Core tools are free.',
+        x: 'Sober Girl is an app for women, on iPhone and Android: a day counter, money saved, a daily check-in, Craving SOS and a tree that grows as you stay sober. Core tools are free.',
       },
     ],
   });

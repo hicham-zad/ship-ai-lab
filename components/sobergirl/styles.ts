@@ -89,6 +89,14 @@ export const SG_ARTICLE_CSS = `
 .sga-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .sga-chip{font-size:13px;font-weight:700;padding:6px 12px;border-radius:50px;background:var(--plum-tint);color:var(--plum)}
 .sga-chip.todo{background:#fff;border:1px dashed var(--ink-soft);color:var(--ink-soft)}
+.sga-big-line{display:block;font-style:normal;font-weight:700;font-size:17px;margin-top:10px}
+.sga-upcoming{margin:6px 0 0;padding-left:20px}
+.sga-upcoming li{margin:2px 0}
+.sga-calc-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.sga-calc-actions button{font:inherit;font-size:14px;font-weight:700;padding:9px 16px;border-radius:50px;border:2px solid var(--plum);background:#fff;color:var(--plum);cursor:pointer}
+.sga-calc-actions button:hover{background:var(--plum-tint)}
+.sga-calc-app{background:var(--blush);border-radius:16px;padding:16px 18px;margin-top:16px}
+.sga-calc-app p{margin:0 0 12px;font-size:15px;line-height:1.55}
 .sga-err{color:var(--rose-deep);font-weight:700;margin-top:12px}
 .sga-cal-ctl{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-bottom:16px}
 .sga-cal-ctl>div{min-width:170px;flex:1}

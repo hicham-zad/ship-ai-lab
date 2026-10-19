@@ -1,0 +1,6168 @@
+[
+ {
+  "vol": 201000,
+  "keyword": "sobriety prayer",
+  "kd": 24,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sobriety prayer",
+   "sobriety prayers"
+  ]
+ },
+ {
+  "vol": 90500,
+  "keyword": "mocktails non alcoholic",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "mocktails non alcoholic",
+   "mocktail non alcoholic",
+   "non alcoholic mocktail"
+  ]
+ },
+ {
+  "vol": 74000,
+  "keyword": "sober noodle",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober noodle"
+  ]
+ },
+ {
+  "vol": 60500,
+  "keyword": "drink non alcoholic",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "drink non alcoholic",
+   "drinks non alcoholic",
+   "non alcoholic drinks best",
+   "best drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 60500,
+  "keyword": "beverages non alcoholic",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "beverages non alcoholic",
+   "beverage non alcoholic",
+   "alcoholic drink beverages"
+  ]
+ },
+ {
+  "vol": 49500,
+  "keyword": "non alcoholic winery",
+  "kd": 6,
+  "intent": "commercial",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "non alcoholic winery"
+  ]
+ },
+ {
+  "vol": 33100,
+  "keyword": "alcohol free gas",
+  "kd": 5,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free gas"
+  ]
+ },
+ {
+  "vol": 33100,
+  "keyword": "alcohol free gasoline",
+  "kd": 5,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free gasoline"
+  ]
+ },
+ {
+  "vol": 27100,
+  "keyword": "california sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "california sober",
+   "what is california sober"
+  ]
+ },
+ {
+  "vol": 27100,
+  "keyword": "cali sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "cali sober"
+  ]
+ },
+ {
+  "vol": 27100,
+  "keyword": "relapse means",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "relapse means",
+   "what do relapse mean",
+   "what is relapse mean",
+   "what relapse means"
+  ]
+ },
+ {
+  "vol": 27100,
+  "keyword": "relapse meaning",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse meaning",
+   "meaning of relapse"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how do i get sober quickly",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "how do i get sober quickly",
+   "how can i get sober quickly",
+   "how to get sober quickly",
+   "how do you get sober quickly"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to sober quickly",
+  "kd": 13,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to sober quickly"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how do i sober up quickly",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 6,
+  "comp": [],
+  "all": [
+   "how do i sober up quickly",
+   "how to sober up quickly",
+   "how do you sober up quickly",
+   "how can i sober up quickly",
+   "how can you sober up quickly",
+   "how to quickly sober up"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to sober someone up quickly",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to sober someone up quickly"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to become sober faster",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to become sober faster"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to sober faster",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to sober faster"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to sober up.fast",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "how to sober up.fast",
+   "how can you sober up fast",
+   "how can i sober up fast",
+   "how to sober up fast"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to get sober quick",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to get sober quick",
+   "how.to get sober quick"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to sober fast",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to sober fast",
+   "how to be sober fast"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to become sober quick",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to become sober quick"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to sober quick",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to sober quick"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how.to get sober fast",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "how.to get sober fast",
+   "how do i get sober fast",
+   "how to get sober fast"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to get sober faster",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to get sober faster"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to become sober fast",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to become sober fast"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to get sober quicker",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to get sober quicker"
+  ]
+ },
+ {
+  "vol": 22200,
+  "keyword": "how to become sober quickly",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to become sober quickly"
+  ]
+ },
+ {
+  "vol": 18100,
+  "keyword": "alcohol withdrawal assessment score",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal assessment score"
+  ]
+ },
+ {
+  "vol": 18100,
+  "keyword": "non alcoholic hepatic steatosis",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "non alcoholic hepatic steatosis"
+  ]
+ },
+ {
+  "vol": 18100,
+  "keyword": "non alcoholic fatty liver disease",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic fatty liver disease",
+   "non-alcoholic fatty liver disease"
+  ]
+ },
+ {
+  "vol": 18100,
+  "keyword": "people say i got a drinking problem",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "people say i got a drinking problem"
+  ]
+ },
+ {
+  "vol": 18100,
+  "keyword": "non-alcoholic spirit",
+  "kd": 27,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "non-alcoholic spirit",
+   "non alcoholic spirit",
+   "non alcoholic spirits",
+   "non-alcoholic spirits"
+  ]
+ },
+ {
+  "vol": 18100,
+  "keyword": "what does relapse mean",
+  "kd": 27,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "what does relapse mean"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "sober tools",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober tools"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "alcohol free witch hazel",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "alcohol free witch hazel",
+   "alcohol-free witch hazel"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "sparkling non alcoholic champagne",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "sparkling non alcoholic champagne",
+   "sparkling champagne non alcoholic",
+   "non alcoholic sparkling champagne"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "non alcoholic champagne",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "non alcoholic champagne",
+   "non-alcoholic champagne",
+   "champagne non alcoholic"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "signs of alcoholic",
+  "kd": 20,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "signs of alcoholic",
+   "signs of a alcoholic",
+   "alcoholic sign",
+   "alcoholic signs"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "alcoholic hepatitis",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcoholic hepatitis"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "liver disease alcoholic hepatitis",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "liver disease alcoholic hepatitis"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "sign of an alcoholic",
+  "kd": 25,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sign of an alcoholic",
+   "signs of an alcoholic"
+  ]
+ },
+ {
+  "vol": 14800,
+  "keyword": "signs of a drinking problem",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 6,
+  "comp": [],
+  "all": [
+   "signs of a drinking problem",
+   "what are the signs of a drinking problem",
+   "drinking problem signs",
+   "problem drinking signs",
+   "signs of problem drinking",
+   "signs of drinking problem"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "alcohol-free breweries",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "alcohol-free breweries",
+   "alcohol free breweries"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "alcohol free toner",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 6,
+  "comp": [],
+  "all": [
+   "alcohol free toner",
+   "toner alcohol-free",
+   "alcohol-free toners",
+   "toner alcohol free",
+   "alcohol free toners",
+   "alcohol-free toner"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "witch hazel toner: alcohol free",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 8,
+  "comp": [],
+  "all": [
+   "witch hazel toner: alcohol free",
+   "witch hazel alcohol free toner",
+   "witch hazel toner: alcohol-free",
+   "witch hazel alcohol-free toner",
+   "witch hazel toner alcohol-free",
+   "witch hazel toner alcohol free",
+   "alcohol free witch hazel toner",
+   "alcohol-free witch hazel toner"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "sobriety meaning",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sobriety meaning"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "sobriety def",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sobriety def"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "alcohol free budweiser",
+  "kd": 8,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free budweiser"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "alcohol free ales",
+  "kd": 8,
+  "intent": "transactional",
+  "variants": 2,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcohol free ales",
+   "alcohol free ale"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "sober home living",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober home living"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "sober homes",
+  "kd": 17,
+  "intent": "navigational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober homes"
+  ]
+ },
+ {
+  "vol": 12100,
+  "keyword": "alcoholic drugs",
+  "kd": 24,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcoholic drugs"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "non alcoholic malt drinks",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic malt drinks",
+   "malt drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "non alcoholic aperitif drinks",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "non alcoholic aperitif drinks"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "non alcoholic drinks with sparkling water",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks with sparkling water",
+   "non alcoholic sparkling water drinks",
+   "sparkling water drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "non-alcoholic sparkling drinks",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "non-alcoholic sparkling drinks",
+   "non alcoholic sparkling drinks",
+   "sparkling drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "alcohol free hair gel",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "alcohol free hair gel",
+   "alcohol-free hair gel",
+   "alcohol-free gel for hair",
+   "alcohol free gel for hair",
+   "hair gel alcohol free"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "alcohol free hair styling gel",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free hair styling gel"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "alcohol free facial toner",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "alcohol free facial toner",
+   "facial toner alcohol free"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "how long do withdrawal from alcohol last",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how long do withdrawal from alcohol last",
+   "how long can alcohol withdrawal last"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "withdrawal from alcohol how long does it last",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 6,
+  "comp": [],
+  "all": [
+   "withdrawal from alcohol how long does it last",
+   "how long does alcohol withdrawal last",
+   "how long does withdrawal last alcohol",
+   "how long does withdrawal from alcohol last",
+   "how long does withdrawal last from alcohol",
+   "alcohol withdrawal how long does it last"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "how long do alcohol withdrawal symptoms take to start",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long do alcohol withdrawal symptoms take to start"
+  ]
+ },
+ {
+  "vol": 9900,
+  "keyword": "how long will alcohol withdrawal symptoms last",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long will alcohol withdrawal symptoms last"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "non alcoholic eggnog drinks",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "non alcoholic eggnog drinks",
+   "eggnog drinks non alcoholic",
+   "non alcoholic drinks with eggnog",
+   "non-alcoholic eggnog drinks"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "non alcoholic carbonated drinks",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "non alcoholic carbonated drinks"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "quit drinking drugs",
+  "kd": 23,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quit drinking drugs"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "medicine for alcohol withdrawal",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "medicine for alcohol withdrawal",
+   "medicine for withdrawal from alcohol",
+   "withdrawal medicine for alcohol",
+   "alcohol withdrawal medicine",
+   "medicine alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "alcohol withdrawal drugs",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal drugs"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "less alcoholic beer",
+  "kd": 25,
+  "intent": "commercial",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "less alcoholic beer"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "binge drinking def",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "binge drinking def"
+  ]
+ },
+ {
+  "vol": 8100,
+  "keyword": "drinking binge meaning",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "drinking binge meaning"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "sober drops",
+  "kd": 2,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober drops"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "how to sober up quickly from alcohol",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "how to sober up quickly from alcohol",
+   "how to sober up from alcohol quickly",
+   "how to sober up quickly alcohol",
+   "how to quickly sober up from alcohol"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "how to get sober from alcohol faster",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to get sober from alcohol faster"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "how to sober up fast from alcohol",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "how to sober up fast from alcohol",
+   "how do you sober up fast from alcohol",
+   "how to sober up from alcohol fast",
+   "how to sober up fast alcohol"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "how to get sober from alcohol quick",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to get sober from alcohol quick"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "how to sober up faster from alcohol",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to sober up faster from alcohol"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "calculate sobriety",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "calculate sobriety"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "alcohol free antiperspirant",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free antiperspirant"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "deodorant alcohol free",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "deodorant alcohol free",
+   "alcohol free deodorants",
+   "alcohol-free deodorant",
+   "alcohol-free deodorants",
+   "alcohol free deodorant"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "alcohol free antiperspirant deodorant",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "alcohol free antiperspirant deodorant",
+   "alcohol-free antiperspirant deodorant"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "deo alcohol free",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "deo alcohol free"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "alcohol free cologne",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free cologne"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "how to get sober fast from alcohol",
+  "kd": 13,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to get sober fast from alcohol",
+   "how to get sober from alcohol fast"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "how to get sober from alcohol quickly",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to get sober from alcohol quickly"
+  ]
+ },
+ {
+  "vol": 6600,
+  "keyword": "quit drinking medicine",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quit drinking medicine"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "non alcoholic drinks for christmas",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks for christmas",
+   "non alcoholic christmas drinks",
+   "non-alcoholic christmas drinks",
+   "non alcoholic drinks christmas",
+   "christmas drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "non alcoholic xmas drinks",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "non alcoholic xmas drinks",
+   "non alcoholic drinks for xmas",
+   "xmas drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "nice drinks non alcoholic",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "nice drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "non alcoholic drinks with margarita mix",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks with margarita mix"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "xmas mocktail",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "xmas mocktail"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "mocktail for christmas",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "mocktail for christmas",
+   "christmas mocktail",
+   "mocktail christmas",
+   "christmas mocktails"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "mocktail meaning",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "mocktail meaning",
+   "meaning of mocktail"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "christmas holiday drinks non alcoholic",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "christmas holiday drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "how to become sober",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to become sober"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "sobriety field test",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sobriety field test"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "how long does it.take to sober up",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "how long does it.take to sober up",
+   "how long does it take to sober up",
+   "how long does it take.to sober up",
+   "how long.does it take to sober up"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "how long does it take to get sober",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long does it take to get sober"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "stayed sober",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "stayed sober"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "keep sober",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "keep sober"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "staying sober",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "staying sober"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "good drinks non alcoholic",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "good drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "call me when you re sober",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "call me when you re sober",
+   "call.me when you're sober",
+   "call me when you're sober"
+  ]
+ },
+ {
+  "vol": 5400,
+  "keyword": "abusive alcoholic",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "abusive alcoholic"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "non alcoholic drinks margarita",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks margarita"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "non alcoholic mix drinks",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic mix drinks",
+   "mix drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "mocktail margarita",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "mocktail margarita",
+   "margarita mocktail",
+   "mocktail margaritas"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "non-alcoholic mixed drinks",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non-alcoholic mixed drinks",
+   "non alcoholic mixed drinks"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "non alcoholic drinks ideas",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks ideas",
+   "drinks ideas non alcoholic"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "alcohol free hairspray",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "alcohol free hairspray",
+   "alcohol free hairsprays",
+   "alcohol-free hairspray",
+   "hairspray alcohol-free",
+   "hairspray alcohol free"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "alcohol free post shave balm",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free post shave balm"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "relapse and remitting multiple sclerosis",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse and remitting multiple sclerosis"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "relapse remitting ms",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "relapse remitting ms",
+   "relapse and remitting ms",
+   "ms relapse and remitting",
+   "ms relapse remitting"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "got a drinking problem",
+  "kd": 29,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "got a drinking problem",
+   "i got a drinking problem"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "relapse cd",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse cd"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "clear and sober",
+  "kd": 29,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "clear and sober"
+  ]
+ },
+ {
+  "vol": 4400,
+  "keyword": "clean and sober",
+  "kd": 29,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "clean and sober",
+   "sober and clean"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "non-alcoholic drinks that give you a buzz",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non-alcoholic drinks that give you a buzz",
+   "non alcoholic drinks that give you a buzz"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "non-alcoholic apple cider drinks",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "non-alcoholic apple cider drinks",
+   "non alcoholic drinks with apple cider",
+   "apple cider drinks non alcoholic",
+   "non alcoholic apple cider drinks"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "mocktail mojito",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "mocktail mojito",
+   "mojito mocktail",
+   "mocktail mojitos"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "mocktail pi\u00f1a colada",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "mocktail pi\u00f1a colada",
+   "pi\u00f1a colada mocktail"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "mocktail pina colada",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "mocktail pina colada",
+   "pina colada mocktail"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "non alcoholic pina colada drinks",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic pina colada drinks",
+   "pina colada drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "brad pitt sobriety",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "brad pitt sobriety"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "alcohol free nyquil",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "alcohol free nyquil",
+   "nyquil alcohol free"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "setting spray alcohol free",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "setting spray alcohol free",
+   "setting spray alcohol-free",
+   "alcohol-free setting spray",
+   "alcohol free setting spray"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "relapse and remission ms",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse and remission ms",
+   "relapse remission ms"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "alcohol withdrawal assessment scale",
+  "kd": 13,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal assessment scale"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "non alcoholic punch drinks",
+  "kd": 13,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic punch drinks",
+   "punch drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "clinical alcohol withdrawal scale",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "clinical alcohol withdrawal scale"
+  ]
+ },
+ {
+  "vol": 3600,
+  "keyword": "relapse prevention plans",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse prevention plans"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "emotional sobriety",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "emotional sobriety"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "mexican drinks non alcoholic",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "mexican drinks non alcoholic",
+   "non alcoholic mexican drinks"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "non alcoholic drinks in mexico",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks in mexico",
+   "drinks in mexico non alcoholic",
+   "non alcoholic drinks from mexico",
+   "mexico drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "thanksgiving mocktail",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "thanksgiving mocktail",
+   "mocktail for thanksgiving"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "ginger beer mocktail",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "ginger beer mocktail",
+   "mocktail with ginger beer",
+   "mocktail ginger beer"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "alcohol free hair paste",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free hair paste"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "alcohol free hair care products",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free hair care products"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "alcohol free hair cream",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol free hair cream"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "alcohol-free styling gel",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol-free styling gel"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "non alcoholic drinks to order at bar",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks to order at bar",
+   "non-alcoholic drinks to order at a bar",
+   "non alcoholic drinks to order at a bar"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "mocktail to order at a bar",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "mocktail to order at a bar"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "alcohol withdrawal seizures",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal seizures",
+   "seizure from alcohol withdrawal",
+   "alcohol withdrawal seizure",
+   "alcohol seizures withdrawal"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "what do alcohol withdrawal feel like",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "what do alcohol withdrawal feel like"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "what does alcohol withdrawal feel like",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "what does alcohol withdrawal feel like"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "alcohol withdrawal fit",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal fit"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "when do alcohol withdrawal symptoms start",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "when do alcohol withdrawal symptoms start"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "when does alcohol withdrawal start",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "when does alcohol withdrawal start",
+   "when does withdrawal from alcohol start"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "when do alcohol withdrawal seizures occur",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "when do alcohol withdrawal seizures occur"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "when does alcohol withdrawal symptoms start",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "when does alcohol withdrawal symptoms start"
+  ]
+ },
+ {
+  "vol": 2900,
+  "keyword": "quit drinking liquor",
+  "kd": 35,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quit drinking liquor"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "non alcoholic italian drinks",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic italian drinks",
+   "italian drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "italy drinks non alcoholic",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "italy drinks non alcoholic",
+   "non alcoholic drinks in italy"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "drinks for thanksgiving non alcoholic",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "drinks for thanksgiving non alcoholic",
+   "thanksgiving drinks non alcoholic",
+   "non alcoholic thanksgiving drinks",
+   "non alcoholic drinks for thanksgiving",
+   "non alcoholic drinks thanksgiving"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "drinks for thanksgiving dinner non alcoholic",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "drinks for thanksgiving dinner non alcoholic",
+   "non alcoholic drinks for thanksgiving dinner"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "alcoholic red face",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcoholic red face"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "non alcoholic drinks shirley temple",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks shirley temple"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "ms and relapse",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "ms and relapse",
+   "relapse ms"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "non-alcoholic holiday drinks",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "non-alcoholic holiday drinks",
+   "non alcoholic holiday drinks",
+   "holiday drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "mocktail bars",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "mocktail bars",
+   "mocktail bar"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "non alcoholic energy drinks",
+  "kd": 12,
+  "intent": "transactional",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic energy drinks",
+   "non-alcoholic energy drinks"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "brain damage and alcohol",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "brain damage and alcohol",
+   "brain damage from alcohol"
+  ]
+ },
+ {
+  "vol": 2400,
+  "keyword": "alcohol related brain damage",
+  "kd": 24,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcohol related brain damage"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "non alcoholic drinks for halloween",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "non alcoholic drinks for halloween",
+   "non-alcoholic drinks for halloween",
+   "halloween drinks non alcoholic",
+   "non alcoholic halloween drinks",
+   "non alcoholic drinks halloween"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "fall mocktail",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "fall mocktail"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "apple cider mocktail",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "apple cider mocktail"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "autumn mocktail",
+  "kd": 2,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "autumn mocktail"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "sober buddy",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "sober buddy"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "sobriety house colorado",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sobriety house colorado"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "sobriety house in denver",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "sobriety house in denver",
+   "sobriety house denver",
+   "denver sobriety house"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "sobriety houses",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sobriety houses",
+   "sobriety house"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "sobriety house inc",
+  "kd": 9,
+  "intent": "navigational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sobriety house inc"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "sobriety hub",
+  "kd": 19,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sobriety hub"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "librium in alcohol withdrawal",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "librium in alcohol withdrawal",
+   "librium alcohol withdrawal",
+   "librium for alcohol withdrawal",
+   "alcohol withdrawal librium"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "sobriety housing",
+  "kd": 29,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sobriety housing"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "what help with alcohol withdrawal",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 8,
+  "comp": [],
+  "all": [
+   "what help with alcohol withdrawal",
+   "what helps with alcohol withdrawal",
+   "what helps withdrawal from alcohol",
+   "what helps for alcohol withdrawal",
+   "what helps alcohol withdrawal",
+   "how to help alcohol withdrawal",
+   "how to help with alcohol withdrawal",
+   "how to help withdrawal from alcohol"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "mocktail ideas",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "mocktail ideas"
+  ]
+ },
+ {
+  "vol": 1900,
+  "keyword": "drugs to help quit drinking",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "drugs to help quit drinking"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "moscow mule mocktail",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "moscow mule mocktail",
+   "mocktail moscow mule"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "thiamine and alcohol withdrawal",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "thiamine and alcohol withdrawal",
+   "thiamine alcohol withdrawal",
+   "thiamine with alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "mocktail cranberry",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "mocktail cranberry",
+   "cranberry mocktail"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "vitamin b complex hangover",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "vitamin b complex hangover"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "sobriety checkpoints",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sobriety checkpoints",
+   "sobriety checkpoint"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "cold turkey quit drinking",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "cold turkey quit drinking",
+   "quit drinking cold turkey",
+   "can you quit drinking cold turkey",
+   "how to quit drinking cold turkey",
+   "how i quit drinking cold turkey"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "quitting alcohol cold turkey",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quitting alcohol cold turkey"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "does mocktail have alcohol",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "does mocktail have alcohol"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "summertime drinks non alcoholic",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "summertime drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "canned mocktail",
+  "kd": 0,
+  "intent": "transactional",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "canned mocktail"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "easy non alcoholic drinks to make at home",
+  "kd": 11,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "easy non alcoholic drinks to make at home"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "festive drinks non alcoholic",
+  "kd": 11,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "festive drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "simple non alcoholic drinks to make at home",
+  "kd": 11,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "simple non alcoholic drinks to make at home"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "drinks for parties non alcoholic",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "drinks for parties non alcoholic"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "non alcoholic summer drinks",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "non alcoholic summer drinks",
+   "summer drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "non-alcoholic drinks for a party",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 6,
+  "comp": [],
+  "all": [
+   "non-alcoholic drinks for a party",
+   "non alcoholic party drinks",
+   "party drinks non alcoholic",
+   "non alcoholic drinks for party",
+   "drinks for a party non alcoholic",
+   "non-alcoholic drinks for party"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "fun drinks non alcoholic",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "fun drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "relapse prevention plan pdf",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse prevention plan pdf",
+   "relapse prevention plans pdf"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "quit drinking lost weight",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "quit drinking lost weight",
+   "quit drinking and lost weight"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "am i alcoholic test",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "am i alcoholic test",
+   "am i a alcoholic test"
+  ]
+ },
+ {
+  "vol": 1600,
+  "keyword": "alcohol withdrawal symptoms mild",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal symptoms mild",
+   "mild alcohol withdrawal symptoms",
+   "symptoms of alcohol withdrawal mild"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "mocktail espresso martini",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "mocktail espresso martini"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "love mocktail 3",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "love mocktail 3"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "alcohol and lithium",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and lithium"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "alcohol and tums",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and tums"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "can alcoholism cause diverticulitis",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "can alcoholism cause diverticulitis"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "how make mocktail",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how make mocktail",
+   "how to make mocktail"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "mocktail with strawberry",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "mocktail with strawberry",
+   "strawberry mocktail",
+   "mocktail strawberry"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "popularmmos relapse",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "popularmmos relapse",
+   "popularmmos #relapse"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "alcohol and cough syrup",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and cough syrup"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "withdrawal from alcohol headache",
+  "kd": 19,
+  "intent": "informational",
+  "variants": 6,
+  "comp": [],
+  "all": [
+   "withdrawal from alcohol headache",
+   "headaches from alcohol withdrawal",
+   "alcohol withdrawal headache",
+   "withdrawal headache alcohol",
+   "headache from alcohol withdrawal",
+   "alcohol headache withdrawal"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "quit drinking lose weight",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "quit drinking lose weight",
+   "lose weight quit drinking",
+   "quit drinking and lose weight"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "brain of alcoholic",
+  "kd": 26,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "brain of alcoholic"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "interesting facts about alcoholism",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "interesting facts about alcoholism"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "how to quit drinking coffee",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to quit drinking coffee",
+   "quit drinking coffee"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "how long for withdrawal from alcohol",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "how long for withdrawal from alcohol",
+   "how long to withdrawal from alcohol",
+   "how long alcohol withdrawal",
+   "how long is alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 1300,
+  "keyword": "minor alcohol withdrawal symptoms",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "minor alcohol withdrawal symptoms"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "sobriety symbol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 6,
+  "comp": [],
+  "all": [
+   "sobriety symbol",
+   "sobriety symbols",
+   "symbol for sobriety",
+   "symbols for sobriety",
+   "symbols of sobriety",
+   "symbol of sobriety"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "sobriety presents",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sobriety presents",
+   "sobriety present"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "orthodontics relapse",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "orthodontics relapse",
+   "orthodontic relapse"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "how to relapse in outlast trials",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "how to relapse in outlast trials",
+   "outlast trials relapse",
+   "relapse outlast trials"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "alcohol and allegra",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and allegra"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "alcohol and guaifenesin",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and guaifenesin"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "brad pitt sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "brad pitt sober",
+   "is brad pitt sober"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "alcoholic celebrities",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "alcoholic celebrities"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "bobby lee relapse",
+  "kd": 4,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "bobby lee relapse"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "do showers help hangovers",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "do showers help hangovers"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "does shower help hangover",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "does shower help hangover"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "drinking problem in russia",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "drinking problem in russia"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "alcohol intolerance treatment",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcohol intolerance treatment"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "binge drinking mean",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "binge drinking mean"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "best way quit drinking",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "best way quit drinking",
+   "best ways to quit drinking",
+   "best way to quit drinking"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "tips for quitting drinking alcohol",
+  "kd": 24,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "tips for quitting drinking alcohol"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "medicine for quitting alcohol",
+  "kd": 27,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "medicine for quitting alcohol"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "tips to quit drinking",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "tips to quit drinking",
+   "quit drinking tips",
+   "tips quit drinking"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "advice to quit drinking",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "advice to quit drinking"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "tips for quitting alcohol",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "tips for quitting alcohol",
+   "tips to quitting alcohol",
+   "quitting alcohol tips",
+   "tips quitting alcohol",
+   "tips on quitting alcohol"
+  ]
+ },
+ {
+  "vol": 1000,
+  "keyword": "drugs for quitting alcohol",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "drugs for quitting alcohol",
+   "drug for quitting alcohol"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "antonym of relapse",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "antonym of relapse"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "relapse synonym",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse synonym",
+   "relapse synonyms"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol and excedrin",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and excedrin"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "can hangovers cause fevers",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "can hangovers cause fevers",
+   "can a hangover cause a fever",
+   "can a hangover cause fever",
+   "can hangovers cause fever"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "books on alcoholism",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "books on alcoholism"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "will a hangover cause a fever",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "will a hangover cause a fever"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "can you develop alcohol intolerance",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "can you develop alcohol intolerance"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol withdrawal sweating at night",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal sweating at night"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "night sweats from alcohol withdrawal",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "night sweats from alcohol withdrawal",
+   "alcohol night sweats withdrawal"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "what do sobriety mean",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "what do sobriety mean"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "can you develop an alcohol intolerance",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "can you develop an alcohol intolerance"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "warren zeiders relapse",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "warren zeiders relapse"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "symptoms of a ms relapse",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "symptoms of a ms relapse"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol withdrawal and diarrhea",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal and diarrhea",
+   "alcohol withdrawal diarrhea",
+   "diarrhea alcohol withdrawal",
+   "withdrawal from alcohol diarrhea"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "shakes from alcohol withdrawal",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "shakes from alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "dizziness from hangover",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "dizziness from hangover"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "is relapse a part of recovery",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "is relapse a part of recovery",
+   "relapse is a part of recovery",
+   "relapse is part of recovery"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcoholism craving",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcoholism craving"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "relapse of breast cancer",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse of breast cancer"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol makes me sleepy",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol makes me sleepy"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol making me sleepy",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol making me sleepy"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol addiction books",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcohol addiction books"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol brain damage symptoms",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcohol brain damage symptoms"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol-related brain damage symptoms",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcohol-related brain damage symptoms"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol hallucinations withdrawal",
+  "kd": 25,
+  "intent": "informational",
+  "variants": 8,
+  "comp": [],
+  "all": [
+   "alcohol hallucinations withdrawal",
+   "hallucinations in alcohol withdrawal",
+   "alcohol withdrawal hallucination",
+   "alcohol withdrawal hallucinations",
+   "hallucinations alcohol withdrawal",
+   "hallucination alcohol withdrawal",
+   "hallucination from alcohol withdrawal",
+   "hallucinations from alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcohol intolerance asian",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcohol intolerance asian",
+   "asian alcohol intolerance"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "alcoholic drink calculator",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcoholic drink calculator"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "how to cut back drinking",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "how to cut back drinking"
+  ]
+ },
+ {
+  "vol": 880,
+  "keyword": "how long does it take to withdrawal from alcohol",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long does it take to withdrawal from alcohol"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "bradley cooper sobriety",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "bradley cooper sobriety",
+   "bradley cooper on sobriety"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "dax shepard sobriety",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "dax shepard sobriety"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "sobriety fatigue",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sobriety fatigue",
+   "sobriety and fatigue"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "tennessee sobriety checkpoints",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "tennessee sobriety checkpoints"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "ohio sobriety checkpoints",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "ohio sobriety checkpoints"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "theo von relapse",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "theo von relapse"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "dax shepard relapse",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "dax shepard relapse"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "alcohol and mushrooms",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and mushrooms"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "dramamine for a hangover",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "dramamine for a hangover",
+   "dramamine for hangover",
+   "dramamine for hangovers",
+   "dramamine hangover"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "fever and hangover",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 7,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "fever and hangover",
+   "fever from hangover",
+   "fever hangover",
+   "fever with hangover",
+   "hangover and fever",
+   "hangover with fever",
+   "hangover fever"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "sleep apnea and drinking alcohol",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sleep apnea and drinking alcohol"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "drunk notes to sober self",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "drunk notes to sober self"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "lorazepam for alcohol withdrawal",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "lorazepam for alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "alcohol and dopamine",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk",
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcohol and dopamine"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "swollen feet alcoholic",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "swollen feet alcoholic"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "sleep apnea and alcohol",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sleep apnea and alcohol"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "shaking from alcohol withdrawal",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "shaking from alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "before after quit drinking",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "before after quit drinking",
+   "quit drinking before and after",
+   "before and after quit drinking"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "preventing relapse worksheets",
+  "kd": 13,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "preventing relapse worksheets"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "quit drinking hypnotherapy",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "quit drinking hypnotherapy",
+   "hypnotherapy to quit drinking",
+   "hypnotherapy quit drinking"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "hypnosis quit drinking",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "hypnosis quit drinking",
+   "quit drinking hypnosis",
+   "hypnosis to quit drinking",
+   "quit drinking with hypnosis"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "hypnotist to quit drinking",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "hypnotist to quit drinking"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "hypnosis for quitting alcohol",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "hypnosis for quitting alcohol",
+   "quitting alcohol hypnosis"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "when did robert downey jr get sober",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "when did robert downey jr get sober"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "relapse of alcoholism",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse of alcoholism"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "dating sober",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "dating sober",
+   "sober dating"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "alcohol withdrawal home treatment",
+  "kd": 26,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal home treatment"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "alcohol and cortisol",
+  "kd": 26,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcohol and cortisol"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "how to help someone with a drinking problem",
+  "kd": 27,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to help someone with a drinking problem",
+   "how to help someone with drinking problem"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "quit drinking effects",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quit drinking effects"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "effects of quitting alcohol",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "effects of quitting alcohol",
+   "effect of quitting alcohol",
+   "quitting alcohol effects"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "help quitting drinking alcohol",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "help quitting drinking alcohol"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "how to quit drinking safely",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to quit drinking safely"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "how to manage alcohol withdrawal",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to manage alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 720,
+  "keyword": "how to deal with withdrawal symptoms of alcohol",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to deal with withdrawal symptoms of alcohol"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "allen carr quit drinking",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "allen carr quit drinking"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "alcohol withdrawal in spanish",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal in spanish",
+   "alcohol withdrawal spanish"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "drinking problem airplane",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "drinking problem airplane",
+   "airplane drinking problem"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "relapse jeans",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse jeans"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "low-carb alcoholic drinks in a can",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "low-carb alcoholic drinks in a can"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "alcohol and unisom",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcohol and unisom"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "is brad pitt still sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "is brad pitt still sober"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "magnesium glycinate for hangover",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "magnesium glycinate for hangover"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "tom sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "tom sober"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "non alcoholic fourth of july drinks",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "non alcoholic fourth of july drinks"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "diarrhea after quitting alcohol",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "diarrhea after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "non alcoholic 4th of july drinks",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "non alcoholic 4th of july drinks",
+   "4th of july drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "alcohol and exercise",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk"
+  ],
+  "all": [
+   "alcohol and exercise"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "the unexpected joy of being sober",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk",
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "the unexpected joy of being sober"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "relapse depression",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 5,
+  "comp": [],
+  "all": [
+   "relapse depression",
+   "depression and relapse",
+   "relapse of depression",
+   "depression relapse",
+   "relapse from depression"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "alcohol and fitness",
+  "kd": 11,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "alcoholchange.org.uk",
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcohol and fitness"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "alcoholics who relapse",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcoholics who relapse"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "quit drinking the easy way",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "quit drinking the easy way",
+   "the easy way to quit drinking"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "relapse into depression",
+  "kd": 19,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse into depression"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "major depression relapse",
+  "kd": 19,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "major depression relapse"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "severe depression relapse",
+  "kd": 19,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "severe depression relapse"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "alcoholic relapse",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alcoholic relapse"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "withdrawal from alcohol insomnia",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "withdrawal from alcohol insomnia",
+   "insomnia from alcohol withdrawal",
+   "insomnia alcohol withdrawal",
+   "insomnia and alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "early signs of a drinking problem",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "early signs of a drinking problem"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "relapse def",
+  "kd": 26,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse def"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "drinking without hangover",
+  "kd": 26,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "drinking without hangover"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "sleeplessness alcohol withdrawal",
+  "kd": 29,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sleeplessness alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "pawss alcohol withdrawal",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "pawss alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "what does relapse",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "what does relapse"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "alcohol withdrawal sweating",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "alcohol withdrawal sweating",
+   "sweating from alcohol withdrawal",
+   "alcohol withdrawal and sweating",
+   "sweating alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "can alcohol withdrawal cause seizures",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "can alcohol withdrawal cause seizures"
+  ]
+ },
+ {
+  "vol": 590,
+  "keyword": "sweats from alcohol withdrawal",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sweats from alcohol withdrawal"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "tired after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "tired after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "tiredness after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "tiredness after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "fatigue after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "fatigue after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "extreme fatigue after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "extreme fatigue after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "relapse in spanish",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse in spanish"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "relapse prevention plan template",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse prevention plan template",
+   "relapse prevention plan templates"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "biochemical relapse prostate cancer",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "biochemical relapse prostate cancer"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "relapse ready or not",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse ready or not",
+   "ready or not relapse"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "alcoholic cough",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcoholic cough",
+   "alcoholics cough"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "alcoholism bloody nose",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcoholism bloody nose"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "do tums help hangovers",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "do tums help hangovers",
+   "do tums help with hangovers"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "magnesium hangover",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "magnesium hangover"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "daniel radcliffe alcoholism",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "daniel radcliffe alcoholism"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "alcoholic rage syndrome",
+  "kd": 2,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcoholic rage syndrome"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "quit drinking reddit",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "quit drinking reddit",
+   "reddit quit drinking"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "alcoholic throwing up blood",
+  "kd": 4,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcoholic throwing up blood"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "is it safe to quit drinking cold turkey",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "is it safe to quit drinking cold turkey"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "relapse prevention plans worksheets",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "relapse prevention plans worksheets",
+   "relapse prevention plan worksheets",
+   "relapse prevention plan worksheet"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "relapse prevention planning worksheet",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse prevention planning worksheet"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "tums hangover",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "tums hangover"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "multiple myeloma relapse",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "multiple myeloma relapse"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "best vitamins hangover",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "best vitamins hangover"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "will quitting alcohol lower blood pressure",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "will quitting alcohol lower blood pressure"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "how to quit binge drinking",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "how to quit binge drinking"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "headaches after quitting alcohol",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "headaches after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "how to control binge drinking",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "how to control binge drinking"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "quit alcohol app",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com",
+   "joinreframeapp.com",
+   "sunnyside.co"
+  ],
+  "all": [
+   "quit alcohol app"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "alcoholic coughing",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "joinreframeapp.com"
+  ],
+  "all": [
+   "alcoholic coughing"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "quitting alcohol app",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com",
+   "joinreframeapp.com",
+   "sunnyside.co"
+  ],
+  "all": [
+   "quitting alcohol app"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "how i stopped binge drinking",
+  "kd": 19,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "how i stopped binge drinking"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "warning signs of drinking problem",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "warning signs of drinking problem",
+   "warning signs of a drinking problem"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "alcohol intolerance signs",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcohol intolerance signs",
+   "signs of alcohol intolerance"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "how to give up binge drinking",
+  "kd": 27,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "how to give up binge drinking"
+  ]
+ },
+ {
+  "vol": 480,
+  "keyword": "how to curb binge drinking",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "how to curb binge drinking"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "kelsea ballerini i quit drinking",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "kelsea ballerini i quit drinking"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "relapse porn",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse porn"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "relapse prevention plan sample",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse prevention plan sample",
+   "sample relapse prevention plan"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "does drinking water after alcohol help liver",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "does drinking water after alcohol help liver"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "robert downey jr sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "robert downey jr sober",
+   "is robert downey jr sober"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "sober fitness",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "sober fitness"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "a drunk mind speaks a sober heart",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "a drunk mind speaks a sober heart",
+   "drunk mind speaks a sober heart"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "valentine day drinks non alcoholic",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "valentine day drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "valentine drinks non alcoholic",
+  "kd": 2,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "valentine drinks non alcoholic"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "robert downey jr sobriety",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "robert downey jr sobriety"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "did popularmmos relapse",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "did popularmmos relapse"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "relapse and remit",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse and remit"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "mindful mocktail",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "mindful mocktail"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "relapse clothing",
+  "kd": 20,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "relapse clothing"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "i want to quit drinking",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "i want to quit drinking"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "how to quit drinking beer",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to quit drinking beer",
+   "how do i quit drinking beer"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "relapse and remitting",
+  "kd": 26,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "relapse and remitting",
+   "relapse remitting"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "pros and cons of alcoholism",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "pros and cons of alcoholism"
+  ]
+ },
+ {
+  "vol": 390,
+  "keyword": "sober time",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "sober time"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "you ain't much fun since i quit drinking",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "you ain't much fun since i quit drinking",
+   "ain't much fun since i quit drinking"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "does quitting alcohol make you tired",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "does quitting alcohol make you tired"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "biochemical relapse",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "biochemical relapse"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "flu relapse",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "flu relapse",
+   "relapse from flu"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "sentence of relapse",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sentence of relapse"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "does magnesium help hangovers",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "does magnesium help hangovers",
+   "does magnesium help with hangovers"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "country drinking problem",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "country drinking problem"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "steven tyler sober",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "steven tyler sober",
+   "is steven tyler sober"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "alcohol and bruising",
+  "kd": 2,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcohol and bruising"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "alcoholism bruises",
+  "kd": 2,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcoholism bruises"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "why do hangovers get worse as you get older",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "why do hangovers get worse as you get older"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "quit drinking book",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "quit drinking book",
+   "books on how to quit drinking",
+   "quit drinking books"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "binge drinking in wisconsin statistics",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "binge drinking in wisconsin statistics",
+   "wisconsin binge drinking statistics"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "does alcohol relieve stress and anxiety",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "does alcohol relieve stress and anxiety"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "how long can ms relapse last",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long can ms relapse last"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "alcoholic bruising",
+  "kd": 11,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcoholic bruising"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "alcoholic bruises",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "alcoholic bruises"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "bruising alcoholism",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "sunnyside.co"
+  ],
+  "all": [
+   "bruising alcoholism"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "when did rdj get sober",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "when did rdj get sober"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "danger of binge drinking",
+  "kd": 17,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "danger of binge drinking",
+   "binge drinking dangers",
+   "dangers binge drinking",
+   "what are the dangers of binge drinking"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "why binge drinking is dangerous",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "why binge drinking is dangerous",
+   "why is binge drinking dangerous",
+   "what is binge drinking and why is it dangerous"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "what is drinking problem",
+  "kd": 24,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "what is drinking problem",
+   "drinking problem vs alcoholic"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "country music drinking problem",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "country music drinking problem"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "binge drinking facts",
+  "kd": 27,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "binge drinking facts",
+   "facts of binge drinking",
+   "facts about binge drinking",
+   "facts binge drinking"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "how to help an alcoholic quit drinking",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to help an alcoholic quit drinking"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "binge drinking is how many drinks",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "binge drinking is how many drinks"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "risks of binge drinking",
+  "kd": 31,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "risks of binge drinking",
+   "risk of binge drinking",
+   "what are the risks of binge drinking"
+  ]
+ },
+ {
+  "vol": 320,
+  "keyword": "how to help someone to quit drinking",
+  "kd": 33,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to help someone to quit drinking",
+   "how to help someone quit drinking"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "looks like i picked the wrong week to quit drinking",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "looks like i picked the wrong week to quit drinking"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "will quitting alcohol increase testosterone",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "will quitting alcohol increase testosterone"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "actors who are sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "actors who are sober"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "drunk mind speaks sober thoughts",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "drunk mind speaks sober thoughts",
+   "drunk minds speak sober thoughts"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "why do hangovers get worse with age",
+  "kd": 3,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "why do hangovers get worse with age"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "festive christmas mocktails",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "festive christmas mocktails"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "how long has robert downey jr been sober",
+  "kd": 7,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "how long has robert downey jr been sober"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "how to quit drinking caffeine",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "how to quit drinking caffeine",
+   "quit drinking caffeine"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "quitting alcohol reddit",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quitting alcohol reddit"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "sober dating online",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sober dating online",
+   "sober online dating"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "sober dating sites",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober dating sites"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "sober dating websites",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "sober dating websites",
+   "sober dating website"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "steps to quit drinking",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "steps to quit drinking"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "steps to quitting alcohol",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "steps to quitting alcohol"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "sober dating service",
+  "kd": 16,
+  "intent": "commercial",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober dating service"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "how to quit drinking wine",
+  "kd": 24,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to quit drinking wine"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "teenage binge drinking statistics",
+  "kd": 30,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "teenage binge drinking statistics"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "what to expect quitting alcohol",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "what to expect quitting alcohol",
+   "what to expect after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "how to tell if someone has a drinking problem",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how to tell if someone has a drinking problem"
+  ]
+ },
+ {
+  "vol": 260,
+  "keyword": "quit drinking what to expect",
+  "kd": 34,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "quit drinking what to expect",
+   "what to expect quit drinking"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "celebrities who quit drinking",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "celebrities who quit drinking"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "airplane drinking problem gif",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "airplane drinking problem gif"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "alr sober life",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "alr sober life"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "is daniel radcliffe sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "is daniel radcliffe sober",
+   "daniel radcliffe sober"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "do hangovers get worse with age",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "do hangovers get worse with age"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "best apps for quitting drinking",
+  "kd": 15,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "best apps for quitting drinking",
+   "best app for quitting drinking"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "liver pain after quitting alcohol",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "liver pain after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "alcohol sober",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "alcohol sober"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "before and after quitting alcohol",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "before and after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "they say i got a drinking problem",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "they say i got a drinking problem"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "sobriety clock",
+  "kd": 27,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "sobriety clock"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "i've got a drinking problem",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "i've got a drinking problem"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "going sober",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "going sober"
+  ]
+ },
+ {
+  "vol": 210,
+  "keyword": "quitting alcohol for a month",
+  "kd": 29,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quitting alcohol for a month"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "bloated after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "bloated after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "before and after quitting alcohol pictures",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "before and after quitting alcohol pictures",
+   "before and after pictures quitting alcohol",
+   "pictures before and after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "sober dating ideas",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober dating ideas"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "white-knuckling sobriety",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "white-knuckling sobriety"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "sober life recovery solutions",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober life recovery solutions"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "liver recovery after quitting alcohol",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "liver recovery after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "21 days of sobriety",
+  "kd": 5,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "21 days of sobriety"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "alcohol and sleep aid",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "alcohol and sleep aid",
+   "sleep aid and alcohol",
+   "sleep aids and alcohol"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "how long has steven tyler been sober",
+  "kd": 8,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "how long has steven tyler been sober"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "supplements for quitting alcohol",
+  "kd": 10,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "supplements for quitting alcohol"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "does quitting alcohol lower blood pressure",
+  "kd": 11,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "does quitting alcohol lower blood pressure"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "how long does anxiety last after quitting alcohol",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long does anxiety last after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "stopped drinking alcohol and can t sleep",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "stopped drinking alcohol and can t sleep",
+   "stopped drinking alcohol and can't sleep"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "why do people binge drinking",
+  "kd": 24,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "why do people binge drinking"
+  ]
+ },
+ {
+  "vol": 170,
+  "keyword": "what is considered binge drinking for a woman",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "what is considered binge drinking for a woman"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "how long after quitting alcohol does erectile dysfunction improve",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long after quitting alcohol does erectile dysfunction improve"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "does quitting alcohol cause constipation",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "does quitting alcohol cause constipation"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "hair before and after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "hair before and after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "can quitting alcohol cause constipation",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "can quitting alcohol cause constipation"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "stomach cramps after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "stomach cramps after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "abdominal pain after quitting alcohol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "abdominal pain after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "will quitting alcohol lower cholesterol",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "will quitting alcohol lower cholesterol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "sober life recovery",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober life recovery"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "binge drinking photos",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "binge drinking photos"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "binge drinking images",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "binge drinking images"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "sober friends",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober friends"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "wine craving",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "wine craving"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "what celebrities are sober",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "what celebrities are sober"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "night sweats after quitting alcohol",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "night sweats after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "stomach pain after quitting alcohol",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "stomach pain after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "how long does insomnia last after quitting alcohol",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long does insomnia last after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "sobriety journey",
+  "kd": 16,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "sobriety journey"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "quitting alcohol cold turkey side effects",
+  "kd": 21,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "quitting alcohol cold turkey side effects"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "changes to body after quitting alcohol",
+  "kd": 23,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [],
+  "all": [
+   "changes to body after quitting alcohol",
+   "body changes after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 140,
+  "keyword": "binge drinking statistics",
+  "kd": 32,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "binge drinking statistics"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "did aretha franklin have a drinking problem in real life",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "did aretha franklin have a drinking problem in real life"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "binge drinking reddit",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "binge drinking reddit"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "beer craving",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "beer craving",
+   "craving beer"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "sober sleep",
+  "kd": 0,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "sober sleep"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "sober celebrities list",
+  "kd": 1,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "sober celebrities list"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "sober blog",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 2,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "sober blog",
+   "sober blogs"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "sober blogger",
+  "kd": 6,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "thisnakedmind.com"
+  ],
+  "all": [
+   "sober blogger"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "best book on quitting alcohol",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 4,
+  "comp": [],
+  "all": [
+   "best book on quitting alcohol",
+   "best book for quitting alcohol",
+   "best books on quitting alcohol",
+   "best books for quitting alcohol"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "social drinking problem",
+  "kd": 9,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "social drinking problem"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "loosid sober dating",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "loosid sober dating"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "sober alcoholic",
+  "kd": 12,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "sober alcoholic"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "facial changes after quitting alcohol",
+  "kd": 14,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "facial changes after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "how long after quitting alcohol do you feel better",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long after quitting alcohol do you feel better"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "trouble sleeping after quitting alcohol",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "trouble sleeping after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "tips staying sober",
+  "kd": 18,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "tips staying sober"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "how long sober",
+  "kd": 22,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "how long sober"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "withdrawal from alcohol and sleep",
+  "kd": 25,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "withdrawal from alcohol and sleep"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "quit drinking 30 days",
+  "kd": 25,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [
+   "iamsober.com"
+  ],
+  "all": [
+   "quit drinking 30 days"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "what quitting alcohol does for your body",
+  "kd": 28,
+  "intent": "informational",
+  "variants": 3,
+  "comp": [],
+  "all": [
+   "what quitting alcohol does for your body",
+   "what quitting alcohol does to your body",
+   "what does quitting alcohol do to your body"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "sober github issue tracker",
+  "kd": 25,
+  "intent": "navigational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "sober github issue tracker"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "signs that you have a drinking problem",
+  "kd": 29,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "signs that you have a drinking problem"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "how long after quitting alcohol",
+  "kd": 35,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "how long after quitting alcohol"
+  ]
+ },
+ {
+  "vol": 110,
+  "keyword": "can quitting alcohol kill you",
+  "kd": 35,
+  "intent": "informational",
+  "variants": 1,
+  "comp": [],
+  "all": [
+   "can quitting alcohol kill you"
+  ]
+ }
+]

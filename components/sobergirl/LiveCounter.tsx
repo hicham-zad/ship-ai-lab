@@ -16,14 +16,16 @@ export default function LiveCounter() {
   const [weekly, setWeekly] = useState('');
   const [now, setNow] = useState<number | null>(null);
 
-  // A bookmark keeps the date in the address (?d=YYYY-MM-DD&t=HH:MM). Nothing goes to a server.
+  // A bookmark keeps the date after "#" (#d=YYYY-MM-DD&t=HH:MM), which browsers never send to a server.
+  // Older bookmarks used the query string (?d=...), so that is still read once and moved to the hash.
   useEffect(() => {
     // Deferred, so the read happens after hydration and not synchronously inside the effect.
     const id = setTimeout(() => {
       try {
+        const h = new URLSearchParams(window.location.hash.slice(1));
         const q = new URLSearchParams(window.location.search);
-        const d = q.get('d');
-        const t = q.get('t');
+        const d = h.get('d') ?? q.get('d');
+        const t = h.get('t') ?? q.get('t');
         if (d && /^\d{4}-\d{2}-\d{2}$/.test(d)) setDate(d);
         if (t && /^\d{2}:\d{2}$/.test(t)) setTime(t);
       } catch {
@@ -39,8 +41,9 @@ export default function LiveCounter() {
     if (!date) return;
     try {
       const url = new URL(window.location.href);
-      url.searchParams.set('d', date);
-      url.searchParams.set('t', time || '00:00');
+      url.searchParams.delete('d');
+      url.searchParams.delete('t');
+      url.hash = new URLSearchParams({ d: date, t: time || '00:00' }).toString();
       window.history.replaceState(null, '', url.toString());
     } catch {
       /* ignore */
@@ -121,7 +124,7 @@ export default function LiveCounter() {
         </label>
       </div>
       {body}
-      <p className="sga-calc-note">Runs in your browser. Nothing you enter is stored or sent. To keep a counter on your phone, with reminders and milestone badges, use the app.</p>
+      <p className="sga-calc-note">Runs in your browser. Nothing you enter is sent anywhere: your date stays in this page&apos;s address on your device, so you can bookmark it. To keep a counter on your phone, with reminders and milestone badges, use the app.</p>
     </div>
   );
 }

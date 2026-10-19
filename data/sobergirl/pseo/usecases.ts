@@ -108,7 +108,7 @@ export const USECASE_ARTICLES: Article[] = [
       { q: 'What is the best sobriety app for Android?', a: 'I Am Sober has the most users on Google Play. Try Dry is free from a charity, Sunflower says it collects no data, Reframe is a paid program for cutting back, and Sober Girl is a private tracker for women. Pick by what you need.' },
       { q: 'Is there a free sober tracker on Android?', a: 'Yes. Try Dry is free. I Am Sober, Sunflower and Sober Girl have free trackers with optional paid features.' },
       { q: 'Why can I not find Sober Girl on Google Play?', a: 'It is listed as "Drink Less: Alcohol Free Days", published under package com.sobergirl.app. The link on this page goes straight to it.' },
-      { q: 'Is Sober Girl on iPhone?', a: 'Not yet. The iPhone version is coming soon. It is on Android now.' },
+      { q: 'Is Sober Girl on iPhone?', a: 'Yes. It is on the App Store for iPhone and on Google Play for Android.' },
       { q: 'Do Android sober apps work offline?', a: 'Day counters generally work offline because the count is based on your start date. Sober Girl stores your streak and journal on the phone, so it works without a connection.' },
     ],
     related: ['best-sober-tracker-apps', 'private-sobriety-tracker', 'free-sobriety-tracker-app'],
@@ -716,7 +716,7 @@ export const USECASE_ARTICLES: Article[] = [
       { q: 'Is a glass of wine a night too much for a woman?', a: 'It depends on the size of the glass and your health. NIAAA says even one drink a day raises breast cancer risk by 5% to 15% for women. See our guide to how much alcohol is too much for women.' },
       { q: 'Are there support groups for sober moms?', a: 'Women for Sobriety runs peer support groups for women. Many twelve-step and online groups also have parents’ meetings.' },
       { q: 'What do I say at kids’ parties when I am not drinking?', a: 'A short line is enough: "I am not drinking at the moment." Holding your own drink removes most questions.' },
-      { q: 'Is Sober Girl good for busy moms?', a: 'It is designed to take seconds a day: a glance at your count, a one-tap check-in, and a Craving SOS for hard moments. It is on Android now, with iPhone coming soon.' },
+      { q: 'Is Sober Girl good for busy moms?', a: 'It is designed to take seconds a day: a glance at your count, a one-tap check-in, and a Craving SOS for hard moments. It is on iPhone and Android.' },
     ],
     related: ['how-to-stop-drinking-wine-every-night', 'sober-app-for-women', 'gray-area-drinking'],
     shots: [
