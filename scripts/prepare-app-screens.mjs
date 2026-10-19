@@ -20,6 +20,12 @@ for (const lang of ['en', 'fr']) {
   }
 }
 
+// Measure Kit: home, ruler, level, compass, decibel meter.
+const MK = `${DESK}/measure-kit/store-assets/raw`;
+for (const [src, name] of [['01-home', 'home'], ['02-ruler', 'ruler'], ['03-level', 'level'], ['04-compass', 'compass'], ['06-decibel', 'decibel']]) {
+  jobs.push([`${MK}/${src}.png`, `public/measure-kit/${name}.png`]);
+}
+
 for (const [from, to] of jobs) {
   fs.mkdirSync(path.dirname(to), { recursive: true });
   await sharp(from).resize({ width: 720 }).png({ compressionLevel: 9, palette: true, quality: 88 }).toFile(to);

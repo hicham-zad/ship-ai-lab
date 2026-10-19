@@ -50,3 +50,8 @@ GSC CHECK 2026-10-13 (see sobergirl-traffic-plan.md section 8)
 - In the GSC UI, Request indexing for: sobergirl, sobergirl/guides, sobriety-counter, what-happens-when-you-stop-drinking-alcohol, easy-mocktails, non-alcoholic-beer, alcohol-face, 30-days-sober, 90-days-sober, 1-year-sober
 - Re-run URL Inspection for /sobergirl on 2026-10-20
 - Off-page: Play Store listing description should link https://shipailab.com/sobergirl; shipailab.com homepage should link the guides hub and 3-4 top guides, not just /sobergirl
+
+GSC RICH RESULTS (fixes deployed 2026-10-15)
+- [ ] GSC UI: Extraits d'avis → "Valider la correction" (9 locale homepages)
+- [ ] GSC UI: Image metadata → "Valider" (Nerra guides)
+- [ ] ~2026-10-29: re-run URL Inspection rich-results check, confirm FAIL → PASS (key ~/Downloads/jobzeni-43accbafc640.json, site sc-domain:shipailab.com)

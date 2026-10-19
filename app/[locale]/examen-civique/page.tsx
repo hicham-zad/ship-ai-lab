@@ -2,21 +2,57 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Blocks, ExamenFooter, Nav, basePath, langOf, pageMeta } from '@/components/ExamenLegal';
+import StoreBadges from '@/components/StoreBadges';
+import { FEATURES } from '@/data/examen-civique/features';
 import { examenStyles } from './examen-styles';
-import { LANDING } from './content';
+import { APP, BRAND, LANDING, PLAY_URL } from './content';
+
+const HERO_SHOTS = LANDING.screens.filter((sc) => ['mock-exam', 'answers', 'score'].includes(sc.file));
 
 type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const lang = langOf((await params).locale);
-  return pageMeta(lang, '', LANDING.metaTitle[lang], LANDING.metaDesc[lang]);
+  return { ...pageMeta(lang, '', LANDING.metaTitle[lang], LANDING.metaDesc[lang]), keywords: LANDING.keywords[lang] };
 }
 
 export default async function ExamenLanding({ params }: Props) {
   const lang = langOf((await params).locale);
   const b = basePath(lang);
+  const url = lang === 'fr' ? 'https://shipailab.com/fr/examen-civique' : 'https://shipailab.com/examen-civique';
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'MobileApplication',
+        name: APP.name,
+        operatingSystem: 'Android',
+        installUrl: PLAY_URL,
+        applicationCategory: 'EducationalApplication',
+        inLanguage: ['fr', 'en', 'ar'],
+        description: LANDING.metaDesc[lang],
+        url,
+        image: 'https://shipailab.com/examen-civique-icon.png',
+        author: { '@type': 'Organization', name: BRAND, url: 'https://shipailab.com' },
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', description: lang === 'fr' ? 'Gratuit, achat unique pour tout débloquer' : 'Free, one-time purchase to unlock everything' },
+      },
+      {
+        '@type': 'FAQPage',
+        inLanguage: lang,
+        mainEntity: LANDING.faq.map(([q, a]) => ({ '@type': 'Question', name: q[lang], acceptedAnswer: { '@type': 'Answer', text: a[lang] } })),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Ship AI Lab', item: 'https://shipailab.com' },
+          { '@type': 'ListItem', position: 2, name: APP.short, item: url },
+        ],
+      },
+    ],
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <style>{examenStyles}</style>
       <div className="ec-page" lang={lang}>
         <Nav lang={lang} />
@@ -27,10 +63,28 @@ export default async function ExamenLanding({ params }: Props) {
               <div className="ec-badge">{LANDING.badge[lang]}</div>
               <h1 className="ec-land-title">{LANDING.title[lang]}</h1>
               <p className="ec-land-sub">{LANDING.sub[lang]}</p>
-              <span className="ec-soon">{LANDING.soon[lang]}</span>
+              <StoreBadges playUrl={PLAY_URL} lang={lang} />
               <p className="ec-soon-note">{LANDING.soonNote[lang]}</p>
             </div>
-            <div>
+            <div className="ec-trio">
+              {HERO_SHOTS.map((sc, i) => (
+                <div key={sc.file} className={`ec-trio-phone ec-trio-${i}`}>
+                  <Image src={`/examen-civique/${lang}/${sc.file}.png`} alt={sc.alt[lang]} title={sc.title[lang]} width={720} height={1561} sizes="(max-width: 860px) 30vw, 180px" priority />
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="ec-stats">
+            {LANDING.stats.map((s) => (
+              <div key={s.n} className="ec-stat"><span className="ec-stat-num">{s.n}</span><span className="ec-stat-label">{s.label[lang]}</span></div>
+            ))}
+          </div>
+        </section>
+
+        <section className="ec-sec ec-sec-alt">
+          <div className="ec-sec-inner">
+            <div style={{ maxWidth: 560, margin: "0 auto" }}>
               <div className="ec-table-wrap">
                 <table className="ec-table">
                   <thead>
@@ -43,13 +97,8 @@ export default async function ExamenLanding({ params }: Props) {
                   </tbody>
                 </table>
               </div>
-              <p className="ec-soon-note"><Blocks blocks={[{ p: LANDING.formatNote[lang] }]} lang={lang} /></p>
+              <div className="ec-soon-note"><Blocks blocks={[{ p: LANDING.formatNote[lang] }]} lang={lang} /></div>
             </div>
-          </div>
-          <div className="ec-stats">
-            {LANDING.stats.map((s) => (
-              <div key={s.n} className="ec-stat"><span className="ec-stat-num">{s.n}</span><span className="ec-stat-label">{s.label[lang]}</span></div>
-            ))}
           </div>
         </section>
 
@@ -61,6 +110,59 @@ export default async function ExamenLanding({ params }: Props) {
               {LANDING.features.map(([t, d]) => (
                 <div key={t.en} className="ec-feature">
                   <div className="ec-feature-title">{t[lang]}</div>
+                  <p className="ec-feature-desc">{d[lang]}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="ec-sec ec-sec-alt">
+          <div className="ec-sec-inner">
+            <span className="ec-section-tag">{LANDING.topicsTag[lang]}</span>
+            <h2 className="ec-section-title">{LANDING.topicsTitle[lang]}</h2>
+            <p className="ec-sec-sub">{LANDING.topicsSub[lang]}</p>
+            <div className="ec-features">
+              {LANDING.topics.map(([t, d]) => (
+                <div key={t.en} className="ec-feature">
+                  <h3 className="ec-feature-title">{t[lang]}</h3>
+                  <p className="ec-feature-desc">{d[lang]}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="ec-sec ec-sec-alt">
+          <div className="ec-sec-inner">
+            <span className="ec-section-tag">{lang === 'fr' ? 'Guides par fonction' : 'Guides by feature'}</span>
+            <h2 className="ec-section-title">{lang === 'fr' ? 'Chaque fonction en détail' : 'Every feature in detail'}</h2>
+            <div className="ec-features">
+              {FEATURES[lang].map((f) => (
+                <div key={f.id} className="ec-feature">
+                  <h3 className="ec-feature-title">
+                    <Link href={`${b}/${f.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>{f.name}</Link>
+                  </h3>
+                  <p className="ec-feature-desc">{f.short}</p>
+                  <p className="ec-feature-desc" style={{ marginTop: 10 }}>
+                    <Link href={`${b}/${f.slug}`} style={{ color: 'var(--brand)', fontWeight: 700, textDecoration: 'none' }}>
+                      {lang === 'fr' ? 'Voir le guide →' : 'Full guide →'}
+                    </Link>
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="ec-sec">
+          <div className="ec-sec-inner">
+            <span className="ec-section-tag">{LANDING.howTag[lang]}</span>
+            <h2 className="ec-section-title">{LANDING.howTitle[lang]}</h2>
+            <div className="ec-features">
+              {LANDING.how.map(([t, d]) => (
+                <div key={t.en} className="ec-feature">
+                  <h3 className="ec-feature-title">{t[lang]}</h3>
                   <p className="ec-feature-desc">{d[lang]}</p>
                 </div>
               ))}
@@ -108,6 +210,22 @@ export default async function ExamenLanding({ params }: Props) {
           </div>
         </section>
 
+        <section className="ec-sec ec-sec-alt">
+          <div className="ec-sec-inner">
+            <span className="ec-section-tag">{LANDING.faqTag[lang]}</span>
+            <h2 className="ec-section-title">{LANDING.faqTitle[lang]}</h2>
+            <div className="ec-faq">
+              {LANDING.faq.map(([q, a]) => (
+                <details key={q.en} className="ec-faq-item">
+                  <summary>{q[lang]}</summary>
+                  <p>{a[lang]}</p>
+                </details>
+              ))}
+            </div>
+            <div className="ec-sec-sub" style={{ marginTop: 28 }}><Blocks blocks={[{ p: LANDING.officialText[lang] }]} lang={lang} /></div>
+          </div>
+        </section>
+
         <section className="ec-cta">
           <h2>{LANDING.ctaTitle[lang]}</h2>
           <p>{LANDING.ctaText[lang]}</p>
@@ -115,7 +233,7 @@ export default async function ExamenLanding({ params }: Props) {
         </section>
 
         <div className="ec-legal-strip">
-          <p><Blocks blocks={[{ p: LANDING.strip[lang] }]} lang={lang} /></p>
+          <div><Blocks blocks={[{ p: LANDING.strip[lang] }]} lang={lang} /></div>
         </div>
 
         <ExamenFooter lang={lang} />

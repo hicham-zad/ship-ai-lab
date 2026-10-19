@@ -1,0 +1,19 @@
+# shipailab.com production on the VPS (/opt/shipailab). Public traffic arrives only via
+# the Cloudflare Tunnel (cloudflared -> 127.0.0.1:3100) for shipailab.com, www and ksef.
+
+services:
+  web:
+    build: ./web
+    container_name: shipailab-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3100:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/').then(r => process.exit(r.status < 500 ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }

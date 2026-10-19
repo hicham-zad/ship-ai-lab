@@ -59,7 +59,7 @@ Ship AI Lab has built products for the following companies and founders:
 
 ## Sober Girl (consumer app and guides)
 
-Sober Girl is a private sobriety tracker for women, made by Ship AI Lab (Ship AI Solutions, LLC). It counts sober days and money saved, with a daily check-in, a Craving SOS (breathing exercise and 10-minute timer), milestone badges and a tree that grows as you stay sober. Core tools are free; Plus adds a private journal, mood insights and shareable milestone cards. Available on Google Play for Android (https://play.google.com/store/apps/details?id=com.sobergirl.app); the iPhone version is coming soon. It is not treatment and has not been tested in a published trial.
+Sober Girl is a private sobriety tracker for women, made by Ship AI Lab (Ship AI Solutions, LLC). It counts sober days and money saved, with a daily check-in, a Craving SOS (breathing exercise and 10-minute timer), milestone badges and a tree that grows as you stay sober. Core tools are free; Plus adds a private journal, mood insights and shareable milestone cards. Available on the App Store for iPhone (https://apps.apple.com/app/id6813714977) and on Google Play for Android (https://play.google.com/store/apps/details?id=com.sobergirl.app). It is not treatment and has not been tested in a published trial.
 
 App page: https://shipailab.com/sobergirl
 Guides hub: https://shipailab.com/sobergirl/guides
@@ -164,6 +164,73 @@ Nerra is a private GLP-1 companion app for iPhone, made by Hicham Zaidi. It trac
 - [GLP-1 Hair Loss: What the Zepbound and Wegovy Labels Say](https://shipailab.com/nerra/glp-1-hair-loss): Hair loss on GLP-1 medicines, from the labels: Zepbound 4 to 5% vs 1% placebo (7.1% in women), Wegovy 3% vs 1%, and what the labels say about weight reduction and stopping.
 - [Wegovy Pill (Oral Wegovy): How to Take It, Doses and the Label Rules](https://shipailab.com/nerra/wegovy-pill): The Wegovy tablet from the US label: 1.5 mg to 25 mg daily doses, take on an empty stomach with water, wait 30 minutes, missed dose rule, switching from the injection.
 - [Best Time to Take Ozempic, Wegovy, Mounjaro and Zepbound: What the Labels Say](https://shipailab.com/nerra/best-time-to-take-glp-1): Does time of day matter for Ozempic, Wegovy, Mounjaro or Zepbound? Any time of day, with or without food, same day each week, and when you can change the day. Wegovy tablets are morning only.
+
+## Measure Kit (measuring toolkit app)
+
+Measure Kit is a free measuring app by Ship AI Lab (Ship AI Solutions, LLC): ruler, bubble level, compass, protractor and decibel meter are free; the AR tape measure, magnetic field detector and unlimited history with CSV/PDF export are in Pro. No account, no ads, data stays on the device. Available on Google Play (https://play.google.com/store/apps/details?id=app.measurekit.tools); iPhone and iPad coming soon. Available in 11 languages.
+
+App page: https://shipailab.com/measure-kit
+One page per tool (updated 2026-10-16):
+
+- [Ruler App: On-Screen Ruler in cm, mm & Inches](https://shipailab.com/measure-kit/ruler-app): Measure Kit's ruler is a free on-screen ruler for Android and, soon, iPhone. It shows millimetres, centimetres and 1/16-inch markings, lets you drag two handles to read a length in both units, and can be calibrated with a bank card for real-size accuracy.
+- [Bubble Level App: Free Digital Spirit Level for Phone](https://shipailab.com/measure-kit/bubble-level-app): Measure Kit's bubble level is a free digital spirit level. Surface mode shows a bubble and the combined tilt in degrees for flat objects, edge mode reads the angle of the phone's long edge, and the phone gives a haptic tick when the reading reaches 0.0°.
+- [Compass App: True North & Magnetic Heading on Phone](https://shipailab.com/measure-kit/compass-app): Measure Kit's compass shows your heading in degrees with the cardinal direction and lets you switch between true north and magnetic north. True north uses your approximate location to correct for declination, and a figure-eight prompt appears when the sensor needs calibrating.
+- [Protractor App: Measure Any Angle on Your Phone](https://shipailab.com/measure-kit/protractor-app): Measure Kit's protractor is a free angle-measuring tool with two draggable arms. It shows the angle and the reflex angle (360° minus the angle) with one decimal, eases to whole degrees, and has presets for 45°, 90° and 135°.
+- [Decibel Meter App: Free Noise Level Meter for Phone](https://shipailab.com/measure-kit/decibel-meter-app): Measure Kit's decibel meter reads your phone's microphone and shows an approximate sound level in dB, plus the minimum, average and maximum since you started. Levels are banded as quiet (under 40 dB), normal (40 to 70), loud (70 to 85) and dangerous (85 and above). Nothing is recorded.
+- [AR Tape Measure App: Measure Distance & Area by Camera](https://shipailab.com/measure-kit/ar-tape-measure-app): Measure Kit's AR tape measure uses the phone camera with ARKit on iPhone and ARCore on Android to measure a distance between two taps, a path of up to 30 points, or the area of a rectangle from three taps. It is included in Measure Kit Pro.
+- [Magnetic Field Detector App: Find Magnets & Steel](https://shipailab.com/measure-kit/magnetic-field-detector-app): Measure Kit's magnetic field detector shows the magnetic field strength around your phone in microtesla (µT) with a live graph. It compares the reading with a slowly adapting baseline and beeps faster as the field rises above it, at low, medium or high sensitivity. It is included in Measure Kit Pro.
+- [Save & Export Measurements to CSV or PDF | Measure Kit](https://shipailab.com/measure-kit/measurement-history-export): Measure Kit saves measurements from every tool into one history. Free users can keep three; Pro keeps unlimited entries with notes and AR photos and exports them as CSV or PDF through the system share sheet. Data stays on the device with no account.
+
+## PCOS & Endo Tracker (health tracking app)
+
+PCOS & Endo Tracker is a private symptom, cycle and food tracker for PCOS and endometriosis by Ship AI Lab. It is not medical advice. No account; data stays on the phone.
+
+App page: https://shipailab.com/pcos
+One page per feature:
+
+- [PCOS & Endo Symptom Log: Track Period, Pain and Symptoms Daily](https://shipailab.com/pcos/daily-symptom-log): One daily check-in for PCOS and endometriosis: flow, clots, pain 0 to 10 and where, 12 symptoms, mood, energy, weight, blood sugar, supplements and notes. Free, stored on your phone.
+- [Irregular Period Tracker for PCOS: Cycle History and Cycle Length](https://shipailab.com/pcos/period-cycle-tracker): See every cycle length and period length, with cycles outside 21 to 35 days marked. Estimates only appear after 3 logged cycles. Free, private, built for PCOS and endometriosis.
+- [Late Period with PCOS: What a Long Cycle Can Mean](https://shipailab.com/pcos/late-period-check): When your cycle passes 35 days, the app shows a calm, honest note: long cycles are common with PCOS, when to mention it to your doctor, and when to take a pregnancy test. Free.
+- [PCOS Food Scanner: Barcode Grades A to E With the Reasons](https://shipailab.com/pcos/pcos-food-scanner): Scan a barcode and see why a product scores the way it does for PCOS: added sugar, fiber, protein, refined flour, syrups and seed oils. 3 scans a day free. Rules shown on this page.
+- [PCOS Blood Sugar and Weight Log: mg/dL or mmol/L, kg or lb](https://shipailab.com/pcos/blood-sugar-weight-log): Add blood sugar and weight to your daily PCOS log, in mg/dL or mmol/L and kg or lb. See weight change in Trends and averages in the doctor report. Manual entry, private, free.
+- [PCOS Symptom Trends: Pain, Weight, Sugar and Symptom Frequency](https://shipailab.com/pcos/symptom-trends): See average and highest pain, weight change, added sugar and how often each symptom shows up, over 7 days free or 1 to 3 months with Premium. Computed on your phone.
+- [PCOS Pattern Insights: What Your Own Logs Show](https://shipailab.com/pcos/pattern-insights): Observations computed on your phone from your logs: which cycle days hurt most, symptoms on high-sugar days, energy on high-pain days. Observational wording, never medical advice.
+- [PCOS Doctor Report: Symptom and Cycle Summary PDF](https://shipailab.com/pcos/doctor-report): Turn months of logs into a one-page summary for your doctor or GP: cycle lengths, bleeding, pain, symptoms, weight, blood sugar and questions to ask. PDF export with Premium.
+- [Endometriosis Pain Tracker: Pain Locations, Clots and Bleeding](https://shipailab.com/pcos/endometriosis-pain-tracker): Log pain from 0 to 10 and where it hurts, including during sex and bowel movements, plus flow, clots and pad changes. Counts of high-pain days go straight into your doctor report. Free.
+- [Bloom: A Gentle Streak Plant for Your Symptom Log](https://shipailab.com/pcos/bloom-streak-plant): Bloom grows from seed to full bloom as you log, droops if you miss a day, and never dies or loses a stage. A kinder streak for people whose bodies do not run on schedule.
+- [Shareable Recap Cards for Your PCOS and Endo Log](https://shipailab.com/pcos/monthly-recap-card): Create a daily progress card or a monthly recap image from your logs and share it to Stories or Messages, or save it to Photos. Premium removes the badge. Made on your phone.
+- [Private PCOS Tracker: No Account, Data Stays on Your Phone](https://shipailab.com/pcos/private-no-account): PCOS & Endo Tracker needs no account and keeps your log in a local database on your phone. What stays, what is sent (barcode lookups, purchases), and how to delete everything.
+
+## Examen Civique 2026 : Prépa (French civic exam practice app)
+
+Examen Civique Prépa is an independent app (not affiliated with the French State) with 392 practice questions, scenarios and 40-question, 45-minute mock exams in French, English and Arabic. Free to start, one payment to unlock everything, no subscription. Android now, iPhone soon.
+
+- [Examen Civique 2026 Prep (English)](https://shipailab.com/examen-civique)
+- [Examen Civique 2026 : Prépa (français)](https://shipailab.com/fr/examen-civique)
+
+One page per feature (updated 2026-10-16), English first, then French:
+
+- [French Civic Exam Practice Questions by Topic (QCM)](https://shipailab.com/examen-civique/civic-exam-practice-questions): Examen Civique Prépa has 392 practice questions split across the five civic exam topics: 368 knowledge questions from the Ministry of the Interior's public lists and 24 scenario questions written by the app's authors. You answer topic by topic, and each answer is followed by an explanation.
+- [French Civic Exam Mock Test: 40 Questions, 45 Minutes](https://shipailab.com/examen-civique/civic-exam-mock-test): A mock exam in Examen Civique Prépa has 40 multiple-choice questions to answer in 45 minutes, with an 80% pass mark (32 correct out of 40). It follows the topic split of the real exam and includes 12 scenario questions. At the end you see your score and a breakdown by topic.
+- [French Civic Exam Scenario Questions (Mises en Situation)](https://shipailab.com/examen-civique/civic-exam-scenario-questions): Scenario questions (mises en situation) describe a short everyday situation and ask which behaviour or principle is correct. In the French civic exam 12 of the 40 questions are scenarios, six on the principles and values of the Republic and six on rights and duties. Examen Civique Prépa includes 24 scenarios written in the same style.
+- [French Civic Exam in English & Arabic: Practice Questions](https://shipailab.com/examen-civique/civic-exam-in-english-arabic): Examen Civique Prépa offers questions, answers and explanations in French, English and Arabic, with a right-to-left interface for Arabic. You can keep the original French text visible under each question, because the real exam is taken in French.
+- [French Civic Exam Score by Topic: Find Your Weak Areas](https://shipailab.com/examen-civique/civic-exam-score-by-topic): After each mock exam, Examen Civique Prépa shows your percentage, the number of correct answers out of 40, a pass or fail result against the 80% mark and a breakdown for each of the five topics, so you can see which topic to revise first.
+- [Civic Exam Mistakes Review: Retry Questions You Got Wrong](https://shipailab.com/examen-civique/civic-exam-mistakes-review): Examen Civique Prépa keeps a list of every question you answered wrong, newest first. You can retry them all at once, and a question leaves the list when you answer it correctly. Practice sets also put questions you got wrong before the ones you already know. Mistakes review is part of full access.
+- [Civic Exam Readiness Score, Streak & Exam Countdown](https://shipailab.com/examen-civique/civic-exam-readiness-score): The readiness score in Examen Civique Prépa is the share of the question bank for your goal whose latest answer is correct. The home screen also shows a daily study streak and, if you set your exam date, a countdown in days. Everything is stored on your device.
+
+Français:
+
+- [QCM Examen Civique : s'entraîner thème par thème](https://shipailab.com/fr/examen-civique/qcm-examen-civique): Examen Civique Prépa propose 392 questions d'entraînement réparties dans les cinq thèmes de l'examen civique : 368 questions de connaissances issues des listes publiques du ministère de l'Intérieur et 24 mises en situation rédigées par les auteurs de l'application. Vous répondez thème par thème, avec une explication après chaque réponse.
+- [Examen Civique Blanc : 40 Questions en 45 Minutes](https://shipailab.com/fr/examen-civique/examen-civique-blanc): Un examen blanc d'Examen Civique Prépa comporte 40 QCM à traiter en 45 minutes, avec un seuil de réussite de 80 % (32 bonnes réponses sur 40). Il reprend la répartition par thème de l'examen réel et inclut 12 mises en situation. À la fin, vous voyez votre score et le détail par thème.
+- [Mises en Situation Examen Civique : S'entraîner](https://shipailab.com/fr/examen-civique/mises-en-situation-examen-civique): Les mises en situation décrivent une courte situation de la vie courante et demandent quel comportement ou quel principe est le bon. À l'examen civique, 12 des 40 questions sont des mises en situation, six sur les principes et valeurs de la République et six sur les droits et devoirs. Examen Civique Prépa en propose 24, rédigées dans le même style.
+- [Examen Civique en Anglais et en Arabe : Entraînement](https://shipailab.com/fr/examen-civique/examen-civique-en-anglais-arabe): Examen Civique Prépa propose questions, réponses et explications en français, anglais et arabe, avec une interface de droite à gauche pour l'arabe. Vous pouvez garder le texte français d'origine sous chaque question, car l'examen réel se passe en français.
+- [Score Examen Civique par Thème : Repérez vos Lacunes](https://shipailab.com/fr/examen-civique/score-par-theme-examen-civique): Après chaque examen blanc, Examen Civique Prépa affiche votre pourcentage, le nombre de bonnes réponses sur 40, votre réussite ou non par rapport au seuil de 80 % et le détail pour chacun des cinq thèmes, pour voir quel thème réviser en premier.
+- [Réviser ses Erreurs à l'Examen Civique : Refaire les Ratées](https://shipailab.com/fr/examen-civique/reviser-erreurs-examen-civique): Examen Civique Prépa garde la liste de chaque question à laquelle vous avez mal répondu, la plus récente en premier. Vous pouvez toutes les refaire d'un coup, et une question quitte la liste dès que vous y répondez correctement. Les séries d'entraînement placent aussi les questions ratées avant celles que vous connaissez. La révision des erreurs fait partie de l'accès complet.
+- [Score de Préparation Examen Civique et Compte à Rebours](https://shipailab.com/fr/examen-civique/score-de-preparation-examen-civique): Le score de préparation d'Examen Civique Prépa est la part de la banque de questions de votre objectif dont la dernière réponse est correcte. L'accueil affiche aussi une série de jours d'étude et, si vous indiquez la date de l'examen, un compte à rebours en jours. Tout est enregistré sur votre appareil.
+
+## KSeF invoices app (Polish)
+
+Faktury KSeF is a phone app for receiving invoices from Poland's KSeF e-invoicing system. Polish-language site with guides: https://ksef.shipailab.com (machine-readable summary: https://ksef.shipailab.com/llms.txt)
 
 ## Use Cases
 

@@ -1,3 +1,4 @@
+import StoreBadges from '@/components/StoreBadges';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PcosShellBare } from '@/components/PcosLegal';
@@ -67,7 +68,8 @@ export default function PcosLanding() {
               are, scan a barcode and get the reasons behind a grade, and take a clear summary to your doctor. No
               account. Your log stays on your phone.
             </p>
-            <div className="pcx-tags">
+            <StoreBadges />
+            <div className="pcx-tags" style={{ marginTop: 18 }}>
               <span className="pcx-tag free">Free to log</span>
               <span className="pcx-tag">No account</span>
               <span className="pcx-tag">No ads</span>

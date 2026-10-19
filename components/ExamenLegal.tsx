@@ -1,8 +1,9 @@
+import Image from 'next/image';
 import type { ReactNode } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { examenStyles } from '@/app/[locale]/examen-civique/examen-styles';
-import { type Lang, type Block, type Section as SectionData, APP, DEVELOPER, EMAIL, UI } from '@/app/[locale]/examen-civique/content';
+import { type Lang, type Block, type Section as SectionData, APP, BRAND, EMAIL, UI } from '@/app/[locale]/examen-civique/content';
 
 /** French for the `fr` locale; English for every other locale (matches the site's English-only app pages). */
 export const langOf = (locale: string): Lang => (locale === 'fr' ? 'fr' : 'en');
@@ -70,7 +71,7 @@ export function Toc({ sections, lang }: { sections: SectionData[]; lang: Lang })
 export function ContactCard({ lang }: { lang: Lang }) {
   return (
     <div className="ec-contact-card">
-      <p><strong>{DEVELOPER}</strong> · {UI.developerOf[lang]} {APP.short}</p>
+      <p><strong>{BRAND}</strong> · {UI.developerOf[lang]} {APP.short}</p>
       <p>Email : <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
       <p>{UI.website[lang]} : <a href={`https://shipailab.com${basePath(lang)}`}>shipailab.com{basePath(lang)}</a></p>
     </div>
@@ -89,7 +90,7 @@ function Nav({ lang }: { lang: Lang }) {
   const b = basePath(lang);
   return (
     <nav className="ec-nav">
-      <Link href={b} className="ec-brand"><span className="ec-wordmark">{APP.short}</span></Link>
+      <Link href={b} className="ec-brand"><Image src="/examen-civique-icon.png" alt="" width={32} height={32} style={{ borderRadius: 9 }} /><span className="ec-wordmark">{APP.short}</span></Link>
       <div className="ec-nav-links">
         <Link href={`${b}/support`} className="ec-nav-link">{UI.support[lang]}</Link>
         <Link href={`${b}/privacy-policy`} className="ec-nav-link">{UI.privacy[lang]}</Link>
@@ -107,7 +108,7 @@ export function Footer({ lang }: { lang: Lang }) {
   return (
     <footer className="ec-footer">
       <p>
-        © {new Date().getFullYear()} {DEVELOPER} ·{' '}
+        © {new Date().getFullYear()} {BRAND} ·{' '}
         <Link href={`${b}/privacy-policy`}>{UI.privacy[lang]}</Link> · <Link href={`${b}/terms-of-service`}>{UI.terms[lang]}</Link> ·{' '}
         <Link href={`${b}/support`}>{UI.support[lang]}</Link>
       </p>

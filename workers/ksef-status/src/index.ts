@@ -17,7 +17,9 @@ interface Sample { id: string; ok: boolean; status: number; ms: number }
 interface Latest { checkedAt: string; samples: Sample[] }
 /** Per-day totals for one check. */
 interface Day { n: number; up: number; msSum: number }
-type DayRecord = Record<string, Day>;
+/** A day's record: totals per check id, plus the last result under `_latest` (one KV write per run instead of two). */
+type DayRecord = Record<string, Day | Latest>;
+const LATEST = '_latest';
 
 async function probe(c: (typeof CHECKS)[number]): Promise<Sample> {
 	const t0 = Date.now();
@@ -43,7 +45,7 @@ async function run() {
 	const key = dayKey(now);
 	const rec = (await env.STATUS.get<DayRecord>(key, 'json')) ?? {};
 	for (const s of samples) {
-		const d = rec[s.id] ?? { n: 0, up: 0, msSum: 0 };
+		const d = (rec[s.id] as Day | undefined) ?? { n: 0, up: 0, msSum: 0 };
 		d.n += 1;
 		if (s.ok) {
 			d.up += 1;
@@ -51,43 +53,53 @@ async function run() {
 		}
 		rec[s.id] = d;
 	}
-	const latest: Latest = { checkedAt: now.toISOString(), samples };
-	await Promise.all([
-		env.STATUS.put(key, JSON.stringify(rec), { expirationTtl: KEEP_DAYS * 86400 }),
-		env.STATUS.put('latest', JSON.stringify(latest)),
-	]);
+	rec[LATEST] = { checkedAt: now.toISOString(), samples } satisfies Latest;
+	// The free KV plan allows 1,000 writes a day; a run every 5 minutes is 288 with a single write.
+	await env.STATUS.put(key, JSON.stringify(rec), { expirationTtl: KEEP_DAYS * 86400 });
 }
 
 async function report(): Promise<Response> {
-	const latest = await env.STATUS.get<Latest>('latest', 'json');
-	const days: { date: string; checks: Record<string, { n: number; up: number; avgMs: number | null }> }[] = [];
 	const today = new Date();
-	for (let i = HISTORY_DAYS - 1; i >= 0; i--) {
-		const d = new Date(today.getTime() - i * 86400000);
-		const rec = await env.STATUS.get<DayRecord>(dayKey(d), 'json');
-		if (!rec) continue;
+	const dates = Array.from({ length: HISTORY_DAYS }, (_, i) => new Date(today.getTime() - (HISTORY_DAYS - 1 - i) * 86400000));
+	const recs = await Promise.all(dates.map((d) => env.STATUS.get<DayRecord>(dayKey(d), 'json')));
+	const days: { date: string; checks: Record<string, { n: number; up: number; avgMs: number | null }> }[] = [];
+	recs.forEach((rec, i) => {
+		if (!rec) return;
 		days.push({
-			date: d.toISOString().slice(0, 10),
+			date: dates[i].toISOString().slice(0, 10),
 			checks: Object.fromEntries(
-				Object.entries(rec).map(([id, v]) => [id, { n: v.n, up: v.up, avgMs: v.up ? Math.round(v.msSum / v.up) : null }]),
+				Object.entries(rec)
+					.filter(([id]) => id !== LATEST)
+					.map(([id, v]) => {
+						const d = v as Day;
+						return [id, { n: d.n, up: d.up, avgMs: d.up ? Math.round(d.msSum / d.up) : null }];
+					}),
 			),
 		});
-	}
+	});
+	// Today's record carries the latest result; the old standalone `latest` key is only a fallback for the first minutes after deploy.
+	const latest = (recs[HISTORY_DAYS - 1]?.[LATEST] as Latest | undefined) ?? (await env.STATUS.get<Latest>('latest', 'json'));
 	const body = { checks: CHECKS.map(({ id, label }) => ({ id, label })), latest, days };
 	return new Response(JSON.stringify(body), {
 		headers: {
 			'content-type': 'application/json; charset=utf-8',
 			'access-control-allow-origin': '*',
-			'cache-control': 'public, max-age=60',
+			// Checks run every 5 minutes, so the edge may serve one report for 5 minutes: KV reads stay at a few thousand a day.
+			'cache-control': 'public, max-age=60, s-maxage=300',
 		},
 	});
 }
 
 export default {
-	async fetch(req) {
+	async fetch(req, _env, ctx) {
 		const { pathname } = new URL(req.url);
-		if (pathname === '/status.json') return report();
-		return new Response('Not found', { status: 404 });
+		if (pathname !== '/status.json') return new Response('Not found', { status: 404 });
+		const cache = caches.default;
+		const hit = await cache.match(req);
+		if (hit) return hit;
+		const res = await report();
+		ctx.waitUntil(cache.put(req, res.clone()));
+		return res;
 	},
 	async scheduled(_event, _env, ctx) {
 		ctx.waitUntil(run());

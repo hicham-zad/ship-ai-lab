@@ -25,7 +25,7 @@ export function PcosShell({ badge, title, subtitle, children, wide }: ShellProps
       <div className="nr-page">
         <nav className="nr-nav">
           <Link href="/pcos" className="nr-brand">
-            <Image src="/pcos-icon.png" alt={PCOS_NAME} width={32} height={32} style={{ borderRadius: 9 }} />
+            <Image src="/pcos-app-icon.png" alt={PCOS_NAME} width={32} height={32} style={{ borderRadius: 9 }} />
             <span className="nr-wordmark">PCOS &amp; Endo</span>
           </Link>
           <div className="nr-nav-links">
@@ -62,7 +62,7 @@ export function PcosShellBare({ children }: { children: ReactNode }) {
     <div className="nr-page">
       <nav className="nr-nav">
         <Link href="/pcos" className="nr-brand">
-          <Image src="/pcos-icon.png" alt={PCOS_NAME} width={32} height={32} style={{ borderRadius: 9 }} />
+          <Image src="/pcos-app-icon.png" alt={PCOS_NAME} width={32} height={32} style={{ borderRadius: 9 }} />
           <span className="nr-wordmark">PCOS &amp; Endo</span>
         </Link>
         <div className="nr-nav-links">

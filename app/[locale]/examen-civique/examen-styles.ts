@@ -111,10 +111,26 @@ details[open] .ec-faq-chevron { transform: rotate(180deg); }
 .ec-land-title { font-family: 'DM Sans', sans-serif; font-weight: 900; font-size: clamp(40px, 5.6vw, 68px); line-height: 1.05; letter-spacing: -1.5px; color: var(--navy); margin: 0 0 18px; }
 .ec-land-title span { color: var(--brand); }
 .ec-land-sub { font-size: 19px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 28px; max-width: 520px; }
+.ec-stores { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.ec-play { display: inline-flex; align-items: center; gap: 10px; background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: 10px; padding: 7px 18px 7px 12px; text-decoration: none; transition: transform .15s; }
+.ec-appstore { cursor: pointer; font: inherit; min-width: 168px; }
+.ec-play:hover { transform: translateY(-2px); }
+.ec-play span { display: flex; flex-direction: column; line-height: 1.1; text-align: left; }
+.ec-play small { font-size: 10px; font-weight: 600; letter-spacing: .5px; }
+.ec-play strong { font-size: 22px; font-weight: 600; letter-spacing: -.2px; font-family: 'DM Sans', sans-serif; }
+@media (max-width: 860px) { .ec-stores { justify-content: center; } }
 .ec-soon { display: inline-flex; align-items: center; gap: 8px; background: var(--dark); color: #fff; font-weight: 700; font-size: 15px; padding: 14px 24px; border-radius: 50px; }
 .ec-soon-note { font-size: 13px; color: var(--ink-faint); margin-top: 12px; }
 .ec-phone { border-radius: 44px; background: #111; padding: 10px; box-shadow: 0 40px 80px -20px rgba(15,31,77,.35); max-width: 320px; margin: 0 auto; }
 .ec-phone img { display: block; width: 100%; height: auto; border-radius: 34px; }
+.ec-trio { position: relative; display: flex; justify-content: center; align-items: center; padding: 20px 0 30px; }
+.ec-trio-phone { flex: 0 0 36%; max-width: 190px; border-radius: 30px; background: #111; padding: 6px; box-shadow: 0 30px 60px -20px rgba(15,31,77,.45); }
+.ec-trio-phone img { display: block; width: 100%; height: auto; border-radius: 24px; }
+.ec-trio-0 { transform: rotate(-9deg) translateY(26px); margin-right: -64px; position: relative; z-index: 1; filter: brightness(.82); }
+.ec-trio-1 { position: relative; z-index: 3; flex-basis: 46%; max-width: 250px; animation: ec-float 6s ease-in-out infinite; }
+.ec-trio-2 { transform: rotate(9deg) translateY(26px); margin-left: -64px; position: relative; z-index: 1; filter: brightness(.82); }
+@keyframes ec-float { 0%,100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+@media (prefers-reduced-motion: reduce) { .ec-trio-1 { animation: none !important; } }
 .ec-stats { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; padding: 36px 24px 8px; position: relative; z-index: 1; }
 .ec-stat { text-align: center; }
 .ec-stat-num { display: block; font-family: 'DM Sans', sans-serif; font-weight: 800; font-size: 30px; color: var(--navy); }

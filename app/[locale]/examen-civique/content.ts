@@ -13,9 +13,11 @@ export const APP = {
   short: 'Examen Civique Prépa',
 };
 export const DEVELOPER = 'Hicham Zaidi';
+export const BRAND = 'Ship AI Solutions';
 export const EMAIL = 'integrateopenai@gmail.com';
 export const BUNDLE_ID = 'app.examencivique.prep';
 export const UPDATED: L<string> = { fr: '4 octobre 2026', en: 'October 4, 2026' };
+export const PLAY_URL = 'https://play.google.com/store/apps/details?id=' + BUNDLE_ID;
 export const SOURCE_URL = 'https://formation-civique.interieur.gouv.fr/';
 export const ARRETE_URL = 'https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052381620';
 
@@ -45,9 +47,13 @@ export const LANDING = {
     en: 'Examen Civique 2026 Prep — French civic exam practice in English, French, Arabic',
   } as L<string>,
   metaDesc: {
-    fr: "Préparez l'examen civique (CSP, carte de résident, naturalisation) : questions issues des listes publiques, mises en situation, examens blancs chronométrés, en français, anglais et arabe. Application indépendante.",
-    en: 'Practise for the French civic exam (multi-year card, resident card, naturalisation): questions from the public lists, scenario practice and timed mock exams in French, English and Arabic. Independent app.',
+    fr: "Préparez l'examen civique : 392 QCM, mises en situation et examens blancs de 40 questions en 45 min, en français, anglais et arabe. Gratuit pour commencer.",
+    en: 'Prepare for the French civic exam: 392 practice questions, scenarios and 40-question, 45-minute mock exams in French, English and Arabic. Free to start.',
   } as L<string>,
+  keywords: {
+    fr: ["examen civique", "examen civique 2026", "examen civique QCM", "examen civique naturalisation", "examen civique carte de résident", "examen civique carte de séjour pluriannuelle", "préparation examen civique", "examen civique gratuit", "examen civique en arabe", "examen civique en anglais"],
+    en: ['French civic exam', 'examen civique 2026', 'examen civique practice test', 'French naturalisation civic exam', 'French resident card civic exam', 'examen civique in English', 'examen civique in Arabic', 'civic exam mock test France'],
+  } as L<string[]>,
   badge: { fr: 'Examen civique', en: 'French civic exam' } as L<string>,
   title: {
     fr: "Préparez l'examen civique, dans votre langue.",
@@ -59,8 +65,8 @@ export const LANDING = {
   } as L<string>,
   soon: { fr: "Bientôt sur l'App Store", en: 'Coming soon to the App Store' } as L<string>,
   soonNote: {
-    fr: 'Pour iPhone. Disponible en français, anglais et arabe.',
-    en: 'For iPhone. Available in French, English and Arabic.',
+    fr: 'Disponible sur Android. iPhone bientôt. En français, anglais et arabe.',
+    en: 'Available on Android. iPhone coming soon. In French, English and Arabic.',
   } as L<string>,
   stats: [
     { n: '392', label: { fr: 'questions', en: 'questions' } },
@@ -168,6 +174,86 @@ export const LANDING = {
       cap: { fr: 'Score de préparation, série de jours et compte à rebours.', en: 'Readiness score, daily streak and exam countdown.' },
     },
   ] as { file: string; title: L<string>; alt: L<string>; cap: L<string> }[],
+  topicsTag: { fr: 'Programme', en: 'Syllabus' } as L<string>,
+  topicsTitle: { fr: "Les cinq thèmes de l'examen civique", en: 'The five topics of the French civic exam' } as L<string>,
+  topicsSub: {
+    fr: "L'examen porte sur les connaissances du livret et des listes publiées par le ministère. Voici comment l'application les organise.",
+    en: 'The exam covers the knowledge in the Ministry booklet and public lists. This is how the app organises it.',
+  } as L<string>,
+  topics: [
+    [
+      { fr: 'Principes et valeurs de la République', en: 'Principles and values of the Republic' },
+      { fr: "Liberté, égalité, fraternité, laïcité, devise, symboles et valeurs que tout résident doit connaître.", en: 'Liberty, equality, fraternity, secularism (laïcité), the motto, the symbols and the values every resident should know.' },
+    ],
+    [
+      { fr: 'Système institutionnel et politique', en: 'Institutions and politics' },
+      { fr: "Président, gouvernement, Parlement, élections, collectivités locales et organisation de la justice.", en: 'The President, government, Parliament, elections, local authorities and how justice is organised.' },
+    ],
+    [
+      { fr: 'Droits et devoirs', en: 'Rights and duties' },
+      { fr: "Droits fondamentaux, égalité entre les femmes et les hommes, obligations du résident, impôts et respect de la loi.", en: 'Fundamental rights, equality between women and men, a resident’s obligations, taxes and respect for the law.' },
+    ],
+    [
+      { fr: 'Histoire, géographie et culture', en: 'History, geography and culture' },
+      { fr: "Grandes dates, régions, territoires, patrimoine et personnalités qui ont marqué la France.", en: 'Key dates, regions, territories, heritage and figures who shaped France.' },
+    ],
+    [
+      { fr: 'Vivre dans la société française', en: 'Living in French society' },
+      { fr: "École, santé, travail, logement, démarches et vie quotidienne : les réflexes utiles au quotidien.", en: 'School, healthcare, work, housing, administrative steps and everyday life.' },
+    ],
+  ] as [L<string>, L<string>][],
+  howTag: { fr: 'Méthode', en: 'How it works' } as L<string>,
+  howTitle: { fr: "Comment préparer l'examen civique en 3 étapes", en: 'How to prepare for the civic exam in 3 steps' } as L<string>,
+  how: [
+    [
+      { fr: '1. Entraînez-vous thème par thème', en: '1. Practise topic by topic' },
+      { fr: "Répondez aux QCM, lisez l'explication après chaque réponse, dans votre langue, tout en gardant le texte français sous les yeux.", en: 'Answer the questions and read the explanation after each one in your language, with the original French text still on screen.' },
+    ],
+    [
+      { fr: '2. Passez des examens blancs', en: '2. Take mock exams' },
+      { fr: "40 questions en 45 minutes, avec le même seuil de réussite de 80 % que l'examen. Vous voyez votre score par thème.", en: '40 questions in 45 minutes with the same 80% pass mark as the real exam. You see your score by topic.' },
+    ],
+    [
+      { fr: '3. Révisez vos erreurs', en: '3. Review your mistakes' },
+      { fr: "L'application retient les questions ratées et vous les repropose jusqu'à ce qu'elles soient acquises.", en: 'The app remembers the questions you missed and brings them back until you know them.' },
+    ],
+  ] as [L<string>, L<string>][],
+  faqTag: { fr: 'Questions fréquentes', en: 'FAQ' } as L<string>,
+  faqTitle: { fr: "Questions fréquentes sur l'examen civique", en: 'Frequently asked questions about the French civic exam' } as L<string>,
+  faq: [
+    [
+      { fr: "Combien de questions et quel est le seuil de réussite de l'examen civique ?", en: 'How many questions are in the civic exam and what is the pass mark?' },
+      { fr: "L'examen comporte 40 questions à choisir parmi plusieurs réponses, à passer en 45 minutes. Il faut 80 % de bonnes réponses, soit 32 sur 40, dont des mises en situation (12 sur 40), selon l'arrêté du 10 octobre 2025.", en: 'The exam has 40 multiple-choice questions to answer in 45 minutes. You need 80% correct answers, which is 32 out of 40, and 12 of the 40 are scenario questions, as set by the decree of 10 October 2025.' },
+    ],
+    [
+      { fr: "Pour quels titres faut-il passer l'examen civique ?", en: 'Which residence permits and procedures require the civic exam?' },
+      { fr: "L'application vous prépare à l'examen demandé pour la carte de séjour pluriannuelle, la carte de résident et la naturalisation. Vérifiez toujours votre situation précise auprès de votre préfecture ou sur le site officiel.", en: 'The app prepares you for the exam asked for the multi-year residence card, the resident card and naturalisation. Always check your exact situation with your prefecture or the official website.' },
+    ],
+    [
+      { fr: "Peut-on s'entraîner à l'examen civique en anglais ou en arabe ?", en: 'Can I practise for the civic exam in English or Arabic?' },
+      { fr: "Oui. Questions, réponses et explications sont disponibles en français, anglais et arabe (interface de droite à gauche). Le texte français reste affiché, car l'examen réel est en français.", en: 'Yes. Questions, answers and explanations are available in French, English and Arabic (right-to-left interface). The French text stays visible because the real exam is in French.' },
+    ],
+    [
+      { fr: "D'où viennent les questions ?", en: 'Where do the questions come from?' },
+      { fr: "368 questions de connaissances viennent des listes publiées par le ministère de l'Intérieur. Les 24 mises en situation sont rédigées par nous, car celles de l'examen ne sont pas publiques.", en: '368 knowledge questions come from the lists published by the Ministry of the Interior. The 24 scenario questions are written by us, because the real exam scenarios are not public.' },
+    ],
+    [
+      { fr: "L'application est-elle gratuite ?", en: 'Is the app free?' },
+      { fr: "Vous pouvez commencer gratuitement : 10 questions par thème et un examen blanc. L'accès complet est un achat unique, sans abonnement.", en: 'You can start for free with 10 questions per topic and one mock exam. Full access is a single one-time purchase, with no subscription.' },
+    ],
+    [
+      { fr: "L'application est-elle officielle ?", en: 'Is this the official exam app?' },
+      { fr: "Non. C'est une application indépendante, non affiliée à l'État français ni au ministère de l'Intérieur. Elle ne garantit pas la réussite à l'examen. Les sources officielles sont sur formation-civique.interieur.gouv.fr.", en: 'No. It is an independent app, not affiliated with the French State or the Ministry of the Interior, and it does not guarantee you will pass. Official sources are on formation-civique.interieur.gouv.fr.' },
+    ],
+    [
+      { fr: 'Mes données sont-elles protégées ?', en: 'Is my data private?' },
+      { fr: "Pas de compte, pas de publicité, pas de suivi : votre progression reste uniquement sur votre iPhone.", en: 'There is no account, no ads and no tracking. Your progress stays only on your iPhone.' },
+    ],
+  ] as [L<string>, L<string>][],
+  officialText: {
+    fr: "Pour les informations officielles, consultez [le site de la formation civique du ministère de l'Intérieur](" + SOURCE_URL + ") et [l'arrêté du 10 octobre 2025](" + ARRETE_URL + ').',
+    en: 'For official information, see the [Ministry of the Interior civic training website](' + SOURCE_URL + ') and the [decree of 10 October 2025](' + ARRETE_URL + ').',
+  } as L<string>,
   planTag: { fr: 'Gratuit et à vie', en: 'Free & Lifetime' } as L<string>,
   planTitle: { fr: 'Commencez gratuitement. Débloquez une fois.', en: 'Start free. Unlock once.' } as L<string>,
   planSub: {

@@ -122,6 +122,23 @@ details[open] .mk-faq-chevron { transform: rotate(180deg); }
 .mk-stat-label { font-size: 13px; color: var(--ink-faint); font-weight: 600; letter-spacing: .5px; text-transform: uppercase; }
 
 .mk-sec { padding: 80px 24px; }
+.mk-trio { position: relative; display: flex; justify-content: center; align-items: center; padding: 20px 0 30px; }
+.mk-trio-phone { flex: 0 0 36%; max-width: 190px; border-radius: 30px; background: #111; padding: 6px; box-shadow: 0 30px 60px -20px rgba(29,74,94,.45); }
+.mk-trio-phone img { display: block; width: 100%; height: auto; border-radius: 24px; }
+.mk-trio-0 { transform: rotate(-9deg) translateY(26px); margin-right: -64px; position: relative; z-index: 1; filter: brightness(.85); }
+.mk-trio-1 { position: relative; z-index: 3; flex-basis: 46%; max-width: 250px; animation: mk-float 6s ease-in-out infinite; }
+.mk-trio-2 { transform: rotate(9deg) translateY(26px); margin-left: -64px; position: relative; z-index: 1; filter: brightness(.85); }
+@keyframes mk-float { 0%,100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+@media (prefers-reduced-motion: reduce) { .mk-trio-1 { animation: none !important; } }
+.mk-faq { max-width: 760px; display: grid; gap: 12px; }
+.mk-faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 22px; }
+.mk-faq-item summary { cursor: pointer; font-weight: 700; font-size: 17px; color: var(--ink); padding: 16px 0; }
+.mk-faq-item p { margin: 0 0 18px; color: var(--ink-soft); line-height: 1.7; font-size: 16px; }
+h3.mk-feature-title { margin: 0 0 8px; }
+.mk-shots { display: flex; flex-wrap: wrap; gap: 22px; justify-content: center; }
+.mk-shots figure { margin: 0; width: 200px; max-width: 45vw; }
+.mk-shots img { display: block; width: 100%; height: auto; border-radius: 24px; border: 1px solid var(--line); box-shadow: 0 16px 36px rgba(29,74,94,.16); }
+.mk-shots figcaption { font-size: 14px; font-weight: 600; color: var(--ink-soft); margin-top: 12px; text-align: center; }
 .mk-sec-alt { background: var(--card); }
 .mk-sec-inner { max-width: 1080px; margin: 0 auto; }
 .mk-sec-sub { font-size: 17px; color: var(--ink-soft); line-height: 1.7; max-width: 620px; margin: -12px 0 40px; }

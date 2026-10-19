@@ -22,7 +22,7 @@ export function MeasureKitShell({ badge, title, subtitle, children, wide }: Shel
       <div className="mk-page">
         <nav className="mk-nav">
           <Link href="/measure-kit" className="mk-brand">
-            <Image src="/measure-kit-icon.png" alt="Measure Kit" width={32} height={32} style={{ borderRadius: 9 }} />
+            <Image src="/measure-kit-app-icon.png" alt="Measure Kit" width={32} height={32} style={{ borderRadius: 9 }} />
             <span className="mk-wordmark">Measure Kit</span>
           </Link>
           <div className="mk-nav-links">

@@ -1,3 +1,4 @@
+import StoreBadges from '@/components/StoreBadges';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -5,7 +6,7 @@ import { nerraStyles } from './nerra-styles';
 import { NR_APP_STORE_URL, NR_PLAY_STORE_URL } from '@/data/nerra/config';
 
 export const metadata: Metadata = {
-  title: 'Nerra — Private GLP-1 Companion for iPhone and Android',
+  title: 'Nerra — Private GLP-1 Companion for Android, iPhone Soon',
   description:
     'Nerra tracks your GLP-1 doses, injection sites, weight and how you feel. Private by design: no account, no cloud. Pay once, keep it forever.',
   keywords: ['GLP-1 app', 'Ozempic tracker', 'Wegovy tracker', 'Mounjaro tracker', 'injection tracker', 'dose reminder', 'semaglutide', 'tirzepatide'],
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
     description: 'Doses, injection sites, weight and check-ins. No account, no cloud. Pay once.',
     url: 'https://shipailab.com/nerra',
     siteName: 'Nerra',
-    images: [{ url: '/nerra/og/nerra.png', width: 1200, height: 630, alt: 'Nerra, a private GLP-1 companion for iPhone and Android' }],
+    images: [{ url: '/nerra/og/nerra.png', width: 1200, height: 630, alt: 'Nerra, a private GLP-1 companion for Android, with iPhone coming soon' }],
     type: 'website',
   },
   twitter: { card: 'summary_large_image', title: 'Nerra: Private GLP-1 Companion', description: 'Doses, injection sites, weight and check-ins. No account, no cloud. Pay once.', images: ['/nerra/og/nerra.png'] },
@@ -58,18 +59,7 @@ const compare: [string, boolean][] = [
 ];
 
 function StoreButtons() {
-  return (
-    <div className="nr-stores">
-      <a href={NR_APP_STORE_URL} className="nr-retro" target="_blank" rel="noopener noreferrer">
-        <span className="nr-retro-ico" aria-hidden="true">🍎</span>
-        <span className="nr-retro-txt"><small>Download on the</small><strong>App Store</strong></span>
-      </a>
-      <a href={NR_PLAY_STORE_URL} className="nr-retro nr-retro-play" target="_blank" rel="noopener noreferrer">
-        <span className="nr-retro-ico" aria-hidden="true">▶</span>
-        <span className="nr-retro-txt"><small>Get it on</small><strong>Google Play</strong></span>
-      </a>
-    </div>
-  );
+  return <StoreBadges playUrl={NR_PLAY_STORE_URL} appStoreUrl={NR_APP_STORE_URL} />;
 }
 
 export default function NerraLanding() {
@@ -100,7 +90,7 @@ export default function NerraLanding() {
                 Pay once, keep it forever.
               </p>
               <StoreButtons />
-              <p className="nr-soon-note">For iPhone and Android. Available in English and German.</p>
+              <p className="nr-soon-note">On Android now, iPhone coming soon. Available in English and German.</p>
             </div>
             <div className="nr-phone">
               <Image src="/nerra/dashboard.png" alt="Nerra GLP-1 tracker dashboard on iPhone showing the next shot day, a logged dose with its injection site and a nausea, appetite and energy check-in (sample data)" title="Nerra GLP-1 tracker for iPhone" width={700} height={1522} priority />
