@@ -4,9 +4,11 @@ import { routing } from './i18n/routing';
 
 const intlMiddleware = createMiddleware(routing);
 
-// Subdomains served from a section of this app with its own root layout: ksef.shipailab.com/x → app/(ksef)/ksef/x
+// Subdomains served from a section of this app with its own root layout: ksef.shipailab.com/x → app/(ksef)/ksef/x,
+// affirmella.shipailab.com/x → app/(affirmella)/affirmella/x
 const SUBDOMAIN_APPS: Record<string, string> = {
     ksef: '/ksef',
+    affirmella: '/affirmella',
 };
 
 // Per-subdomain robots.txt, sitemap.xml and llms.txt (route handlers in app/<name>-robots.txt etc.).

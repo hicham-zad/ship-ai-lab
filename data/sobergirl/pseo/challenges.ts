@@ -17,7 +17,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
     slug: '30-day-no-alcohol-challenge',
     metaTitle: '30-Day No Alcohol Challenge: Rules, Plan and Free Calendar',
     metaDescription:
-      'Start a 30-day no alcohol challenge any day of the year: set your rules, follow a week-by-week plan, print a free calendar, and see what a month off did in a study.',
+      'Start a 30-day no alcohol challenge any day: set your rules, follow a week-by-week plan, print a free calendar, and see what a month off did in a study.',
     h1: '30-day no alcohol challenge: a plan you can start today',
     dek: 'You do not have to wait for January or October. Here is how to run your own month without alcohol, week by week, with a printable calendar.',
     quickAnswer:
@@ -102,7 +102,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
       { q: 'What if I drink during the challenge?', a: 'Carry on. One drink does not cancel the rest of the month. Note what led to it and plan for that situation next time.' },
       { q: 'How do I track a 30-day challenge?', a: 'Print the calendar on this page, or use a tracker app. Sober Girl counts your days and money saved and unlocks a badge at 30 days.' },
     ],
-    related: ['30-days-sober', 'sobriety-calendar', 'dry-january-guide'],
+    related: ['30-days-sober', 'sobriety-calendar', 'dry-january-guide', '21-days-without-alcohol'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a day counter and money saved, used to track a 30-day challenge', title: 'Track your 30 days', caption: 'Count the days and the money saved. Example data.' },
       { file: 'milestones', alt: 'Sober Girl milestone badges at 1, 3, 7, 14 and 30 days', title: 'Five badges in a month', caption: 'Five badges unlock during a 30-day challenge. Example data.' },
@@ -114,13 +114,16 @@ export const CHALLENGE_ARTICLES: Article[] = [
     slug: 'dry-february',
     metaTitle: 'Dry February 2027: Rules, Dates and How to Do Dry Feb',
     metaDescription:
-      'Dry February 2027 runs from 1 to 28 February. What Dry Feb is, who runs it in Canada, how it differs from Dry January, a plan for the month and a free calendar.',
+      'Dry February 2027 runs 1 to 28 February. What Dry Feb is, who runs it in Canada, how it differs from Dry January, a plan for the month and a free calendar.',
     h1: 'Dry February 2027: how to do Dry Feb',
     dek: 'Dry February is the shortest month-off challenge: 28 days in 2027. Here is where it comes from, how to plan it, and how to keep going into March.',
     quickAnswer:
       'Dry February means no alcohol from 1 to 28 February; in 2027 that is 28 days, Monday 1 to Sunday 28 February. In Canada, Dry Feb is a fundraiser run by the Canadian Cancer Society, which says it raised over $13 million between 2016 and early 2024, and that drinking any type of alcohol raises the risk of at least 9 types of cancer [[dryFeb]]. Anyone can do it, with or without signing up. A month off has measurable effects: in one study, insulin resistance fell 25.9% after a month without alcohol [[bmj]].',
     keywords: ['dry february', 'dry feb', 'dry february 2027', 'dry feb challenge', 'alcohol free february', 'dry february canada'],
-    heroAlt: 'A February 2027 calendar with 28 days and a heart on the fourteenth',
+    heroAlt:
+      'Dry February 2027 tracker calendar: 28 days from Monday 1 to Sunday 28 February with a circle to tick for each dry day',
+    heroImage: 'dry-february-2027-tracker',
+    heroTitle: 'Dry February 2027 tracker',
     sections: [
       safety,
       {
@@ -211,7 +214,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
     slug: 'alcohol-free-for-lent',
     metaTitle: 'Giving Up Alcohol for Lent 2027: Dates, Sundays and a Plan',
     metaDescription:
-      'Giving up alcohol for Lent 2027: Ash Wednesday is 10 February and Easter Sunday 28 March. Whether Sundays count, how to plan 40 or 46 days, and what to expect.',
+      'Giving up alcohol for Lent 2027: Ash Wednesday is 10 February, Easter Sunday 28 March. Whether Sundays count, how to plan 40 or 46 days, what to expect.',
     h1: 'Giving up alcohol for Lent 2027',
     dek: 'Lent is one of the oldest reasons people take a break from drinking. Here are the 2027 dates, the Sunday question, and a plan for six and a half weeks.',
     quickAnswer:
@@ -305,7 +308,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
     slug: 'dry-july',
     metaTitle: 'Dry July 2027: What It Is, Dates and How to Do It',
     metaDescription:
-      'Dry July 2027 runs 1 to 31 July. Where the Australian challenge came from, what it raises money for, a plan for a winter (or summer) month off, and a free calendar.',
+      'Dry July 2027 runs 1 to 31 July. Where the Australian challenge came from, what it raises money for, a plan for a month off, and a free calendar.',
     h1: 'Dry July 2027: how to do it',
     dek: 'Dry July started in Australia in 2008 and now runs in New Zealand too. Here is the history, the 2027 dates and a plan, whether July is winter or summer where you are.',
     quickAnswer:
@@ -407,7 +410,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
     slug: 'sober-september',
     metaTitle: 'Sober September 2027: How to Do It, and What to Expect',
     metaDescription:
-      'Sober September 2027 runs 1 to 30 September. What it is (and what we could not verify about its origin), a plan for back-to-routine month, and a free calendar.',
+      'Sober September 2027 runs 1 to 30 September. What it is, what we could not verify about its origin, a back-to-routine plan, and a free calendar.',
     h1: 'Sober September 2027: how to do it',
     dek: 'September is a natural reset: summer is over and routines restart. Here is how to use it for a month without alcohol, and how it leads into Sober October.',
     quickAnswer:
@@ -512,16 +515,20 @@ export const CHALLENGE_ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ Anniversary messages */
   page({
     slug: 'sobriety-anniversary-messages',
+    updated: '2026-11-07',
     kicker: 'Guide',
-    metaTitle: 'Soberversary Messages and Ideas: What to Write (2026)',
+    metaTitle: 'Sobriety Anniversary Messages, Speech Tips and Ideas',
     metaDescription:
-      'Happy soberversary messages for 30 days, 90 days, 1 year and beyond. What to write in a sobriety anniversary card, what not to say, cake and gift ideas, and words for your own day.',
+      'Happy soberversary messages for 30 days, 90 days, 1 year and beyond, how to give a short sobriety anniversary speech, what not to say, and gift ideas.',
     h1: 'Soberversary messages: what to write for every sobriety milestone',
     dek: 'A friend has hit 30 days, or a year, or ten. Here is what to write, what to avoid, and some words for your own anniversary.',
     quickAnswer:
       'A good soberversary (sobriety anniversary) message is short, specific and about the person, not about alcohol: "A year of choosing yourself. I am so proud of you." Mention the milestone, say what you have noticed, and avoid comments about their past drinking or jokes about having "just one". Many twelve-step groups mark 24 hours, 30, 60 and 90 days, then each year, with a coin [[coinWiki]], so those are natural dates for a message. Below are messages by milestone, and words for your own day.',
     keywords: ['soberversary', 'happy soberversary', 'sobriety anniversary', 'sober anniversary', 'sobriety birthday', 'sober birthday', 'sobriety cake', 'sobriety anniversary messages', 'what to write in a sobriety card'],
-    heroAlt: 'A handwritten card with a golden rosette badge and a small bloom',
+    heroAlt:
+      'Sobriety anniversary messages for 30 days, 90 days, 6 months and 1 year, with a simple formula: name the milestone, say what you have noticed, and say you are there for them',
+    heroImage: 'sobriety-anniversary-messages-by-milestone',
+    heroTitle: 'Sobriety anniversary messages',
     sections: [
       {
         id: 'how',
@@ -595,6 +602,35 @@ export const CHALLENGE_ARTICLES: Article[] = [
         ],
       },
       {
+        id: 'speech',
+        h2: 'How to give a sobriety anniversary speech',
+        blocks: [
+          {
+            t: 'p',
+            x: 'If you are asked to share at a meeting, a dinner or a family gathering on your anniversary, two to five minutes is plenty. Nobody expects a polished talk. A simple shape helps:',
+          },
+          {
+            t: 'ol',
+            items: [
+              '**Where you were.** One or two honest sentences, without a list of the worst nights. "A year ago I could not get through a Tuesday without a bottle of wine."',
+              '**What changed.** The decision, the people or the small habits that got you through the first weeks.',
+              '**What it is like now.** Something concrete: sleep, mornings, money, a relationship, being present for someone.',
+              '**Thank people.** Name one or two if they are happy to be named.',
+              '**One line for whoever is new.** "If you are on day one, I was too."',
+            ],
+          },
+          { t: 'h3', x: 'A short example' },
+          {
+            t: 'p',
+            x: '"A year ago today I poured my last drink down the sink, mostly because I was tired of waking up at 3 a.m. feeling scared. The first month was hard. What helped was boring: tea at 6 p.m., an early night, and texting one friend every evening. Now I wake up before my alarm, I remember every conversation, and I have saved enough for the trip I kept putting off. Thank you to everyone in this room who picked up the phone. If you are new, keep coming back. Day one counts."',
+          },
+          {
+            t: 'p',
+            x: 'If your anniversary is in a twelve-step group, local customs differ: some groups hand out a coin or chip and invite a few words, others do not [[coinWiki]]. Ask your sponsor or the chair what is usual. It is always fine to keep it to a single sentence, or to say no.',
+          },
+        ],
+      },
+      {
         id: 'avoid',
         h2: 'What not to say',
         blocks: [
@@ -647,6 +683,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
               'A handwritten card. Often the thing people keep.',
             ],
           },
+          { t: 'p', x: 'For ideas by milestone and budget, and what to avoid, see our [sobriety gifts](/sobergirl/sobriety-gifts) guide.' },
         ],
       },
     ],
@@ -655,10 +692,12 @@ export const CHALLENGE_ARTICLES: Article[] = [
       { q: 'What is a soberversary?', a: 'A soberversary is the anniversary of your sober date, also called a sober anniversary, sobriety anniversary or sobriety birthday. People mark it each year, and often at milestones such as 30 days, 90 days and 6 months.' },
       { q: 'What do you say on a sober birthday?', a: 'Keep it about them: "Happy soberversary. A year of choosing yourself, and I am so proud of you." Avoid jokes about drinking and stories about their past.' },
       { q: 'What should you not say to someone celebrating sobriety?', a: 'Avoid jokes about having one drink, comments about whether they had a problem, and stories about their drinking days.' },
+      { q: 'What do you say in a sobriety anniversary speech?', a: 'Keep it to a few minutes: where you were, what changed, what life is like now, who you want to thank, and one line for anyone who is new. Honest and short beats polished.' },
+      { q: 'How long should a sobriety anniversary speech be?', a: 'Two to five minutes is usual. A single sentence is fine too, and you never have to speak if you would rather not.' },
       { q: 'What is a good gift for a sobriety anniversary?', a: 'An experience, something for their new routine, a handwritten card, or a coin if they are in a twelve-step group.' },
       { q: 'Which sobriety milestones are usually celebrated?', a: 'Many groups mark 24 hours, 30, 60 and 90 days, then each year. Sober Girl has badges at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days.' },
     ],
-    related: ['1-year-sober', '90-days-sober', 'sobriety-milestones', 'sobriety-quotes'],
+    related: ['1-year-sober', '90-days-sober', 'sobriety-milestones', 'sobriety-quotes', 'sobriety-gifts'],
     shots: [
       { file: 'share', alt: 'Sober Girl milestone card reading Day 90 sober, ready to share', title: 'Shareable milestone card', caption: 'A milestone card you can save or share (Plus). Example data.' },
       { file: 'milestones', alt: 'Sober Girl milestone badges from 1 to 365 days', title: 'Nine milestones', caption: 'Nine milestones worth a message. Example data.' },

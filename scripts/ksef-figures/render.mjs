@@ -158,8 +158,10 @@ for (const fig of FIGURES) {
   }
   manifest[fig.name] = entry;
 }
-if (!only.size) {
+const ogOnly = new Set((process.env.OG_ONLY ?? '').split(',').filter(Boolean));
+if (!only.size || ogOnly.size) {
   for (const card of OG_CARDS) {
+    if (ogOnly.size && !ogOnly.has(card.slug)) continue;
     const png = await capture(browser, ogPage(card), 1200, 1);
     const out = await sharp(png).png({ compressionLevel: 9, palette: true, quality: 92 }).toBuffer();
     fs.writeFileSync(path.join(outOg, `${card.slug}.png`), out);

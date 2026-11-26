@@ -2,175 +2,56 @@ import StoreBadges from '@/components/StoreBadges';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import GetAppButton from '@/components/sobergirl/GetAppButton';
 import { APP_STORE_URL, PLAY_STORE_URL } from '@/data/sobergirl/config';
 import { ARTICLES } from '@/data/sobergirl/articles';
+import { DE_ARTICLES } from '@/data/sobergirl/de';
 import { FEATURED_SLUGS } from '@/data/sobergirl/groups';
+import { LANDING, LANDING_LANGS, OG_LOCALE, landingLang, landingUrl } from '@/data/sobergirl/landing-copy';
 
-const PAGE_URL = 'https://shipailab.com/sobergirl';
+// German guides featured on /de/sobergirl: the day and liver pages that rank in Germany.
+const DE_FEATURED = ['1-jahr-ohne-alkohol', '3-monate-ohne-alkohol', '1-monat-ohne-alkohol', 'leberwerte-ohne-alkohol', '3-wochen-ohne-alkohol', '1-woche-ohne-alkohol'];
 
-export const metadata: Metadata = {
-  title: 'Sober Girl: Sobriety Tracker & Sober Days Counter App',
-  description:
-    'Free sobriety tracker and sober days counter for women. Track your sober streak and money saved, get craving SOS help, and journal privately. On iPhone and Android.',
-  keywords: [
-    'sobriety tracker app',
-    'sober days counter',
-    'sobriety counter app',
-    'quit drinking app',
-    'app to quit drinking',
-    'sober streak app',
-    'sober app for women',
-    'sobriety milestones',
-    'sober journal',
-    'alcohol free app',
-  ],
-  alternates: {
-    canonical: PAGE_URL,
-  },
-  openGraph: {
-    title: 'Sober Girl: Sobriety Tracker & Sober Days Counter',
-    description:
-      'Track your sober streak, money saved and milestones. A private, beautiful sobriety app for women.',
-    url: PAGE_URL,
-    siteName: 'Sober Girl',
-    images: [
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const lang = landingLang(locale);
+  const c = LANDING[lang];
+  const url = landingUrl(lang);
+  const languages: Record<string, string> = Object.fromEntries(LANDING_LANGS.map((l) => [l === 'pt' ? 'pt-BR' : l, landingUrl(l)]));
+  languages['x-default'] = landingUrl('en');
+  const og = { url: '/sobergirl/hero-phone-home.webp', width: 610, height: 1128, alt: c.hero.altHome };
+  return {
+    title: c.meta.title,
+    description: c.meta.description,
+    keywords: c.meta.keywords,
+    alternates: { canonical: url, languages },
+    openGraph: { title: c.meta.title, description: c.meta.description, url, siteName: 'Sober Girl', locale: OG_LOCALE[lang], images: [og], type: 'website' },
+    twitter: { card: 'summary_large_image', title: c.meta.title, description: c.meta.description, images: [og.url] },
+  };
+}
+
+export default async function SoberGirlPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  const lang = landingLang(locale);
+  const c = LANDING[lang];
+  const home = lang === 'en' ? '/sobergirl' : `/${lang}/sobergirl`;
+  const guides =
+    lang === 'en'
+      ? FEATURED_SLUGS.map((slug) => ARTICLES.find((x) => x.slug === slug)).filter((a): a is (typeof ARTICLES)[number] => Boolean(a)).map((a) => ({ href: `/sobergirl/${a.slug}`, h1: a.h1, dek: a.dek }))
+      : lang === 'de'
+        ? DE_FEATURED.map((slug) => DE_ARTICLES.find((x) => x.slug === slug)).filter((a): a is (typeof DE_ARTICLES)[number] => Boolean(a)).map((a) => ({ href: `/de/sobergirl/${a.slug}`, h1: a.h1, dek: a.dek }))
+        : [];
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      // No MobileApplication node: Google requires aggregateRating or review for it, and the app has no ratings yet.
       {
-        url: '/sobergirl-icon.png',
-        width: 1024,
-        height: 1024,
-        alt: 'Sober Girl App Icon',
+        '@type': 'FAQPage',
+        inLanguage: lang === 'pt' ? 'pt-BR' : lang,
+        mainEntity: c.faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
       },
     ],
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Sober Girl: Sobriety Tracker & Sober Days Counter',
-    description:
-      'Track your sober streak, money saved and milestones. A private, beautiful sobriety app for women.',
-    images: ['/sobergirl-icon.png'],
-  },
-};
-
-const screens = [
-  { file: 'home', title: 'Sober days counter and money saved', alt: 'Sober Girl home screen showing a sober days counter at 92 days, a daily check-in button, a craving help button and money saved', cap: 'Days, hours and money saved, with a daily check-in.' },
-  { file: 'sos', title: 'Craving SOS with breathing and timer', alt: 'Sober Girl craving SOS screen with a breathing circle, a 10-minute timer and your own reason for stopping', cap: 'A guided breath, a 10-minute timer and your own reason.' },
-  { file: 'tree', title: 'The Sober Girl tree that grows with you', alt: 'Sober Girl tree screen with a flowering tree on day 92 and progress toward the next tree stage', cap: 'A tree you water daily that grows as your days add up.' },
-  { file: 'milestones', title: 'Sobriety milestones from day 1 to day 365', alt: 'Sober Girl milestones screen with badges from 1 day to 365 days, seven of nine unlocked', cap: 'Nine milestones, from day 1 to day 365.' },
-  { file: 'private', title: 'Private by design: no account, no ads', alt: 'Sober Girl privacy screen listing stored only on your phone, no account, works offline and no ads', cap: 'No account, no ads. Your journal stays on your phone.' },
-];
-
-const features = [
-  {
-    icon: '🌸',
-    title: 'Day Counter',
-    desc: 'See exactly how many days, hours, and weeks you have been sober. Your progress, beautifully displayed.',
-  },
-  {
-    icon: '💸',
-    title: 'Money Saved',
-    desc: 'Watch the savings add up. Enter what you used to spend and see the real cost of sobriety — in your favour.',
-  },
-  {
-    icon: '🌿',
-    title: 'Your Living Tree',
-    desc: 'A tree grows with you. Water it daily, unlock new stages, and let it bloom as a living symbol of your growth.',
-  },
-  {
-    icon: '📓',
-    title: 'Private Journal',
-    desc: 'Write freely. Your words stay on your device — fully private, never synced or shared.',
-  },
-  {
-    icon: '🆘',
-    title: 'Craving SOS',
-    desc: 'A breathing exercise, 10-minute timer, and your personal reason — always one tap away when you need it most.',
-  },
-  {
-    icon: '🏅',
-    title: 'Milestone Badges',
-    desc: 'Celebrate every win: 1 day, 1 week, 30 days, 1 year and beyond — with beautiful shareable milestone cards.',
-  },
-  {
-    icon: '📊',
-    title: 'Mood Insights',
-    desc: 'Track your daily check-ins and see patterns in your mood over time. Know yourself better.',
-  },
-  {
-    icon: '🔔',
-    title: 'Gentle Reminders',
-    desc: 'A daily nudge at the time you choose — kind, never naggy.',
-  },
-];
-
-const freeVsPlus = [
-  { feature: 'Day counter, money saved, hours & weeks', free: true, plus: true },
-  { feature: 'Daily check-in', free: true, plus: true },
-  { feature: 'Craving SOS (breathing, timer, your reason)', free: true, plus: true },
-  { feature: 'Milestone list with locked/unlocked states', free: true, plus: true },
-  { feature: 'Your tree: growth, watering, stage collection', free: true, plus: true },
-  { feature: 'Shareable milestone cards', free: false, plus: true },
-  { feature: 'Private journal', free: false, plus: true },
-  { feature: 'Mood & check-in insights', free: false, plus: true },
-  { feature: 'Journal blossoms on your tree', free: false, plus: true },
-];
-
-const milestones = [
-  { when: '1 day', note: 'The hardest step is the first. Day one is done.' },
-  { when: '1 week', note: 'Seven days of choosing yourself.' },
-  { when: '30 days', note: 'A full month alcohol free.' },
-  { when: '90 days', note: 'A new rhythm is taking root.' },
-  { when: '6 months', note: 'Half a year of proof it works.' },
-  { when: '1 year', note: 'A whole year sober. Celebrate it.' },
-];
-
-const faqs = [
-  {
-    q: 'What is a sobriety tracker app?',
-    a: 'A sobriety tracker app counts the days you have been sober, so you can see your streak grow and celebrate milestones. Sober Girl also shows hours and weeks sober and how much money you have saved by not drinking.',
-  },
-  {
-    q: 'Is Sober Girl a free sober days counter?',
-    a: 'Yes. The day counter, money saved, daily check-in, Craving SOS and your growing tree are free. Plus adds the private journal, mood insights and shareable milestone cards.',
-  },
-  {
-    q: 'Can Sober Girl help me quit drinking?',
-    a: 'Sober Girl is a companion for the days you have chosen to be sober. It gives you a streak to protect, a reason to come back to, and a Craving SOS with a breathing exercise and a 10-minute timer for hard moments. It is not medical treatment. If you are worried about withdrawal, talk to a doctor first.',
-  },
-  {
-    q: 'Is my sobriety data private?',
-    a: 'Your journal entries, streak and personal reasons stay on your device. They are never synced or shared.',
-  },
-  {
-    q: 'How do I track money saved from not drinking?',
-    a: 'Enter what you used to spend on alcohol. Sober Girl turns it into a running total of money saved that grows every sober day.',
-  },
-  {
-    q: 'What sobriety milestones does the app celebrate?',
-    a: 'It celebrates your first day, first week, 30 days, 1 year and beyond, with locked and unlocked milestone badges. Plus members can share beautiful milestone cards.',
-  },
-  {
-    q: 'Is Sober Girl available on iPhone?',
-    a: 'Yes. Sober Girl is on the App Store for iPhone and on Google Play for Android.',
-  },
-];
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    // No MobileApplication node: Google requires aggregateRating or review for it, and the app has no ratings yet.
-    {
-      '@type': 'FAQPage',
-      mainEntity: faqs.map((f) => ({
-        '@type': 'Question',
-        name: f.q,
-        acceptedAnswer: { '@type': 'Answer', text: f.a },
-      })),
-    },
-  ],
-};
-
-export default function SoberGirlPage() {
+  };
   return (
     <>
       <style>{`
@@ -272,67 +153,63 @@ export default function SoberGirlPage() {
 
         /* ── HERO ── */
         .sg-hero {
-          display: flex;
-          flex-direction: column;
+          display: grid;
+          grid-template-columns: 1.1fr 0.9fr;
           align-items: center;
-          text-align: center;
-          padding: 100px 24px 80px;
-          position: relative;
-          overflow: hidden;
+          gap: 40px;
+          max-width: 1160px;
+          margin: 0 auto;
+          padding: 56px 32px 0;
         }
-        .sg-hero::before {
-          content: '';
-          position: absolute;
-          top: -100px;
-          left: 50%;
-          transform: translateX(-50%);
-          width: 600px;
-          height: 600px;
-          background: radial-gradient(circle, rgba(232,146,142,0.18) 0%, transparent 70%);
-          pointer-events: none;
-        }
-        .sg-hero-badge {
-          display: inline-flex;
-          align-items: center;
-          gap: 6px;
-          background: var(--plum-tint);
-          color: var(--plum);
-          font-size: 13px;
-          font-weight: 700;
-          letter-spacing: 0.8px;
-          text-transform: uppercase;
-          padding: 6px 14px;
-          border-radius: 50px;
-          margin-bottom: 28px;
+        .sg-hero-copy { padding-bottom: 56px; }
+        .sg-hero-eyebrow {
+          font-size: 14px;
+          font-weight: 800;
+          letter-spacing: 0.4px;
+          color: var(--plum-soft);
+          margin-bottom: 16px;
         }
         .sg-hero-title {
           font-family: 'Fraunces', serif;
           font-weight: 700;
-          font-size: clamp(44px, 7vw, 80px);
-          line-height: 1.05;
-          letter-spacing: -1.5px;
+          font-size: clamp(34px, 4vw, 52px);
+          text-wrap: balance;
+          line-height: 1.06;
+          letter-spacing: -1.2px;
           color: var(--ink);
-          margin-bottom: 24px;
-          max-width: 700px;
+          margin-bottom: 20px;
         }
-        .sg-hero-title span {
-          color: var(--plum);
-        }
+        .sg-hero-title span { color: var(--plum); }
         .sg-hero-sub {
-          font-size: 19px;
-          line-height: 1.65;
+          font-size: 18px;
+          line-height: 1.6;
           color: var(--ink-soft);
-          max-width: 520px;
-          margin-bottom: 44px;
+          max-width: 500px;
+          margin-bottom: 28px;
         }
-        .sg-hero-ctas {
-          display: flex;
-          align-items: center;
-          gap: 16px;
-          flex-wrap: wrap;
-          justify-content: center;
-          margin-bottom: 64px;
+        .sg-hero-ctas { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+        .sg-hero-ticks { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; padding: 0; margin: 0; font-size: 14.5px; font-weight: 700; color: var(--ink-soft); }
+        .sg-hero-ticks li::before { content: '✓'; color: var(--sage-deep, #5E8262); margin-right: 6px; font-weight: 900; }
+        .sg-hero-phones {
+          position: relative;
+          height: 560px;
+          overflow: hidden;
         }
+        .sg-hero-phones::after {
+          content: '';
+          position: absolute;
+          left: 0; right: 0; bottom: 0;
+          height: 110px;
+          z-index: 3;
+          background: linear-gradient(to bottom, rgba(252,246,239,0), rgb(252,246,239));
+        }
+        .sg-hero-phone {
+          position: absolute;
+          width: 300px;
+          height: auto;
+        }
+        .sg-hero-phone-front { left: 0; top: 24px; z-index: 2; }
+        .sg-hero-phone-back { left: 200px; top: 84px; z-index: 1; width: 250px; }
         .sg-btn-ghost {
           display: inline-flex;
           align-items: center;
@@ -347,95 +224,25 @@ export default function SoberGirlPage() {
           border: 2px solid var(--plum-tint);
           transition: border-color 0.2s, background 0.2s, transform 0.15s;
         }
-        .sg-btn-ghost:hover {
-          border-color: var(--plum);
-          background: var(--plum-tint);
-          transform: translateY(-1px);
-        }
-        .sg-hero-icon-wrap {
-          position: relative;
-          display: inline-block;
-        }
-        .sg-hero-icon {
-          width: 160px;
-          height: 160px;
-          border-radius: 36px;
-          box-shadow:
-            0 32px 80px rgba(90,42,76,0.25),
-            0 8px 24px rgba(90,42,76,0.12);
-        }
-        .sg-hero-badge-float {
-          position: absolute;
-          bottom: -12px;
-          right: -24px;
-          background: #fff;
-          border-radius: 16px;
-          padding: 10px 16px;
-          box-shadow: 0 8px 24px rgba(90,42,76,0.15);
-          font-size: 13px;
-          font-weight: 700;
-          color: var(--ink);
-          white-space: nowrap;
-          display: flex;
-          align-items: center;
-          gap: 6px;
-          animation: float 3s ease-in-out infinite;
-        }
-        .sg-hero-badge-float2 {
-          position: absolute;
-          top: -12px;
-          left: -28px;
-          background: #fff;
-          border-radius: 16px;
-          padding: 10px 16px;
-          box-shadow: 0 8px 24px rgba(90,42,76,0.15);
-          font-size: 13px;
-          font-weight: 700;
-          color: var(--ink);
-          white-space: nowrap;
-          display: flex;
-          align-items: center;
-          gap: 6px;
-          animation: float 3s ease-in-out infinite 1.5s;
-        }
+        .sg-btn-ghost:hover { border-color: var(--plum); background: var(--plum-tint); }
         @keyframes float {
           0%, 100% { transform: translateY(0); }
           50% { transform: translateY(-6px); }
         }
 
         /* ── STATS BAR ── */
-        .sg-stats {
-          display: flex;
-          justify-content: center;
-          gap: 0;
-          background: var(--plum);
-          padding: 36px 40px;
-          flex-wrap: wrap;
+        .sg-facts {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          max-width: 1096px;
+          margin: 8px auto 0;
+          border-top: 1px solid var(--plum-tint);
+          border-bottom: 1px solid var(--plum-tint);
         }
-        .sg-stat {
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          padding: 0 48px;
-          border-right: 1px solid rgba(255,255,255,0.15);
-        }
-        .sg-stat:last-child { border-right: none; }
-        .sg-stat-num {
-          font-family: 'Fraunces', serif;
-          font-weight: 700;
-          font-size: 40px;
-          letter-spacing: -1px;
-          color: #fff;
-          line-height: 1;
-          margin-bottom: 4px;
-        }
-        .sg-stat-label {
-          font-size: 13px;
-          font-weight: 600;
-          color: rgba(255,255,255,0.65);
-          text-transform: uppercase;
-          letter-spacing: 0.8px;
-        }
+        .sg-fact { padding: 22px 20px; border-left: 1px solid var(--plum-tint); }
+        .sg-fact:first-child { border-left: none; }
+        .sg-fact b { display: block; font-family: 'Fraunces', serif; font-size: 22px; color: var(--plum); margin-bottom: 4px; }
+        .sg-fact span { font-size: 14.5px; line-height: 1.45; color: var(--ink-soft); }
 
         /* ── SECTION ── */
         .sg-section {
@@ -835,14 +642,67 @@ export default function SoberGirlPage() {
         }
         .sg-footer-email a:hover { color: #fff; }
 
+
+        /* ── SECTIONS (2026-11-13 rebuild) ── */
+        .sg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 40px 0; border-top: 1px solid var(--plum-tint); }
+        .sg-row:first-child { border-top: none; padding-top: 0; }
+        .sg-row-flip .sg-row-copy { order: 2; }
+        .sg-row-text { font-size: 17px; line-height: 1.7; color: var(--ink-soft); margin-bottom: 18px; max-width: 500px; }
+        .sg-ticks { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 700; color: var(--ink); }
+        .sg-ticks li::before { content: '✓'; color: var(--sage-deep); margin-right: 7px; font-weight: 900; }
+        .sg-ticks-col { flex-direction: column; gap: 10px; font-weight: 600; }
+        .sg-row-media { position: relative; height: 470px; overflow: hidden; display: flex; justify-content: center; }
+        .sg-row-media::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 90px; background: linear-gradient(to bottom, rgba(252,246,239,0), var(--cream)); }
+        .sg-row-phone { width: 300px; height: auto; }
+        .sg-row-pair .sg-row-phone { position: absolute; width: 250px; }
+        .sg-pair-back { left: calc(50% - 250px); top: 0; }
+        .sg-pair-front { left: calc(50% - 20px); top: 50px; }
+        .sg-alt .sg-row-media::after { background: linear-gradient(to bottom, rgba(249,232,227,0), var(--blush)); }
+        .sg-plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 820px; margin-top: 32px; }
+        .sg-plan { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+        .sg-plan-plus { border: 2px solid var(--plum); }
+        .sg-plan-name { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 700; color: var(--plum); }
+        .sg-plan-price { font-size: 15px; font-weight: 700; color: var(--ink-soft); margin: 4px 0 18px; }
+        .sg-fine { margin-top: 16px; font-size: 14px; color: var(--ink-soft); }
+        .sg-privacy { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .sg-privacy-list { margin: 0; }
+        .sg-privacy-list div { padding: 16px 0; border-top: 1px solid var(--plum-tint); }
+        .sg-privacy-list div:first-child { border-top: none; padding-top: 4px; }
+        .sg-privacy-list dt { font-weight: 800; color: var(--ink); font-size: 17px; }
+        .sg-privacy-list dd { margin: 4px 0 0; color: var(--ink-soft); font-size: 15.5px; line-height: 1.5; }
+        .sg-guide-list { margin-top: 24px; border-top: 1px solid var(--plum-tint); }
+        .sg-guide-row { display: grid; grid-template-columns: 1fr 1.4fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--plum-tint); text-decoration: none; }
+        .sg-guide-title { font-weight: 800; color: var(--plum); font-size: 16.5px; }
+        .sg-guide-dek { color: var(--ink-soft); font-size: 15px; line-height: 1.5; }
+        .sg-guide-row:hover .sg-guide-title { text-decoration: underline; }
+        @media (max-width: 768px) {
+          .sg-section { padding: 64px 20px; }
+          .sg-row, .sg-privacy { grid-template-columns: 1fr; gap: 24px; }
+          .sg-row-flip .sg-row-copy { order: 0; }
+          .sg-row-media { height: 380px; }
+          .sg-row-phone { width: 240px; }
+          .sg-row-pair .sg-row-phone { width: 200px; }
+          .sg-pair-back { left: calc(50% - 190px); }
+          .sg-pair-front { left: calc(50% - 10px); top: 40px; }
+          .sg-plans { grid-template-columns: 1fr; }
+          .sg-guide-row { grid-template-columns: 1fr; gap: 4px; }
+        }
         /* ── RESPONSIVE ── */
         @media (max-width: 768px) {
           .sg-nav { padding: 16px 20px; }
           .sg-nav-links { display: none; }
-          .sg-hero { padding: 64px 20px 56px; }
-          .sg-stats { padding: 32px 20px; gap: 20px; }
-          .sg-stat { padding: 12px 24px; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.15); }
-          .sg-stat:last-child { border-bottom: none; }
+          .sg-hero { grid-template-columns: 1fr; gap: 8px; padding: 36px 20px 0; text-align: center; }
+          .sg-hero-copy { padding-bottom: 8px; }
+          .sg-hero-sub { margin-left: auto; margin-right: auto; font-size: 17px; }
+          .sg-hero-ctas, .sg-hero-ticks, .sg-hero .ssb { justify-content: center; }
+          .sg-hero-phones { height: 400px; max-width: 360px; width: 100%; margin: 0 auto; }
+          .sg-hero-phone { width: 220px; }
+          .sg-hero-phone-front { left: 0; top: 16px; }
+          .sg-hero-phone-back { left: auto; right: 0; top: 60px; width: 200px; }
+          .sg-facts { grid-template-columns: 1fr 1fr; margin: 0 20px; }
+          .sg-fact { padding: 16px 12px; }
+          .sg-fact:nth-child(3) { border-left: none; }
+          .sg-fact:nth-child(n+3) { border-top: 1px solid var(--plum-tint); }
           .sg-brand-section { grid-template-columns: 1fr; }
           .sg-brand-mark { width: 200px; height: 200px; }
           .sg-footer-top { flex-direction: column; }
@@ -857,270 +717,144 @@ export default function SoberGirlPage() {
       <div className="sg-page">
         {/* NAV */}
         <nav className="sg-nav">
-          <a href="/sobergirl" className="sg-nav-brand">
+          <a href={home} className="sg-nav-brand">
             <Image src="/sobergirl-icon.png" alt="Sober Girl" width={36} height={36} className="sg-nav-icon" style={{ borderRadius: 10 }} />
             <span className="sg-nav-wordmark">sober girl</span>
           </a>
           <div className="sg-nav-links">
-            <a href="#features" className="sg-nav-link">Features</a>
-            <a href="#guides" className="sg-nav-link">Guides</a>
-            <a href="#milestones" className="sg-nav-link">Milestones</a>
-            <a href="#faq" className="sg-nav-link">FAQ</a>
-            <a href="#pricing" className="sg-nav-link">Pricing</a>
-            <a href="/sobergirl/support" className="sg-nav-link">Support</a>
-            <a href="/sobergirl/privacy-policy" className="sg-nav-link">Privacy</a>
-            <a href="/sobergirl/terms-of-service" className="sg-nav-link">Terms</a>
+            <a href="#how" className="sg-nav-link">{c.nav.how}</a>
+            <a href="#pricing" className="sg-nav-link">{c.nav.pricing}</a>
+            <a href="#privacy" className="sg-nav-link">{c.nav.privacy}</a>
+            {guides.length > 0 && <a href="#guides" className="sg-nav-link">{c.nav.guides}</a>}
+            <a href="#faq" className="sg-nav-link">{c.nav.faq}</a>
+            <a href="/sobergirl/support" className="sg-nav-link">{c.nav.support}</a>
           </div>
-          <a
-            href={PLAY_STORE_URL}
-            className="sg-btn-primary"
-            target="_blank"
-            rel="noopener noreferrer"
-            id="hero-cta-nav"
-          >
-            ▶ Get it on Google Play
-          </a>
+          <GetAppButton campaign="landing-nav" className="sg-btn-primary" id="hero-cta-nav" />
         </nav>
 
         {/* HERO */}
         <section className="sg-hero">
-          <div className="sg-hero-badge">🌸 Free to start</div>
-          <h1 className="sg-hero-title">
-            Your sobriety,<br />
-            <span>beautifully tracked</span>
-          </h1>
-          <p className="sg-hero-sub">
-            Sober Girl is a private sobriety tracker and sober days counter for women.
-            Track your streak and money saved, journal your journey, and grow a living tree —
-            one sober day at a time.
-          </p>
-          <div className="sg-hero-ctas">
-            <StoreBadges playUrl={PLAY_STORE_URL} appStoreUrl={APP_STORE_URL || undefined} />
-            <a href="#features" className="sg-btn-ghost" id="hero-cta-features">
-              See what&apos;s inside ↓
-            </a>
+          <div className="sg-hero-copy">
+            <p className="sg-hero-eyebrow">{c.hero.eyebrow}</p>
+            <h1 className="sg-hero-title">
+              {c.hero.h1a}<br />
+              <span>{c.hero.h1b}</span>
+            </h1>
+            <p className="sg-hero-sub">{c.hero.sub}</p>
+            <div className="sg-hero-ctas">
+              <StoreBadges playUrl={PLAY_STORE_URL} appStoreUrl={APP_STORE_URL || undefined} lang={lang} />
+            </div>
+            <ul className="sg-hero-ticks">
+              {c.hero.ticks.map((t) => <li key={t}>{t}</li>)}
+            </ul>
           </div>
-          <div className="sg-hero-icon-wrap">
-            <div className="sg-hero-badge-float2">🌿 Day 47 streak</div>
-            <Image
-              src="/sobergirl-icon.png"
-              alt="Sober Girl sobriety tracker app icon"
-              width={160}
-              height={160}
-              className="sg-hero-icon"
-            />
-            <div className="sg-hero-badge-float">💸 $840 saved</div>
+          <div className="sg-hero-phones">
+            <Image src="/sobergirl/hero-phone-sos.webp" alt={c.hero.altSos} width={610} height={1128} className="sg-hero-phone sg-hero-phone-back" sizes="(max-width: 768px) 200px, 250px" />
+            <Image src="/sobergirl/hero-phone-home.webp" alt={c.hero.altHome} width={610} height={1128} className="sg-hero-phone sg-hero-phone-front" sizes="(max-width: 768px) 220px, 300px" priority />
           </div>
         </section>
 
-        {/* STATS BAR */}
-        <div className="sg-stats">
-          <div className="sg-stat">
-            <span className="sg-stat-num">Free</span>
-            <span className="sg-stat-label">To Start</span>
-          </div>
-          <div className="sg-stat">
-            <span className="sg-stat-num">100%</span>
-            <span className="sg-stat-label">Private</span>
-          </div>
-          <div className="sg-stat">
-            <span className="sg-stat-num">iOS</span>
-            <span className="sg-stat-label">and Android</span>
-          </div>
-          <div className="sg-stat">
-            <span className="sg-stat-num">∞</span>
-            <span className="sg-stat-label">Journey Days</span>
-          </div>
+        {/* FACTS STRIP */}
+        <div className="sg-facts">
+          {c.facts.map(([b, t]) => <div key={b} className="sg-fact"><b>{b}</b><span>{t}</span></div>)}
         </div>
 
-        {/* FEATURES */}
-        <section className="sg-section" id="features">
+        {/* HOW IT WORKS: the three things people open the app for */}
+        <section className="sg-section" id="how">
           <div className="sg-section-inner">
-            <span className="sg-section-tag">Everything you need</span>
-            <h2 className="sg-section-title">A sobriety tracker built for your journey</h2>
-            <p className="sg-section-sub">
-              Every feature was designed with one woman in mind — the one who&apos;s choosing herself today.
-            </p>
-            <div className="sg-features-grid">
-              {features.map((f) => (
-                <div key={f.title} className="sg-feature-card">
-                  <span className="sg-feature-emoji">{f.icon}</span>
-                  <div className="sg-feature-title">{f.title}</div>
-                  <p className="sg-feature-desc">{f.desc}</p>
+            {[
+              { r: c.sos, flip: false, media: <Image src="/sobergirl/hero-phone-sos.webp" alt={c.sos.alt} width={610} height={1128} sizes="(max-width: 768px) 240px, 300px" className="sg-row-phone" /> },
+              { r: c.tree, flip: true, media: <Image src="/sobergirl/hero-phone-tree.webp" alt={c.tree.alt} width={610} height={1127} sizes="(max-width: 768px) 240px, 300px" className="sg-row-phone" /> },
+              {
+                r: c.ms,
+                flip: false,
+                pair: true,
+                media: (
+                  <>
+                    <Image src="/sobergirl/hero-phone-milestones.webp" alt={c.ms.altMs} width={610} height={1127} sizes="(max-width: 768px) 200px, 260px" className="sg-row-phone sg-pair-back" />
+                    <Image src="/sobergirl/hero-phone-share.webp" alt={c.ms.altShare} width={610} height={1128} sizes="(max-width: 768px) 200px, 260px" className="sg-row-phone sg-pair-front" />
+                  </>
+                ),
+              },
+            ].map(({ r, flip, pair, media }) => (
+              <div key={r.tag} className={`sg-row${flip ? ' sg-row-flip' : ''}`}>
+                <div className="sg-row-copy">
+                  <span className="sg-section-tag">{r.tag}</span>
+                  <h2 className="sg-section-title">{r.h2}</h2>
+                  <p className="sg-row-text">{r.text}</p>
+                  <ul className="sg-ticks">{r.ticks.map((t) => <li key={t}>{t}</li>)}</ul>
                 </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* APP SCREENS */}
-        <section className="sg-section sg-alt" id="screens">
-          <div className="sg-section-inner">
-            <span className="sg-section-tag">See the app</span>
-            <h2 className="sg-section-title">Inside the Sober Girl app</h2>
-            <p className="sg-section-sub">
-              Five screens: your day counter, craving help, your growing tree, milestones and what stays private. The numbers shown are example data.
-            </p>
-            <div className="sg-screens">
-              {screens.map((sc) => (
-                <figure key={sc.file} className="sg-screen">
-                  <Image src={`/sobergirl/screens/${sc.file}.png`} alt={sc.alt} title={sc.title} width={720} height={1565} sizes="240px" />
-                  <figcaption>{sc.cap}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* BRAND STORY */}
-        <section className="sg-section sg-alt">
-          <div className="sg-section-inner">
-            <div className="sg-brand-section">
-              <div>
-                <span className="sg-section-tag">Our story</span>
-                <h2 className="sg-section-title">Made with love,<br />not judgment</h2>
-                <p style={{ fontSize: 17, lineHeight: 1.75, color: 'var(--ink-soft)', marginBottom: 24 }}>
-                  Sober Girl was built for the woman who is quietly choosing better.
-                  No shame, no pressure — just a gentle daily companion that meets you
-                  wherever you are on your journey.
-                </p>
-                <p style={{ fontSize: 17, lineHeight: 1.75, color: 'var(--ink-soft)', marginBottom: 32 }}>
-                  Your data lives on your device. We never see your journal entries, your streak,
-                  or your personal reasons. This is your space.
-                </p>
-                <a href="#pricing" className="sg-btn-primary" id="brand-cta">
-                  Start your journey →
-                </a>
+                <div className={`sg-row-media${pair ? ' sg-row-pair' : ''}`}>{media}</div>
               </div>
-              <div className="sg-brand-img-wrap">
-                <div className="sg-brand-glow" />
-                <Image
-                  src="/sobergirl-mark.png"
-                  alt="Sober Girl bloom mark"
-                  width={280}
-                  height={280}
-                  className="sg-brand-mark"
-                />
-              </div>
-            </div>
+            ))}
           </div>
         </section>
 
-        {/* QUOTES */}
-        <section className="sg-section">
-          <div className="sg-section-inner">
-            <span className="sg-section-tag">Community love</span>
-            <h2 className="sg-section-title">She&apos;s choosing herself</h2>
-            <p className="sg-section-sub" style={{ marginBottom: 48 }}>
-              Real words from women on their journey.
-            </p>
-            <div className="sg-quotes-grid">
-              {[
-                {
-                  text: '"Finally an app that doesn\'t feel clinical. The bloom mark, the soft colours, the way it celebrates every single day — it feels like a hug."',
-                  author: 'Sarah M.',
-                },
-                {
-                  text: '"The craving SOS saved me on a really hard night. The breathing timer just works. I\'ve been sober 90 days now."',
-                  author: 'Rachel T.',
-                },
-                {
-                  text: '"I love watching my tree grow. It sounds simple but seeing that little tree get bigger every day is genuinely motivating."',
-                  author: 'Amara K.',
-                },
-              ].map((q) => (
-                <div key={q.author} className="sg-quote-card">
-                  <div className="sg-quote-stars">★★★★★</div>
-                  <p className="sg-quote-text">{q.text}</p>
-                  <span className="sg-quote-author">{q.author}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* FREE VS PLUS */}
+        {/* PRICING */}
         <section className="sg-section sg-alt" id="pricing">
           <div className="sg-section-inner">
-            <span className="sg-section-tag">Pricing</span>
-            <h2 className="sg-section-title">Free to start.<br />Plus when you&apos;re ready.</h2>
-            <p className="sg-section-sub">
-              Core tools are always free. Upgrade to Plus for journal, insights, and shareable milestone cards.
-            </p>
-            <div className="sg-table-wrap">
-              <table className="sg-table">
-                <thead>
-                  <tr>
-                    <th style={{ textAlign: 'left' }}>Feature</th>
-                    <th>Free</th>
-                    <th>Plus ✨</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {freeVsPlus.map((row) => (
-                    <tr key={row.feature}>
-                      <td>{row.feature}</td>
-                      <td>{row.free ? <span className="sg-check">✓</span> : <span className="sg-dash">—</span>}</td>
-                      <td>{row.plus ? <span className="sg-check">✓</span> : <span className="sg-dash">—</span>}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+            <span className="sg-section-tag">{c.pricing.tag}</span>
+            <h2 className="sg-section-title">{c.pricing.h2}</h2>
+            <div className="sg-plans">
+              <div className="sg-plan">
+                <div className="sg-plan-name">{c.pricing.free}</div>
+                <div className="sg-plan-price">{c.pricing.freePrice}</div>
+                <ul className="sg-ticks sg-ticks-col">{c.pricing.freeItems.map((t) => <li key={t}>{t}</li>)}</ul>
+              </div>
+              <div className="sg-plan sg-plan-plus">
+                <div className="sg-plan-name">{c.pricing.plus}</div>
+                <div className="sg-plan-price">{c.pricing.plusSub}</div>
+                <ul className="sg-ticks sg-ticks-col">{c.pricing.plusItems.map((t) => <li key={t}>{t}</li>)}</ul>
+              </div>
             </div>
-            <p style={{ marginTop: 20, fontSize: 14, color: 'var(--ink-faint)', textAlign: 'center' }}>
-              Prices shown in-app · Cancel anytime · Lifetime offer available at first launch
-            </p>
+            <p className="sg-fine">{c.pricing.fine}</p>
           </div>
         </section>
 
-        {/* GUIDES */}
-        <section className="sg-section" id="guides">
-          <div className="sg-section-inner">
-            <span className="sg-section-tag">Guides</span>
-            <h2 className="sg-section-title">Sourced guides to sobriety</h2>
-            <p className="sg-section-sub">
-              Plain-language guides with every figure linked to its source.
-            </p>
-            <div className="sg-features-grid">
-              {FEATURED_SLUGS.map((slug) => ARTICLES.find((x) => x.slug === slug)).filter((a): a is (typeof ARTICLES)[number] => Boolean(a)).map((a) => (
-                <Link key={a.slug} href={`/sobergirl/${a.slug}`} className="sg-feature-card" style={{ textDecoration: 'none' }}>
-                  <div className="sg-feature-title">{a.h1}</div>
-                  <p className="sg-feature-desc">{a.dek}</p>
-                </Link>
-              ))}
+        {/* PRIVACY */}
+        <section className="sg-section" id="privacy">
+          <div className="sg-section-inner sg-privacy">
+            <div>
+              <span className="sg-section-tag">{c.privacy.tag}</span>
+              <h2 className="sg-section-title">{c.privacy.h2}</h2>
+              <p className="sg-row-text">{c.privacy.text}</p>
             </div>
-            <p style={{ marginTop: 24 }}>
-              <Link href="/sobergirl/guides" className="sg-btn-ghost" id="all-guides">See all {ARTICLES.length} guides →</Link>
-            </p>
+            <dl className="sg-privacy-list">
+              {c.privacy.items.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}
+            </dl>
           </div>
         </section>
 
-        {/* MILESTONES */}
-        <section className="sg-section" id="milestones">
-          <div className="sg-section-inner">
-            <span className="sg-section-tag">Sobriety milestones</span>
-            <h2 className="sg-section-title">Every sober day counts</h2>
-            <p className="sg-section-sub">
-              Your sober days counter unlocks a badge at each sobriety milestone, from day one to one year and beyond.
-            </p>
-            <div className="sg-milestones-grid">
-              {milestones.map((m) => (
-                <div key={m.when} className="sg-milestone">
-                  <div className="sg-milestone-when">{m.when}</div>
-                  <p className="sg-milestone-note">{m.note}</p>
-                </div>
-              ))}
+        {/* GUIDES (English and German only: the other languages have no guides yet) */}
+        {c.guides && guides.length > 0 && (
+          <section className="sg-section sg-alt" id="guides">
+            <div className="sg-section-inner">
+              <span className="sg-section-tag">{c.guides.tag}</span>
+              <h2 className="sg-section-title">{c.guides.h2}</h2>
+              <div className="sg-guide-list">
+                {guides.map((g) => (
+                  <Link key={g.href} href={g.href} className="sg-guide-row">
+                    <span className="sg-guide-title">{g.h1}</span>
+                    <span className="sg-guide-dek">{g.dek}</span>
+                  </Link>
+                ))}
+              </div>
+              {lang === 'en' && (
+                <p style={{ marginTop: 24 }}>
+                  <Link href="/sobergirl/guides" className="sg-btn-ghost" id="all-guides">{c.guides.all} ({ARTICLES.length}) →</Link>
+                </p>
+              )}
             </div>
-          </div>
-        </section>
+          </section>
+        )}
 
         {/* FAQ */}
-        <section className="sg-section sg-alt" id="faq">
+        <section className="sg-section" id="faq">
           <div className="sg-section-inner">
-            <span className="sg-section-tag">Questions</span>
-            <h2 className="sg-section-title">Sobriety tracker FAQ</h2>
+            <span className="sg-section-tag">{c.faq.tag}</span>
+            <h2 className="sg-section-title">{c.faq.h2}</h2>
             <div className="sg-faq-list">
-              {faqs.map((f) => (
+              {c.faq.items.map((f) => (
                 <details key={f.q} className="sg-faq-item">
                   <summary>{f.q}</summary>
                   <p>{f.a}</p>
@@ -1132,15 +866,10 @@ export default function SoberGirlPage() {
 
         {/* CTA BOTTOM */}
         <section className="sg-cta-section">
-          <h2 className="sg-cta-title">Today is day one.</h2>
-          <p className="sg-cta-sub">
-            Get Sober Girl on the App Store or Google Play and start your streak. For free. Right now.
-          </p>
+          <h2 className="sg-cta-title">{c.cta.h2}</h2>
+          <p className="sg-cta-sub">{c.cta.sub}</p>
           <div className="sg-cta-actions">
-            <StoreBadges playUrl={PLAY_STORE_URL} appStoreUrl={APP_STORE_URL || undefined} />
-            <a href="mailto:integrateopenai@gmail.com" className="sg-btn-white-ghost" id="bottom-cta-contact">
-              Contact us
-            </a>
+            <StoreBadges playUrl={PLAY_STORE_URL} appStoreUrl={APP_STORE_URL || undefined} lang={lang} center />
           </div>
         </section>
 
@@ -1154,22 +883,20 @@ export default function SoberGirlPage() {
                   <span className="sg-footer-wordmark">sober girl</span>
                 </div>
                 <p style={{ fontSize: 14, maxWidth: 300, lineHeight: 1.7 }}>
-                  A private sobriety companion for women. Built by{' '}
-                  <a href="https://shipailab.com" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none' }}>
-                    ShipAI Lab
-                  </a>.
+                  {c.footer.tagline}{' '}
+                  <a href="https://shipailab.com" style={{ color: 'rgba(255,255,255,0.7)', textDecoration: 'none' }}>ShipAI Lab</a>.
                 </p>
               </div>
               <div className="sg-footer-links">
-                <a href="/sobergirl/privacy-policy" className="sg-footer-link" id="footer-privacy">Privacy Policy</a>
-                <a href="/sobergirl/terms-of-service" className="sg-footer-link" id="footer-terms">Terms of Service</a>
+                <a href="/sobergirl/privacy-policy" className="sg-footer-link" id="footer-privacy">{c.footer.privacy}</a>
+                <a href="/sobergirl/terms-of-service" className="sg-footer-link" id="footer-terms">{c.footer.terms}</a>
                 <a href="https://shipailab.com" className="sg-footer-link" id="footer-shipai">ShipAI Lab</a>
               </div>
             </div>
             <div className="sg-footer-bottom">
-              <span>© {new Date().getFullYear()} Ship AI Solutions, LLC. All rights reserved.</span>
+              <span>© {new Date().getFullYear()} Ship AI Solutions, LLC.</span>
               <span className="sg-footer-email">
-                Questions?{' '}
+                {c.footer.questions}{' '}
                 <a href="mailto:integrateopenai@gmail.com">integrateopenai@gmail.com</a>
               </span>
             </div>

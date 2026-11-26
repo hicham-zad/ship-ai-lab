@@ -43,6 +43,18 @@ export const SOURCES: Record<string, Source> = {
     url: 'https://www.novo-pi.com/wegovy.pdf',
     note: 'Printed in the same PDF as the prescribing information. Other Wegovy presentations have their own Instructions for Use.',
   },
+  surmount5: {
+    title: 'Tirzepatide as Compared with Semaglutide for the Treatment of Obesity (SURMOUNT-5)',
+    publisher: 'Aronne LJ et al. New England Journal of Medicine, 2025 (PubMed 40353578, doi 10.1056/NEJMoa2416394). Abstract read through Europe PMC on 22 October 2026',
+    url: 'https://doi.org/10.1056/NEJMoa2416394',
+    note: 'Phase 3b, open-label, 751 adults with obesity and no type 2 diabetes, 72 weeks. Funded by Eli Lilly, which makes tirzepatide.',
+  },
+  surpass2: {
+    title: 'Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes (SURPASS-2)',
+    publisher: 'Frias JP et al. New England Journal of Medicine, 2021 (PubMed 34170647, doi 10.1056/NEJMoa2107519). Abstract read through Europe PMC on 22 October 2026',
+    url: 'https://doi.org/10.1056/NEJMoa2107519',
+    note: 'Open-label, 40 weeks, 1,879 adults with type 2 diabetes, tirzepatide 5, 10 or 15 mg against semaglutide 1 mg. Funded by Eli Lilly.',
+  },
   asShotsy: {
     title: 'Shotsy GLP-1 Tracker (US App Store listing)',
     publisher: 'Shotsy Co., retrieved 6 October 2026',
@@ -67,5 +79,21 @@ export const SOURCES: Record<string, Source> = {
     title: 'GLP-1 Logbook: Shot Tracker (US App Store listing)',
     publisher: 'NEURAL CRAFT LIMITED, retrieved 6 October 2026',
     url: 'https://apps.apple.com/us/app/glp-1-logbook-shot-tracker/id6759644604',
+  },
+  // Added 2026-10-23 for the Shotsy price and Wegovy app pages.
+  asShotsyOct: {
+    title: 'Shotsy GLP-1 Tracker (US App Store listing)',
+    publisher: 'Shotsy Co., retrieved 23 October 2026',
+    url: 'https://apps.apple.com/us/app/shotsy-glp-1-tracker/id6499510249',
+  },
+  asWeGoTogether: {
+    title: 'WeGoTogether® (US App Store listing)',
+    publisher: 'Novo Nordisk A/S, retrieved 23 October 2026',
+    url: 'https://apps.apple.com/us/app/wegotogether/id6751852954',
+  },
+  asMeAgainOct: {
+    title: 'MeAgain: GLP-1 Tracker App (US App Store listing)',
+    publisher: 'Dots Future Technologies, retrieved 23 October 2026',
+    url: 'https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534',
   },
 };

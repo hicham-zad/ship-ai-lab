@@ -1,0 +1,637 @@
+{
+ "start": "2026-10-15",
+ "end": "2026-10-28",
+ "pages": {
+  "/sobergirl/100-days-sober": {
+   "group": "days",
+   "clicks": 1,
+   "impressions": 23,
+   "position": 10.3,
+   "queries": [
+    {
+     "q": "100 days sober",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 48
+    },
+    {
+     "q": "soberistas 100 day challenge",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 19
+    },
+    {
+     "q": "what is it",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 3
+    }
+   ]
+  },
+  "/de/sobergirl/14-tage-ohne-alkohol": {
+   "group": "de",
+   "clicks": 0,
+   "impressions": 48,
+   "position": 8.6,
+   "queries": [
+    {
+     "q": "16 tage ohne alkohol leberwerte",
+     "impressions": 8,
+     "clicks": 0,
+     "position": 9.9
+    },
+    {
+     "q": "10 tage ohne alkohol leberwerte",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 8.4
+    },
+    {
+     "q": "14 tage ohne alkohol leberwerte",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 15.8
+    },
+    {
+     "q": "tag 14 ohne alkohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 4
+    }
+   ]
+  },
+  "/de/sobergirl/5-tage-ohne-alkohol": {
+   "group": "de",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 9.7,
+   "queries": [
+    {
+     "q": "5 tage ohne alkohol leberwerte",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 10
+    },
+    {
+     "q": "tag 5 ohne alkohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 17
+    }
+   ]
+  },
+  "/sobergirl/1-week-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 33,
+   "position": 52.5,
+   "queries": [
+    {
+     "q": "7 days without alcohol",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 67.3
+    },
+    {
+     "q": "1 week no alcohol",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 78
+    },
+    {
+     "q": "1 week without alcohol",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 63.5
+    },
+    {
+     "q": "one week sober",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 51.5
+    },
+    {
+     "q": "one week without alcohol",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 81
+    },
+    {
+     "q": "1 week no alcohol before and after",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 91
+    },
+    {
+     "q": "7 days no alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 74
+    },
+    {
+     "q": "no alcohol for a week",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 92
+    }
+   ]
+  },
+  "/sobergirl/1-year-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 27,
+   "position": 10.9,
+   "queries": [
+    {
+     "q": "1 year sober",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 19
+    },
+    {
+     "q": "1 year of sobriety",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 20
+    },
+    {
+     "q": "1 year sober meaning",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 9
+    }
+   ]
+  },
+  "/sobergirl/10-days-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 70.2,
+   "queries": [
+    {
+     "q": "10 days no alcohol",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 81.5
+    },
+    {
+     "q": "10 days sober",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 24
+    },
+    {
+     "q": "10 days without alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 66
+    },
+    {
+     "q": "ten days no alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 98
+    }
+   ]
+  },
+  "/sobergirl/2-days-without-alcohol": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 6.6,
+   "queries": [
+    {
+     "q": "2 days without",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 2
+    }
+   ]
+  },
+  "/sobergirl/2-weeks-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 52,
+   "queries": [
+    {
+     "q": "2 weeks of sobriety",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 52
+    }
+   ]
+  },
+  "/sobergirl/2-years-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 18.5,
+   "queries": [
+    {
+     "q": "2 years sober meaning",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 7
+    },
+    {
+     "q": "sober 2 years",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 65
+    }
+   ]
+  },
+  "/sobergirl/21-days-without-alcohol": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 44.5,
+   "queries": [
+    {
+     "q": "21 days without alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 71
+    }
+   ]
+  },
+  "/sobergirl/24-hours-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 11.7,
+   "queries": [
+    {
+     "q": "24 hours sober",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 16
+    }
+   ]
+  },
+  "/sobergirl/3-days-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 61.5,
+   "queries": [
+    {
+     "q": "three days no alcohol",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 90.8
+    },
+    {
+     "q": "3 days alcohol free",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 99
+    },
+    {
+     "q": "3 days without alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 98
+    },
+    {
+     "q": "three days without alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 82
+    }
+   ]
+  },
+  "/sobergirl/3-years-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 9.8,
+   "queries": [
+    {
+     "q": "3 years sober meaning",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 10
+    }
+   ]
+  },
+  "/sobergirl/30-days-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 22,
+   "position": 8.3,
+   "queries": []
+  },
+  "/sobergirl/4-days-without-alcohol": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 40.3,
+   "queries": [
+    {
+     "q": "4 days no alcohol",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 74
+    },
+    {
+     "q": "4 days sober",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 26.5
+    },
+    {
+     "q": "4 days no",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 44
+    },
+    {
+     "q": "4 days sober from alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 60
+    },
+    {
+     "q": "day 4 no alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 11
+    },
+    {
+     "q": "day 4 sober",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 8
+    },
+    {
+     "q": "no alcohol day 4",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 100
+    },
+    {
+     "q": "sober day 4",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 9
+    }
+   ]
+  },
+  "/sobergirl/5-days-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 13,
+   "position": 25.5,
+   "queries": [
+    {
+     "q": "5 days sober",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 22
+    },
+    {
+     "q": "5 days sober what to expect",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 67
+    },
+    {
+     "q": "5 days without alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 66
+    }
+   ]
+  },
+  "/sobergirl/6-months-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 21.3,
+   "queries": [
+    {
+     "q": "6 months no alcohol",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 46
+    }
+   ]
+  },
+  "/sobergirl/60-days-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6,
+   "queries": []
+  },
+  "/sobergirl/90-days-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 17,
+   "position": 16,
+   "queries": [
+    {
+     "q": "90 days sober",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 23
+    },
+    {
+     "q": "90 day sober",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 7.5
+    },
+    {
+     "q": "90 days of sobriety",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 21
+    },
+    {
+     "q": "why is 90 days of sobriety important",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 38
+    }
+   ]
+  },
+  "/sobergirl/best-app-to-quit-drinking": {
+   "group": "head",
+   "clicks": 0,
+   "impressions": 73,
+   "position": 65.0,
+   "queries": [
+    {
+     "q": "apps to help stop drinking",
+     "impressions": 15,
+     "clicks": 0,
+     "position": 82.1
+    },
+    {
+     "q": "quit drinking app",
+     "impressions": 6,
+     "clicks": 0,
+     "position": 41
+    },
+    {
+     "q": "best app for quitting alcohol",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 69
+    },
+    {
+     "q": "quit alcohol app",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 48.7
+    },
+    {
+     "q": "app to stop drinking",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 66
+    },
+    {
+     "q": "apps to quit drinking",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 66.5
+    },
+    {
+     "q": "best alcohol reduction apps",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 52
+    },
+    {
+     "q": "best app to quit drinking",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 57.5
+    }
+   ]
+  },
+  "/sobergirl/best-sober-tracker-apps": {
+   "group": "head",
+   "clicks": 0,
+   "impressions": 54,
+   "position": 37.3,
+   "queries": [
+    {
+     "q": "sober tracker app",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 94
+    },
+    {
+     "q": "best sobriety tracking apps 2026",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 67.3
+    },
+    {
+     "q": "sober tracker",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 24.3
+    },
+    {
+     "q": "sobriety calculator app",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 67
+    },
+    {
+     "q": "app to track addiction",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 80.5
+    },
+    {
+     "q": "apps to track sobriety",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 72.5
+    },
+    {
+     "q": "best alcohol tracking apps 2026",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 66.5
+    },
+    {
+     "q": "best sober tracker",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 43.5
+    }
+   ]
+  },
+  "/sobergirl/sobriety-calculator": {
+   "group": "head",
+   "clicks": 0,
+   "impressions": 81,
+   "position": 38.4,
+   "queries": [
+    {
+     "q": "sobriety calculator",
+     "impressions": 11,
+     "clicks": 0,
+     "position": 58.2
+    },
+    {
+     "q": "how many days sober",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 60.3
+    },
+    {
+     "q": "sober calculator",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 63.2
+    },
+    {
+     "q": "how many days have i been sober",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 67.5
+    },
+    {
+     "q": "sober calendar",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 62
+    },
+    {
+     "q": "sober days calculator",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 50.5
+    },
+    {
+     "q": "sobriety calendar",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 50.5
+    },
+    {
+     "q": "sobriety date calculator",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 62.5
+    }
+   ]
+  },
+  "/sobergirl/years-sober": {
+   "group": "days",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 6.4,
+   "queries": []
+  }
+ }
+}

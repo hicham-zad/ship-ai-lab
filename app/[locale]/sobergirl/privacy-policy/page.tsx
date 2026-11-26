@@ -3,14 +3,14 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Sober Girl',
+  title: 'Privacy Policy | Sober Girl Sobriety Tracker',
   description:
     'Privacy Policy for Sober Girl — understand how your data is handled. Your sobriety journey is private and stays on your device.',
   alternates: {
     canonical: 'https://shipailab.com/sobergirl/privacy-policy',
   },
   openGraph: {
-    title: 'Privacy Policy | Sober Girl',
+    title: 'Privacy Policy | Sober Girl Sobriety Tracker',
     description:
       'Privacy Policy for Sober Girl. Your sobriety journey is private and stays on your device.',
     url: 'https://shipailab.com/sobergirl/privacy-policy',

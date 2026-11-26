@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import StoreBadges from '@/components/StoreBadges';
+import { TOOLS as MK_TOOLS } from '@/data/measure-kit/tools';
 import { measureKitStyles } from './measure-kit-styles';
 
 export const metadata: Metadata = {
@@ -230,6 +231,21 @@ export default function MeasureKitLanding() {
                 </tbody>
               </table>
             </div>
+          </div>
+        </section>
+
+        <section className="mk-sec">
+          <div className="mk-sec-inner">
+            <span className="mk-section-tag">Free online tools</span>
+            <h2 className="mk-section-title">Try it in your browser first</h2>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 12 }}>
+              {MK_TOOLS.map((t) => (
+                <li key={t.slug}>
+                  <Link href={`/measure-kit/tools/${t.slug}`} style={{ fontWeight: 800, color: 'var(--peach-strong)', textDecoration: 'none' }}>{t.name}</Link>
+                  <span style={{ color: 'var(--ink-soft)' }}> · {t.short}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

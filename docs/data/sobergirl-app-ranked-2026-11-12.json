@@ -1,0 +1,7859 @@
+{
+"sober.com": [
+{
+"k": "may club",
+"vol": 14800,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/may-club/"
+},
+{
+"k": "aa meeting near me",
+"vol": 110000,
+"kd": 39,
+"pos": 2,
+"url": "/find-a-meeting/"
+},
+{
+"k": "sober",
+"vol": 33100,
+"kd": 28,
+"pos": 2,
+"url": "/"
+},
+{
+"k": "aa closing",
+"vol": 74000,
+"kd": 0,
+"pos": 6,
+"url": "/what-is-the-difference-between-open-and-closed-aa-meetings/"
+},
+{
+"k": "aa meetings",
+"vol": 60500,
+"kd": 60,
+"pos": 4,
+"url": "/find-a-meeting/"
+},
+{
+"k": "evans club",
+"vol": 9900,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/evans-avenue-club-chicago/"
+},
+{
+"k": "mustard seed chicago",
+"vol": 1000,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/aa-speaker/"
+},
+{
+"k": "westend token club",
+"vol": 480,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/westend-token-club-group/"
+},
+{
+"k": "aa meetings nyc",
+"vol": 5400,
+"kd": 1,
+"pos": 3,
+"url": "/aa-meetings/new-york/new-york-new-york/"
+},
+{
+"k": "bouldin aa group",
+"vol": 1000,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/bouldin-group/"
+},
+{
+"k": "aa meetings york pa",
+"vol": 390,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meetings/pennsylvania/york/"
+},
+{
+"k": "chaos salem",
+"vol": 1900,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/children-of-chaos-salem/"
+},
+{
+"k": "al anon",
+"vol": 60500,
+"kd": 30,
+"pos": 8,
+"url": "/living-with-an-addict/al-anon/"
+},
+{
+"k": "aa boston",
+"vol": 2400,
+"kd": 22,
+"pos": 2,
+"url": "/aa-meeting/boston-central-service/"
+},
+{
+"k": "aa meetings san diego",
+"vol": 5400,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/california/san-diego-county/"
+},
+{
+"k": "aa meetings boston",
+"vol": 1000,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/massachusetts/boston/"
+},
+{
+"k": "aa meetings denver",
+"vol": 1300,
+"kd": 15,
+"pos": 2,
+"url": "/aa-meetings/colorado/denver/"
+},
+{
+"k": "central house delray beach",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/delray-central-house-group/"
+},
+{
+"k": "aa daily reflection",
+"vol": 49500,
+"kd": 41,
+"pos": 14,
+"url": "/what-are-the-alcoholics-anonymous-daily-reflections/"
+},
+{
+"k": "san diego aa",
+"vol": 1600,
+"kd": 9,
+"pos": 2,
+"url": "/aa-meetings/california/san-diego-county/"
+},
+{
+"k": "delray central house",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/delray-central-house-group/"
+},
+{
+"k": "aa daily reflections",
+"vol": 60500,
+"kd": 41,
+"pos": 12,
+"url": "/what-are-the-alcoholics-anonymous-daily-reflections/"
+},
+{
+"k": "gratitude center",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/gratitude-center-aa-6-pm/"
+},
+{
+"k": "grand prairie aa",
+"vol": 260,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/grand-prairie-group/"
+},
+{
+"k": "rogers park alano club",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/rogers-park-alano-club-daily-meeting/"
+},
+{
+"k": "aa meetings columbus ohio",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/ohio/columbus-ohio/"
+},
+{
+"k": "aa san diego",
+"vol": 1600,
+"kd": 27,
+"pos": 2,
+"url": "/aa-meetings/california/san-diego-county/"
+},
+{
+"k": "akron aa",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/ohio/akron/"
+},
+{
+"k": "bouldin aa",
+"vol": 1000,
+"kd": 4,
+"pos": 2,
+"url": "/aa-meeting/bouldin-group/"
+},
+{
+"k": "concord fellowship",
+"vol": 260,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/concord-fellowship/"
+},
+{
+"k": "aa round",
+"vol": 40500,
+"kd": 5,
+"pos": 17,
+"url": "/aa-meeting/aa-round-table/"
+},
+{
+"k": "local aa meetings near me",
+"vol": 880,
+"kd": 60,
+"pos": 2,
+"url": "/find-a-meeting/"
+},
+{
+"k": "aa meetings boise idaho",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/idaho/boise/"
+},
+{
+"k": "baltimore aa",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/maryland/baltimore/"
+},
+{
+"k": "sahara 39",
+"vol": 170,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/sahara-club-bogota/"
+},
+{
+"k": "sober.com",
+"vol": 320,
+"kd": 33,
+"pos": 1,
+"url": "/"
+},
+{
+"k": "oc aa meetings",
+"vol": 2900,
+"kd": 13,
+"pos": 3,
+"url": "/aa-meetings/california/orange-county-california/"
+},
+{
+"k": "mokena fellowship",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/mokena-fellowship-center/"
+},
+{
+"k": "trudgers aa group",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/trudgers-group-wichita/"
+},
+{
+"k": "post oak club houston",
+"vol": 2900,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/post-oak-group/"
+},
+{
+"k": "northside freedom group",
+"vol": 170,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/northside-freedom-group/"
+},
+{
+"k": "preston group",
+"vol": 880,
+"kd": 4,
+"pos": 2,
+"url": "/aa-meeting/preston-group/"
+},
+{
+"k": "valley alano club",
+"vol": 1900,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/valley-alano-club-rancho-cucamonga/"
+},
+{
+"k": "aa clubs near me",
+"vol": 4400,
+"kd": 24,
+"pos": 2,
+"url": "/find-a-meeting/"
+},
+{
+"k": "sahara club",
+"vol": 2400,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/sahara-club-bogota/"
+},
+{
+"k": "aa step 2 worksheet",
+"vol": 480,
+"kd": 0,
+"pos": 1,
+"url": "/step-2-of-aa/"
+},
+{
+"k": "midway fellowship club",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/midway-fellowship-club-chicago/"
+},
+{
+"k": "mid-city group aa",
+"vol": 390,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/mid-city-group-phoenix/"
+},
+{
+"k": "stepping stones men's group",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/stepping-stones-mens-group/"
+},
+{
+"k": "319 aa meeting",
+"vol": 4400,
+"kd": 0,
+"pos": 5,
+"url": "/aa-meeting/319-meeting-24-7/"
+},
+{
+"k": "chicago aa",
+"vol": 880,
+"kd": 5,
+"pos": 3,
+"url": "/aa-meetings/illinois/chicago/"
+},
+{
+"k": "seattle intergroup",
+"vol": 480,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/greater-seattle-intergroup/"
+},
+{
+"k": "spring branch memorial club",
+"vol": 880,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/spring-branch-memorial-group/"
+},
+{
+"k": "nyc aa meetings",
+"vol": 2400,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/new-york/new-york-new-york/"
+},
+{
+"k": "serenity house aa",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/serenity-happy-hour/"
+},
+{
+"k": "awol aa",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/awol-5-pm/"
+},
+{
+"k": "aa serenity prayer",
+"vol": 2900,
+"kd": 11,
+"pos": 2,
+"url": "/aa-serenity-prayer/"
+},
+{
+"k": "aa 12 and 12",
+"vol": 3600,
+"kd": 32,
+"pos": 4,
+"url": "/what-are-the-twelve-steps-and-twelve-traditions-of-aa/"
+},
+{
+"k": "mid city group aa",
+"vol": 390,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/mid-city-group-phoenix/"
+},
+{
+"k": "tomball recovery foundation",
+"vol": 170,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/tomball-acceptance-group/"
+},
+{
+"k": "lifering",
+"vol": 8100,
+"kd": 13,
+"pos": 3,
+"url": "/aa-alternatives-lifering/"
+},
+{
+"k": "old homestead group",
+"vol": 140,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/old-homestead-group/"
+},
+{
+"k": "denver aa",
+"vol": 590,
+"kd": 13,
+"pos": 2,
+"url": "/aa-meetings/colorado/denver/"
+},
+{
+"k": "set aside prayer aa",
+"vol": 2900,
+"kd": 0,
+"pos": 2,
+"url": "/set-aside-prayer-aa/"
+},
+{
+"k": "aa meetings cincinnati",
+"vol": 720,
+"kd": 12,
+"pos": 2,
+"url": "/aa-meetings/ohio/cincinnati/"
+},
+{
+"k": "aa meetings portland",
+"vol": 2400,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/oregon/portland-oregon/"
+},
+{
+"k": "10th step aa worksheet",
+"vol": 320,
+"kd": 0,
+"pos": 1,
+"url": "/step-10-of-aa/"
+},
+{
+"k": "aa meetings redding ca",
+"vol": 480,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/california/redding/"
+},
+{
+"k": "aa meetings cleveland",
+"vol": 1900,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/ohio/cleveland-ohio/"
+},
+{
+"k": "na 24 austin",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/north-austin-24/"
+},
+{
+"k": "aa numbers to call",
+"vol": 110,
+"kd": 34,
+"pos": 1,
+"url": "/5-reasons-to-call-an-aa-24-hour-hotline/"
+},
+{
+"k": "the marina center",
+"vol": 720,
+"kd": 9,
+"pos": 3,
+"url": "/aa-meeting/marina-center-group-los-angeles/"
+},
+{
+"k": "tie club inc",
+"vol": 720,
+"kd": 1,
+"pos": 3,
+"url": "/aa-meeting/take-it-to-the-streets-8-am/"
+},
+{
+"k": "aa groups near me",
+"vol": 2400,
+"kd": 62,
+"pos": 3,
+"url": "/find-a-meeting/"
+},
+{
+"k": "441 group",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/441-2/"
+},
+{
+"k": "north austin foundation",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/north-austin-24/"
+},
+{
+"k": "northwest edge alano",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/northwest-edge-step-meeting/"
+},
+{
+"k": "choices fellowship",
+"vol": 590,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/choices-12pm/"
+},
+{
+"k": "seattle aa",
+"vol": 1000,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/washington/seattle/"
+},
+{
+"k": "mountain view aa",
+"vol": 140,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/mountain-view-thornton/"
+},
+{
+"k": "10/30",
+"vol": 27100,
+"kd": 6,
+"pos": 12,
+"url": "/aa-meeting/online-in-person-1030-group/"
+},
+{
+"k": "aa meetings los angeles",
+"vol": 6600,
+"kd": 12,
+"pos": 5,
+"url": "/aa-meetings/california/los-angeles/"
+},
+{
+"k": "georgetown aa meeting",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/georgetown-group-campbell-road/"
+},
+{
+"k": "louisville aa",
+"vol": 720,
+"kd": 4,
+"pos": 2,
+"url": "/aa-meetings/kentucky/louisville/"
+},
+{
+"k": "frederick club",
+"vol": 480,
+"kd": 10,
+"pos": 2,
+"url": "/aa-meeting/club-noon-frederick/"
+},
+{
+"k": "aa meetings oahu",
+"vol": 1000,
+"kd": 5,
+"pos": 3,
+"url": "/aa-meetings/hawaii/honolulu/"
+},
+{
+"k": "highway 11 club",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/serenity-at-hwy-11/"
+},
+{
+"k": "aa step 6 worksheet",
+"vol": 260,
+"kd": 0,
+"pos": 1,
+"url": "/step-6-of-aa/"
+},
+{
+"k": "aa 7th step prayer",
+"vol": 6600,
+"kd": 0,
+"pos": 3,
+"url": "/step-7-of-aa/"
+},
+{
+"k": "orlando aa meetings",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/florida/orlando/"
+},
+{
+"k": "gwinnett room",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/six-o-clock/"
+},
+{
+"k": "step house encinitas",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/discussion-encinitas-california/"
+},
+{
+"k": "night and day club willoughby ohio",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/its-a-new-day-willoughby/"
+},
+{
+"k": "ventura county aa",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/ventura-county-central-service-office-3/"
+},
+{
+"k": "7th step prayer aa",
+"vol": 6600,
+"kd": 0,
+"pos": 3,
+"url": "/step-7-of-aa/"
+},
+{
+"k": "sierra fellowship",
+"vol": 480,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/sierra-fellowship/"
+},
+{
+"k": "hobbs plaza",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/hobbs-plaza/"
+},
+{
+"k": "daily reflections aa",
+"vol": 60500,
+"kd": 41,
+"pos": 12,
+"url": "/what-are-the-alcoholics-anonymous-daily-reflections/"
+},
+{
+"k": "aa reflections",
+"vol": 2900,
+"kd": 21,
+"pos": 6,
+"url": "/what-are-the-alcoholics-anonymous-daily-reflections/"
+},
+{
+"k": "sober app",
+"vol": 2900,
+"kd": 50,
+"pos": 4,
+"url": "/"
+},
+{
+"k": "maine cso",
+"vol": 390,
+"kd": 36,
+"pos": 2,
+"url": "/aa-meeting/cso-maine/"
+},
+{
+"k": "radford hall",
+"vol": 6600,
+"kd": 0,
+"pos": 12,
+"url": "/aa-meeting/unwined-wednesday-radford-halls-guided-meditatio"
+},
+{
+"k": "1311 york street club",
+"vol": 1600,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/high-noon-denver/"
+},
+{
+"k": "denver aa meetings",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/colorado/denver/"
+},
+{
+"k": "33rd street group",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/33rd-street-group/"
+},
+{
+"k": "puttin sober",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/puttin-sober/"
+},
+{
+"k": "aa happy hour",
+"vol": 3600,
+"kd": 8,
+"pos": 6,
+"url": "/aa-meeting/545-happy-hour/"
+},
+{
+"k": "aa meetings des moines",
+"vol": 880,
+"kd": 5,
+"pos": 3,
+"url": "/aa-meetings/iowa/des-moines/"
+},
+{
+"k": "chicago aa meetings",
+"vol": 2400,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meetings/illinois/chicago/"
+},
+{
+"k": "aa denver meetings",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/colorado/denver/"
+},
+{
+"k": "serenity hall",
+"vol": 1300,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/serenity-hall-group-seattle/"
+},
+{
+"k": "step five aa worksheet",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/step-5-of-aa/"
+},
+{
+"k": "aa meeting birmingham al",
+"vol": 480,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/alabama/birmingham/"
+},
+{
+"k": "smoke free nooners",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/smoke-free-nooners-group/"
+},
+{
+"k": "sick man's prayer alcoholics anonymous",
+"vol": 1300,
+"kd": 0,
+"pos": 3,
+"url": "/aa-sick-mans-prayer/"
+},
+{
+"k": "alcoholics anonymous number",
+"vol": 1900,
+"kd": 52,
+"pos": 3,
+"url": "/5-reasons-to-call-an-aa-24-hour-hotline/"
+},
+{
+"k": "saharid social center",
+"vol": 480,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/saharid-freedom-group/"
+},
+{
+"k": "preston group aa",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/preston-group/"
+},
+{
+"k": "san jose aa meetings",
+"vol": 1600,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/california/san-jose/"
+},
+{
+"k": "1800 fort view rd austin tx 78704 usa",
+"vol": 480,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/western-trails/"
+},
+{
+"k": "aa hotline",
+"vol": 1900,
+"kd": 33,
+"pos": 3,
+"url": "/5-reasons-to-call-an-aa-24-hour-hotline/"
+},
+{
+"k": "intergroup association inc",
+"vol": 260,
+"kd": 43,
+"pos": 2,
+"url": "/aa-meeting/intergroup-association-inc/"
+},
+{
+"k": "rochester area intergroup",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/rochester-area-intergroup-inc/"
+},
+{
+"k": "rockville metro club",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/rockville-metro/"
+},
+{
+"k": "winter park group",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/winter-park-group/"
+},
+{
+"k": "aa meetings salt lake city",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/utah/salt-lake-city/"
+},
+{
+"k": "zoom near me",
+"vol": 8100,
+"kd": 34,
+"pos": 15,
+"url": "/aa-meeting/online-zoom-meeting/"
+},
+{
+"k": "aa plaza",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/hobbs-plaza/"
+},
+{
+"k": "serenity prayer aa",
+"vol": 2900,
+"kd": 6,
+"pos": 3,
+"url": "/aa-serenity-prayer/"
+},
+{
+"k": "dupont circle club inc",
+"vol": 1300,
+"kd": 1,
+"pos": 4,
+"url": "/aa-meeting/dupont-circle-club/"
+},
+{
+"k": "post oak club houston tx",
+"vol": 2900,
+"kd": 7,
+"pos": 5,
+"url": "/aa-meeting/post-oak-group/"
+},
+{
+"k": "page 417 big book",
+"vol": 1300,
+"kd": 0,
+"pos": 4,
+"url": "/aa-acceptance-prayer/"
+},
+{
+"k": "houston aa intergroup",
+"vol": 260,
+"kd": 9,
+"pos": 2,
+"url": "/aa-meeting/intergroup-association-inc/"
+},
+{
+"k": "aa pittsburgh",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/pennsylvania/pittsburgh/"
+},
+{
+"k": "hope group aa",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/hope-group-lees-summit/"
+},
+{
+"k": "parkhill group",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/park-hill-group-online/"
+},
+{
+"k": "aa promises",
+"vol": 8100,
+"kd": 0,
+"pos": 18,
+"url": "/aa-promises/"
+},
+{
+"k": "uptown group st paul",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/uptown-aa-saint-paul/"
+},
+{
+"k": "oficina central",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/oficina-central-hispana/"
+},
+{
+"k": "aa meetings bend oregon",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/oregon/bend/"
+},
+{
+"k": "fresno alano club",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/alano-club-fresno/"
+},
+{
+"k": "seattle aa meetings",
+"vol": 1900,
+"kd": 2,
+"pos": 4,
+"url": "/aa-meetings/washington/seattle/"
+},
+{
+"k": "find aa meetings near me",
+"vol": 1000,
+"kd": 22,
+"pos": 2,
+"url": "/find-a-meeting/"
+},
+{
+"k": "find an aa meeting near me",
+"vol": 1000,
+"kd": 33,
+"pos": 2,
+"url": "/find-a-meeting/"
+},
+{
+"k": "new valentine alano club",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/aa-new-valentine-alano-club-chicago-illinois/"
+},
+{
+"k": "avenal",
+"vol": 14800,
+"kd": 15,
+"pos": 14,
+"url": "/aa-meeting/grupo-buena-voluntad-avenal/"
+},
+{
+"k": "one day at a time aa",
+"vol": 590,
+"kd": 23,
+"pos": 3,
+"url": "/one-day-at-a-time-aa/"
+},
+{
+"k": "odaat",
+"vol": 2400,
+"kd": 31,
+"pos": 4,
+"url": "/aa-meeting/o-d-a-a-t/"
+},
+{
+"k": "aa cincinnati",
+"vol": 1000,
+"kd": 9,
+"pos": 3,
+"url": "/aa-meetings/ohio/cincinnati/"
+},
+{
+"k": "beaches unity group",
+"vol": 390,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/beaches-unity-group/"
+},
+{
+"k": "mary lyons center",
+"vol": 390,
+"kd": 13,
+"pos": 3,
+"url": "/aa-meeting/mary-lyons-center/"
+},
+{
+"k": "nassau intergroup",
+"vol": 390,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/nassau-intergroup/"
+},
+{
+"k": "utah valley alano club",
+"vol": 390,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/utah-valley-central-office/"
+},
+{
+"k": "stillwaters alano club",
+"vol": 390,
+"kd": 2,
+"pos": 3,
+"url": "/aa-meeting/stillwaters-alano-club-mondays-at-645-am/"
+},
+{
+"k": "raleigh aa",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/north-carolina/raleigh/"
+},
+{
+"k": "northern virginia intergroup",
+"vol": 320,
+"kd": 6,
+"pos": 2,
+"url": "/aa-meeting/northern-virginia-intergroup/"
+},
+{
+"k": "tidewater intergroup",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/tidewater-intergroup/"
+},
+{
+"k": "alacoma club",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/alacoma-speakers-meetng/"
+},
+{
+"k": "burleson group of aa",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/burleson-group-online/"
+},
+{
+"k": "ed lynn fellowship hall",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/ed-lynn-fellowship/"
+},
+{
+"k": "new phoenix group",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/new-phoenix-corpus-christi/"
+},
+{
+"k": "north county friendship center",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/nc-friendship-center-twelve-and-twelve/"
+},
+{
+"k": "unity club inc west broad street falls church va",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/the-unity-club-group/"
+},
+{
+"k": "fellowship hall",
+"vol": 8100,
+"kd": 0,
+"pos": 15,
+"url": "/aa-meeting/fellowship-hall-group/"
+},
+{
+"k": "south bay aa",
+"vol": 2400,
+"kd": 0,
+"pos": 5,
+"url": "/aa-meeting/south-bay-central-office/"
+},
+{
+"k": "easy does it club",
+"vol": 1300,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/easy-does-it-club-west-palm-beach/"
+},
+{
+"k": "aa memphis",
+"vol": 480,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/tennessee/memphis/"
+},
+{
+"k": "and 12",
+"vol": 590,
+"kd": 1,
+"pos": 2,
+"url": "/what-are-the-twelve-steps-and-twelve-traditions-of-aa/"
+},
+{
+"k": "lifering secular recovery",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-alternatives-lifering/"
+},
+{
+"k": "stairway club",
+"vol": 720,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/making-better-choices-9-am/"
+},
+{
+"k": "post oak club",
+"vol": 2900,
+"kd": 0,
+"pos": 5,
+"url": "/aa-meeting/post-oak-group/"
+},
+{
+"k": "san marco club jacksonville",
+"vol": 720,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/central-group-jacksonville-florida/"
+},
+{
+"k": "aa meeting scottsdale",
+"vol": 390,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/arizona/scottsdale/"
+},
+{
+"k": "day by day club",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/day-by-day-club/"
+},
+{
+"k": "aa meetings in phoenix",
+"vol": 1600,
+"kd": 7,
+"pos": 3,
+"url": "/aa-meetings/arizona/phoenix/"
+},
+{
+"k": "aa 10",
+"vol": 2900,
+"kd": 6,
+"pos": 8,
+"url": "/aa-meeting/1010/"
+},
+{
+"k": "fullerton alano club",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/fullerton-alano-club/"
+},
+{
+"k": "pompano beach group aa",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/pompano-beach-group/"
+},
+{
+"k": "temecula alano club",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/alano-outdoor-club/"
+},
+{
+"k": "temecula valley alano club",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/alano-outdoor-club/"
+},
+{
+"k": "ross ave",
+"vol": 5400,
+"kd": 0,
+"pos": 12,
+"url": "/aa-meeting/ross-avenue-group/"
+},
+{
+"k": "bloopers tempe",
+"vol": 590,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/bloopers-tempe/"
+},
+{
+"k": "paroxysmal sweats",
+"vol": 480,
+"kd": 12,
+"pos": 1,
+"url": "/are-night-sweats-a-normal-part-of-drinking-alcohol/"
+},
+{
+"k": "corey beach blue point",
+"vol": 5400,
+"kd": 0,
+"pos": 13,
+"url": "/aa-meeting/beach-bums/"
+},
+{
+"k": "corey beach blue point ny",
+"vol": 5400,
+"kd": 0,
+"pos": 13,
+"url": "/aa-meeting/beach-bums/"
+},
+{
+"k": "aa meetings philadelphia",
+"vol": 880,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/pennsylvania/philadelphia/"
+},
+{
+"k": "aa central ohio",
+"vol": 590,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/ohio/columbus-ohio/"
+},
+{
+"k": "central ohio aa",
+"vol": 590,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/ohio/columbus-ohio/"
+},
+{
+"k": "massachusetts aa",
+"vol": 2400,
+"kd": 32,
+"pos": 3,
+"url": "/aa-meetings/massachusetts/"
+},
+{
+"k": "amends meaning",
+"vol": 12100,
+"kd": 0,
+"pos": 17,
+"url": "/what-does-it-mean-to-make-amends/"
+},
+{
+"k": "aa omaha",
+"vol": 720,
+"kd": 12,
+"pos": 2,
+"url": "/aa-meetings/nebraska/omaha/"
+},
+{
+"k": "fellowship aa",
+"vol": 880,
+"kd": 11,
+"pos": 4,
+"url": "/aa-meeting/fellowship-huntsville/"
+},
+{
+"k": "progress not perfection",
+"vol": 1600,
+"kd": 0,
+"pos": 3,
+"url": "/progress-not-perfection-aa/"
+},
+{
+"k": "club oasis palm beach gardens",
+"vol": 1000,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/oasis-group-palm-beach/"
+},
+{
+"k": "set aside prayer",
+"vol": 4400,
+"kd": 0,
+"pos": 3,
+"url": "/set-aside-prayer-aa/"
+},
+{
+"k": "aa houston",
+"vol": 1300,
+"kd": 5,
+"pos": 2,
+"url": "/aa-meetings/texas/houston/"
+},
+{
+"k": "step 4 aa worksheet",
+"vol": 2400,
+"kd": 0,
+"pos": 4,
+"url": "/step-4-of-aa/"
+},
+{
+"k": "aa step 1 worksheet",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/step-1-of-aa/"
+},
+{
+"k": "a a responsibility statement",
+"vol": 1300,
+"kd": 0,
+"pos": 4,
+"url": "/aa-responsibility-statement/"
+},
+{
+"k": "231 buckley club aa na meetings",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/231-buckley/"
+},
+{
+"k": "akron intergroup",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/akron-intergroup-council/"
+},
+{
+"k": "jaywalker club",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/jaywalkers-staten-island/"
+},
+{
+"k": "lincoln park alano club chicago il",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/lincoln-park-alano-club-chicago/"
+},
+{
+"k": "night and day club",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/its-a-new-day-willoughby/"
+},
+{
+"k": "night and day club willoughby",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/its-a-new-day-willoughby/"
+},
+{
+"k": "samuel johnson memorial hall",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/9-30-plus-group/"
+},
+{
+"k": "alano club visalia",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/aa-meeting/alano-club-group/"
+},
+{
+"k": "examples of step 4 aa",
+"vol": 480,
+"kd": 0,
+"pos": 1,
+"url": "/step-4-of-aa/"
+},
+{
+"k": "anoka alano",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/minnesota/anoka/"
+},
+{
+"k": "northern va intergroup",
+"vol": 320,
+"kd": 6,
+"pos": 2,
+"url": "/aa-meeting/northern-virginia-intergroup/"
+},
+{
+"k": "central ohio group fellowship of alcoholics anonymous",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/ohio/columbus-ohio/"
+},
+{
+"k": "edna avenue club",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/pasco-big-book-group/"
+},
+{
+"k": "fellowship club of will county",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/living-sober-crest-hill/"
+},
+{
+"k": "lee county area intergroup",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/lee-county-area-intergroup/"
+},
+{
+"k": "new day club mequon",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/new-day-club-3rd-sat-open-meeting/"
+},
+{
+"k": "volusia county intergroup",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/volusia-county-intergroup/"
+},
+{
+"k": "fargo aa meetings",
+"vol": 320,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/north-dakota/fargo/"
+},
+{
+"k": "gr a a",
+"vol": 170,
+"kd": 1,
+"pos": 1,
+"url": "/aa-meetings/michigan/grand-rapids/"
+},
+{
+"k": "gr aa",
+"vol": 170,
+"kd": 1,
+"pos": 1,
+"url": "/aa-meetings/michigan/grand-rapids/"
+},
+{
+"k": "sober sleep meaning",
+"vol": 170,
+"kd": 0,
+"pos": 1,
+"url": "/blog/why-sober-sleep-is-better-sleep/"
+},
+{
+"k": "aa twelve and twelve",
+"vol": 3600,
+"kd": 22,
+"pos": 5,
+"url": "/what-are-the-twelve-steps-and-twelve-traditions-of-aa/"
+},
+{
+"k": "aa honolulu",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/hawaii/honolulu/"
+},
+{
+"k": "cosmopolitan group",
+"vol": 390,
+"kd": 6,
+"pos": 3,
+"url": "/aa-meeting/cosmopolitan-group/"
+},
+{
+"k": "lynnwood alano club",
+"vol": 880,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meetings/washington/lynnwood/"
+},
+{
+"k": "spirit of studio 12",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/spirit-of-studio-12-laugh-in/"
+},
+{
+"k": "token 3",
+"vol": 1300,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/token-3-newcomer-wednesday/"
+},
+{
+"k": "lake highlands aa",
+"vol": 590,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/lake-highlands-group/"
+},
+{
+"k": "golden triangle group",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/golden-triangle/"
+},
+{
+"k": "aa pinellas county",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/florida/pinellas-county/"
+},
+{
+"k": "intergroup okc",
+"vol": 320,
+"kd": 1,
+"pos": 2,
+"url": "/aa-meeting/oklahoma-city-intergroup/"
+},
+{
+"k": "aa meetings chattanooga",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/tennessee/chattanooga/"
+},
+{
+"k": "rockwell club",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/rockwell-group-2/"
+},
+{
+"k": "fresno fellowship aa",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/fresno-fellowship/"
+},
+{
+"k": "cso maine aa",
+"vol": 170,
+"kd": 66,
+"pos": 2,
+"url": "/aa-meeting/cso-maine/"
+},
+{
+"k": "aa meeting online",
+"vol": 49500,
+"kd": 29,
+"pos": 14,
+"url": "/aa-meeting/24-7-group-fresno/"
+},
+{
+"k": "26th broadway",
+"vol": 4400,
+"kd": 7,
+"pos": 15,
+"url": "/aa-meeting/living-sober-26th-street-santa-monica/"
+},
+{
+"k": "step 2 aa worksheet",
+"vol": 480,
+"kd": 0,
+"pos": 1,
+"url": "/step-2-of-aa/"
+},
+{
+"k": "aa meetings baltimore",
+"vol": 1300,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meetings/maryland/baltimore/"
+},
+{
+"k": "step three aa worksheet",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/step-3-of-aa/"
+},
+{
+"k": "aa meetings palm coast",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/florida/palm-coast/"
+},
+{
+"k": "the promises aa",
+"vol": 2400,
+"kd": 0,
+"pos": 7,
+"url": "/aa-promises/"
+},
+{
+"k": "12 traditions of aa",
+"vol": 6600,
+"kd": 1,
+"pos": 18,
+"url": "/what-are-the-twelve-steps-and-twelve-traditions-of-aa/"
+},
+{
+"k": "pg 417 big book",
+"vol": 1300,
+"kd": 0,
+"pos": 3,
+"url": "/aa-acceptance-prayer/"
+},
+{
+"k": "the loft group",
+"vol": 170,
+"kd": 6,
+"pos": 2,
+"url": "/aa-meeting/loft-group/"
+},
+{
+"k": "cape cod aa meetings",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/massachusetts/cape-cod/"
+},
+{
+"k": "sonoma aa meetings",
+"vol": 880,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/sonoma-valley-fellowship/"
+},
+{
+"k": "ct aa meetings",
+"vol": 880,
+"kd": 23,
+"pos": 4,
+"url": "/aa-meetings/connecticut/new-haven/"
+},
+{
+"k": "aa meetings temecula",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/california/temecula/"
+},
+{
+"k": "oficina intergrupal de santa clara",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/oficina-intergrupal-hispana-de-alcoholicos-anoni"
+},
+{
+"k": "aa meetings st petersburg fl",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/florida/pinellas-county/"
+},
+{
+"k": "mchenry alano club",
+"vol": 260,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/illinois/mchenry/"
+},
+{
+"k": "triangle club dc",
+"vol": 260,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/triangle-club-living-sober/"
+},
+{
+"k": "aa online",
+"vol": 6600,
+"kd": 47,
+"pos": 20,
+"url": "/aa-meetings/massachusetts/"
+},
+{
+"k": "lee county intergroup",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/lee-county-area-intergroup/"
+},
+{
+"k": "unity club falls church",
+"vol": 260,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/the-unity-club-group/"
+},
+{
+"k": "intergroup houston",
+"vol": 170,
+"kd": 13,
+"pos": 2,
+"url": "/aa-meeting/intergroup-association-inc/"
+},
+{
+"k": "aa meetings in jacksonville florida",
+"vol": 720,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/florida/jacksonville/"
+},
+{
+"k": "aa meetings in vancouver wa",
+"vol": 720,
+"kd": 25,
+"pos": 3,
+"url": "/aa-meetings/washington/vancouver/"
+},
+{
+"k": "aa meetings lexington ky",
+"vol": 1000,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meetings/kentucky/lexington/"
+},
+{
+"k": "step 3 aa worksheet",
+"vol": 320,
+"kd": 0,
+"pos": 1,
+"url": "/step-3-of-aa/"
+},
+{
+"k": "aa central service",
+"vol": 590,
+"kd": 56,
+"pos": 3,
+"url": "/aa-meeting/central-services-of-a-a-st-louis-central-service"
+},
+{
+"k": "camel club raleigh nc",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/camel-club-tgif/"
+},
+{
+"k": "heartland intergroup",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/heartland-intergroup-a-a-inc/"
+},
+{
+"k": "norman original aa group",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/norman-original-group/"
+},
+{
+"k": "oahu intergroup",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/oahu-intergroup-of-hawaii/"
+},
+{
+"k": "our place brandon fl",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/staying-alive-group-brandon/"
+},
+{
+"k": "serenity house san francisco",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/serenity-house-group-san-francisco/"
+},
+{
+"k": "aa meetings dallas",
+"vol": 880,
+"kd": 10,
+"pos": 3,
+"url": "/aa-meetings/texas/dallas/"
+},
+{
+"k": "dc aa meetings",
+"vol": 880,
+"kd": 6,
+"pos": 3,
+"url": "/aa-meetings/washington-dc/washington-washington-dc/"
+},
+{
+"k": "aa tampa",
+"vol": 1000,
+"kd": 6,
+"pos": 3,
+"url": "/aa-meetings/florida/tampa/"
+},
+{
+"k": "del ray club bethesda",
+"vol": 720,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/del-ray-beginners/"
+},
+{
+"k": "aa cleveland",
+"vol": 720,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/cleveland-district-office/"
+},
+{
+"k": "aa homegroup",
+"vol": 2900,
+"kd": 0,
+"pos": 12,
+"url": "/aa-meeting/everybodys-home-group/"
+},
+{
+"k": "aa meetings baton rouge",
+"vol": 880,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/louisiana/baton-rouge/"
+},
+{
+"k": "step 3 aa",
+"vol": 5400,
+"kd": 14,
+"pos": 17,
+"url": "/aa-step-3-learning-how-to-choose-sobriety/"
+},
+{
+"k": "aa meetings wilmington de",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/delaware/wilmington/"
+},
+{
+"k": "unity club redlands",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/unity-group-redlands/"
+},
+{
+"k": "aa meetings houston",
+"vol": 1600,
+"kd": 2,
+"pos": 3,
+"url": "/aa-meetings/texas/houston/"
+},
+{
+"k": "section aa",
+"vol": 1600,
+"kd": 0,
+"pos": 4,
+"url": "/aa-meeting/aa-chicago/"
+},
+{
+"k": "friends of bill w",
+"vol": 4400,
+"kd": 0,
+"pos": 6,
+"url": "/aa-meeting/friends-of-bill-w-denver/"
+},
+{
+"k": "castro country club",
+"vol": 2400,
+"kd": 0,
+"pos": 14,
+"url": "/aa-meeting/castro-group-san-francisco/"
+},
+{
+"k": "aa meetings omaha",
+"vol": 2900,
+"kd": 1,
+"pos": 5,
+"url": "/aa-meetings/nebraska/omaha/"
+},
+{
+"k": "aa meeting lincoln ne",
+"vol": 1300,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/nebraska/lincoln/"
+},
+{
+"k": "alano club escondido",
+"vol": 480,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/alano-club-escondido/"
+},
+{
+"k": "escondido alano club",
+"vol": 480,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meeting/alano-club-escondido/"
+},
+{
+"k": "san jose aa",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/california/san-jose/"
+},
+{
+"k": "highwatch zoom meeting",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/high-watch-farm-group/"
+},
+{
+"k": "aa bakersfield",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/california/bakersfield/"
+},
+{
+"k": "pittsburgh aa",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/pennsylvania/pittsburgh/"
+},
+{
+"k": "buffalo ny aa meetings",
+"vol": 2400,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/new-york/buffalo/"
+},
+{
+"k": "portland area intergroup",
+"vol": 480,
+"kd": 10,
+"pos": 3,
+"url": "/aa-meeting/portland-area-intergroup/"
+},
+{
+"k": "harmony hollow farm",
+"vol": 210,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/harmony-hollow-farm-monthly-a-a-meeting/"
+},
+{
+"k": "alcoholicos anonimos near me",
+"vol": 1300,
+"kd": 56,
+"pos": 3,
+"url": "/find-a-meeting/"
+},
+{
+"k": "nnig",
+"vol": 480,
+"kd": 7,
+"pos": 2,
+"url": "/aa-meeting/nnig-speaker-meeting-2nd-saturday-of-the-month/"
+},
+{
+"k": "aa meetings west palm beach",
+"vol": 320,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/florida/west-palm-beach/"
+},
+{
+"k": "aa solutions",
+"vol": 210,
+"kd": 9,
+"pos": 2,
+"url": "/aa-meeting/the-solution-group-oklahoma-city/"
+},
+{
+"k": "omaha aa",
+"vol": 390,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/nebraska/omaha/"
+},
+{
+"k": "plano aa",
+"vol": 880,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meetings/texas/plano/"
+},
+{
+"k": "heights group",
+"vol": 480,
+"kd": 0,
+"pos": 2,
+"url": "/aa-meeting/heights-group-houston/"
+},
+{
+"k": "huntsville aa",
+"vol": 260,
+"kd": 0,
+"pos": 3,
+"url": "/aa-meetings/alabama/huntsville/"
+}
+],
+"sobertime.app": [
+{
+"k": "sobriety calculator",
+"vol": 6600,
+"kd": 21,
+"pos": 15,
+"url": "/"
+},
+{
+"k": "sober time",
+"vol": 390,
+"kd": 32,
+"pos": 2,
+"url": "/"
+},
+{
+"k": "sobriety counter",
+"vol": 1600,
+"kd": 43,
+"pos": 12,
+"url": "/"
+},
+{
+"k": "sober app",
+"vol": 2900,
+"kd": 50,
+"pos": 19,
+"url": "/"
+},
+{
+"k": "sober time app",
+"vol": 590,
+"kd": 43,
+"pos": 3,
+"url": "/"
+},
+{
+"k": "talking sober app",
+"vol": 170,
+"kd": 17,
+"pos": 4,
+"url": "/"
+},
+{
+"k": "aa counter",
+"vol": 390,
+"kd": 31,
+"pos": 9,
+"url": "/"
+},
+{
+"k": "sober day counter",
+"vol": 880,
+"kd": 22,
+"pos": 13,
+"url": "/"
+},
+{
+"k": "sobriety counter app",
+"vol": 1000,
+"kd": 32,
+"pos": 7,
+"url": "/"
+},
+{
+"k": "sobriety tracking app",
+"vol": 320,
+"kd": 21,
+"pos": 7,
+"url": "/"
+},
+{
+"k": "clean counter",
+"vol": 1900,
+"kd": 17,
+"pos": 16,
+"url": "/"
+},
+{
+"k": "sobriety day counter",
+"vol": 210,
+"kd": 27,
+"pos": 14,
+"url": "/"
+},
+{
+"k": "sobriety clock",
+"vol": 210,
+"kd": 27,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "i've been alcohol free for app",
+"vol": 260,
+"kd": 43,
+"pos": 11,
+"url": "/"
+},
+{
+"k": "sober counter app",
+"vol": 1000,
+"kd": 45,
+"pos": 12,
+"url": "/"
+},
+{
+"k": "sobriety tracker app",
+"vol": 260,
+"kd": 46,
+"pos": 7,
+"url": "/"
+},
+{
+"k": "day counter aa",
+"vol": 170,
+"kd": 21,
+"pos": 11,
+"url": "/"
+},
+{
+"k": "addiction tracker",
+"vol": 170,
+"kd": 20,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "how many days sober am i",
+"vol": 170,
+"kd": 21,
+"pos": 19,
+"url": "/"
+},
+{
+"k": "sober app tracker",
+"vol": 140,
+"kd": 43,
+"pos": 9,
+"url": "/"
+},
+{
+"k": "clean time app",
+"vol": 260,
+"kd": 2,
+"pos": 18,
+"url": "/"
+},
+{
+"k": "stay sober app",
+"vol": 110,
+"kd": 43,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "sober apps free",
+"vol": 210,
+"kd": 43,
+"pos": 20,
+"url": "/"
+},
+{
+"k": "sobriety day",
+"vol": 390,
+"kd": 6,
+"pos": 16,
+"url": "/"
+},
+{
+"k": "sober days",
+"vol": 390,
+"kd": 22,
+"pos": 14,
+"url": "/"
+},
+{
+"k": "days sober",
+"vol": 390,
+"kd": 22,
+"pos": 18,
+"url": "/"
+},
+{
+"k": "addiction tracker app",
+"vol": 210,
+"kd": 12,
+"pos": 11,
+"url": "/"
+},
+{
+"k": "how many days sober",
+"vol": 110,
+"kd": 21,
+"pos": 12,
+"url": "/"
+},
+{
+"k": "free sobriety counter",
+"vol": 140,
+"kd": 43,
+"pos": 20,
+"url": "/"
+},
+{
+"k": "grapevine sobriety counter",
+"vol": 110,
+"kd": 27,
+"pos": 16,
+"url": "/"
+},
+{
+"k": "apps to track sobriety",
+"vol": 140,
+"kd": 34,
+"pos": 10,
+"url": "/"
+},
+{
+"k": "clean day app",
+"vol": 140,
+"kd": 6,
+"pos": 18,
+"url": "/"
+},
+{
+"k": "days clean counter",
+"vol": 140,
+"kd": 22,
+"pos": 12,
+"url": "/"
+},
+{
+"k": "sober day counter app",
+"vol": 170,
+"kd": 43,
+"pos": 7,
+"url": "/"
+},
+{
+"k": "sobriety tracker apps",
+"vol": 260,
+"kd": 24,
+"pos": 19,
+"url": "/"
+},
+{
+"k": "addiction tracker apps",
+"vol": 210,
+"kd": 18,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "app to track sobriety",
+"vol": 140,
+"kd": 19,
+"pos": 15,
+"url": "/"
+},
+{
+"k": "free sober tracking app",
+"vol": 140,
+"kd": 43,
+"pos": 14,
+"url": "/"
+},
+{
+"k": "sobriety day counter app",
+"vol": 170,
+"kd": 43,
+"pos": 8,
+"url": "/"
+},
+{
+"k": "clean tracker",
+"vol": 320,
+"kd": 17,
+"pos": 20,
+"url": "/"
+},
+{
+"k": "app to count days sober",
+"vol": 170,
+"kd": 32,
+"pos": 8,
+"url": "/"
+},
+{
+"k": "apps to count days sober",
+"vol": 170,
+"kd": 32,
+"pos": 8,
+"url": "/"
+},
+{
+"k": "days sober counter app",
+"vol": 170,
+"kd": 32,
+"pos": 9,
+"url": "/"
+}
+],
+"loosidapp.com": [
+{
+"k": "loosid",
+"vol": 590,
+"kd": 45,
+"pos": 1,
+"url": "/"
+},
+{
+"k": "loosid dating",
+"vol": 590,
+"kd": 43,
+"pos": 1,
+"url": "/"
+},
+{
+"k": "single and sober",
+"vol": 260,
+"kd": 0,
+"pos": 1,
+"url": "/sober-dating/"
+},
+{
+"k": "proud of your sobriety quotes",
+"vol": 720,
+"kd": 0,
+"pos": 1,
+"url": "/proud-of-your-sobriety-quotes-50-inspiring-recovery/"
+},
+{
+"k": "25 elm place",
+"vol": 880,
+"kd": 0,
+"pos": 3,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "oakwood springs",
+"vol": 5400,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/iop/oakwood-springs-14108"
+},
+{
+"k": "25 elm place brooklyn ny 11201",
+"vol": 720,
+"kd": 0,
+"pos": 3,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "sober quotes funny",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "25 elm place brooklyn ny 4th floor",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "stay sober",
+"vol": 5400,
+"kd": 17,
+"pos": 14,
+"url": "/20-reasons-to-stay-sober/"
+},
+{
+"k": "25 elm street brooklyn",
+"vol": 880,
+"kd": 0,
+"pos": 4,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "kidstlc",
+"vol": 2400,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/iop/kidstlc-13411"
+},
+{
+"k": "loosid sober dating",
+"vol": 110,
+"kd": 12,
+"pos": 1,
+"url": "/sober-dating/"
+},
+{
+"k": "ashby house salina ks",
+"vol": 260,
+"kd": 0,
+"pos": 3,
+"url": "/rehabs/sober-living/ashby-house-13970"
+},
+{
+"k": "sobriety quotes funny",
+"vol": 590,
+"kd": 0,
+"pos": 2,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "brockton neighborhood health",
+"vol": 9900,
+"kd": 1,
+"pos": 20,
+"url": "/rehabs/outpatient/brockton-neighborhood-health-center-6687"
+},
+{
+"k": "loosid sober dating app",
+"vol": 720,
+"kd": 21,
+"pos": 3,
+"url": "/"
+},
+{
+"k": "amity foundation",
+"vol": 2900,
+"kd": 7,
+"pos": 13,
+"url": "/rehabs/sober-living/amity-foundation-17507"
+},
+{
+"k": "loosid sober shop",
+"vol": 320,
+"kd": 70,
+"pos": 2,
+"url": "/"
+},
+{
+"k": "2851 s avenue b yuma az 85364",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/rehabs/outpatient/community-health-associates-16369"
+},
+{
+"k": "signature health beachwood",
+"vol": 1300,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/outpatient/signature-health-inc-8078"
+},
+{
+"k": "sober streak",
+"vol": 880,
+"kd": 43,
+"pos": 5,
+"url": "/what-is-a-sober-streak/"
+},
+{
+"k": "santa maria hostel inc",
+"vol": 1300,
+"kd": 5,
+"pos": 15,
+"url": "/rehabs/sober-living/santa-maria-hostel-inc-14416"
+},
+{
+"k": "funny sober quotes",
+"vol": 590,
+"kd": 0,
+"pos": 2,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "inspirational sobriety anniversary quotes",
+"vol": 170,
+"kd": 0,
+"pos": 1,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "sobriety anniversary sayings",
+"vol": 170,
+"kd": 0,
+"pos": 1,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "sobriety anniversary quotes",
+"vol": 170,
+"kd": 0,
+"pos": 1,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "loosid app",
+"vol": 110,
+"kd": 45,
+"pos": 2,
+"url": "/"
+},
+{
+"k": "pms farmington nm",
+"vol": 1600,
+"kd": 15,
+"pos": 10,
+"url": "/rehabs/telemedicine-providers/presbyterian-medical-services"
+},
+{
+"k": "25 elm place brooklyn ny",
+"vol": 880,
+"kd": 0,
+"pos": 6,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "25 elm street brooklyn ny",
+"vol": 880,
+"kd": 0,
+"pos": 6,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "santa maria hostel",
+"vol": 1300,
+"kd": 7,
+"pos": 19,
+"url": "/rehabs/sober-living/santa-maria-hostel-inc-14416"
+},
+{
+"k": "buffalo valley",
+"vol": 2900,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/detox/buffalo-valley-inc-11180"
+},
+{
+"k": "25 elm pl brooklyn ny 11201",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "what does california sober mean",
+"vol": 3600,
+"kd": 0,
+"pos": 15,
+"url": "/california-sober-meaning/"
+},
+{
+"k": "25 elm place brooklyn new york",
+"vol": 720,
+"kd": 0,
+"pos": 5,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "sober dating app",
+"vol": 1300,
+"kd": 23,
+"pos": 4,
+"url": "/"
+},
+{
+"k": "sober dating sites",
+"vol": 260,
+"kd": 16,
+"pos": 3,
+"url": "/"
+},
+{
+"k": "time organization",
+"vol": 1900,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/sober-living/time-organization-6572"
+},
+{
+"k": "25 elm place brooklyn",
+"vol": 880,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "short funny sober quotes",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "sabino recovery",
+"vol": 1600,
+"kd": 16,
+"pos": 20,
+"url": "/rehabs/iop/sabino-recovery-15820"
+},
+{
+"k": "sponsee meaning",
+"vol": 480,
+"kd": 0,
+"pos": 4,
+"url": "/sponsor-sponsee-relationship/"
+},
+{
+"k": "glory house sioux falls",
+"vol": 1000,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/sober-living/glory-house-of-sioux-falls-13702"
+},
+{
+"k": "sobriety quotes",
+"vol": 3600,
+"kd": 0,
+"pos": 11,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "sobriety counter",
+"vol": 1600,
+"kd": 43,
+"pos": 15,
+"url": "/sobriety-calculator-sobriety-counter/"
+},
+{
+"k": "sober dating",
+"vol": 720,
+"kd": 23,
+"pos": 3,
+"url": "/"
+},
+{
+"k": "ashby house salina kansas",
+"vol": 260,
+"kd": 1,
+"pos": 3,
+"url": "/rehabs/sober-living/ashby-house-13970"
+},
+{
+"k": "funny sobriety quotes",
+"vol": 590,
+"kd": 0,
+"pos": 2,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "sobriety funny quotes",
+"vol": 720,
+"kd": 0,
+"pos": 2,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "magnolia medical group denver",
+"vol": 590,
+"kd": 2,
+"pos": 17,
+"url": "/rehabs/iop/magnolia-medical-group-14881"
+},
+{
+"k": "sponsor sponsee",
+"vol": 170,
+"kd": 0,
+"pos": 2,
+"url": "/sponsor-sponsee-relationship/"
+},
+{
+"k": "lradac columbia sc",
+"vol": 590,
+"kd": 3,
+"pos": 17,
+"url": "/rehabs/outpatient/lradac-9605"
+},
+{
+"k": "henry ford auto club drive",
+"vol": 590,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/outpatient/henry-ford-behavioral-health-services-871"
+},
+{
+"k": "ywca south bend",
+"vol": 590,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/sober-living/ywca-of-north-central-indiana-9890"
+},
+{
+"k": "buffalo valley nashville tn",
+"vol": 170,
+"kd": 0,
+"pos": 4,
+"url": "/rehabs/detox/buffalo-valley-inc-11180"
+},
+{
+"k": "gavin foundation",
+"vol": 1000,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/massachusetts/boston/sober-living/preview/gavin-foun"
+},
+{
+"k": "sobriety dating",
+"vol": 210,
+"kd": 28,
+"pos": 2,
+"url": "/"
+},
+{
+"k": "25 elm street brooklyn new york",
+"vol": 720,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/outpatient/nypd-counseling-services-unit-4653"
+},
+{
+"k": "one promise",
+"vol": 880,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/sober-living/one-promise-couseling-and-education-636"
+},
+{
+"k": "sober dating apps",
+"vol": 210,
+"kd": 15,
+"pos": 4,
+"url": "/"
+},
+{
+"k": "ashby house in salina kansas",
+"vol": 260,
+"kd": 0,
+"pos": 3,
+"url": "/rehabs/sober-living/ashby-house-13970"
+},
+{
+"k": "cca woonsocket",
+"vol": 880,
+"kd": 0,
+"pos": 13,
+"url": "/outpatient/community-care-alliance-6307"
+},
+{
+"k": "proud of you sobriety quotes",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/proud-of-your-sobriety-quotes-50-inspiring-recovery/"
+},
+{
+"k": "sponsor and sponsee",
+"vol": 170,
+"kd": 0,
+"pos": 4,
+"url": "/sponsor-sponsee-relationship/"
+},
+{
+"k": "buffalo valley detox nashville",
+"vol": 320,
+"kd": 0,
+"pos": 5,
+"url": "/rehabs/detox/buffalo-valley-inc-11180"
+},
+{
+"k": "adanta somerset ky",
+"vol": 480,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/telemedicine/adanta-group-9769"
+},
+{
+"k": "loosid dating app",
+"vol": 480,
+"kd": 21,
+"pos": 4,
+"url": "/"
+},
+{
+"k": "evan haines",
+"vol": 720,
+"kd": 0,
+"pos": 17,
+"url": "/evan-haines-the-healing-properties-of-connection-community/"
+},
+{
+"k": "steps calloway",
+"vol": 110,
+"kd": 0,
+"pos": 4,
+"url": "/rehabs/iop/steps-calloway-17647"
+},
+{
+"k": "positive proud sober quote",
+"vol": 210,
+"kd": 0,
+"pos": 3,
+"url": "/proud-of-your-sobriety-quotes-50-inspiring-recovery/"
+},
+{
+"k": "funny recovery quotes",
+"vol": 210,
+"kd": 0,
+"pos": 3,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "267 grant street bridgeport ct 06610",
+"vol": 720,
+"kd": 2,
+"pos": 16,
+"url": "/rehabs/inpatient/bridgeport-hospital-5347"
+},
+{
+"k": "detroit recovery project",
+"vol": 1300,
+"kd": 4,
+"pos": 20,
+"url": "/rehabs/sober-living/detroit-recovery-project-inc-8635"
+},
+{
+"k": "seventh direction",
+"vol": 720,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/iop/seventh-direction-inc-13917"
+},
+{
+"k": "2851 s ave b",
+"vol": 140,
+"kd": 0,
+"pos": 4,
+"url": "/rehabs/outpatient/community-health-associates-16369"
+},
+{
+"k": "unlimited bounds",
+"vol": 480,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/partial-hospitalization-program/unlimited-bounds-hum"
+},
+{
+"k": "harbor house hot springs",
+"vol": 390,
+"kd": 1,
+"pos": 11,
+"url": "/rehabs/outpatient/harbor-house-inc-13456"
+},
+{
+"k": "sober social",
+"vol": 590,
+"kd": 1,
+"pos": 19,
+"url": "/sober-social-groups-near-me/"
+},
+{
+"k": "eau claire academy",
+"vol": 390,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/outpatient/eau-claire-academy-12097"
+},
+{
+"k": "gundersen clinic prairie du chien wi",
+"vol": 390,
+"kd": 8,
+"pos": 20,
+"url": "/rehabs/outpatient/gundersen-clinic-ltd-11940"
+},
+{
+"k": "gundersen clinic prairie du chien wisconsin",
+"vol": 390,
+"kd": 8,
+"pos": 20,
+"url": "/rehabs/outpatient/gundersen-clinic-ltd-11940"
+},
+{
+"k": "200 belle terre road port jefferson ny 11777",
+"vol": 720,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/detox/saint-charles-hospital-5305"
+},
+{
+"k": "200 belle terre road port jefferson",
+"vol": 720,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/detox/saint-charles-hospital-5305"
+},
+{
+"k": "158 pleasant st brockton ma 02301",
+"vol": 170,
+"kd": 0,
+"pos": 5,
+"url": "/rehabs/outpatient/brockton-neighborhood-health-center-6687"
+},
+{
+"k": "158 pleasant street brockton ma 02301",
+"vol": 140,
+"kd": 0,
+"pos": 4,
+"url": "/rehabs/outpatient/brockton-neighborhood-health-center-6687"
+},
+{
+"k": "storm ranch",
+"vol": 590,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/detox/beyond-the-storm-at-stormbreak-ranch-14556"
+},
+{
+"k": "345 blackstone blvd providence ri 02906",
+"vol": 590,
+"kd": 0,
+"pos": 16,
+"url": "/outpatient/butler-hospital-6291"
+},
+{
+"k": "odyssey house saginaw michigan",
+"vol": 320,
+"kd": 0,
+"pos": 19,
+"url": "/outpatient/saginaw-odyssey-house-inc-9154"
+},
+{
+"k": "the link & option center inc",
+"vol": 320,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/outpatient/link-and-option-center-inc-10306"
+},
+{
+"k": "sponsor/sponsee",
+"vol": 170,
+"kd": 0,
+"pos": 3,
+"url": "/sponsor-sponsee-relationship/"
+},
+{
+"k": "lighthouse ada ok",
+"vol": 320,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/oklahoma/ada/outpatient/preview/lighthouse-behaviora"
+},
+{
+"k": "recovery humor quotes",
+"vol": 210,
+"kd": 0,
+"pos": 4,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "associates at hope harbor",
+"vol": 320,
+"kd": 1,
+"pos": 9,
+"url": "/rehabs/outpatient/associates-at-hope-harbor-13356"
+},
+{
+"k": "345 blackstone blvd providence ri",
+"vol": 590,
+"kd": 0,
+"pos": 17,
+"url": "/outpatient/butler-hospital-6291"
+},
+{
+"k": "sobriety apps",
+"vol": 2900,
+"kd": 43,
+"pos": 15,
+"url": "/"
+},
+{
+"k": "sponsee",
+"vol": 1300,
+"kd": 0,
+"pos": 5,
+"url": "/sponsor-sponsee-relationship/"
+},
+{
+"k": "345 blackstone blvd",
+"vol": 590,
+"kd": 0,
+"pos": 18,
+"url": "/outpatient/butler-hospital-6291"
+},
+{
+"k": "human skills & resources",
+"vol": 1000,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/outpatient/human-skills-and-resources-inc-13930"
+},
+{
+"k": "545 san pedro st los angeles ca 90013",
+"vol": 320,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/sober-living/union-rescue-mission-17437"
+},
+{
+"k": "1575 blue hill ave mattapan ma 02126",
+"vol": 390,
+"kd": 0,
+"pos": 10,
+"url": "/rehabs/outpatient/mattapan-community-health-center-6739"
+},
+{
+"k": "brightview batavia",
+"vol": 260,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/iop/brightview-9209"
+},
+{
+"k": "funny quotes about sobriety",
+"vol": 590,
+"kd": 0,
+"pos": 4,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "family resource center lima",
+"vol": 260,
+"kd": 2,
+"pos": 14,
+"url": "/telemedicine-providers/family-resource-center-of-9057"
+},
+{
+"k": "family resource center lima ohio",
+"vol": 260,
+"kd": 2,
+"pos": 14,
+"url": "/telemedicine-providers/family-resource-center-of-9057"
+},
+{
+"k": "sober day counter",
+"vol": 880,
+"kd": 22,
+"pos": 18,
+"url": "/sobriety-calculator-sobriety-counter/"
+},
+{
+"k": "family resource center lima oh",
+"vol": 260,
+"kd": 3,
+"pos": 11,
+"url": "/telemedicine-providers/family-resource-center-of-9057"
+},
+{
+"k": "aa inspirational quotes",
+"vol": 480,
+"kd": 0,
+"pos": 6,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "desert treatment clinic henderson",
+"vol": 480,
+"kd": 0,
+"pos": 10,
+"url": "/rehabs/outpatient/desert-treatment-clinic-16270"
+},
+{
+"k": "sobriety tracker",
+"vol": 590,
+"kd": 50,
+"pos": 20,
+"url": "/sobriety-counter-7-best-sobriety-apps-to-quit-drinking-loos"
+},
+{
+"k": "auto club drive",
+"vol": 390,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/outpatient/henry-ford-behavioral-health-services-871"
+},
+{
+"k": "wallowa valley center for wellness",
+"vol": 320,
+"kd": 0,
+"pos": 10,
+"url": "/outpatient/wallowa-valley-center-for-wellness-16251"
+},
+{
+"k": "habilitative systems",
+"vol": 480,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/sober-living/habilitative-systems-inc-10574"
+},
+{
+"k": "valley hope of oklahoma city",
+"vol": 480,
+"kd": 15,
+"pos": 19,
+"url": "/rehabs/iop/valley-hope-of-oklahoma-city-14107"
+},
+{
+"k": "fellowship house birmingham alabama",
+"vol": 590,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/outpatient/fellowship-house-inc-11745"
+},
+{
+"k": "gundersen prairie du chien",
+"vol": 390,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/outpatient/gundersen-clinic-ltd-11940"
+},
+{
+"k": "short aa quotes",
+"vol": 210,
+"kd": 0,
+"pos": 5,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "lamour clinic",
+"vol": 390,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/outpatient/lamour-clinic-and-lamour-community-6711"
+},
+{
+"k": "champions recovery alternative programs inc",
+"vol": 210,
+"kd": 2,
+"pos": 19,
+"url": "/rehabs/partial-hospitalization-program/champions-recovery-a"
+},
+{
+"k": "bakersfield recovery services",
+"vol": 210,
+"kd": 27,
+"pos": 18,
+"url": "/rehabs/outpatient/bakersfield-recovery-services-17544"
+},
+{
+"k": "43 woodland street hartford ct",
+"vol": 170,
+"kd": 0,
+"pos": 5,
+"url": "/rehabs/outpatient/wheeler-clinic-inc-5785"
+},
+{
+"k": "seasons center",
+"vol": 390,
+"kd": 7,
+"pos": 17,
+"url": "/rehabs/outpatient/seasons-center-for-behavioral-health-1335"
+},
+{
+"k": "renest",
+"vol": 260,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/iop/renest-10100"
+},
+{
+"k": "soberversary",
+"vol": 480,
+"kd": 0,
+"pos": 8,
+"url": "/soberversary-meaning-what-a-soberversary-is-and-why-it-matt"
+},
+{
+"k": "sobriety quotes short",
+"vol": 140,
+"kd": 0,
+"pos": 4,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "252 county road 601 belle mead nj 08502",
+"vol": 320,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/outpatient/hackensack-meridian-carrier-clinic-5221"
+},
+{
+"k": "bell eve treatment center",
+"vol": 210,
+"kd": 3,
+"pos": 16,
+"url": "/rehabs/iop/bell-eve-treatment-center-12133"
+},
+{
+"k": "link and option center",
+"vol": 210,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/outpatient/link-and-option-center-inc-10306"
+},
+{
+"k": "sober groups near me",
+"vol": 170,
+"kd": 9,
+"pos": 5,
+"url": "/sober-social-groups-near-me/"
+},
+{
+"k": "pathways ottawa ohio",
+"vol": 260,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/sober-living/pathways-counseling-center-inc-9023"
+},
+{
+"k": "chrysalis house crownsville md",
+"vol": 210,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/sober-living/chrysalis-house-inc-6668"
+},
+{
+"k": "turning point bakersfield",
+"vol": 170,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/iop/turning-point-of-central-california-17536"
+},
+{
+"k": "aa quotes of the day",
+"vol": 720,
+"kd": 23,
+"pos": 7,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "wesley geer",
+"vol": 590,
+"kd": 3,
+"pos": 13,
+"url": "/wes-geer-former-korn-guitarists-rockin-journey-into-recover"
+},
+{
+"k": "5121 crestway drive",
+"vol": 210,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/outpatient/crossroads-treatment-center-of-14627"
+},
+{
+"k": "gateway pawtucket ri",
+"vol": 390,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/iop/gateway-healthcare-inc-6320"
+},
+{
+"k": "10 center drive bethesda md",
+"vol": 390,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/inpatient/national-institutes-of-health-7024"
+},
+{
+"k": "chalmers p wylie",
+"vol": 590,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/iop/chalmers-p-wylie-va-acc-8494"
+},
+{
+"k": "caap inc",
+"vol": 480,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/sober-living/caap-inc-12203"
+},
+{
+"k": "recovery quote of the day",
+"vol": 720,
+"kd": 0,
+"pos": 18,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "champions hanford ca",
+"vol": 390,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/partial-hospitalization-program/champions-recovery-a"
+},
+{
+"k": "eau claire academy eau claire wi",
+"vol": 390,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/outpatient/eau-claire-academy-12097"
+},
+{
+"k": "methadone clinic louisville ky",
+"vol": 320,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/outpatient/methadone-opiate-rehabilitation-and-10011"
+},
+{
+"k": "northkey florence ky",
+"vol": 720,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/outpatient/northkey-community-care-9402"
+},
+{
+"k": "wellfully rapid city sd",
+"vol": 260,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/telemedicine-providers/wellfully-wellspring-inc-1452"
+},
+{
+"k": "riverbend florence al",
+"vol": 720,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/outpatient/riverbend-center-for-mental-health-11693"
+},
+{
+"k": "recovery songs",
+"vol": 1000,
+"kd": 0,
+"pos": 12,
+"url": "/songs-about-addiction-recovery/"
+},
+{
+"k": "10 center drive bethesda",
+"vol": 390,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/inpatient/national-institutes-of-health-7024"
+},
+{
+"k": "790 veterans way pensacola fl",
+"vol": 390,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/telemedicine-providers/va-pensacola-outpatient-clini"
+},
+{
+"k": "the link and option center",
+"vol": 170,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/outpatient/link-and-option-center-inc-10306"
+},
+{
+"k": "gundersen prairie du chien clinic",
+"vol": 170,
+"kd": 7,
+"pos": 20,
+"url": "/rehabs/outpatient/gundersen-clinic-ltd-11940"
+},
+{
+"k": "stepworks nicholasville ky",
+"vol": 170,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/iop/stepworks-of-nicholasville-9578"
+},
+{
+"k": "spinal interventions provo",
+"vol": 590,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/iop/spinal-interventions-15478"
+},
+{
+"k": "charak center medina",
+"vol": 210,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/outpatient/charak-center-for-health-and-wellness-818"
+},
+{
+"k": "humor sober quotes funny",
+"vol": 110,
+"kd": 0,
+"pos": 4,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "proud to be sober quotes",
+"vol": 110,
+"kd": 0,
+"pos": 4,
+"url": "/proud-of-your-sobriety-quotes-50-inspiring-recovery/"
+},
+{
+"k": "1410 donelson pike",
+"vol": 210,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/outpatient/bradford-health-services-11186"
+},
+{
+"k": "sober login",
+"vol": 170,
+"kd": 12,
+"pos": 8,
+"url": "/"
+},
+{
+"k": "champions hanford",
+"vol": 390,
+"kd": 0,
+"pos": 10,
+"url": "/rehabs/partial-hospitalization-program/champions-recovery-a"
+},
+{
+"k": "chrysalis house crownsville",
+"vol": 210,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/sober-living/chrysalis-house-inc-6668"
+},
+{
+"k": "short recovery quotes",
+"vol": 480,
+"kd": 0,
+"pos": 9,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "greenbriar washington",
+"vol": 320,
+"kd": 1,
+"pos": 12,
+"url": "/rehabs/partial-hospitalization-program/greenbriar-treatment"
+},
+{
+"k": "personal frontiers gillette wy",
+"vol": 320,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/telemedicine-providers/personal-frontiers-inc-14758"
+},
+{
+"k": "champions recovery",
+"vol": 320,
+"kd": 8,
+"pos": 19,
+"url": "/rehabs/partial-hospitalization-program/champions-recovery-a"
+},
+{
+"k": "quotes about alcoholism",
+"vol": 1300,
+"kd": 0,
+"pos": 20,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "43 woodland st hartford ct",
+"vol": 210,
+"kd": 0,
+"pos": 7,
+"url": "/rehabs/outpatient/wheeler-clinic-inc-5785"
+},
+{
+"k": "6001 woodland ave cleveland oh 44104",
+"vol": 210,
+"kd": 0,
+"pos": 7,
+"url": "/rehabs/sober-living/y-haven-8133"
+},
+{
+"k": "545 s san pedro st los angeles ca 90013",
+"vol": 170,
+"kd": 3,
+"pos": 8,
+"url": "/rehabs/sober-living/union-rescue-mission-17437"
+},
+{
+"k": "555 willard avenue newington ct 06111",
+"vol": 170,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/outpatient/veterans-affairs-5749"
+},
+{
+"k": "positive recovery quotes",
+"vol": 590,
+"kd": 0,
+"pos": 19,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "spinal intervention provo",
+"vol": 590,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/iop/spinal-interventions-15478"
+},
+{
+"k": "california sober definition",
+"vol": 480,
+"kd": 0,
+"pos": 13,
+"url": "/california-sober-meaning/"
+},
+{
+"k": "new vista frankfort ky",
+"vol": 210,
+"kd": 3,
+"pos": 11,
+"url": "/rehabs/telemedicine-providers/new-vista-9628"
+},
+{
+"k": "sober living utah",
+"vol": 260,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/sober-living/utah/orem"
+},
+{
+"k": "medicine wheel clinic",
+"vol": 140,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/iop/medicine-wheel-clinic-10341"
+},
+{
+"k": "one promise baltimore",
+"vol": 140,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/sober-living/one-promise-couseling-and-education-636"
+},
+{
+"k": "urban indian health sioux falls",
+"vol": 260,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/outpatient/south-dakota-urban-indian-health-13705"
+},
+{
+"k": "serenity path paynesville mn",
+"vol": 140,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/outpatient/serenity-path-inc-13260"
+},
+{
+"k": "proud of your recovery quotes",
+"vol": 320,
+"kd": 0,
+"pos": 8,
+"url": "/proud-of-your-sobriety-quotes-50-inspiring-recovery/"
+},
+{
+"k": "maryhaven center of hope recovery house",
+"vol": 140,
+"kd": 5,
+"pos": 12,
+"url": "/rehabs/sober-living/maryhaven-center-of-hope-inc-5077"
+},
+{
+"k": "westbrook spencer wv",
+"vol": 140,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/outpatient/westbrook-health-services-8187"
+},
+{
+"k": "focus residential group llc",
+"vol": 140,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/sober-living/focus-residential-group-llc-8729"
+},
+{
+"k": "sozo recovery center",
+"vol": 140,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/php/sozo-recovery-center-inc-13442"
+},
+{
+"k": "glory house apartments",
+"vol": 170,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/sober-living/glory-house-of-sioux-falls-13702"
+},
+{
+"k": "5121 crestway",
+"vol": 210,
+"kd": 0,
+"pos": 10,
+"url": "/rehabs/outpatient/crossroads-treatment-center-of-14627"
+},
+{
+"k": "urban indian health sioux falls sd",
+"vol": 260,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/outpatient/south-dakota-urban-indian-health-13705"
+},
+{
+"k": "center path wellness",
+"vol": 320,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/partial-hospitalization-program/centerpath-wellness-"
+},
+{
+"k": "solas health pinehurst nc",
+"vol": 140,
+"kd": 8,
+"pos": 9,
+"url": "/rehabs/outpatient/solas-health-pllc-8626"
+},
+{
+"k": "sobriety clock",
+"vol": 210,
+"kd": 27,
+"pos": 15,
+"url": "/sobriety-calculator-sobriety-counter/"
+},
+{
+"k": "service net greenfield",
+"vol": 140,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/living/servicenet-inc-6184"
+},
+{
+"k": "spinal interventions lehi",
+"vol": 260,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/iop/spinal-interventions-15478"
+},
+{
+"k": "545 south san pedro street",
+"vol": 140,
+"kd": 0,
+"pos": 6,
+"url": "/rehabs/sober-living/union-rescue-mission-17437"
+},
+{
+"k": "recovery lighthouse warrensburg mo",
+"vol": 140,
+"kd": 0,
+"pos": 6,
+"url": "/rehabs/sober-living/recovery-lighthouse-inc-12991"
+},
+{
+"k": "pathways west liberty ky",
+"vol": 170,
+"kd": 2,
+"pos": 14,
+"url": "/rehabs/iop/pathways-inc-9068"
+},
+{
+"k": "red circle lodge",
+"vol": 170,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/telemedicine/red-circle-lodge-15800"
+},
+{
+"k": "wheeler clinic woodland street hartford ct",
+"vol": 140,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/outpatient/wheeler-clinic-inc-5785"
+},
+{
+"k": "ocean medical services",
+"vol": 260,
+"kd": 11,
+"pos": 18,
+"url": "/rehabs/iop/ocean-medical-services-inc-5326"
+},
+{
+"k": "427 guy park ave amsterdam ny",
+"vol": 170,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/inpatient/saint-marys-hospital-6264"
+},
+{
+"k": "ashby house",
+"vol": 170,
+"kd": 1,
+"pos": 9,
+"url": "/rehabs/sober-living/ashby-house-13970"
+},
+{
+"k": "clean date calculator",
+"vol": 260,
+"kd": 0,
+"pos": 20,
+"url": "/clean-date-calculator/"
+},
+{
+"k": "deep sober quote",
+"vol": 480,
+"kd": 0,
+"pos": 13,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "short sober quotes",
+"vol": 480,
+"kd": 0,
+"pos": 11,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "1 south prospect street burlington vt",
+"vol": 260,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/outpatient/university-of-vermont-medical-ctr-7407"
+},
+{
+"k": "centerpath wellness",
+"vol": 320,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/partial-hospitalization-program/centerpath-wellness-"
+},
+{
+"k": "790 veterans way pensacola florida",
+"vol": 390,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/telemedicine-providers/va-pensacola-outpatient-clini"
+},
+{
+"k": "5676 riverdale ave bronx ny 10471",
+"vol": 260,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/outpatient/riverdale-mental-health-association-4985"
+},
+{
+"k": "the open door indiana pa",
+"vol": 170,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/detox/open-door-of-indiana-pa-inc-7430"
+},
+{
+"k": "good aa quotes",
+"vol": 210,
+"kd": 0,
+"pos": 7,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "halfway house memphis tn",
+"vol": 210,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/sober-living/grace-house-of-memphis-12217"
+},
+{
+"k": "162 24 jamaica avenue",
+"vol": 260,
+"kd": 0,
+"pos": 10,
+"url": "/rehabs/telemedicine-providers/new-york-therapeutic-communit"
+},
+{
+"k": "solas health pinehurst",
+"vol": 140,
+"kd": 0,
+"pos": 7,
+"url": "/rehabs/outpatient/solas-health-pllc-8626"
+},
+{
+"k": "1 year sobriety quotes",
+"vol": 110,
+"kd": 0,
+"pos": 5,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "one year sober quotes",
+"vol": 110,
+"kd": 3,
+"pos": 5,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "short sobriety quotes",
+"vol": 110,
+"kd": 0,
+"pos": 5,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "chestnut rehab bloomington il",
+"vol": 110,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/outpatient/chestnut-health-systems-inc-11395"
+},
+{
+"k": "higher ground springfield mo",
+"vol": 110,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/sober-living/missouri/springfield"
+},
+{
+"k": "west end outreach",
+"vol": 110,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/telemedicine-providers/west-end-outreach-services-17"
+},
+{
+"k": "big island substance abuse council",
+"vol": 170,
+"kd": 10,
+"pos": 15,
+"url": "/rehabs/outpatient/big-island-substance-abuse-council-18473"
+},
+{
+"k": "detroit detox",
+"vol": 210,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/detox/michigan/detroit/48206"
+},
+{
+"k": "integrity behavioral management",
+"vol": 210,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/inpatient/integrity-behavioral-management-13619"
+},
+{
+"k": "2500 discovery dr orlando fl 32826",
+"vol": 170,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/detox/university-behavioral-center-12108"
+},
+{
+"k": "behavioral health west valley",
+"vol": 170,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/utah/west-valley-city/outpatient/preview/valley-beha"
+},
+{
+"k": "stepworks of nicholasville",
+"vol": 210,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/iop/stepworks-of-nicholasville-9578"
+},
+{
+"k": "munson medical center outpatient services",
+"vol": 110,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/outpatient/munson-medical-center-10039"
+},
+{
+"k": "west end outreach forks",
+"vol": 110,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/telemedicine-providers/west-end-outreach-services-17"
+},
+{
+"k": "cns southfield",
+"vol": 110,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/iop/cns-healthcare-8735"
+},
+{
+"k": "6001 woodland ave",
+"vol": 140,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/sober-living/y-haven-8133"
+},
+{
+"k": "graniteville house of recovery",
+"vol": 110,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/telemedicine-providers/graniteville-house-of-recover"
+},
+{
+"k": "ken seeley communities",
+"vol": 110,
+"kd": 0,
+"pos": 14,
+"url": "/rehabs/php/ken-seeley-communities-16452"
+},
+{
+"k": "palmetto carolina treatment center",
+"vol": 140,
+"kd": 14,
+"pos": 14,
+"url": "/rehabs/outpatient/palmetto-carolina-treatment-center-9575"
+},
+{
+"k": "community care alliance woonsocket",
+"vol": 880,
+"kd": 0,
+"pos": 10,
+"url": "/outpatient/community-care-alliance-6307"
+},
+{
+"k": "kennebec behavioral health skowhegan",
+"vol": 110,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/iop/kennebec-behavioral-health-7935"
+},
+{
+"k": "west end outreach services",
+"vol": 110,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/telemedicine-providers/west-end-outreach-services-17"
+},
+{
+"k": "native health west",
+"vol": 210,
+"kd": 6,
+"pos": 20,
+"url": "/rehabs/outpatient/native-health-16067"
+},
+{
+"k": "recovery lighthouse",
+"vol": 170,
+"kd": 22,
+"pos": 16,
+"url": "/rehabs/sober-living/recovery-lighthouse-inc-12991"
+},
+{
+"k": "peak behavioral health santa teresa nm",
+"vol": 210,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/iop/peak-behavioral-health-services-15406"
+},
+{
+"k": "bhg newport news",
+"vol": 140,
+"kd": 1,
+"pos": 18,
+"url": "/detox/bhg-newport-news-treatment-center-7538"
+},
+{
+"k": "bridgemark ri",
+"vol": 110,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/living/bridgemark-inc-6222"
+},
+{
+"k": "positive quotes for sobriety",
+"vol": 390,
+"kd": 5,
+"pos": 14,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "rha wilmington nc",
+"vol": 390,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/detox/rha-health-services-inc-8803"
+},
+{
+"k": "project chesapeake annapolis",
+"vol": 210,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/outpatient/project-chesapeake-6660"
+},
+{
+"k": "does drinking non alcoholic beer break sobriety",
+"vol": 210,
+"kd": 1,
+"pos": 9,
+"url": "/does-drinking-non-alcoholic-beer-break-sobriety/"
+},
+{
+"k": "545 s san pedro st",
+"vol": 140,
+"kd": 0,
+"pos": 7,
+"url": "/rehabs/sober-living/union-rescue-mission-17437"
+},
+{
+"k": "steps mt vernon",
+"vol": 140,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/outpatient/steps-mount-vernon-17449"
+},
+{
+"k": "6001 woodland avenue cleveland ohio",
+"vol": 140,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/sober-living/y-haven-8133"
+},
+{
+"k": "choose hope louisville ky",
+"vol": 170,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/sober-living/corner-of-hope-recovery-center-10019"
+},
+{
+"k": "valley oaks monticello indiana",
+"vol": 170,
+"kd": 10,
+"pos": 15,
+"url": "/rehabs/outpatient/valley-oaks-health-10113"
+},
+{
+"k": "cedar grove port angeles",
+"vol": 110,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/outpatient/cedar-grove-counseling-inc-17482"
+},
+{
+"k": "santa cruz residential recovery",
+"vol": 170,
+"kd": 16,
+"pos": 18,
+"url": "/rehabs/sober-living/california/santa-cruz"
+},
+{
+"k": "quotes about being sober",
+"vol": 320,
+"kd": 0,
+"pos": 10,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "6001 woodland avenue",
+"vol": 140,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/sober-living/y-haven-8133"
+},
+{
+"k": "inspirational sobriety",
+"vol": 210,
+"kd": 0,
+"pos": 5,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "a positive alternative seattle",
+"vol": 170,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/outpatient/a-positive-alternative-inc-16709"
+},
+{
+"k": "sober life recovery solutions",
+"vol": 170,
+"kd": 1,
+"pos": 16,
+"url": "/rehabs/iop/sober-life-recovery-solutions-17020"
+},
+{
+"k": "ideal option near me",
+"vol": 390,
+"kd": 20,
+"pos": 10,
+"url": "/rehabs/iop/kewaunee-cnty-dept-of-human-servs-10846"
+},
+{
+"k": "267 grant street bridgeport ct",
+"vol": 170,
+"kd": 2,
+"pos": 17,
+"url": "/rehabs/inpatient/bridgeport-hospital-5347"
+},
+{
+"k": "multicultural wellness center",
+"vol": 170,
+"kd": 4,
+"pos": 17,
+"url": "/rehabs/telemedicine-providers/multicultural-wellness-center"
+},
+{
+"k": "cns novi",
+"vol": 170,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/iop/cns-healthcare-8847"
+},
+{
+"k": "emages inc",
+"vol": 110,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/outpatient/emages-inc-10538"
+},
+{
+"k": "beginning step",
+"vol": 140,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/iop/beginning-step-inc-8775"
+},
+{
+"k": "bend 97701",
+"vol": 320,
+"kd": 0,
+"pos": 18,
+"url": "/rehabs/outpatient/bend-treatment-center-16528"
+},
+{
+"k": "10 center drive bethesda md 20892",
+"vol": 140,
+"kd": 8,
+"pos": 15,
+"url": "/rehabs/inpatient/national-institutes-of-health-7024"
+},
+{
+"k": "compdrug east 11th avenue columbus oh",
+"vol": 110,
+"kd": 0,
+"pos": 10,
+"url": "/rehabs/outpatient/compdrug-8538"
+},
+{
+"k": "sober events near me",
+"vol": 320,
+"kd": 0,
+"pos": 18,
+"url": "/sober-social-groups-near-me/"
+},
+{
+"k": "162-24 jamaica avenue",
+"vol": 260,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/telemedicine-providers/new-york-therapeutic-communit"
+},
+{
+"k": "mocktail with bitters",
+"vol": 110,
+"kd": 0,
+"pos": 5,
+"url": "/mocktails-with-bitters/"
+},
+{
+"k": "partners in change midland mi",
+"vol": 210,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/outpatient/partners-in-change-9299"
+},
+{
+"k": "sinnissippi dixon il",
+"vol": 170,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/outpatient/sinnissippi-centers-inc-11489"
+},
+{
+"k": "dating for alcoholics",
+"vol": 320,
+"kd": 0,
+"pos": 1,
+"url": "/"
+},
+{
+"k": "one year sobriety quotes",
+"vol": 110,
+"kd": 0,
+"pos": 4,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "sobriety quotes images",
+"vol": 110,
+"kd": 0,
+"pos": 9,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "2018 western ave knoxville tn 37921",
+"vol": 170,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/outpatient/cherokee-health-systems-9810"
+},
+{
+"k": "best sobriety quotes",
+"vol": 140,
+"kd": 0,
+"pos": 7,
+"url": "/proud-of-your-sobriety-quotes-50-inspiring-recovery/"
+},
+{
+"k": "sobriety quotes for women",
+"vol": 140,
+"kd": 0,
+"pos": 7,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "mid atlantic behavioral",
+"vol": 140,
+"kd": 5,
+"pos": 15,
+"url": "/rehabs/iop/mid-atlantic-behavioral-health-llc-5913"
+},
+{
+"k": "283 west broadway nyc",
+"vol": 110,
+"kd": 0,
+"pos": 8,
+"url": "/rehabs/outpatient/hazelden-4621"
+},
+{
+"k": "600 hempstead turnpike",
+"vol": 110,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/outpatient/northwell-health-5035"
+},
+{
+"k": "754 lexington avenue",
+"vol": 110,
+"kd": 0,
+"pos": 12,
+"url": "/detox/kingsboro-addiction-treatment-center-4722"
+},
+{
+"k": "abundance living",
+"vol": 260,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/sober-living/abundant-community-recovery-services-86"
+},
+{
+"k": "twin cedars columbus ga",
+"vol": 110,
+"kd": 0,
+"pos": 11,
+"url": "/rehabs/iop/twin-cedars-youth-and-11602"
+},
+{
+"k": "positive affirmations for recovery",
+"vol": 260,
+"kd": 0,
+"pos": 13,
+"url": "/recovery-affirmations/"
+},
+{
+"k": "ntace",
+"vol": 140,
+"kd": 1,
+"pos": 11,
+"url": "/rehabs/outpatient/north-texas-addiction-counseling-inc-1428"
+},
+{
+"k": "283 west broadway",
+"vol": 110,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/outpatient/hazelden-4621"
+},
+{
+"k": "wellfully photos",
+"vol": 110,
+"kd": 0,
+"pos": 19,
+"url": "/rehabs/telemedicine-providers/wellfully-wellspring-inc-1452"
+},
+{
+"k": "2121 main street dallas tx",
+"vol": 110,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/outpatient/texas/dallas"
+},
+{
+"k": "51 union st worcester ma",
+"vol": 110,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/outpatient/cac-worcester-llc-6292"
+},
+{
+"k": "1410 donelson pike nashville tn",
+"vol": 140,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/outpatient/bradford-health-services-11186"
+},
+{
+"k": "cead charleston il",
+"vol": 140,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/outpatient/central-east-alc-and-drug-council-11154"
+},
+{
+"k": "sea mar behavioral health monroe",
+"vol": 210,
+"kd": 8,
+"pos": 6,
+"url": "/rehabs/outpatient/sea-mar-behavioral-health-16497"
+},
+{
+"k": "comtrea",
+"vol": 260,
+"kd": 0,
+"pos": 15,
+"url": "/rehabs/partial-hospitalization-program/comtrea-inc-11918"
+},
+{
+"k": "quotes for sober living",
+"vol": 320,
+"kd": 0,
+"pos": 6,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "sober living quotes",
+"vol": 320,
+"kd": 0,
+"pos": 6,
+"url": "/150-inspirational-sobriety-quotes/"
+},
+{
+"k": "43 woodland street",
+"vol": 110,
+"kd": 0,
+"pos": 13,
+"url": "/rehabs/outpatient/wheeler-clinic-inc-5785"
+},
+{
+"k": "meridian live oak fl",
+"vol": 110,
+"kd": 0,
+"pos": 20,
+"url": "/rehabs/telemedicine/meridian-behavioral-healthcare-inc-1186"
+},
+{
+"k": "creoks tahlequah",
+"vol": 260,
+"kd": 0,
+"pos": 17,
+"url": "/rehabs/outpatient/creoks-health-services-13728"
+},
+{
+"k": "crossroads creston iowa",
+"vol": 170,
+"kd": 0,
+"pos": 9,
+"url": "/rehabs/telemedicine-providers/crossroads-behavioral-health-"
+},
+{
+"k": "alabama sober living",
+"vol": 170,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/sober-living/alabama/alexander-city/35010"
+},
+{
+"k": "restorative management newburgh ny",
+"vol": 210,
+"kd": 0,
+"pos": 16,
+"url": "/rehabs/telemedicine-providers/restorative-management-corp-o"
+},
+{
+"k": "caaps knight arnold",
+"vol": 110,
+"kd": 0,
+"pos": 12,
+"url": "/rehabs/sober-living/caap-inc-12203"
+},
+{
+"k": "how to get rid of hangxiety fast",
+"vol": 210,
+"kd": 8,
+"pos": 11,
+"url": "/get-rid-of-hangxiety/"
+}
+],
+"joinclubsoda.com": [
+{
+"k": "shandy",
+"vol": 74000,
+"kd": 2,
+"pos": 12,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "2 days no alcohol",
+"vol": 1300,
+"kd": 17,
+"pos": 2,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "soda club",
+"vol": 14800,
+"kd": 22,
+"pos": 7,
+"url": "/"
+},
+{
+"k": "2 days without alcohol",
+"vol": 1300,
+"kd": 37,
+"pos": 2,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "4 days without alcohol",
+"vol": 2400,
+"kd": 9,
+"pos": 6,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "crodino",
+"vol": 3600,
+"kd": 0,
+"pos": 6,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "drink club",
+"vol": 3600,
+"kd": 3,
+"pos": 11,
+"url": "/"
+},
+{
+"k": "no alcohol",
+"vol": 8100,
+"kd": 50,
+"pos": 17,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "day 6 no alcohol",
+"vol": 1300,
+"kd": 11,
+"pos": 3,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "day 6 without alcohol",
+"vol": 1300,
+"kd": 10,
+"pos": 3,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "soda club nyc",
+"vol": 1900,
+"kd": 15,
+"pos": 8,
+"url": "/"
+},
+{
+"k": "shandy drink",
+"vol": 2900,
+"kd": 1,
+"pos": 14,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "7 days no alcohol",
+"vol": 1600,
+"kd": 12,
+"pos": 7,
+"url": "/hub/7-days-without-alcohol/"
+},
+{
+"k": "day 3 of no alcohol",
+"vol": 2900,
+"kd": 12,
+"pos": 19,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "6 days no alcohol",
+"vol": 1300,
+"kd": 13,
+"pos": 4,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "6 days without alcohol",
+"vol": 1300,
+"kd": 15,
+"pos": 4,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "crodino drink",
+"vol": 480,
+"kd": 1,
+"pos": 5,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "pan galactic gargle blaster",
+"vol": 1000,
+"kd": 6,
+"pos": 12,
+"url": "/hub/h2g2/"
+},
+{
+"k": "sobriety day 2",
+"vol": 210,
+"kd": 7,
+"pos": 2,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "sober birthday",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/hub/how-have-sober-birthday/"
+},
+{
+"k": "what is shandy",
+"vol": 2400,
+"kd": 8,
+"pos": 17,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "club soda alcohol",
+"vol": 170,
+"kd": 4,
+"pos": 1,
+"url": "/"
+},
+{
+"k": "dax alcohol",
+"vol": 320,
+"kd": 0,
+"pos": 7,
+"url": "/hub/dax-dear-alcohol/"
+},
+{
+"k": "briony",
+"vol": 1300,
+"kd": 14,
+"pos": 14,
+"url": "/hub/the-next-round-briony-discovered-her-inner-champion/"
+},
+{
+"k": "gimber",
+"vol": 320,
+"kd": 7,
+"pos": 5,
+"url": "/hub/meet-gimber/"
+},
+{
+"k": "what is a shandy",
+"vol": 2900,
+"kd": 5,
+"pos": 20,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "club soda for diabetics",
+"vol": 140,
+"kd": 1,
+"pos": 4,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "handles alcohol",
+"vol": 1300,
+"kd": 0,
+"pos": 17,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "is there sugar in beer",
+"vol": 1600,
+"kd": 0,
+"pos": 19,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "do different alcohols have different effects",
+"vol": 390,
+"kd": 0,
+"pos": 6,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "do different alcohols affect you differently",
+"vol": 480,
+"kd": 0,
+"pos": 4,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "slange",
+"vol": 320,
+"kd": 0,
+"pos": 6,
+"url": "/hub/slange-var-cheers/"
+},
+{
+"k": "sean daniels",
+"vol": 390,
+"kd": 0,
+"pos": 12,
+"url": "/hub/sean-daniels-recovery-theatre/"
+},
+{
+"k": "briony may williams",
+"vol": 720,
+"kd": 0,
+"pos": 16,
+"url": "/hub/the-next-round-briony-discovered-her-inner-champion/"
+},
+{
+"k": "does club soda have alcohol",
+"vol": 210,
+"kd": 0,
+"pos": 6,
+"url": "/frequently-asked-questions/"
+},
+{
+"k": "gimber drink",
+"vol": 110,
+"kd": 7,
+"pos": 5,
+"url": "/hub/meet-gimber/"
+},
+{
+"k": "alcohol burn off chart",
+"vol": 140,
+"kd": 6,
+"pos": 6,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "what is a club soda at a bar",
+"vol": 140,
+"kd": 11,
+"pos": 5,
+"url": "/"
+},
+{
+"k": "does different alcohol affect you differently",
+"vol": 480,
+"kd": 0,
+"pos": 5,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "can some people not get drunk",
+"vol": 140,
+"kd": 7,
+"pos": 4,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "4 days no alcohol benefits",
+"vol": 260,
+"kd": 18,
+"pos": 7,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "crodino non alcoholic",
+"vol": 170,
+"kd": 0,
+"pos": 6,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "7 days no alcohol benefits",
+"vol": 320,
+"kd": 17,
+"pos": 8,
+"url": "/hub/7-days-without-alcohol/"
+},
+{
+"k": "can i have one",
+"vol": 590,
+"kd": 0,
+"pos": 12,
+"url": "/hub/just-one-drink/"
+},
+{
+"k": "how can you get drunk",
+"vol": 1000,
+"kd": 20,
+"pos": 20,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "100 days no alcohol",
+"vol": 320,
+"kd": 7,
+"pos": 8,
+"url": "/hub/100-days-without-alcohol/"
+},
+{
+"k": "club soda with lime",
+"vol": 1000,
+"kd": 0,
+"pos": 19,
+"url": "/"
+},
+{
+"k": "gluten free alcohol free beer",
+"vol": 390,
+"kd": 0,
+"pos": 19,
+"url": "/hub/gluten-free-alcohol-free-beers/"
+},
+{
+"k": "does beer have sugar in it",
+"vol": 1000,
+"kd": 0,
+"pos": 13,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "day 1 sober",
+"vol": 260,
+"kd": 0,
+"pos": 3,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "without alcohol",
+"vol": 590,
+"kd": 20,
+"pos": 14,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "does non alcoholic beer have sugar",
+"vol": 140,
+"kd": 0,
+"pos": 4,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "can't get drunk",
+"vol": 140,
+"kd": 13,
+"pos": 6,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "club soda and diabetes",
+"vol": 140,
+"kd": 4,
+"pos": 6,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "do different kinds of alcohol affect you differently",
+"vol": 260,
+"kd": 0,
+"pos": 8,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "day 4 no alcohol symptoms",
+"vol": 140,
+"kd": 4,
+"pos": 7,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "where to buy club soda",
+"vol": 210,
+"kd": 0,
+"pos": 6,
+"url": "/online-shop/"
+},
+{
+"k": "baileys irish cream liqueur substitute",
+"vol": 320,
+"kd": 0,
+"pos": 16,
+"url": "/hub/fake-baileys-irish-cream/"
+},
+{
+"k": "crodino non alcoholic aperitivo",
+"vol": 260,
+"kd": 0,
+"pos": 13,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "substitute for baileys irish cream",
+"vol": 320,
+"kd": 0,
+"pos": 8,
+"url": "/hub/fake-baileys-irish-cream/"
+},
+{
+"k": "sober club",
+"vol": 110,
+"kd": 19,
+"pos": 3,
+"url": "/"
+},
+{
+"k": "what is shandy beer",
+"vol": 720,
+"kd": 3,
+"pos": 19,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "club soda non alcoholic drinks",
+"vol": 110,
+"kd": 6,
+"pos": 3,
+"url": "/online-shop/"
+},
+{
+"k": "crodino non-alcoholic aperitif",
+"vol": 320,
+"kd": 0,
+"pos": 12,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "three months sober",
+"vol": 210,
+"kd": 4,
+"pos": 14,
+"url": "/hub/what-felt-drink-again-after-3-month-break/"
+},
+{
+"k": "what is crodino",
+"vol": 140,
+"kd": 0,
+"pos": 6,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "get drunk",
+"vol": 720,
+"kd": 19,
+"pos": 18,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "lyre's agave blanco",
+"vol": 480,
+"kd": 0,
+"pos": 7,
+"url": "/hub/celebrate-cinco-de-mayo-with-lyres-agave-blanco-spirit/"
+},
+{
+"k": "3 months no alcohol",
+"vol": 590,
+"kd": 7,
+"pos": 9,
+"url": "/hub/what-felt-drink-again-after-3-month-break/"
+},
+{
+"k": "drinking again",
+"vol": 170,
+"kd": 22,
+"pos": 13,
+"url": "/hub/can-i-start-drinking-again-after-a-break/"
+},
+{
+"k": "is club soda alcoholic",
+"vol": 320,
+"kd": 3,
+"pos": 9,
+"url": "/frequently-asked-questions/"
+},
+{
+"k": "do different liquors affect you differently",
+"vol": 140,
+"kd": 0,
+"pos": 4,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "do different types of alcohol affect you differently",
+"vol": 260,
+"kd": 0,
+"pos": 6,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "alcohol in shandy",
+"vol": 480,
+"kd": 0,
+"pos": 6,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "italian non alcoholic aperitif",
+"vol": 390,
+"kd": 0,
+"pos": 8,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "sugar in alcoholic beverages",
+"vol": 320,
+"kd": 9,
+"pos": 18,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "pan galactic gargle blaster recipe",
+"vol": 320,
+"kd": 3,
+"pos": 12,
+"url": "/hub/h2g2/"
+},
+{
+"k": "jubilee drinks",
+"vol": 480,
+"kd": 0,
+"pos": 9,
+"url": "/hub/7-alcohol-free-drinks-to-celebrate-jubilee-weekend/"
+},
+{
+"k": "cant get drunk",
+"vol": 140,
+"kd": 15,
+"pos": 8,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "what alcohol makes you happy drunk",
+"vol": 140,
+"kd": 4,
+"pos": 8,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "sober day 6",
+"vol": 110,
+"kd": 0,
+"pos": 1,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "6 days sober",
+"vol": 110,
+"kd": 0,
+"pos": 2,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "sober clubs",
+"vol": 110,
+"kd": 25,
+"pos": 4,
+"url": "/"
+},
+{
+"k": "does liquor have sugar",
+"vol": 320,
+"kd": 18,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "is there sugar in alcohol",
+"vol": 320,
+"kd": 13,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "day 1 no alcohol",
+"vol": 320,
+"kd": 12,
+"pos": 9,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "100 days sober",
+"vol": 390,
+"kd": 4,
+"pos": 19,
+"url": "/hub/100-days-without-alcohol/"
+},
+{
+"k": "what is a shandy drink",
+"vol": 2400,
+"kd": 7,
+"pos": 16,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "alcohol withdrawal day 2",
+"vol": 140,
+"kd": 34,
+"pos": 6,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "day 2 alcohol withdrawal",
+"vol": 140,
+"kd": 34,
+"pos": 6,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "vignette wine soda",
+"vol": 170,
+"kd": 0,
+"pos": 20,
+"url": "/hub/tasting-notes-januarys-alcohol-free-choices-for-the-win"
+},
+{
+"k": "3 months no alcohol before and after",
+"vol": 210,
+"kd": 6,
+"pos": 11,
+"url": "/hub/what-felt-drink-again-after-3-month-break/"
+},
+{
+"k": "how long to cook alcohol out of wine",
+"vol": 210,
+"kd": 7,
+"pos": 11,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "6 days no alcohol benefits",
+"vol": 140,
+"kd": 10,
+"pos": 9,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "is club soda good for diabetics",
+"vol": 210,
+"kd": 1,
+"pos": 5,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "dream drunk",
+"vol": 140,
+"kd": 0,
+"pos": 2,
+"url": "/hub/drinking-dreams/"
+},
+{
+"k": "shandy alcohol",
+"vol": 480,
+"kd": 0,
+"pos": 6,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "i can't get drunk",
+"vol": 110,
+"kd": 16,
+"pos": 10,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "club soda drinks non alcoholic",
+"vol": 110,
+"kd": 7,
+"pos": 5,
+"url": "/"
+},
+{
+"k": "how much sugar is in non alcoholic beer",
+"vol": 110,
+"kd": 0,
+"pos": 6,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "slangevar",
+"vol": 110,
+"kd": 1,
+"pos": 7,
+"url": "/hub/slange-var-cheers/"
+},
+{
+"k": "what temp does alcohol cook off",
+"vol": 320,
+"kd": 3,
+"pos": 18,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "7 days sober",
+"vol": 170,
+"kd": 0,
+"pos": 6,
+"url": "/hub/7-days-without-alcohol/"
+},
+{
+"k": "is club soda alcohol",
+"vol": 320,
+"kd": 3,
+"pos": 9,
+"url": "/frequently-asked-questions/"
+},
+{
+"k": "does alcohol contain sugar",
+"vol": 260,
+"kd": 17,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "why is wine drunk different",
+"vol": 260,
+"kd": 0,
+"pos": 16,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "does all alcohol have sugar",
+"vol": 210,
+"kd": 18,
+"pos": 14,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "encore club charlotte",
+"vol": 110,
+"kd": 23,
+"pos": 12,
+"url": "/"
+},
+{
+"k": "club soda sugar",
+"vol": 260,
+"kd": 0,
+"pos": 16,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "serial additions",
+"vol": 210,
+"kd": 0,
+"pos": 10,
+"url": "/wp-content/uploads/2023/07/Clinical-Institute-Withdrawal-As"
+},
+{
+"k": "happy birthday sober",
+"vol": 140,
+"kd": 0,
+"pos": 6,
+"url": "/hub/how-have-sober-birthday/"
+},
+{
+"k": "trauma and meditation",
+"vol": 1000,
+"kd": 10,
+"pos": 20,
+"url": "/hub/meditation-mindfulness-and-trauma/"
+},
+{
+"k": "pan galactic gargleblaster",
+"vol": 1000,
+"kd": 3,
+"pos": 13,
+"url": "/hub/h2g2/"
+},
+{
+"k": "4 months sober",
+"vol": 170,
+"kd": 6,
+"pos": 12,
+"url": "/hub/after-4-months-off-booze/"
+},
+{
+"k": "can tequila make you drunk",
+"vol": 170,
+"kd": 0,
+"pos": 12,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "does tequila make you drunk",
+"vol": 170,
+"kd": 0,
+"pos": 13,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "sober bar near me",
+"vol": 1000,
+"kd": 10,
+"pos": 18,
+"url": "/"
+},
+{
+"k": "2 days sober",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "day 2 sober",
+"vol": 210,
+"kd": 0,
+"pos": 1,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "substitute for guinness",
+"vol": 170,
+"kd": 0,
+"pos": 8,
+"url": "/hub/low-no-alcohol-alternatives-guinness/"
+},
+{
+"k": "substitute for guinness beer",
+"vol": 170,
+"kd": 0,
+"pos": 7,
+"url": "/hub/low-no-alcohol-alternatives-guinness/"
+},
+{
+"k": "twisst irish cream",
+"vol": 110,
+"kd": 0,
+"pos": 8,
+"url": "/hub/fake-baileys-irish-cream/"
+},
+{
+"k": "why am i not getting drunk",
+"vol": 110,
+"kd": 5,
+"pos": 8,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "does alcohol have sugar in it",
+"vol": 210,
+"kd": 20,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "is beer high in sugar",
+"vol": 210,
+"kd": 8,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "what temp does alcohol burn off",
+"vol": 170,
+"kd": 4,
+"pos": 14,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "why does wine drunk feel different",
+"vol": 170,
+"kd": 0,
+"pos": 14,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "alcohol withdrawal day 4",
+"vol": 210,
+"kd": 32,
+"pos": 9,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "shandy alcohol content",
+"vol": 170,
+"kd": 0,
+"pos": 11,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "shandy alcohol percentage",
+"vol": 170,
+"kd": 0,
+"pos": 14,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "what temperature does alcohol burn off",
+"vol": 170,
+"kd": 3,
+"pos": 15,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "day one sober",
+"vol": 260,
+"kd": 0,
+"pos": 2,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "sharing drinks",
+"vol": 260,
+"kd": 0,
+"pos": 9,
+"url": "/hub/sharing-drinks-with-friends/"
+},
+{
+"k": "4 months no alcohol",
+"vol": 260,
+"kd": 9,
+"pos": 10,
+"url": "/hub/after-4-months-off-booze/"
+},
+{
+"k": "non alcoholic beer aldi",
+"vol": 170,
+"kd": 0,
+"pos": 15,
+"url": "/hub/shopping-for-alcohol-free-drinks-in-aldi/"
+},
+{
+"k": "baileys substitute",
+"vol": 320,
+"kd": 0,
+"pos": 18,
+"url": "/hub/fake-baileys-irish-cream/"
+},
+{
+"k": "no alcohol for 4 months",
+"vol": 260,
+"kd": 11,
+"pos": 11,
+"url": "/hub/after-4-months-off-booze/"
+},
+{
+"k": "how much sugar in non alcoholic beer",
+"vol": 110,
+"kd": 3,
+"pos": 5,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "how much sugar in non-alcoholic beer",
+"vol": 110,
+"kd": 0,
+"pos": 5,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "real drinks",
+"vol": 110,
+"kd": 12,
+"pos": 13,
+"url": "/product-category/drinks-brands/real-drinks/"
+},
+{
+"k": "sugar content in alcohol",
+"vol": 320,
+"kd": 12,
+"pos": 19,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "day 4 alcohol withdrawal",
+"vol": 210,
+"kd": 32,
+"pos": 11,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "3 month sober",
+"vol": 210,
+"kd": 6,
+"pos": 12,
+"url": "/hub/what-felt-drink-again-after-3-month-break/"
+},
+{
+"k": "3 months sober",
+"vol": 210,
+"kd": 6,
+"pos": 14,
+"url": "/hub/what-felt-drink-again-after-3-month-break/"
+},
+{
+"k": "does beer contain sugar",
+"vol": 480,
+"kd": 0,
+"pos": 14,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "drinking club",
+"vol": 3600,
+"kd": 2,
+"pos": 10,
+"url": "/"
+},
+{
+"k": "how do people get drunk",
+"vol": 140,
+"kd": 0,
+"pos": 14,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "does the alcohol cook out of wine",
+"vol": 210,
+"kd": 9,
+"pos": 20,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "how long does it take for alcohol to cook off",
+"vol": 210,
+"kd": 9,
+"pos": 20,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "does beer have a lot of sugar",
+"vol": 320,
+"kd": 1,
+"pos": 20,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "alcohol 6",
+"vol": 170,
+"kd": 13,
+"pos": 8,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "one day sober",
+"vol": 260,
+"kd": 1,
+"pos": 3,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "at what temperature does alcohol burn off",
+"vol": 140,
+"kd": 5,
+"pos": 15,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "guinness beer alternative",
+"vol": 140,
+"kd": 0,
+"pos": 17,
+"url": "/hub/low-no-alcohol-alternatives-guinness/"
+},
+{
+"k": "sober day 1",
+"vol": 260,
+"kd": 0,
+"pos": 6,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "aldi non alcoholic beer",
+"vol": 170,
+"kd": 0,
+"pos": 18,
+"url": "/hub/shopping-for-alcohol-free-drinks-in-aldi/"
+},
+{
+"k": "soda party europe",
+"vol": 170,
+"kd": 0,
+"pos": 18,
+"url": "/events/"
+},
+{
+"k": "crodino aperitivo",
+"vol": 170,
+"kd": 0,
+"pos": 20,
+"url": "/hub/italians-do-it-best-dont-need-alcohol/"
+},
+{
+"k": "4 days no alcohol",
+"vol": 2400,
+"kd": 14,
+"pos": 6,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "at what temp does alcohol burn off",
+"vol": 140,
+"kd": 4,
+"pos": 16,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "how does wine make you feel",
+"vol": 170,
+"kd": 0,
+"pos": 19,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "how to not get drunk",
+"vol": 170,
+"kd": 20,
+"pos": 18,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "yoga drunk",
+"vol": 210,
+"kd": 0,
+"pos": 8,
+"url": "/hub/yoga-cut-down-quit-alcohol/"
+},
+{
+"k": "shandy name",
+"vol": 260,
+"kd": 0,
+"pos": 13,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "drunk dreaming",
+"vol": 140,
+"kd": 0,
+"pos": 4,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "does cooking wine remove alcohol",
+"vol": 170,
+"kd": 7,
+"pos": 20,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "does alcohol burn off in cooking",
+"vol": 260,
+"kd": 8,
+"pos": 10,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "does alcohol burn off when cooking",
+"vol": 260,
+"kd": 8,
+"pos": 10,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "what has more sugar beer or wine",
+"vol": 210,
+"kd": 3,
+"pos": 15,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "does beer have added sugar",
+"vol": 140,
+"kd": 0,
+"pos": 18,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "why does alcohol not affect me",
+"vol": 110,
+"kd": 20,
+"pos": 16,
+"url": "/hub/types-of-alcohol/"
+},
+{
+"k": "start drinking",
+"vol": 110,
+"kd": 61,
+"pos": 20,
+"url": "/hub/can-i-start-drinking-again-after-a-break/"
+},
+{
+"k": "starting drinking",
+"vol": 140,
+"kd": 40,
+"pos": 20,
+"url": "/hub/can-i-start-drinking-again-after-a-break/"
+},
+{
+"k": "alcohol free bar near me",
+"vol": 260,
+"kd": 0,
+"pos": 18,
+"url": "/"
+},
+{
+"k": "guinness substitute",
+"vol": 170,
+"kd": 0,
+"pos": 13,
+"url": "/hub/low-no-alcohol-alternatives-guinness/"
+},
+{
+"k": "non alcoholic club soda drinks",
+"vol": 110,
+"kd": 5,
+"pos": 5,
+"url": "/product-category/drinks/"
+},
+{
+"k": "drinks with friends",
+"vol": 320,
+"kd": 0,
+"pos": 8,
+"url": "/hub/sharing-drinks-with-friends/"
+},
+{
+"k": "tanqueray 0.0 gin",
+"vol": 110,
+"kd": 0,
+"pos": 19,
+"url": "/hub/tanqueray-alcohol-free/"
+},
+{
+"k": "no booze",
+"vol": 110,
+"kd": 47,
+"pos": 18,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "dax #alcohol",
+"vol": 320,
+"kd": 0,
+"pos": 4,
+"url": "/hub/dax-dear-alcohol/"
+},
+{
+"k": "4 days sober",
+"vol": 170,
+"kd": 0,
+"pos": 10,
+"url": "/hub/day-4-no-alcohol/"
+},
+{
+"k": "how long does it take for wine to cook off",
+"vol": 110,
+"kd": 5,
+"pos": 20,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "when should you stop drinking alcohol when pregnant",
+"vol": 170,
+"kd": 15,
+"pos": 17,
+"url": "/hub/how-to-stop-drinking-when-pregnant/"
+},
+{
+"k": "without drinking",
+"vol": 170,
+"kd": 29,
+"pos": 16,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "guinness alternatives",
+"vol": 140,
+"kd": 0,
+"pos": 15,
+"url": "/hub/low-no-alcohol-alternatives-guinness/"
+},
+{
+"k": "substitute for irish cream",
+"vol": 110,
+"kd": 0,
+"pos": 16,
+"url": "/hub/fake-baileys-irish-cream/"
+},
+{
+"k": "day 1 sobriety",
+"vol": 260,
+"kd": 0,
+"pos": 15,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "ciwa serial additions",
+"vol": 110,
+"kd": 10,
+"pos": 12,
+"url": "/wp-content/uploads/2023/07/Clinical-Institute-Withdrawal-As"
+},
+{
+"k": "when should you stop drinking when pregnant",
+"vol": 170,
+"kd": 14,
+"pos": 19,
+"url": "/hub/how-to-stop-drinking-when-pregnant/"
+},
+{
+"k": "sober clubbing",
+"vol": 110,
+"kd": 5,
+"pos": 8,
+"url": "/"
+},
+{
+"k": "dreaming drinking alcohol",
+"vol": 140,
+"kd": 0,
+"pos": 6,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "drinking alcohol in a dream",
+"vol": 140,
+"kd": 0,
+"pos": 6,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "drinking alcohol in dream",
+"vol": 140,
+"kd": 0,
+"pos": 7,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "sharing a drink",
+"vol": 320,
+"kd": 0,
+"pos": 11,
+"url": "/hub/sharing-drinks-with-friends/"
+},
+{
+"k": "irish cream liqueur substitute",
+"vol": 110,
+"kd": 0,
+"pos": 15,
+"url": "/hub/fake-baileys-irish-cream/"
+},
+{
+"k": "is sugar in beer",
+"vol": 140,
+"kd": 0,
+"pos": 14,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "drink with friends",
+"vol": 320,
+"kd": 0,
+"pos": 12,
+"url": "/hub/sharing-drinks-with-friends/"
+},
+{
+"k": "sugar in alcohol drinks",
+"vol": 320,
+"kd": 7,
+"pos": 18,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "sugar in alcoholic drinks",
+"vol": 320,
+"kd": 11,
+"pos": 18,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "alcohol-free bar near me",
+"vol": 260,
+"kd": 0,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "club soda alcohol drinks",
+"vol": 110,
+"kd": 0,
+"pos": 9,
+"url": "/product-category/drinks/"
+},
+{
+"k": "alcohol and dreaming",
+"vol": 210,
+"kd": 0,
+"pos": 19,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "can a diabetic drink soda water",
+"vol": 170,
+"kd": 4,
+"pos": 17,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "2 alcohol",
+"vol": 210,
+"kd": 62,
+"pos": 14,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "overnight oat drink",
+"vol": 110,
+"kd": 13,
+"pos": 20,
+"url": "/hub/what-felt-drink-again-after-3-month-break/"
+},
+{
+"k": "which has more sugar wine or beer",
+"vol": 110,
+"kd": 0,
+"pos": 17,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "dreams about drinking alcohol",
+"vol": 140,
+"kd": 0,
+"pos": 8,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "is beer sugar",
+"vol": 140,
+"kd": 0,
+"pos": 18,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "drunk dreams",
+"vol": 140,
+"kd": 0,
+"pos": 7,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "mindful drink",
+"vol": 210,
+"kd": 0,
+"pos": 13,
+"url": "/hub/what-is-mindful-drinking-7-habits/"
+},
+{
+"k": "can diabetic drink soda water",
+"vol": 140,
+"kd": 15,
+"pos": 20,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "soda water good for diabetes",
+"vol": 110,
+"kd": 15,
+"pos": 20,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "soda water good for diabetics",
+"vol": 110,
+"kd": 2,
+"pos": 20,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "club soda alcoholic drinks",
+"vol": 110,
+"kd": 0,
+"pos": 12,
+"url": "/product-category/drinks/"
+},
+{
+"k": "day 1 of sobriety",
+"vol": 260,
+"kd": 0,
+"pos": 14,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "alcohol and dreams",
+"vol": 210,
+"kd": 0,
+"pos": 17,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "can diabetic drink soda",
+"vol": 260,
+"kd": 15,
+"pos": 20,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "is soda water good for diabetes",
+"vol": 210,
+"kd": 6,
+"pos": 18,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "witchcraft wine",
+"vol": 210,
+"kd": 0,
+"pos": 17,
+"url": "/hub/trials-temptations-triumphs-wine-witch/"
+},
+{
+"k": "dream of alcohol",
+"vol": 210,
+"kd": 0,
+"pos": 15,
+"url": "/hub/drinking-alcohol-dreams/"
+},
+{
+"k": "is soda water good for diabetics",
+"vol": 210,
+"kd": 6,
+"pos": 19,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "sugars in beer vs wine",
+"vol": 140,
+"kd": 0,
+"pos": 14,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "sugar in beer vs wine",
+"vol": 140,
+"kd": 0,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "sugar in wine vs beer",
+"vol": 140,
+"kd": 0,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "sugar content in beer vs wine",
+"vol": 140,
+"kd": 0,
+"pos": 15,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "sugar content in wine vs beer",
+"vol": 140,
+"kd": 3,
+"pos": 12,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "sugar content wine vs beer",
+"vol": 140,
+"kd": 0,
+"pos": 14,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "alcohol free day",
+"vol": 170,
+"kd": 7,
+"pos": 17,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "alcohol free days",
+"vol": 170,
+"kd": 8,
+"pos": 17,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "alcohol-free day",
+"vol": 170,
+"kd": 7,
+"pos": 17,
+"url": "/hub/day-6-without-alcohol-managing-your-expectations/"
+},
+{
+"k": "sugars in wine vs beer",
+"vol": 140,
+"kd": 9,
+"pos": 15,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "wine vs beer sugar content",
+"vol": 140,
+"kd": 0,
+"pos": 15,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "first day sober",
+"vol": 110,
+"kd": 0,
+"pos": 18,
+"url": "/hub/day-1-give-up-drinking/"
+},
+{
+"k": "quitting drinking and smoking at the same time",
+"vol": 170,
+"kd": 7,
+"pos": 17,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "sugar content beer vs wine",
+"vol": 140,
+"kd": 0,
+"pos": 16,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "alcohol-free days",
+"vol": 170,
+"kd": 8,
+"pos": 19,
+"url": "/hub/day-2-no-booze/"
+},
+{
+"k": "dream about drinking alcohol",
+"vol": 140,
+"kd": 0,
+"pos": 11,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "dream of drinking alcohol",
+"vol": 140,
+"kd": 0,
+"pos": 11,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "dreaming about drinking alcohol",
+"vol": 140,
+"kd": 0,
+"pos": 11,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "stop smoking and drinking at the same time",
+"vol": 170,
+"kd": 11,
+"pos": 12,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "giving up smoking and drinking at the same time",
+"vol": 170,
+"kd": 10,
+"pos": 13,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "stopping smoking and drinking at the same time",
+"vol": 170,
+"kd": 10,
+"pos": 13,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "dreaming about alcohol",
+"vol": 210,
+"kd": 0,
+"pos": 9,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "autumnal drinks",
+"vol": 6600,
+"kd": 4,
+"pos": 8,
+"url": "/hub/autumnal-drinks/"
+},
+{
+"k": "giving up drinking and smoking at the same time",
+"vol": 170,
+"kd": 10,
+"pos": 14,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "dreams of alcohol",
+"vol": 210,
+"kd": 0,
+"pos": 15,
+"url": "/hub/drinking-dreams-what-mean-how-cope/"
+},
+{
+"k": "dreams about alcohol",
+"vol": 210,
+"kd": 0,
+"pos": 13,
+"url": "/hub/drinking-alcohol-dreams/"
+},
+{
+"k": "gay drinking",
+"vol": 480,
+"kd": 0,
+"pos": 3,
+"url": "/hub/lgbtq-life-beyond-gay-drinking-culture/"
+},
+{
+"k": "alcohol burn-off chart",
+"vol": 140,
+"kd": 8,
+"pos": 6,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "quitting alcohol and smoking at the same time",
+"vol": 170,
+"kd": 7,
+"pos": 16,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "quitting smoking and drinking at the same time",
+"vol": 170,
+"kd": 10,
+"pos": 16,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "quit drinking and smoking at the same time",
+"vol": 170,
+"kd": 7,
+"pos": 17,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "quit smoking and drinking at the same time",
+"vol": 170,
+"kd": 12,
+"pos": 17,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "soda water diabetes",
+"vol": 140,
+"kd": 9,
+"pos": 20,
+"url": "/hub/how-choose-drink-diabetic/"
+},
+{
+"k": "quit drinking and smoking same time",
+"vol": 170,
+"kd": 8,
+"pos": 18,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "quit smoking and drinking at same time",
+"vol": 170,
+"kd": 14,
+"pos": 19,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "quit smoking and drinking same time",
+"vol": 170,
+"kd": 16,
+"pos": 19,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "baileys irish cream substitute",
+"vol": 320,
+"kd": 0,
+"pos": 11,
+"url": "/hub/fake-baileys-irish-cream/"
+},
+{
+"k": "what is shandy drink",
+"vol": 2400,
+"kd": 3,
+"pos": 15,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "club carousel nyc",
+"vol": 110,
+"kd": 38,
+"pos": 14,
+"url": "/"
+},
+{
+"k": "pan-galactic gargle blaster",
+"vol": 1000,
+"kd": 5,
+"pos": 11,
+"url": "/hub/h2g2/"
+},
+{
+"k": "how to quit drinking and smoking",
+"vol": 110,
+"kd": 18,
+"pos": 19,
+"url": "/hub/alcohol-and-smoking-change-one-time-or-both-together/"
+},
+{
+"k": "house drinking",
+"vol": 140,
+"kd": 6,
+"pos": 13,
+"url": "/hub/7-reasons-why-we-drink-at-home/"
+},
+{
+"k": "does cooking wine remove the alcohol",
+"vol": 170,
+"kd": 6,
+"pos": 19,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "drink again",
+"vol": 170,
+"kd": 14,
+"pos": 18,
+"url": "/hub/can-i-start-drinking-again-after-a-break/"
+},
+{
+"k": "how not to get drunk",
+"vol": 170,
+"kd": 23,
+"pos": 18,
+"url": "/hub/drink-without-getting-drunk/"
+},
+{
+"k": "does cooking with wine remove the alcohol",
+"vol": 170,
+"kd": 7,
+"pos": 20,
+"url": "/hub/does-alcohol-burn-off-when-you-cook-with-it/"
+},
+{
+"k": "soda for alcohol",
+"vol": 210,
+"kd": 1,
+"pos": 7,
+"url": "/product-category/drinks/"
+},
+{
+"k": "alcohol percentage in shandy",
+"vol": 170,
+"kd": 0,
+"pos": 8,
+"url": "/hub/humble-shandy-underrated/"
+},
+{
+"k": "drink with friend",
+"vol": 320,
+"kd": 0,
+"pos": 9,
+"url": "/hub/sharing-drinks-with-friends/"
+},
+{
+"k": "alcohol sugar calories",
+"vol": 140,
+"kd": 44,
+"pos": 20,
+"url": "/hub/sugar-calories-alcohol-non-alcoholic-drinks/"
+},
+{
+"k": "can alcohol cause asthma attacks",
+"vol": 170,
+"kd": 0,
+"pos": 20,
+"url": "/hub/asthma-drinking-alcohol-trigger-symptoms/"
+}
+],
+"hellosundaymorning.org": [
+{
+"k": "1 month no alcohol before and after",
+"vol": 1900,
+"kd": 23,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "urges",
+"vol": 22200,
+"kd": 6,
+"pos": 4,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "daybreak app",
+"vol": 140,
+"kd": 9,
+"pos": 1,
+"url": "/daybreak-app/"
+},
+{
+"k": "hello sunday morning",
+"vol": 140,
+"kd": 24,
+"pos": 1,
+"url": "/"
+},
+{
+"k": "benefits of no alcohol for 3 months",
+"vol": 140,
+"kd": 8,
+"pos": 1,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "3 months no alcohol weight loss",
+"vol": 320,
+"kd": 10,
+"pos": 2,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alternatives to alcohol",
+"vol": 1600,
+"kd": 10,
+"pos": 8,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "surround yourself with positive people",
+"vol": 1000,
+"kd": 0,
+"pos": 5,
+"url": "/2017/09/12/surround-yourself-positive-people/"
+},
+{
+"k": "no alcohol for a month before and after",
+"vol": 260,
+"kd": 20,
+"pos": 2,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "2 month no alcohol",
+"vol": 720,
+"kd": 10,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol replacement drinks",
+"vol": 1600,
+"kd": 40,
+"pos": 7,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "alcohol substitute drink",
+"vol": 1600,
+"kd": 29,
+"pos": 7,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "sober streak",
+"vol": 880,
+"kd": 43,
+"pos": 8,
+"url": "/2022/02/04/getting-back-on-track-with-your-goal-keeping-up-"
+},
+{
+"k": "3 months no alcohol before and after",
+"vol": 210,
+"kd": 6,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "60 days without alcohol",
+"vol": 480,
+"kd": 10,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol alternatives",
+"vol": 4400,
+"kd": 1,
+"pos": 16,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "2 months sober",
+"vol": 210,
+"kd": 9,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "three months sober",
+"vol": 210,
+"kd": 4,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "two months sober",
+"vol": 210,
+"kd": 12,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "8 weeks no alcohol",
+"vol": 110,
+"kd": 19,
+"pos": 3,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "quit drinking app",
+"vol": 590,
+"kd": 16,
+"pos": 13,
+"url": "/"
+},
+{
+"k": "mindful drinking community",
+"vol": 210,
+"kd": 14,
+"pos": 5,
+"url": "/2024/09/16/what-is-mindful-drinking/"
+},
+{
+"k": "best alternatives to alcohol",
+"vol": 170,
+"kd": 7,
+"pos": 3,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "4 months no alcohol",
+"vol": 260,
+"kd": 9,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "no alcohol for 4 months",
+"vol": 260,
+"kd": 11,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "3 month sober",
+"vol": 210,
+"kd": 6,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "3 months sober",
+"vol": 210,
+"kd": 6,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "sober 3 months",
+"vol": 210,
+"kd": 6,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "one month sobriety",
+"vol": 390,
+"kd": 18,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol free lifestyle",
+"vol": 480,
+"kd": 23,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "no alcohol for 6 weeks",
+"vol": 320,
+"kd": 16,
+"pos": 7,
+"url": "/2019/02/18/ive-learned-halfway-three-months-without-alcohol"
+},
+{
+"k": "quit alcohol app",
+"vol": 480,
+"kd": 16,
+"pos": 15,
+"url": "/"
+},
+{
+"k": "message of hope",
+"vol": 1000,
+"kd": 0,
+"pos": 7,
+"url": "/2023/01/20/messages-of-hope-and-encouragement/"
+},
+{
+"k": "3 months no alcohol",
+"vol": 590,
+"kd": 7,
+"pos": 6,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "22 days no alcohol",
+"vol": 170,
+"kd": 17,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "best alcohol alternatives",
+"vol": 720,
+"kd": 0,
+"pos": 16,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "day 20 no alcohol",
+"vol": 390,
+"kd": 18,
+"pos": 9,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "2 months no alcohol benefits",
+"vol": 110,
+"kd": 20,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "26 days no alcohol",
+"vol": 110,
+"kd": 13,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol app",
+"vol": 320,
+"kd": 23,
+"pos": 15,
+"url": "/"
+},
+{
+"k": "5 months no alcohol",
+"vol": 140,
+"kd": 0,
+"pos": 3,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "drinking log",
+"vol": 140,
+"kd": 26,
+"pos": 12,
+"url": "/drink-tracker/"
+},
+{
+"k": "40 days without alcohol",
+"vol": 320,
+"kd": 12,
+"pos": 6,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "25 days no alcohol",
+"vol": 210,
+"kd": 16,
+"pos": 6,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alternative drinks to alcohol",
+"vol": 590,
+"kd": 7,
+"pos": 11,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "60 days sobriety",
+"vol": 260,
+"kd": 0,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "women who drink wine",
+"vol": 260,
+"kd": 0,
+"pos": 7,
+"url": "/2025/09/24/not-just-a-glass-of-wine-whats-really-driving-mi"
+},
+{
+"k": "one month sober",
+"vol": 390,
+"kd": 21,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "sober sundays",
+"vol": 260,
+"kd": 0,
+"pos": 13,
+"url": "/"
+},
+{
+"k": "alcohol substitute",
+"vol": 1900,
+"kd": 8,
+"pos": 14,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "50 days no alcohol",
+"vol": 260,
+"kd": 11,
+"pos": 6,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "app to stop drinking",
+"vol": 590,
+"kd": 17,
+"pos": 11,
+"url": "/"
+},
+{
+"k": "100 days no alcohol",
+"vol": 320,
+"kd": 7,
+"pos": 9,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol replacement",
+"vol": 880,
+"kd": 21,
+"pos": 11,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "9 days no alcohol",
+"vol": 720,
+"kd": 11,
+"pos": 16,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "best alcohol replacement drink",
+"vol": 320,
+"kd": 21,
+"pos": 7,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "5 months sober",
+"vol": 210,
+"kd": 6,
+"pos": 8,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "5 weeks no alcohol",
+"vol": 210,
+"kd": 12,
+"pos": 8,
+"url": "/2019/02/18/ive-learned-halfway-three-months-without-alcohol"
+},
+{
+"k": "five months sober",
+"vol": 210,
+"kd": 6,
+"pos": 8,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "16 days without alcohol",
+"vol": 320,
+"kd": 18,
+"pos": 12,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "surround yourself with good people",
+"vol": 1000,
+"kd": 0,
+"pos": 13,
+"url": "/2017/09/12/surround-yourself-positive-people/"
+},
+{
+"k": "40 days no alcohol",
+"vol": 320,
+"kd": 15,
+"pos": 6,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "best probiotics for alcohol drinkers",
+"vol": 140,
+"kd": 12,
+"pos": 9,
+"url": "/2025/06/30/sobering-science-can-probiotics-help-with-alcoho"
+},
+{
+"k": "8 months sober",
+"vol": 140,
+"kd": 3,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "surround yourself with people who",
+"vol": 390,
+"kd": 4,
+"pos": 12,
+"url": "/2017/09/12/surround-yourself-positive-people/"
+},
+{
+"k": "alcohol tracker",
+"vol": 170,
+"kd": 41,
+"pos": 10,
+"url": "/drink-tracker/"
+},
+{
+"k": "45 days without alcohol",
+"vol": 170,
+"kd": 8,
+"pos": 8,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "sunday drinker",
+"vol": 320,
+"kd": 2,
+"pos": 4,
+"url": "/"
+},
+{
+"k": "best alternative to alcohol",
+"vol": 170,
+"kd": 19,
+"pos": 6,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "21 days no alcohol",
+"vol": 390,
+"kd": 12,
+"pos": 9,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "21 days without alcohol",
+"vol": 390,
+"kd": 13,
+"pos": 9,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "i have an urge",
+"vol": 110,
+"kd": 0,
+"pos": 3,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "strong urges",
+"vol": 260,
+"kd": 0,
+"pos": 6,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "a message of hope",
+"vol": 210,
+"kd": 4,
+"pos": 17,
+"url": "/2023/01/20/messages-of-hope-and-encouragement/"
+},
+{
+"k": "drink tracker",
+"vol": 140,
+"kd": 39,
+"pos": 5,
+"url": "/drink-tracker/"
+},
+{
+"k": "90 days no alcohol",
+"vol": 480,
+"kd": 0,
+"pos": 18,
+"url": "/2019/11/06/90-day-challenge/"
+},
+{
+"k": "how do you say 10 o'clock in spanish",
+"vol": 110,
+"kd": 0,
+"pos": 12,
+"url": "/2017/06/11/getting-past-im-not-drinking-3/"
+},
+{
+"k": "mindful drinking",
+"vol": 590,
+"kd": 21,
+"pos": 10,
+"url": "/2024/09/16/what-is-mindful-drinking/"
+},
+{
+"k": "one month no alcohol weight loss",
+"vol": 110,
+"kd": 20,
+"pos": 4,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "1000 days sober",
+"vol": 140,
+"kd": 0,
+"pos": 5,
+"url": "/2021/07/07/1000-days-without-alcohol/"
+},
+{
+"k": "50 days sober",
+"vol": 140,
+"kd": 0,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "22 days without alcohol",
+"vol": 170,
+"kd": 22,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "what happens when you stop drinking alcohol for a month",
+"vol": 210,
+"kd": 30,
+"pos": 13,
+"url": "/2024/06/18/what-happens-when-you-stop-drinking/"
+},
+{
+"k": "7 weeks no alcohol",
+"vol": 110,
+"kd": 17,
+"pos": 8,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "15 days sober",
+"vol": 110,
+"kd": 13,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "18 days no alcohol",
+"vol": 320,
+"kd": 12,
+"pos": 8,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol lied to me",
+"vol": 110,
+"kd": 5,
+"pos": 11,
+"url": "/2024/08/31/stuarts-story-how-alcohol-lied-to-meand-its-lyin"
+},
+{
+"k": "21 days of sobriety",
+"vol": 170,
+"kd": 5,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "fighting the urge",
+"vol": 210,
+"kd": 0,
+"pos": 11,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "cavaleri",
+"vol": 210,
+"kd": 2,
+"pos": 16,
+"url": "/2017/10/03/chose-go-dry-music-industry-nathan-cavaleri/"
+},
+{
+"k": "drinking in the morning",
+"vol": 260,
+"kd": 1,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "dry july",
+"vol": 260,
+"kd": 3,
+"pos": 10,
+"url": "/2024/06/21/thinking-about-dry-july/"
+},
+{
+"k": "4 months sober",
+"vol": 170,
+"kd": 6,
+"pos": 11,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "9 months sober",
+"vol": 170,
+"kd": 3,
+"pos": 13,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "23 days no alcohol",
+"vol": 110,
+"kd": 20,
+"pos": 9,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alternative to drinking",
+"vol": 210,
+"kd": 14,
+"pos": 9,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "i have the urge",
+"vol": 110,
+"kd": 0,
+"pos": 5,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "15 days no alcohol",
+"vol": 260,
+"kd": 13,
+"pos": 19,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "3 weeks sober from alcohol",
+"vol": 110,
+"kd": 9,
+"pos": 19,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "best replacement for alcohol",
+"vol": 320,
+"kd": 19,
+"pos": 11,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "eight months sober",
+"vol": 140,
+"kd": 2,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "10 days no alcohol benefits",
+"vol": 260,
+"kd": 19,
+"pos": 20,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "non alcoholic alternatives to alcohol",
+"vol": 210,
+"kd": 6,
+"pos": 17,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "alternative drinks",
+"vol": 170,
+"kd": 0,
+"pos": 12,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "3 weeks sober",
+"vol": 210,
+"kd": 7,
+"pos": 19,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "mindful drink",
+"vol": 210,
+"kd": 0,
+"pos": 5,
+"url": "/2024/09/16/what-is-mindful-drinking/"
+},
+{
+"k": "six months no alcohol",
+"vol": 390,
+"kd": 0,
+"pos": 12,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "weight loss one month no alcohol",
+"vol": 110,
+"kd": 10,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "best alcohol replacement drinks",
+"vol": 320,
+"kd": 19,
+"pos": 15,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "21 days sober",
+"vol": 170,
+"kd": 1,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alternative to alcoholic drinks",
+"vol": 320,
+"kd": 6,
+"pos": 10,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "best alcohol substitutes",
+"vol": 320,
+"kd": 3,
+"pos": 18,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "friends drinking",
+"vol": 140,
+"kd": 0,
+"pos": 7,
+"url": "/2018/03/26/moderate-drinker-friendship-group/"
+},
+{
+"k": "reasons for not drinking",
+"vol": 140,
+"kd": 11,
+"pos": 12,
+"url": "/2019/03/20/excuses-for-not-drinking/"
+},
+{
+"k": "does food sober you up",
+"vol": 210,
+"kd": 12,
+"pos": 19,
+"url": "/2021/09/24/alcohol-in-food-does-this-break-a-sober-streak/"
+},
+{
+"k": "switch alcohol",
+"vol": 110,
+"kd": 1,
+"pos": 9,
+"url": "/2022/06/10/using-your-off-button-to-stop-drinking/"
+},
+{
+"k": "hope and change",
+"vol": 260,
+"kd": 5,
+"pos": 18,
+"url": "/2020/09/23/the-role-of-hope-in-change/"
+},
+{
+"k": "60 days sober",
+"vol": 320,
+"kd": 0,
+"pos": 15,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "af mocktails",
+"vol": 140,
+"kd": 1,
+"pos": 12,
+"url": "/2020/01/22/af-alcohol-free-recipes-from-followers/"
+},
+{
+"k": "does alcohol relieve stress and anxiety",
+"vol": 320,
+"kd": 8,
+"pos": 17,
+"url": "/topics/relieving-stress/"
+},
+{
+"k": "21 days no alcohol benefits",
+"vol": 110,
+"kd": 18,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "6 months sober",
+"vol": 590,
+"kd": 6,
+"pos": 16,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol lied to me book",
+"vol": 170,
+"kd": 0,
+"pos": 13,
+"url": "/2024/08/31/stuarts-story-how-alcohol-lied-to-meand-its-lyin"
+},
+{
+"k": "drinks tracker",
+"vol": 140,
+"kd": 36,
+"pos": 5,
+"url": "/drink-tracker/"
+},
+{
+"k": "change and hope",
+"vol": 260,
+"kd": 0,
+"pos": 13,
+"url": "/2020/09/23/the-role-of-hope-in-change/"
+},
+{
+"k": "two months no alcohol",
+"vol": 720,
+"kd": 10,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "200 days sober",
+"vol": 110,
+"kd": 1,
+"pos": 11,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "7 months sober",
+"vol": 110,
+"kd": 11,
+"pos": 11,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "19 days no alcohol",
+"vol": 110,
+"kd": 18,
+"pos": 12,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alternatives to drinking",
+"vol": 210,
+"kd": 21,
+"pos": 11,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "6 days no alcohol benefits",
+"vol": 140,
+"kd": 10,
+"pos": 16,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "10 months sober",
+"vol": 140,
+"kd": 7,
+"pos": 17,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "drink alternatives to alcohol",
+"vol": 110,
+"kd": 27,
+"pos": 14,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "fight the urge",
+"vol": 110,
+"kd": 0,
+"pos": 19,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "12 days no alcohol benefits",
+"vol": 140,
+"kd": 9,
+"pos": 18,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "15 days no alcohol benefits",
+"vol": 140,
+"kd": 29,
+"pos": 18,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "three weeks no alcohol",
+"vol": 140,
+"kd": 8,
+"pos": 19,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "drinking with friends",
+"vol": 320,
+"kd": 1,
+"pos": 18,
+"url": "/2018/03/26/moderate-drinker-friendship-group/"
+},
+{
+"k": "does drinking relieve stress",
+"vol": 210,
+"kd": 0,
+"pos": 15,
+"url": "/topics/relieving-stress/"
+},
+{
+"k": "weight loss no alcohol one month",
+"vol": 110,
+"kd": 19,
+"pos": 6,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "alcohol reduction app",
+"vol": 110,
+"kd": 33,
+"pos": 19,
+"url": "/"
+},
+{
+"k": "no alcohol weight loss one month",
+"vol": 110,
+"kd": 10,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "does drinking reduce stress",
+"vol": 210,
+"kd": 2,
+"pos": 18,
+"url": "/topics/relieving-stress/"
+},
+{
+"k": "6 month sober",
+"vol": 590,
+"kd": 6,
+"pos": 13,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "how to meditate to clear your mind",
+"vol": 140,
+"kd": 18,
+"pos": 10,
+"url": "/2017/03/08/how-to-meditate-for-a-clear-mind/"
+},
+{
+"k": "18 months sober",
+"vol": 110,
+"kd": 9,
+"pos": 19,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "what is the positive phase of drinking",
+"vol": 170,
+"kd": 5,
+"pos": 16,
+"url": "/2019/09/18/stages-in-reducing-alcohol/"
+},
+{
+"k": "how to stop the urge",
+"vol": 110,
+"kd": 13,
+"pos": 17,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "can alcohol reduce stress",
+"vol": 210,
+"kd": 8,
+"pos": 20,
+"url": "/topics/relieving-stress/"
+},
+{
+"k": "does alcohol reduce stress",
+"vol": 210,
+"kd": 9,
+"pos": 20,
+"url": "/topics/relieving-stress/"
+},
+{
+"k": "30 days no alcohol before and after",
+"vol": 110,
+"kd": 23,
+"pos": 17,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "31 days no alcohol",
+"vol": 110,
+"kd": 20,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "31 days without alcohol",
+"vol": 110,
+"kd": 22,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "how to stop urges",
+"vol": 140,
+"kd": 4,
+"pos": 9,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "how to stop drinking wine every night",
+"vol": 110,
+"kd": 27,
+"pos": 7,
+"url": "/2017/06/11/getting-past-im-not-drinking-3/"
+},
+{
+"k": "free stop drinking app",
+"vol": 140,
+"kd": 18,
+"pos": 18,
+"url": "/"
+},
+{
+"k": "28 days no alcohol",
+"vol": 170,
+"kd": 12,
+"pos": 18,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "28 days without alcohol",
+"vol": 170,
+"kd": 12,
+"pos": 18,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "drinking and music",
+"vol": 140,
+"kd": 0,
+"pos": 17,
+"url": "/2020/09/02/drinking-and-live-music/"
+},
+{
+"k": "going dry",
+"vol": 170,
+"kd": 0,
+"pos": 12,
+"url": "/2022/06/17/going-dry-for-a-month-heres-what-you-need-to-kno"
+},
+{
+"k": "best alcohol alternative drinks",
+"vol": 170,
+"kd": 0,
+"pos": 20,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "40 days sober",
+"vol": 110,
+"kd": 0,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "14 days sober",
+"vol": 110,
+"kd": 0,
+"pos": 18,
+"url": "/2019/02/18/ive-learned-halfway-three-months-without-alcohol"
+},
+{
+"k": "1 year no alcohol",
+"vol": 210,
+"kd": 13,
+"pos": 16,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "how to stop the urges",
+"vol": 140,
+"kd": 0,
+"pos": 6,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "surround yourself",
+"vol": 210,
+"kd": 0,
+"pos": 18,
+"url": "/2017/09/12/surround-yourself-positive-people/"
+},
+{
+"k": "one year no alcohol",
+"vol": 210,
+"kd": 20,
+"pos": 20,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "no alcohol 30 days weight loss",
+"vol": 110,
+"kd": 26,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "probiotics and alcohol",
+"vol": 720,
+"kd": 2,
+"pos": 20,
+"url": "/2025/06/30/sobering-science-can-probiotics-help-with-alcoho"
+},
+{
+"k": "weight loss 30 days no alcohol",
+"vol": 110,
+"kd": 18,
+"pos": 11,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "1 month no alcohol benefits",
+"vol": 140,
+"kd": 34,
+"pos": 18,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "mindfulness drinking",
+"vol": 210,
+"kd": 16,
+"pos": 16,
+"url": "/2024/09/16/what-is-mindful-drinking/"
+},
+{
+"k": "60 days no alcohol",
+"vol": 480,
+"kd": 0,
+"pos": 7,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "no alcohol one month weight loss",
+"vol": 110,
+"kd": 0,
+"pos": 6,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "meditation how to clear your mind",
+"vol": 140,
+"kd": 18,
+"pos": 13,
+"url": "/2017/03/08/how-to-meditate-for-a-clear-mind/"
+},
+{
+"k": "best alcohol alternative drink",
+"vol": 170,
+"kd": 0,
+"pos": 20,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "30 days no alcohol weight loss",
+"vol": 110,
+"kd": 29,
+"pos": 17,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "sober day 6",
+"vol": 110,
+"kd": 0,
+"pos": 18,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "urges to",
+"vol": 210,
+"kd": 0,
+"pos": 5,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "stop drinking app",
+"vol": 480,
+"kd": 16,
+"pos": 12,
+"url": "/"
+},
+{
+"k": "non alcoholic substitute",
+"vol": 110,
+"kd": 7,
+"pos": 19,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "6 months no alcohol",
+"vol": 390,
+"kd": 11,
+"pos": 9,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "apps to quit drinking",
+"vol": 480,
+"kd": 11,
+"pos": 15,
+"url": "/"
+},
+{
+"k": "quitting alcohol app",
+"vol": 480,
+"kd": 17,
+"pos": 15,
+"url": "/"
+},
+{
+"k": "stop drinking apps",
+"vol": 480,
+"kd": 8,
+"pos": 17,
+"url": "/"
+},
+{
+"k": "drinking after work",
+"vol": 170,
+"kd": 3,
+"pos": 3,
+"url": "/2018/08/06/5-steps-to-breaking-your-after-work-drink-habit/"
+},
+{
+"k": "app to quit drinking",
+"vol": 480,
+"kd": 7,
+"pos": 20,
+"url": "/"
+},
+{
+"k": "no alcohol for 6 months",
+"vol": 390,
+"kd": 11,
+"pos": 10,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "non alcoholic alternative",
+"vol": 480,
+"kd": 8,
+"pos": 16,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "drink log",
+"vol": 140,
+"kd": 5,
+"pos": 12,
+"url": "/drink-tracker/"
+},
+{
+"k": "1 month sober",
+"vol": 390,
+"kd": 16,
+"pos": 5,
+"url": "/2020/12/29/changes-in-our-bodies-when-we-quit-alcohol-after"
+},
+{
+"k": "sober sunday",
+"vol": 260,
+"kd": 3,
+"pos": 8,
+"url": "/"
+},
+{
+"k": "clearing your mind meditation",
+"vol": 210,
+"kd": 0,
+"pos": 7,
+"url": "/2017/03/08/how-to-meditate-for-a-clear-mind/"
+},
+{
+"k": "good alternative to alcohol",
+"vol": 720,
+"kd": 20,
+"pos": 12,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "non alcohol alternatives",
+"vol": 480,
+"kd": 1,
+"pos": 16,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "how to meditate and clear your mind",
+"vol": 170,
+"kd": 18,
+"pos": 7,
+"url": "/2017/03/08/how-to-meditate-for-a-clear-mind/"
+},
+{
+"k": "know your limit",
+"vol": 390,
+"kd": 8,
+"pos": 10,
+"url": "/2017/06/11/getting-past-im-not-drinking-4/"
+},
+{
+"k": "meditation clearing your mind",
+"vol": 170,
+"kd": 2,
+"pos": 9,
+"url": "/2017/03/08/how-to-meditate-for-a-clear-mind/"
+},
+{
+"k": "replacement for alcohol",
+"vol": 1900,
+"kd": 21,
+"pos": 14,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "women drink wine",
+"vol": 260,
+"kd": 6,
+"pos": 18,
+"url": "/2025/09/24/not-just-a-glass-of-wine-whats-really-driving-mi"
+},
+{
+"k": "strongly urges",
+"vol": 260,
+"kd": 0,
+"pos": 10,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "good substitutes for alcohol",
+"vol": 320,
+"kd": 7,
+"pos": 17,
+"url": "/alcohol-alternatives/"
+},
+{
+"k": "fight the urges",
+"vol": 110,
+"kd": 0,
+"pos": 11,
+"url": "/topics/managing-urges/"
+},
+{
+"k": "drink after work",
+"vol": 170,
+"kd": 0,
+"pos": 5,
+"url": "/2018/08/06/5-steps-to-breaking-your-after-work-drink-habit/"
+},
+{
+"k": "sober tools",
+"vol": 14800,
+"kd": 10,
+"pos": 8,
+"url": "/wp-content/uploads/2021/12/My_Sober_Toolbox_mobile%E2%80%93"
+},
+{
+"k": "how to clear your mind for meditation",
+"vol": 140,
+"kd": 16,
+"pos": 14,
+"url": "/2017/03/08/how-to-meditate-for-a-clear-mind/"
+}
+]
+}

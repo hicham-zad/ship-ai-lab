@@ -75,14 +75,10 @@ export const ARTICLES: Article[] = [
     quickAnswer:
       'Inject under the skin of the abdomen, thigh or upper arm, and rotate the site. The Mounjaro and Zepbound labels say to rotate sites with each dose, and to have another person inject the back of the upper arm [[mounLabel]][[zepLabel]]. The Wegovy label also says to rotate with each dose [[wegLabel]]. The Ozempic label says to use a different injection site each week when injecting in the same body region [[ozLabel]]. None of the labels prescribe a specific rotation order, so the planner below is an example pattern, not a medical rule.',
     kicker: 'Injection sites',
-    keywords: [
-      'glp-1 injection site rotation',
+    keywords: ['glp-1 injection site rotation',
       'glp-1 injection site rotation chart',
       'tirzepatide injection sites',
-      'semaglutide injection sites',
-      'where to inject ozempic',
-      'injection site tracker',
-    ],
+      'injection site tracker'],
     sources: ['mounLabel', 'zepLabel', 'wegLabel', 'ozLabel'],
     sections: [
       {
@@ -179,7 +175,7 @@ export const ARTICLES: Article[] = [
     quickAnswer:
       'Zepbound (tirzepatide) is injected subcutaneously once weekly in the abdomen or thigh, or in the back of the upper arm if another person gives the injection [[zepLabel]]. The label says to rotate injection sites with each dose [[zepLabel]]. It can be taken at any time of day, with or without meals [[zepLabel]]. Your pen, vial or KwikPen has its own Instructions for Use, so ask your pharmacist or prescriber to show you the technique for your presentation.',
     kicker: 'Zepbound',
-    keywords: ['zepbound injection sites', 'tirzepatide injection sites', 'where to inject zepbound', 'zepbound injection site rotation', 'zepbound injection locations'],
+    keywords: ['zepbound injection sites', 'where to inject zepbound', 'zepbound injection site rotation', 'zepbound injection locations'],
     sources: ['zepLabel'],
     sections: [
       {
@@ -260,7 +256,7 @@ export const ARTICLES: Article[] = [
     quickAnswer:
       'Mounjaro (tirzepatide) is injected subcutaneously once weekly in the abdomen or thigh, or in the back of the upper arm if another person gives the injection [[mounLabel]]. The label says to rotate injection sites with each dose [[mounLabel]]. If you also use insulin, inject them separately and never mix them. The same body region is acceptable but the injections should not be adjacent [[mounLabel]].',
     kicker: 'Mounjaro',
-    keywords: ['mounjaro injection sites', 'where to inject mounjaro', 'tirzepatide injection sites', 'mounjaro injection site rotation', 'mounjaro injection locations'],
+    keywords: ['mounjaro injection sites', 'where to inject mounjaro', 'mounjaro injection site rotation', 'mounjaro injection locations'],
     sources: ['mounLabel'],
     sections: [
       {
@@ -586,7 +582,7 @@ export const ARTICLES: Article[] = [
     quickAnswer:
       'Wegovy injection starts at 0.25 mg once weekly and steps every 4 weeks: 0.5 mg in weeks 5 to 8, 1 mg in weeks 9 to 12 and 1.7 mg in weeks 13 to 16, then a maintenance dose from week 17 [[wegLabel]]. For weight reduction in adults the maintenance dose is 1.7 mg or 2.4 mg (recommended), and 7.2 mg may be used after at least 4 weeks on 2.4 mg when more weight reduction is clinically indicated [[wegLabel]]. Wegovy tablets start at 1.5 mg daily and reach 25 mg from day 91 [[wegLabel]].',
     kicker: 'Dose chart',
-    keywords: ['wegovy dosing schedule', 'wegovy dose chart', 'wegovy missed dose', 'wegovy tablets dose', 'wegovy 7.2 mg', 'oral wegovy'],
+    keywords: ['wegovy dosing schedule', 'wegovy dose chart', 'wegovy tablets dose', 'wegovy 7.2 mg'],
     sources: ['wegLabel'],
     sections: [
       {
@@ -774,15 +770,15 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'nerra-app',
-    metaTitle: 'Nerra: Private GLP-1 Tracker App for iPhone and Android (Facts and Pricing)',
+    metaTitle: 'Nerra: Private GLP-1 Tracker App (Android Now, iPhone Soon)',
     metaDescription:
-      'Nerra is a private GLP-1 tracker for iPhone and Android: doses, injection sites, weight and check-ins. No account, no cloud, one-time purchase. What it does, what it does not, and who it suits.',
-    h1: 'Nerra: a private GLP-1 tracker for iPhone and Android',
+      'Nerra is a private GLP-1 tracker, on Android now with iPhone coming soon: doses, injection sites, weight and check-ins. No account, no cloud, one-time purchase. What it does, what it does not, and who it suits.',
+    h1: 'Nerra: a private GLP-1 tracker for Android, with iPhone coming soon',
     dek: 'A plain fact sheet: what Nerra is, who makes it, what is free, what it will never do, and where it is not the right choice.',
     quickAnswer:
-      'Nerra is a GLP-1 companion app for iPhone and Android made by Hicham Zaidi. It tracks the doses you enter, injection sites, weight and body measurements, and daily check-ins for nausea, appetite and energy. It has no account and no cloud, so your data stays on your phone. The core logging is free and Nerra Lifetime is a single one-time purchase with no subscription. It is not a medical device and never calculates or suggests a dose. It is available on the App Store and Google Play, in English and German.',
+      'Nerra is a GLP-1 companion app for Android, with an iPhone version coming soon, made by Hicham Zaidi. It tracks the doses you enter, injection sites, weight and body measurements, and daily check-ins for nausea, appetite and energy. It has no account and no cloud, so your data stays on your phone. The core logging is free and Nerra Lifetime is a single one-time purchase with no subscription. It is not a medical device and never calculates or suggests a dose. It is available on the App Store and Google Play, in English and German.',
     kicker: 'About Nerra',
-    keywords: ['nerra app', 'glp-1 tracker app', 'private glp-1 tracker', 'glp-1 tracker no account', 'injection tracker app', 'ozempic tracker app', 'shotsy alternative'],
+    keywords: ['nerra app', 'private glp-1 tracker', 'glp-1 tracker no account', 'injection tracker app'],
     sources: [],
     sections: [
       {
@@ -793,17 +789,17 @@ export const ARTICLES: Article[] = [
             t: 'table',
             head: ['', 'Nerra'],
             rows: [
-              ['What it is', 'A GLP-1 companion app for iPhone and Android'],
+              ['What it is', 'A GLP-1 companion app for Android, with iPhone coming soon'],
               ['Maker', 'Hicham Zaidi, independent developer'],
-              ['Status', 'Available on the App Store and Google Play'],
+              ['Status', 'On Google Play now. The iPhone version is coming soon'],
               ['Languages', 'English and German'],
-              ['Platforms', 'iPhone and Android'],
+              ['Platforms', 'Android now, iPhone coming soon'],
               ['Account', 'None. No sign-up and no login'],
               ['Data storage', 'On your device only. No cloud, no ads and no trackers'],
               ['Price', 'Free to start. Nerra Lifetime is a single one-time purchase with no subscription'],
               ['Medical status', 'Not a medical device. Does not give medical advice'],
             ],
-            caption: 'From the Nerra product page and legal pages. Check the App Store listing for the price at launch.',
+            caption: 'From the Nerra product page and legal pages. Check the store listing for the current price.',
           },
         ],
       },
@@ -866,11 +862,11 @@ export const ARTICLES: Article[] = [
       },
     ],
     faqs: [
-      { q: 'What is Nerra?', a: 'A private GLP-1 companion app for iPhone and Android that tracks doses you enter, injection sites, weight and check-ins, with no account and no cloud.' },
+      { q: 'What is Nerra?', a: 'A private GLP-1 companion app, on Android now with iPhone coming soon, that tracks doses you enter, injection sites, weight and check-ins, with no account and no cloud.' },
       { q: 'Is Nerra free?', a: 'Core logging is free. Nerra Lifetime is a single one-time purchase with no subscription that unlocks the calendar, check-ins, charts, measurements and the doctor report.' },
-      { q: 'Does Nerra need an account or the cloud?', a: 'No. There is no account and no cloud. Your doses, weight and check-ins stay on your iPhone.' },
+      { q: 'Does Nerra need an account or the cloud?', a: 'No. There is no account and no cloud. Your doses, weight and check-ins stay on your phone.' },
       { q: 'Does Nerra tell me what dose to take?', a: 'No. You enter the dose your prescriber gave you. Nerra never calculates or suggests a dose.' },
-      { q: 'Is Nerra on Android?', a: 'Yes. Nerra is on Google Play for Android and on the App Store for iPhone.' },
+      { q: 'Is Nerra on Android?', a: 'Yes. Nerra is on Google Play for Android. The iPhone version is coming soon.' },
       { q: 'Who makes Nerra?', a: 'Hicham Zaidi, an independent developer.' },
     ],
     related: ['best-glp-1-tracker-apps', 'shotsy-alternative', 'glp-1-injection-site-rotation', 'glp-1-missed-dose'],
@@ -1175,7 +1171,7 @@ export const ARTICLES: Article[] = [
               ['GlucoPal', '4.8, 3.2K ratings [[asGlucoPal]]', 'Free with in-app purchases: Pro weekly $12.99, yearly $29.99 and $49.99 [[asGlucoPal]]', 'Six languages. iPhone, Mac, Apple Vision [[asGlucoPal]]', 'Yes, in the Pro tier [[asGlucoPal]]'],
               ['Glippy', '4.8, 435 ratings [[asGlippy]]', 'Listed as free [[asGlippy]]', 'English. iPhone, iOS 16.4 or later [[asGlippy]]', 'No claim shown [[asGlippy]]'],
               ['GLP-1 Logbook', 'Not shown [[asLogbook]]', 'Free, with a $3.99 in-app purchase to remove ads [[asLogbook]]', 'English. iPhone, iPad, Mac, Apple Vision [[asLogbook]]', 'Yes, an estimated level curve, described as illustrative [[asLogbook]]'],
-              ['Nerra (ours)', 'No ratings yet. New on the App Store and Google Play', 'Free core logging. Nerra Lifetime is a single one-time purchase, no subscription', 'English and German. iPhone and Android', 'No. You enter the dose your prescriber gave you and Nerra never calculates or suggests one'],
+              ['Nerra (ours)', 'No ratings yet. On Google Play now, App Store coming soon', 'Free core logging. Nerra Lifetime is a single one-time purchase, no subscription', 'English and German. Android now, iPhone coming soon', 'No. You enter the dose your prescriber gave you and Nerra never calculates or suggests one'],
             ],
             caption: 'US App Store listings retrieved 6 October 2026. Nerra row is from the Nerra product page.',
           },
@@ -1236,7 +1232,7 @@ export const ARTICLES: Article[] = [
       },
     ],
     faqs: [
-      { q: 'What is the best GLP-1 tracker app?', a: 'It depends. Shotsy and MeAgain have the most ratings (33K and 36K at 4.8 stars). Glippy and GLP-1 Logbook are free. Nerra is a private, one-time-purchase option on the App Store and Google Play.' },
+      { q: 'What is the best GLP-1 tracker app?', a: 'It depends. Shotsy and MeAgain have the most ratings (33K and 36K at 4.8 stars). Glippy and GLP-1 Logbook are free. Nerra is a private, one-time-purchase option on Google Play, with an iPhone version coming soon.' },
       { q: 'Are GLP-1 tracker apps free?', a: 'Several are free to download with in-app purchases or subscriptions. Glippy is listed as free and GLP-1 Logbook is free with a $3.99 option to remove ads. Check each listing for current prices.' },
       { q: 'Do GLP-1 tracker apps work for Ozempic, Mounjaro, Wegovy and Zepbound?', a: 'The apps compared here describe support for these medicines. Shotsy lists Ozempic, Wegovy, Mounjaro, Zepbound and others. Check the listing for your medicine.' },
       { q: 'Is there a GLP-1 tracker with no account?', a: 'Nerra has no account and no cloud, and keeps data on your iPhone. It is not on the App Store yet.' },
@@ -1336,7 +1332,7 @@ export const ARTICLES: Article[] = [
     faqs: [
       { q: 'How much does Shotsy cost?', a: 'It is free to download with in-app purchases. The listing shows monthly subscriptions at $9.99, $14.99 and $19.99 and yearly at $39.99 and $59.99, as of 6 October 2026.' },
       { q: 'What is the best free alternative to Shotsy?', a: 'Glippy is listed as free, and GLP-1 Logbook is free with a $3.99 option to remove ads. Check the listings for current terms.' },
-      { q: 'Is there a Shotsy alternative without a subscription?', a: 'Nerra uses a one-time Lifetime purchase with no subscription, and is on the App Store and Google Play.' },
+      { q: 'Is there a Shotsy alternative without a subscription?', a: 'Nerra uses a one-time Lifetime purchase with no subscription, and is on Google Play with an iPhone version coming soon.' },
       { q: 'Is there a Shotsy alternative with no medication level estimates?', a: 'Glippy shows no such claim in its listing, and Nerra never estimates levels or suggests a dose.' },
       { q: 'Can Nerra import my Shotsy data?', a: 'We have not built an import. Nerra supports data export from its own app.' },
     ],
@@ -1717,6 +1713,589 @@ export const ARTICLES: Article[] = [
     ],
   },
 
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'wegovy-vs-ozempic',
+    metaTitle: 'Wegovy vs Ozempic: Same Drug, Different Labels (What Differs)',
+    metaDescription:
+      'Wegovy and Ozempic both contain semaglutide. What the labels say differs: approved uses, dose steps, highest doses, missed dose rules and trial side effect rates.',
+    h1: 'Wegovy vs Ozempic: same drug, different labels',
+    dek: 'Both contain semaglutide. The labels differ in what each is approved for, how the dose steps up, how high it goes and what to do after a missed dose.',
+    quickAnswer:
+      'Wegovy and Ozempic contain the same active ingredient, semaglutide, and both are made by Novo Nordisk [[wegLabel]][[ozLabel]]. They are separate products with separate labels. Ozempic is approved to improve blood sugar control in adults with type 2 diabetes and to lower cardiovascular and kidney risks in that group [[ozLabel]]. Wegovy is approved for weight reduction and long-term maintenance, to reduce cardiovascular risk in adults with established heart disease and obesity or overweight, and for a form of liver disease called MASH [[wegLabel]]. Ozempic’s dose steps end at 2 mg weekly, and Wegovy injection is usually maintained at 2.4 mg [[ozLabel]][[wegLabel]]. The Wegovy label says using it with other semaglutide products is not recommended [[wegLabel]].',
+    kicker: 'Compare',
+    keywords: ['wegovy vs ozempic', 'ozempic vs wegovy', 'is wegovy the same as ozempic', 'difference between wegovy and ozempic', 'what is the difference between ozempic and wegovy', 'is semaglutide the same as ozempic', 'is ozempic and wegovy the same'],
+    sources: ['ozLabel', 'wegLabel'],
+    sections: [
+      {
+        id: 'table',
+        h2: 'Wegovy and Ozempic side by side',
+        blocks: [
+          { t: 'callout', kind: 'note', title: 'Read this first', x: PRESCRIBER },
+          {
+            t: 'table',
+            head: ['', 'Ozempic', 'Wegovy'],
+            rows: [
+              ['Active ingredient', 'Semaglutide [[ozLabel]]', 'Semaglutide [[wegLabel]]'],
+              ['Approved uses (US label)', 'Improve blood sugar control in adults with type 2 diabetes. Reduce major cardiovascular events in adults with type 2 diabetes and established cardiovascular disease. Reduce the risk of sustained eGFR decline, end-stage kidney disease and cardiovascular death in adults with type 2 diabetes and chronic kidney disease [[ozLabel]]', 'Injection: reduce major cardiovascular events in adults with established cardiovascular disease and obesity or overweight. Reduce excess body weight and maintain weight reduction in adults and in children 12 and older with obesity, and in adults with overweight and a weight-related condition. Treat noncirrhotic MASH with moderate to advanced fibrosis (accelerated approval). Tablets: cardiovascular risk reduction and weight reduction in adults [[wegLabel]]'],
+              ['Starting dose', '0.25 mg once weekly, then 0.5 mg after 4 weeks [[ozLabel]]', '0.25 mg once weekly, then steps every 4 weeks [[wegLabel]]'],
+              ['Highest dose on the label', '2 mg once weekly, only if more blood sugar control is needed after at least 4 weeks on 1 mg [[ozLabel]]', 'Injection maintenance is usually 2.4 mg once weekly, and a 7.2 mg strength is listed [[wegLabel]]'],
+              ['Missed dose', 'Give it within 5 days of the missed dose [[ozLabel]]', 'If the next dose is more than 2 days away, give it as soon as possible. If it is less than 2 days away, skip it. After 2 or more missed doses in a row, restart the dose steps at a lower dose [[wegLabel]]'],
+              ['Forms', 'Weekly pens and single-dose prefilled syringes [[ozLabel]]', 'Weekly injection (pens and syringes) and daily tablets [[wegLabel]]'],
+            ],
+            caption: 'US prescribing information: Ozempic (05/2026) and Wegovy (06/2026), read in full on 22 October 2026. Wegovy’s dose steps are on the Wegovy dosing schedule page.',
+          },
+        ],
+      },
+      {
+        id: 'why',
+        h2: 'Why one medicine has two names',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Each brand was tested and approved for its own use, at its own doses, so each has its own label. Ozempic’s label is built around type 2 diabetes. Wegovy’s is built around weight and cardiovascular risk. The molecule is the same, so the two share warnings. Both labels carry a boxed warning about thyroid C-cell tumors [[ozLabel]][[wegLabel]].',
+          },
+          {
+            t: 'p',
+            x: 'Because the labels are separate, so are the dose steps. Ozempic stops at 0.25, 0.5, 1 and 2 mg [[ozLabel]]. Wegovy injection steps through 0.25, 0.5, 1 and 1.7 mg to a maintenance dose, usually 2.4 mg [[wegLabel]]. A dose of one is not a like-for-like swap for a dose of the other. Only your prescriber can say how to move between them, and the Wegovy label’s switching section covers moving between Wegovy injection and Wegovy tablets, not Ozempic [[wegLabel]].',
+          },
+        ],
+      },
+      {
+        id: 'se',
+        h2: 'Side effects in each label’s trials',
+        blocks: [
+          {
+            t: 'table',
+            head: ['Reported in trials', 'Ozempic 1 mg', 'Placebo (Ozempic trials)', 'Wegovy 2.4 mg', 'Placebo (Wegovy trials)'],
+            rows: [
+              ['Nausea', '20.3% [[ozLabel]]', '6.1% [[ozLabel]]', '44% [[wegLabel]]', '16% [[wegLabel]]'],
+              ['Vomiting', '9.2% [[ozLabel]]', '2.3% [[ozLabel]]', '24% [[wegLabel]]', '6% [[wegLabel]]'],
+              ['Diarrhea', '8.8% [[ozLabel]]', '1.9% [[ozLabel]]', '30% [[wegLabel]]', '16% [[wegLabel]]'],
+              ['Constipation', '3.1% [[ozLabel]]', '1.5% [[ozLabel]]', '24% [[wegLabel]]', '11% [[wegLabel]]'],
+              ['Abdominal pain', '5.7% [[ozLabel]]', '4.6% [[ozLabel]]', '20% [[wegLabel]]', '10% [[wegLabel]]'],
+            ],
+            caption: 'Percentages are from different trials in different groups of people (type 2 diabetes for Ozempic, obesity or overweight for Wegovy), so do not read one column against the other as a head-to-head result. Both labels list stomach and bowel effects as the most common.',
+          },
+          {
+            t: 'p',
+            x: 'What the table does show is the pattern: in each trial, stomach and bowel effects were more common on the medicine than on placebo, and the labels advise stepping the dose up gradually to reduce them [[ozLabel]][[wegLabel]]. For the full side effect picture, see the [GLP-1 side effects guide](/nerra/glp-1-side-effects).',
+          },
+        ],
+      },
+      {
+        id: 'weight',
+        h2: 'Is Ozempic approved for weight loss?',
+        blocks: [
+          {
+            t: 'p',
+            x: 'No. The Ozempic label’s approved uses are blood sugar control in type 2 diabetes and the cardiovascular and kidney uses in that group. Weight reduction is not among them [[ozLabel]]. Wegovy is the semaglutide label with a weight reduction indication [[wegLabel]]. A prescriber can choose to prescribe a medicine for a use that is not on its label, and that is a decision between you and them. This page only reports what the labels say.',
+          },
+        ],
+      },
+      {
+        id: 'both',
+        h2: 'Can you use both?',
+        blocks: [
+          {
+            t: 'p',
+            x: 'The Wegovy label says that using it together with other semaglutide-containing products, or with any other GLP-1 receptor agonist, is not recommended [[wegLabel]]. Ozempic and Wegovy are both semaglutide, so taking both would double up on the same ingredient. If you have been prescribed one and are unsure about the other, ask your prescriber before you inject anything.',
+          },
+        ],
+      },
+      CTA_DOSES_SECTION(),
+    ],
+    faqs: [
+      { q: 'Is Wegovy the same as Ozempic?', a: 'They contain the same active ingredient, semaglutide, and are both made by Novo Nordisk, but they are separate products with separate labels, uses and dose steps.' },
+      { q: 'Is semaglutide the same as Ozempic?', a: 'Ozempic is a brand of semaglutide. Wegovy is another. The active ingredient is the same, and the labels differ.' },
+      { q: 'What is the difference between Ozempic and Wegovy?', a: 'Ozempic is approved for type 2 diabetes and related cardiovascular and kidney risk. Wegovy is approved for weight reduction, cardiovascular risk reduction in adults with heart disease and obesity or overweight, and MASH. Their dose steps, highest doses and missed dose rules differ.' },
+      { q: 'Which is stronger, Wegovy or Ozempic?', a: 'The labels list different dose ranges: Ozempic’s steps end at 2 mg weekly, while Wegovy injection is usually maintained at 2.4 mg. They are approved for different uses, and only your prescriber can set your dose.' },
+      { q: 'Can I take Ozempic and Wegovy together?', a: 'The Wegovy label says using it with other semaglutide-containing products is not recommended. Ask your prescriber before using both.' },
+      { q: 'Do Ozempic and Wegovy have the same side effects?', a: 'Both labels list stomach and bowel effects as the most common, and both carry a boxed warning about thyroid C-cell tumors. The percentages come from different trials, so they are not a head-to-head comparison.' },
+    ],
+    related: ['semaglutide-dose-chart', 'wegovy-dosing-schedule', 'glp-1-missed-dose', 'glp-1-side-effects', 'wegovy-pill'],
+    shotsAfter: 'track',
+    shots: [
+      { file: 'medications', alt: 'Nerra medications screen with filters for Mounjaro, Wegovy and Ozempic and a weekly pen card', title: 'Nerra medications screen', caption: 'Nerra lets you pick the medicine you were prescribed and keeps a separate log for it. Sample data.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'mounjaro-vs-ozempic',
+    metaTitle: 'Mounjaro vs Ozempic: Labels and the SURPASS-2 Head-to-Head Trial',
+    metaDescription:
+      'Mounjaro (tirzepatide) vs Ozempic (semaglutide) for type 2 diabetes: how they work, dose steps, missed dose rules, and what the SURPASS-2 head-to-head trial found.',
+    h1: 'Mounjaro vs Ozempic: what the labels and the SURPASS-2 trial show',
+    dek: 'Two weekly injections for type 2 diabetes with different active ingredients. Here is how the labels differ and what the one large head-to-head trial reported.',
+    quickAnswer:
+      'Mounjaro contains tirzepatide, which activates both GIP and GLP-1 receptors. Ozempic contains semaglutide, which activates GLP-1 receptors [[mounLabel]][[ozLabel]]. Both are weekly injections approved for type 2 diabetes [[mounLabel]][[ozLabel]]. In SURPASS-2, a 40-week trial of 1,879 adults with type 2 diabetes, tirzepatide 5, 10 and 15 mg lowered HbA1c by 2.01, 2.24 and 2.30 percentage points, against 1.86 for semaglutide 1 mg, and body weight fell more on tirzepatide [[surpass2]]. The trial was open-label, funded by Eli Lilly, and used semaglutide 1 mg, not the 2 mg dose the Ozempic label now allows [[surpass2]][[ozLabel]].',
+    kicker: 'Compare',
+    keywords: ['mounjaro vs ozempic', 'ozempic vs mounjaro', 'is mounjaro better than ozempic', 'tirzepatide vs ozempic', 'is tirzepatide the same as ozempic', 'mounjaro or ozempic'],
+    sources: ['mounLabel', 'ozLabel', 'surpass2'],
+    sections: [
+      {
+        id: 'table',
+        h2: 'Mounjaro and Ozempic side by side',
+        blocks: [
+          { t: 'callout', kind: 'note', title: 'Read this first', x: PRESCRIBER },
+          {
+            t: 'table',
+            head: ['', 'Mounjaro', 'Ozempic'],
+            rows: [
+              ['Active ingredient', 'Tirzepatide, a GIP and GLP-1 receptor agonist [[mounLabel]]', 'Semaglutide, a GLP-1 receptor agonist [[ozLabel]]'],
+              ['Approved uses (US label)', 'Improve blood sugar control in adults and in children 10 and older with type 2 diabetes. Reduce major cardiovascular events in adults with type 2 diabetes at high risk for them [[mounLabel]]', 'Improve blood sugar control in adults with type 2 diabetes. Reduce major cardiovascular events in adults with type 2 diabetes and established cardiovascular disease. Reduce the risk of sustained eGFR decline, end-stage kidney disease and cardiovascular death in adults with type 2 diabetes and chronic kidney disease [[ozLabel]]'],
+              ['Starting dose', '2.5 mg once weekly [[mounLabel]]', '0.25 mg once weekly, then 0.5 mg after 4 weeks [[ozLabel]]'],
+              ['Dose steps', 'Increase in 2.5 mg steps after at least 4 weeks on the current dose, if more blood sugar control is needed [[mounLabel]]', 'To 1 mg, then 2 mg, each after at least 4 weeks on the previous dose, if more blood sugar control is needed [[ozLabel]]'],
+              ['Highest dose', '15 mg once weekly in adults, 10 mg in children [[mounLabel]]', '2 mg once weekly [[ozLabel]]'],
+              ['Missed dose', 'As soon as possible within 4 days (96 hours). After 4 days, skip it [[mounLabel]]', 'Within 5 days of the missed dose [[ozLabel]]'],
+              ['Changing your injection day', 'Allowed if the two doses are at least 3 days (72 hours) apart [[mounLabel]]', 'Allowed if the two doses are more than 2 days (48 hours) apart [[ozLabel]]'],
+              ['Most common reactions (5% or more)', 'Nausea, diarrhea, decreased appetite, vomiting, constipation, indigestion and abdominal pain [[mounLabel]]', 'Nausea, vomiting, diarrhea, abdominal pain and constipation [[ozLabel]]'],
+            ],
+            caption: 'US prescribing information: Mounjaro (08/2026) and Ozempic (05/2026), read in full on 22 October 2026.',
+          },
+        ],
+      },
+      {
+        id: 'trial',
+        h2: 'What SURPASS-2 found',
+        blocks: [
+          {
+            t: 'p',
+            x: 'SURPASS-2 is the head-to-head trial the two companies’ labels do not give you. It randomised 1,879 adults with type 2 diabetes and an average starting HbA1c of 8.28% to tirzepatide 5, 10 or 15 mg or to semaglutide 1 mg, once weekly, for 40 weeks. The main result was the change in HbA1c [[surpass2]].',
+          },
+          {
+            t: 'table',
+            head: ['Result at 40 weeks', 'Tirzepatide 5 mg', 'Tirzepatide 10 mg', 'Tirzepatide 15 mg', 'Semaglutide 1 mg'],
+            rows: [
+              ['Change in HbA1c (percentage points)', '-2.01', '-2.24', '-2.30', '-1.86'],
+              ['Difference from semaglutide', '-0.15', '-0.39', '-0.45', 'Comparison'],
+              ['Body weight difference from semaglutide', '-1.9 kg', '-3.6 kg', '-5.5 kg', 'Comparison'],
+              ['Nausea', '17 to 22% across tirzepatide doses', '', '', '18%'],
+              ['Diarrhea', '13 to 16% across tirzepatide doses', '', '', '12%'],
+              ['Vomiting', '6 to 10% across tirzepatide doses', '', '', '8%'],
+              ['Serious adverse events', '5 to 7% across tirzepatide doses', '', '', '3%'],
+            ],
+            caption: 'SURPASS-2 [[surpass2]]. Tirzepatide at every dose was noninferior and superior to semaglutide for HbA1c. Low blood sugar below 54 mg/dL was reported in 0.2% to 1.7% of tirzepatide patients and 0.4% of semaglutide patients.',
+          },
+          {
+            t: 'p',
+            x: 'In plain terms, tirzepatide lowered HbA1c and weight more than semaglutide 1 mg in this trial, and stomach and bowel effects were the most common problems on both, mostly mild to moderate [[surpass2]].',
+          },
+        ],
+      },
+      {
+        id: 'read',
+        h2: 'How to read that result',
+        blocks: [
+          {
+            t: 'ul',
+            items: [
+              '**The comparator was semaglutide 1 mg.** The Ozempic label now includes a 2 mg dose, which was not in this trial [[surpass2]][[ozLabel]].',
+              '**It was open-label,** so patients and doctors knew which medicine was being used, and it was funded by Eli Lilly, which makes tirzepatide [[surpass2]].',
+              '**It lasted 40 weeks** and measured blood sugar and weight, not long-term outcomes such as heart attacks [[surpass2]].',
+              '**It is an average across 1,879 people.** It cannot tell you which medicine will suit you, your other conditions, your budget or your insurance.',
+            ],
+          },
+          {
+            t: 'p',
+            x: 'So the honest answer to “is Mounjaro better than Ozempic?” is that tirzepatide did better than semaglutide 1 mg on HbA1c and weight in one company-funded trial, with more serious adverse events reported on tirzepatide (5 to 7% against 3%) [[surpass2]]. Which one is right for a given person is a prescriber’s decision.',
+          },
+        ],
+      },
+      {
+        id: 'weight',
+        h2: 'What about weight loss?',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Mounjaro’s label covers type 2 diabetes. The same active ingredient, tirzepatide, is sold as Zepbound for weight reduction. Ozempic’s label also does not list weight reduction as a use, and semaglutide for weight is sold as Wegovy [[mounLabel]][[ozLabel]]. For the weight-loss comparison, read [semaglutide vs tirzepatide](/nerra/semaglutide-vs-tirzepatide), and for the two semaglutide brands, [Wegovy vs Ozempic](/nerra/wegovy-vs-ozempic).',
+          },
+        ],
+      },
+      CTA_DOSES_SECTION(),
+    ],
+    faqs: [
+      { q: 'Is Mounjaro better than Ozempic?', a: 'In SURPASS-2, a 40-week open-label trial funded by Eli Lilly, tirzepatide lowered HbA1c and body weight more than semaglutide 1 mg in adults with type 2 diabetes. Serious adverse events were reported in 5 to 7% on tirzepatide and 3% on semaglutide. The right choice for you is your prescriber’s decision.' },
+      { q: 'Is tirzepatide the same as Ozempic?', a: 'No. Ozempic contains semaglutide. Tirzepatide is the active ingredient in Mounjaro and Zepbound, and it activates both GIP and GLP-1 receptors.' },
+      { q: 'What is the difference between Mounjaro and Ozempic?', a: 'Different active ingredients, different dose steps, a higher maximum dose on Mounjaro (15 mg against 2 mg), and slightly different missed dose windows: 4 days for Mounjaro and 5 days for Ozempic.' },
+      { q: 'Can I switch from Ozempic to Mounjaro?', a: 'Neither label gives a conversion between them. Switching, and the dose to start at, is a decision for your prescriber.' },
+      { q: 'Which has fewer side effects, Mounjaro or Ozempic?', a: 'In SURPASS-2 the most common effects were stomach and bowel effects on both. Nausea was 17 to 22% on tirzepatide and 18% on semaglutide 1 mg. Serious adverse events were 5 to 7% and 3%.' },
+      { q: 'Is Mounjaro approved for weight loss?', a: 'The Mounjaro label covers type 2 diabetes. Tirzepatide for weight reduction is sold as Zepbound.' },
+    ],
+    related: ['tirzepatide-dose-chart', 'semaglutide-dose-chart', 'mounjaro-injection-sites', 'ozempic-injection-sites', 'glp-1-missed-dose'],
+    shotsAfter: 'track',
+    shots: [
+      { file: 'medications', alt: 'Nerra medication card for a weekly Mounjaro pen showing the dose the user entered', title: 'Dose you enter in Nerra', caption: 'You enter the dose your prescriber gave you, and Nerra never calculates or suggests one. Sample data.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'semaglutide-vs-tirzepatide',
+    metaTitle: 'Semaglutide vs Tirzepatide: Brands, Uses and the SURMOUNT-5 Trial',
+    metaDescription:
+      'Semaglutide (Ozempic, Wegovy) vs tirzepatide (Mounjaro, Zepbound): which brand is which, what each is approved for, and what the 72-week SURMOUNT-5 head-to-head trial found.',
+    h1: 'Semaglutide vs tirzepatide: brands, approved uses and the SURMOUNT-5 trial',
+    dek: 'Four brand names, two active ingredients. Here is which is which, what each label covers, and what the one large head-to-head weight trial reported.',
+    quickAnswer:
+      'Semaglutide is sold as Ozempic and Wegovy. Tirzepatide is sold as Mounjaro and Zepbound [[ozLabel]][[wegLabel]][[mounLabel]][[zepLabel]]. For weight, the head-to-head trial is SURMOUNT-5: 751 adults with obesity and no type 2 diabetes took the maximum tolerated dose of tirzepatide (10 or 15 mg) or semaglutide (1.7 or 2.4 mg) for 72 weeks. Weight changed by -20.2% on tirzepatide and -13.7% on semaglutide, and waist circumference by -18.4 cm and -13.0 cm [[surmount5]]. The trial was open-label and funded by Eli Lilly, which makes tirzepatide [[surmount5]].',
+    kicker: 'Compare',
+    keywords: ['semaglutide vs tirzepatide', 'tirzepatide vs semaglutide', 'tirzepatide vs semaglutide for weight loss', 'is tirzepatide better than semaglutide', 'tirzepatide vs semaglutide side effects', 'wegovy vs mounjaro', 'mounjaro vs wegovy', 'zepbound vs wegovy', 'tirzepatide vs mounjaro'],
+    sources: ['ozLabel', 'wegLabel', 'mounLabel', 'zepLabel', 'surmount5'],
+    sections: [
+      {
+        id: 'brands',
+        h2: 'Which brand is which',
+        blocks: [
+          { t: 'callout', kind: 'note', title: 'Read this first', x: PRESCRIBER },
+          {
+            t: 'table',
+            head: ['Brand', 'Active ingredient', 'What the US label covers'],
+            rows: [
+              ['Ozempic', 'Semaglutide [[ozLabel]]', 'Type 2 diabetes: blood sugar control, cardiovascular and kidney risk [[ozLabel]]'],
+              ['Wegovy', 'Semaglutide [[wegLabel]]', 'Weight reduction and maintenance, cardiovascular risk in adults with heart disease and obesity or overweight, and MASH with moderate to advanced fibrosis (injection) [[wegLabel]]'],
+              ['Mounjaro', 'Tirzepatide [[mounLabel]]', 'Type 2 diabetes: blood sugar control and cardiovascular risk in adults at high risk [[mounLabel]]'],
+              ['Zepbound', 'Tirzepatide [[zepLabel]]', 'Weight reduction and maintenance in adults with obesity, or with overweight and a weight-related condition, and moderate to severe obstructive sleep apnea in adults with obesity [[zepLabel]]'],
+            ],
+            caption: 'US prescribing information read in full on 22 October 2026: Ozempic (05/2026), Wegovy (06/2026), Mounjaro and Zepbound (08/2026).',
+          },
+          {
+            t: 'p',
+            x: 'So Mounjaro and Zepbound are the same medicine under two labels, as are Ozempic and Wegovy. The two molecules work differently: semaglutide activates the GLP-1 receptor, while tirzepatide activates both the GIP and GLP-1 receptors [[ozLabel]][[mounLabel]]. If you came here for “Wegovy vs Mounjaro” or “Zepbound vs Wegovy”, the comparison that matters for weight is Wegovy (semaglutide) against Zepbound (tirzepatide), and the table above gives each label’s approved uses.',
+          },
+        ],
+      },
+      {
+        id: 'trial',
+        h2: 'What SURMOUNT-5 found',
+        blocks: [
+          {
+            t: 'p',
+            x: 'SURMOUNT-5 randomised 751 adults with obesity and without type 2 diabetes, 1 to 1, to the maximum tolerated dose of tirzepatide (10 mg or 15 mg) or semaglutide (1.7 mg or 2.4 mg), injected once weekly for 72 weeks. The main measure was the percent change in weight [[surmount5]].',
+          },
+          {
+            t: 'table',
+            head: ['At 72 weeks', 'Tirzepatide', 'Semaglutide'],
+            rows: [
+              ['Average weight change', '-20.2% (95% CI -21.4 to -19.1)', '-13.7% (95% CI -14.9 to -12.6)'],
+              ['Average waist change', '-18.4 cm', '-13.0 cm'],
+              ['Weight loss of 10%, 15%, 20% or 25% or more', 'More likely on tirzepatide', 'Less likely'],
+              ['Most common adverse events', 'Stomach and bowel, mostly mild to moderate, mainly during dose steps', 'Same pattern'],
+            ],
+            caption: 'SURMOUNT-5 [[surmount5]]. The difference in weight and waist circumference was statistically significant (P<0.001).',
+          },
+        ],
+      },
+      {
+        id: 'read',
+        h2: 'How to read that result',
+        blocks: [
+          {
+            t: 'ul',
+            items: [
+              '**It was open-label and funded by Eli Lilly,** the maker of tirzepatide [[surmount5]].',
+              '**Everyone took the maximum tolerated dose,** which for semaglutide meant 1.7 mg or 2.4 mg. The Wegovy label also lists a 7.2 mg strength, which this trial did not test [[surmount5]][[wegLabel]].',
+              '**It covers adults with obesity and no type 2 diabetes.** For people with type 2 diabetes, see [Mounjaro vs Ozempic](/nerra/mounjaro-vs-ozempic).',
+              '**Averages hide a wide range.** Some people on each medicine lost more or less than the average, and the trial cannot say which you will be.',
+              '**Weight is one outcome.** Labels also differ on uses: Wegovy has a cardiovascular and a MASH indication, and Zepbound has one for sleep apnea [[wegLabel]][[zepLabel]].',
+            ],
+          },
+          {
+            t: 'p',
+            x: 'The fair summary is that tirzepatide produced greater average weight and waist reductions than semaglutide at the doses tested in this trial [[surmount5]]. Whether that matters for you depends on your health, your tolerance, your goals and what your prescriber and insurer will do. It is not a recommendation for either.',
+          },
+        ],
+      },
+      {
+        id: 'doses',
+        h2: 'How the dose steps differ',
+        blocks: [
+          {
+            t: 'table',
+            head: ['', 'Wegovy injection', 'Zepbound'],
+            rows: [
+              ['Starting dose', '0.25 mg once weekly [[wegLabel]]', '2.5 mg once weekly for 4 weeks [[zepLabel]]'],
+              ['Step schedule', 'Steps every 4 weeks [[wegLabel]]', 'Increase in 2.5 mg steps after at least 4 weeks [[zepLabel]]'],
+              ['Maintenance for weight', '1.7 mg or 2.4 mg (2.4 recommended), with 7.2 mg an option [[wegLabel]]', '5 mg, 10 mg or 15 mg [[zepLabel]]'],
+              ['Missed dose', 'If the next dose is more than 2 days away, give it as soon as possible; if less, skip it [[wegLabel]]', 'As soon as possible within 4 days (96 hours); after 4 days, skip it [[zepLabel]]'],
+            ],
+            caption: 'Doses are label figures, not advice. Your prescriber sets your dose. Full ladders are on the Wegovy dosing schedule and tirzepatide dose chart pages.',
+          },
+          {
+            t: 'p',
+            x: 'Details are on the [Wegovy dosing schedule](/nerra/wegovy-dosing-schedule) and the [tirzepatide dose chart](/nerra/tirzepatide-dose-chart), and the [missed dose checker](/nerra/glp-1-missed-dose) applies each label’s rule.',
+          },
+        ],
+      },
+      {
+        id: 'same',
+        h2: 'What the two ingredients share',
+        blocks: [
+          {
+            t: 'p',
+            x: 'All four labels carry a boxed warning about thyroid C-cell tumors, and all list stomach and bowel effects among the most common reactions [[ozLabel]][[wegLabel]][[mounLabel]][[zepLabel]]. Neither ingredient is a substitute for medical advice about whether it suits you. The [GLP-1 side effects guide](/nerra/glp-1-side-effects) lists the trial percentages from each label.',
+          },
+        ],
+      },
+      CTA_DOSES_SECTION(),
+    ],
+    faqs: [
+      { q: 'What is the difference between semaglutide and tirzepatide?', a: 'Semaglutide (Ozempic, Wegovy) activates the GLP-1 receptor. Tirzepatide (Mounjaro, Zepbound) activates both the GIP and GLP-1 receptors. Their labels, dose steps and approved uses differ.' },
+      { q: 'Is tirzepatide better than semaglutide for weight loss?', a: 'In SURMOUNT-5, a 72-week open-label trial funded by Eli Lilly in 751 adults with obesity and no diabetes, weight fell 20.2% on tirzepatide and 13.7% on semaglutide at the maximum tolerated doses. Which is right for a person is a prescriber’s decision.' },
+      { q: 'Is Mounjaro the same as tirzepatide?', a: 'Yes. Mounjaro and Zepbound both contain tirzepatide. Mounjaro is labeled for type 2 diabetes and Zepbound for weight reduction and sleep apnea.' },
+      { q: 'Is Wegovy better than Mounjaro?', a: 'They are labeled for different uses. Wegovy is semaglutide for weight and cardiovascular risk, and Mounjaro is tirzepatide for type 2 diabetes. For weight, the closer comparison is Wegovy against Zepbound, covered in SURMOUNT-5.' },
+      { q: 'Do tirzepatide and semaglutide have different side effects?', a: 'In SURMOUNT-5 the most common adverse events were stomach and bowel effects in both groups, mostly mild to moderate and mainly during dose steps. Both ingredients carry a boxed warning about thyroid C-cell tumors.' },
+      { q: 'Can I switch from semaglutide to tirzepatide?', a: 'The labels do not give a conversion between them. Switching, and the dose to start at, is for your prescriber.' },
+    ],
+    related: ['wegovy-vs-ozempic', 'mounjaro-vs-ozempic', 'tirzepatide-dose-chart', 'semaglutide-dose-chart', 'glp-1-side-effects'],
+    shotsAfter: 'track',
+    shots: [
+      { file: 'progress', alt: 'Nerra progress screen with a weight chart and weekly shot history', title: 'Progress in Nerra', caption: 'Weight and shot history on one screen, kept on your iPhone. Sample data.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ added 2026-10-23: competitor app-intent pages */
+  {
+    slug: 'shotsy-app-cost',
+    metaTitle: 'Is Shotsy Free? Shotsy App Cost and Subscriptions (2026)',
+    metaDescription:
+      'Shotsy is free to download. Its US App Store listing shows subscriptions at $9.99 or $14.99 a month and $39.99 to $59.99 a year (23 October 2026). What you get, how to cancel, and cheaper options.',
+    h1: 'Is Shotsy free? What the Shotsy GLP-1 tracker costs',
+    dek: 'Shotsy is free to download, but its listing sells monthly and yearly subscriptions. Here are the listed prices, dated, what the app does, and how to cancel.',
+    quickAnswer:
+      'Shotsy is free to download with in-app purchases. On 23 October 2026 its US App Store listing showed monthly subscriptions at $9.99 and $14.99 and yearly ones at $39.99, $49.99 and $59.99 [[asShotsyOct]]. The listing does not say which features need a subscription, so check the paywall in the app before you pay. Shotsy is rated 4.8 from about 34K ratings and the listing says it is only for iPhone [[asShotsyOct]].',
+    kicker: 'Pricing',
+    keywords: ['is shotsy free', 'shotsy app cost', 'shotsy subscription', 'shotsy price', 'how much is shotsy', 'shotsy app', 'shotsy premium'],
+    sources: ['asShotsyOct', 'asMeAgainOct'],
+    sections: [
+      {
+        id: 'disclosure',
+        h2: 'Disclosure',
+        blocks: [
+          {
+            t: 'callout',
+            kind: 'disclosure',
+            title: 'We make Nerra',
+            x: 'We build Nerra, a competing GLP-1 tracker, so we are not neutral. Every fact about Shotsy here comes from its US App Store listing, read on 23 October 2026 and linked. We have not tested Shotsy. Prices change and differ by country.',
+          },
+        ],
+      },
+      {
+        id: 'prices',
+        h2: 'What Shotsy lists',
+        blocks: [
+          {
+            t: 'p',
+            x: 'The listing labels Shotsy "Free" with in-app purchases, and shows ten purchase lines that boil down to five distinct prices [[asShotsyOct]]. Apple shows every price a developer has set up, including older or test offers, so you may only see some of them in the app.',
+          },
+          {
+            t: 'table',
+            head: ['Plan on the listing', 'Price', 'Per year'],
+            rows: [
+              ['Monthly', '$9.99 [[asShotsyOct]]', '$119.88 if paid for 12 months'],
+              ['Monthly', '$14.99 [[asShotsyOct]]', '$179.88 if paid for 12 months'],
+              ['Yearly', '$39.99 [[asShotsyOct]]', '$39.99'],
+              ['Yearly', '$49.99 [[asShotsyOct]]', '$49.99'],
+              ['Yearly', '$59.99 [[asShotsyOct]]', '$59.99'],
+            ],
+            caption: 'US App Store in-app purchase list, read 23 October 2026. Per-year figures are plain arithmetic.',
+          },
+          {
+            t: 'p',
+            x: 'The cheapest yearly price is about a third of paying $9.99 every month for a year. If you plan to track for the whole course of treatment, compare the yearly plans before you start a monthly one.',
+          },
+        ],
+      },
+      {
+        id: 'what',
+        h2: 'What Shotsy does',
+        blocks: [
+          {
+            t: 'ul',
+            items: [
+              'Logs injections and daily pills for Ozempic, Wegovy, the Wegovy pill, Mounjaro, Zepbound, Foundayo, Rybelsus, Saxenda, Victoza and Trulicity [[asShotsyOct]].',
+              'Tracks side effects, weight, calories, protein and water, and supports several medications on separate schedules [[asShotsyOct]].',
+              'Sends reminders and countdowns to the next dose [[asShotsyOct]].',
+              'Shows estimated medication level charts that it says are based on peer-reviewed clinical data [[asShotsyOct]].',
+              'Imports weight, calories, protein and water from Apple Health [[asShotsyOct]].',
+              'Stores data on your device and syncs it with iCloud, and its privacy label lists health, user content, usage and diagnostics data as not linked to you [[asShotsyOct]].',
+            ],
+          },
+          {
+            t: 'p',
+            x: 'That is a deep feature set, and the rating suggests many people like it. The question this page answers is only what it costs.',
+          },
+        ],
+      },
+      {
+        id: 'cancel',
+        h2: 'How to cancel a Shotsy subscription',
+        blocks: [
+          {
+            t: 'ol',
+            items: [
+              'On your iPhone, open Settings and tap your name.',
+              'Tap Subscriptions, then Shotsy.',
+              'Tap Cancel Subscription. Deleting the app does not cancel it.',
+              'Before you leave, export or note the dose history you want to keep. Data does not move between tracker apps.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'others',
+        h2: 'How the price compares',
+        blocks: [
+          {
+            t: 'table',
+            head: ['App', 'Price model', 'Platforms'],
+            rows: [
+              ['Shotsy', 'Free, subscriptions $9.99 to $59.99 [[asShotsyOct]]', 'iPhone only [[asShotsyOct]]'],
+              ['MeAgain', 'Free, in-app purchases from $14.99 to $119.99 [[asMeAgainOct]]', 'iPhone (App Store) [[asMeAgainOct]]'],
+              ['Nerra (ours)', 'Free core logging, one-time Lifetime purchase, no subscription', 'Android now, iPhone coming soon'],
+            ],
+            caption: 'US App Store listings read 23 October 2026. For six trackers side by side, see our best GLP-1 tracker apps guide.',
+          },
+          {
+            t: 'p',
+            x: 'If you would rather pay once, Nerra’s core dose log, reminders and injection site rotation are free, and Lifetime is a single purchase. It never estimates medication levels or suggests a dose, and it has no account or cloud.',
+          },
+        ],
+      },
+      CTA_DOSES_SECTION(),
+      {
+        id: 'fit',
+        h2: 'Is Nerra right for you?',
+        blocks: [{ t: 'fit' }],
+      },
+    ],
+    faqs: [
+      { q: 'Is Shotsy free?', a: 'It is free to download with in-app purchases. The listing shows monthly subscriptions at $9.99 and $14.99 and yearly ones at $39.99, $49.99 and $59.99, as of 23 October 2026.' },
+      { q: 'How much is Shotsy a year?', a: 'The yearly plans on the US listing are $39.99, $49.99 and $59.99. Paying $9.99 monthly for 12 months comes to $119.88.' },
+      { q: 'Which Shotsy features are free?', a: 'The App Store listing does not say which features need a subscription. Open the paywall inside the app to see what your plan includes.' },
+      { q: 'Is Shotsy on Android?', a: 'Its App Store listing says it is only for iPhone, and we did not find it on Google Play when we searched on 23 October 2026.' },
+      { q: 'How do I cancel Shotsy?', a: 'On iPhone, go to Settings, tap your name, then Subscriptions, Shotsy and Cancel Subscription. Deleting the app does not cancel it.' },
+      { q: 'Is there a GLP-1 tracker without a subscription?', a: 'Nerra uses a one-time Lifetime purchase with free core logging. It is on Google Play now, with an iPhone version coming soon.' },
+    ],
+    related: ['shotsy-alternative', 'best-glp-1-tracker-apps', 'nerra-app', 'wegovy-app'],
+    shotsAfter: 'track',
+    shots: [
+      { file: 'dashboard', alt: 'Nerra GLP-1 tracker dashboard with the next dose date and recent logs', title: 'Nerra GLP-1 tracker', caption: 'Nerra: free core logging and a one-time purchase, no subscription. Sample data.' },
+      { file: 'progress', alt: 'Nerra progress screen with a weight trend chart', title: 'Nerra progress', caption: 'Weight and measurements over time. Sample data.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: 'wegovy-app',
+    metaTitle: 'Wegovy App: Novo Nordisk’s WeGoTogether vs GLP-1 Trackers (2026)',
+    metaDescription:
+      'Is there an official Wegovy app? Yes: WeGoTogether by Novo Nordisk, free on iPhone and iPad. What it does, what its privacy label says, and how it compares with GLP-1 trackers.',
+    h1: 'Is there a Wegovy app? WeGoTogether and the alternatives',
+    dek: 'Novo Nordisk, the maker of Wegovy, publishes a free tracking and support app called WeGoTogether. Here is what it does, what it collects, and when a general GLP-1 tracker fits better.',
+    quickAnswer:
+      'Yes. The official Wegovy app is WeGoTogether® from Novo Nordisk, free on the US App Store for iPhone and iPad with no in-app purchases [[asWeGoTogether]]. It lets you log your dose, set check-in reminders, see weekly progress charts and read support content such as how to take your medicine and staying on top of refills [[asWeGoTogether]]. On 23 October 2026 it was rated 3.0 from 62 ratings [[asWeGoTogether]]. Third-party trackers such as Shotsy cover several GLP-1 medicines in one app [[asShotsyOct]].',
+    kicker: 'Apps',
+    keywords: ['wegovy app', 'official wegovy app', 'wegotogether app', 'wegovy tracker app', 'wegovy tracking app', 'novo nordisk wegovy app', 'app for wegovy'],
+    sources: ['asWeGoTogether', 'asShotsyOct', 'asMeAgainOct'],
+    sections: [
+      {
+        id: 'disclosure',
+        h2: 'Disclosure',
+        blocks: [
+          {
+            t: 'callout',
+            kind: 'disclosure',
+            title: 'We make Nerra',
+            x: 'We build Nerra, an independent GLP-1 tracker, so we are not neutral. Facts about WeGoTogether and the other apps come from their US App Store listings, read on 23 October 2026 and linked. We are not affiliated with Novo Nordisk. This page is not medical advice.',
+          },
+        ],
+      },
+      {
+        id: 'what',
+        h2: 'What WeGoTogether is',
+        blocks: [
+          {
+            t: 'p',
+            x: 'WeGoTogether® is published on the App Store by Novo Nordisk A/S and describes itself as a tracking and support app designed for people starting Wegovy® [[asWeGoTogether]]. It is free, with no in-app purchases listed, needs iOS 17 or later, runs on iPhone and iPad, and is available in English and 25 other languages [[asWeGoTogether]].',
+          },
+          {
+            t: 'ul',
+            items: [
+              '**Tracking.** Log your dose, schedule check-in reminders and track when you take your medication [[asWeGoTogether]].',
+              '**Progress.** Charts show where you started and where you are each week [[asWeGoTogether]].',
+              '**Support content.** Articles on how to take your medicine, staying on top of refills, handling tricky social situations and building habits [[asWeGoTogether]].',
+            ],
+          },
+          {
+            t: 'p',
+            x: 'If you used the older WeGoTogether web portal, the listing says you need a new account in the app, and that passwords and data from the portal will not transfer, though you can import historical data by hand [[asWeGoTogether]].',
+          },
+        ],
+      },
+      {
+        id: 'privacy',
+        h2: 'What the WeGoTogether privacy label says',
+        blocks: [
+          {
+            t: 'p',
+            x: 'The app’s App Store privacy label lists health data, contact info (physical address, email address, name and phone number), identifiers and usage data as linked to your identity, and crash and performance diagnostics as not linked to you [[asWeGoTogether]]. It does not list any data used to track you across other companies’ apps [[asWeGoTogether]]. Privacy labels are written by the developer and Apple does not verify them.',
+          },
+          {
+            t: 'p',
+            x: 'That is normal for an app with an account run by a drug maker. It matters if you would prefer your dose log not to be tied to your name and address.',
+          },
+        ],
+      },
+      {
+        id: 'compare',
+        h2: 'WeGoTogether vs third-party GLP-1 trackers',
+        blocks: [
+          {
+            t: 'table',
+            head: ['App', 'Made by', 'Medicines', 'Price', 'App Store rating'],
+            rows: [
+              ['WeGoTogether®', 'Novo Nordisk [[asWeGoTogether]]', 'Built for Wegovy [[asWeGoTogether]]', 'Free, no in-app purchases [[asWeGoTogether]]', '3.0 from 62 [[asWeGoTogether]]'],
+              ['Shotsy', 'Shotsy Co. [[asShotsyOct]]', 'Ten GLP-1 brands, injections and pills [[asShotsyOct]]', 'Free, subscriptions $9.99 to $59.99 [[asShotsyOct]]', '4.8 from about 34K [[asShotsyOct]]'],
+              ['MeAgain', 'Dots Future Technologies [[asMeAgainOct]]', 'GLP-1 medicines', 'Free, in-app purchases $14.99 to $119.99 [[asMeAgainOct]]', '4.8 from about 39K [[asMeAgainOct]]'],
+              ['Nerra (ours)', 'Independent developer', 'Ozempic, Wegovy, Mounjaro, Zepbound and more', 'Free core, one-time Lifetime purchase', 'Android now, iPhone soon'],
+            ],
+            caption: 'US App Store listings read 23 October 2026. Ratings and prices change.',
+          },
+          { t: 'h3', x: 'When the official app fits' },
+          {
+            t: 'p',
+            x: 'If you take Wegovy only, want content written by its maker, and are comfortable with an account, WeGoTogether is free and built for exactly that [[asWeGoTogether]].',
+          },
+          { t: 'h3', x: 'When a general tracker fits better' },
+          {
+            t: 'p',
+            x: 'If you might switch medicine, take more than one, or want to track injection sites and side effects in detail, a general tracker covers that in one place. Shotsy, for example, lists ten GLP-1 brands [[asShotsyOct]]. If you want no account at all, Nerra keeps everything on your phone and never suggests a dose.',
+          },
+        ],
+      },
+      CTA_DOSES_SECTION(),
+      {
+        id: 'fit',
+        h2: 'Is Nerra right for you?',
+        blocks: [{ t: 'fit' }],
+      },
+    ],
+    faqs: [
+      { q: 'Is there an official Wegovy app?', a: 'Yes. Novo Nordisk publishes WeGoTogether®, a free tracking and support app for people starting Wegovy, on the US App Store for iPhone and iPad.' },
+      { q: 'Is the WeGoTogether app free?', a: 'Yes. The App Store lists it as free, with no in-app purchases, as of 23 October 2026.' },
+      { q: 'Is WeGoTogether on Android?', a: 'We did not find it on Google Play when we searched on 23 October 2026. Check Novo Nordisk’s own site for the current list.' },
+      { q: 'Does my WeGoTogether portal data move to the app?', a: 'No. The listing says passwords and data from the old web portal will not transfer, but you can import historical data by hand.' },
+      { q: 'Can a Wegovy app tell me my dose?', a: 'It should not replace your prescriber. Your dose and schedule come from your prescriber and the Wegovy label. Nerra never calculates or suggests a dose.' },
+    ],
+    related: ['how-to-inject-wegovy', 'wegovy-dosing-schedule', 'best-glp-1-tracker-apps', 'shotsy-app-cost'],
+    shotsAfter: 'track',
+    shots: [
+      { file: 'medications', alt: 'Nerra medications screen with Wegovy, Ozempic and Mounjaro options', title: 'Nerra medications', caption: 'Pick the medicine you were prescribed, Wegovy or another. Sample data.' },
+      { file: 'dashboard', alt: 'Nerra GLP-1 tracker dashboard with the next dose date', title: 'Nerra dashboard', caption: 'Your own dose history and the next dose date. Sample data.' },
+    ],
+  },
 ];
 
 export function getArticle(slug: string) {

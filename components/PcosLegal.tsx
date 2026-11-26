@@ -45,6 +45,18 @@ export function PcosShell({ badge, title, subtitle, children, wide }: ShellProps
         <div className={wide ? 'nr-body nr-body-wide' : 'nr-body'}>{children}</div>
 
         <footer className="nr-footer">
+          <p className="pcx-foot-tools">
+            <Link href="/pcos/do-i-have-pcos-quiz">PCOS quiz</Link> · <Link href="/pcos/endometriosis-quiz">Endometriosis quiz</Link> ·{' '}
+            <Link href="/pcos/ferriman-gallwey-score">Ferriman-Gallwey score</Link> · <Link href="/pcos/homa-ir-calculator">HOMA-IR</Link> ·{' '}
+            <Link href="/pcos/free-androgen-index-calculator">Free androgen index</Link> · <Link href="/pcos/lh-fsh-ratio-calculator">LH:FSH ratio</Link> ·{' '}
+            <Link href="/pcos/late-period-check">Late period</Link> · <Link href="/pcos/pcos-pregnancy-test">Pregnancy test timing</Link> ·{' '}
+            <Link href="/pcos/period-blood-clots">Period clots (PBAC)</Link> · <Link href="/pcos/period-every-2-weeks">Cycle check</Link> ·{' '}
+            <Link href="/pcos/pcos-hair-loss">PCOS hair loss</Link> · <Link href="/pcos/pcos-facial-hair">PCOS facial hair</Link> ·{' '}
+            <Link href="/pcos/getting-pregnant-with-pcos">Getting pregnant with PCOS</Link> · <Link href="/pcos/best-diet-for-pcos">Best diet for PCOS</Link> ·{' '}
+            <Link href="/pcos/polycystic-ovaries-meaning">Polycystic ovaries</Link> · <Link href="/pcos/pcos-vs-endometriosis">PCOS vs endometriosis</Link> ·{' '}
+            <Link href="/pcos/adenomyosis-vs-fibroids">Adenomyosis vs fibroids</Link> · <Link href="/pcos/pcos-new-name-pmos">PCOS new name (PMOS)</Link> ·{' '}
+            <Link href="/pcos/best-pcos-apps">Best PCOS apps</Link>
+          </p>
           <p>
             © {new Date().getFullYear()} Hicham Zaidi · Ship AI Solutions LLC ·{' '}
             <Link href="/pcos/privacy-policy">Privacy</Link> · <Link href="/pcos/terms-of-service">Terms</Link> ·{' '}
@@ -74,6 +86,18 @@ export function PcosShellBare({ children }: { children: ReactNode }) {
       </nav>
       {children}
       <footer className="nr-footer">
+        <p className="pcx-foot-tools">
+          <Link href="/pcos/do-i-have-pcos-quiz">PCOS quiz</Link> · <Link href="/pcos/endometriosis-quiz">Endometriosis quiz</Link> ·{' '}
+          <Link href="/pcos/ferriman-gallwey-score">Ferriman-Gallwey score</Link> · <Link href="/pcos/homa-ir-calculator">HOMA-IR</Link> ·{' '}
+          <Link href="/pcos/free-androgen-index-calculator">Free androgen index</Link> · <Link href="/pcos/lh-fsh-ratio-calculator">LH:FSH ratio</Link> ·{' '}
+          <Link href="/pcos/late-period-check">Late period</Link> · <Link href="/pcos/pcos-pregnancy-test">Pregnancy test timing</Link> ·{' '}
+          <Link href="/pcos/period-blood-clots">Period clots (PBAC)</Link> · <Link href="/pcos/period-every-2-weeks">Cycle check</Link> ·{' '}
+          <Link href="/pcos/pcos-hair-loss">PCOS hair loss</Link> · <Link href="/pcos/pcos-facial-hair">PCOS facial hair</Link> ·{' '}
+          <Link href="/pcos/getting-pregnant-with-pcos">Getting pregnant with PCOS</Link> · <Link href="/pcos/best-diet-for-pcos">Best diet for PCOS</Link> ·{' '}
+          <Link href="/pcos/polycystic-ovaries-meaning">Polycystic ovaries</Link> · <Link href="/pcos/pcos-vs-endometriosis">PCOS vs endometriosis</Link> ·{' '}
+          <Link href="/pcos/adenomyosis-vs-fibroids">Adenomyosis vs fibroids</Link> · <Link href="/pcos/pcos-new-name-pmos">PCOS new name (PMOS)</Link> ·{' '}
+          <Link href="/pcos/best-pcos-apps">Best PCOS apps</Link>
+        </p>
         <p>
           © {new Date().getFullYear()} Hicham Zaidi · Ship AI Solutions LLC ·{' '}
           <Link href="/pcos/privacy-policy">Privacy</Link> · <Link href="/pcos/terms-of-service">Terms</Link> ·{' '}

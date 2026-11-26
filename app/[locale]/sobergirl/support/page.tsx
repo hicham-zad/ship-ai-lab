@@ -3,14 +3,14 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Support | Sober Girl',
+  title: 'Support and Help | Sober Girl Sobriety Tracker',
   description:
     'Get help with the Sober Girl app. Contact support, find answers to common questions, and manage your subscription.',
   alternates: {
     canonical: 'https://shipailab.com/sobergirl/support',
   },
   openGraph: {
-    title: 'Support | Sober Girl',
+    title: 'Support and Help | Sober Girl Sobriety Tracker',
     description:
       'Get help with the Sober Girl app. Contact support and find answers to common questions.',
     url: 'https://shipailab.com/sobergirl/support',

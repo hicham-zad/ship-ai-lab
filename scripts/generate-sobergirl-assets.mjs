@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { createRequire } from 'node:module';
 
 const OUT = path.resolve('public/sobergirl');
 const ICON = path.resolve('public/sobergirl-icon.png');
@@ -463,7 +464,11 @@ ${text}
 };
 
 const icon = await sharp(ICON).resize(64, 64).png().toBuffer();
+// Guides with an info hero (Article.heroImage) get their picture and OG card from generate-sobergirl-pseo-assets.mjs.
+const jiti = createRequire(import.meta.url)('jiti')(path.resolve('.') + '/', { alias: { '@': path.resolve('.') } });
+const INFO = new Set(jiti('./data/sobergirl/articles.ts').ARTICLES.filter((x) => x.heroImage).map((x) => x.slug));
 for (const a of ASSETS) {
+  if (INFO.has(a.slug)) { console.log('skip (info hero)', a.slug); continue; }
   fs.writeFileSync(path.join(OUT, `${a.slug}-hero.svg`), hero(a));
   const png = await sharp(Buffer.from(og(a))).png().toBuffer();
   // brand icon beside the wordmark, bottom-left

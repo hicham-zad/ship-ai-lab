@@ -1,16 +1,20 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { BottomLinks, PCOS_UPDATED, PcosContactCard, PcosShell, Section, Toc } from '@/components/PcosLegal';
 
 export const metadata: Metadata = {
   title: 'Terms of Service | PCOS & Endo Tracker',
-  description: 'Terms of Service for PCOS & Endo Tracker.',
+  description: 'Terms of Service for PCOS & Endo Tracker: who can use the app, subscriptions and refunds, the medical disclaimer, and your responsibilities.',
   alternates: { canonical: 'https://shipailab.com/pcos/terms-of-service' },
   openGraph: {
     title: 'Terms of Service | PCOS & Endo Tracker',
-    description: 'Terms of Service for PCOS & Endo Tracker.',
+    description: 'Who can use the app, subscriptions, the medical disclaimer and your responsibilities.',
     url: 'https://shipailab.com/pcos/terms-of-service',
+    siteName: 'PCOS & Endo Tracker',
     type: 'website',
+    images: [{ url: '/pcos/og/pcos.png', width: 1200, height: 630, alt: 'PCOS & Endo Tracker' }],
   },
+  twitter: { card: 'summary_large_image', title: 'Terms of Service | PCOS & Endo Tracker', images: ['/pcos/og/pcos.png'] },
 };
 
 const toc = [
@@ -48,7 +52,7 @@ export default function PcosTerms() {
         <p className="nr-p">
           These Terms govern your use of the PCOS &amp; Endo Tracker mobile app (the &ldquo;App&rdquo;), published by
           Hicham Zaidi on the Apple App Store and by Ship AI Solutions LLC on Google Play (&ldquo;we&rdquo;, &ldquo;us&rdquo;). By using the App you agree to these Terms and our{' '}
-          <a href="/pcos/privacy-policy">Privacy Policy</a>. If you do not agree, do not use the App.
+          <Link href="/pcos/privacy-policy">Privacy Policy</Link>. If you do not agree, do not use the App.
         </p>
       </Section>
 

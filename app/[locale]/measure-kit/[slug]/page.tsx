@@ -5,7 +5,8 @@ import { notFound } from 'next/navigation';
 import StoreBadges from '@/components/StoreBadges';
 import StructuredData from '@/components/StructuredData';
 import { FEATURES, GEO, MK_BASE, MK_FEATURES_UPDATED, MK_PLAY_URL, getFeature } from '@/data/measure-kit/features';
-import { measureKitStyles } from '../measure-kit-styles';
+import { featureStyles, measureKitStyles } from '../measure-kit-styles';
+import { toolForFeature } from '@/data/measure-kit/tools';
 
 export const dynamicParams = false;
 
@@ -37,59 +38,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-const featureStyles = `
-.mkf-hero { background: linear-gradient(180deg, var(--peach-tint) 0%, var(--bg) 100%); padding: 40px 24px 56px; }
-.mkf-crumbs { max-width: 1080px; margin: 0 auto 28px; font-size: 14px; color: var(--ink-faint); }
-.mkf-crumbs a { color: var(--ink-soft); text-decoration: none; font-weight: 600; }
-.mkf-crumbs a:hover { color: var(--peach-strong); }
-.mkf-hero-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: center; }
-.mkf-title { font-weight: 900; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.06; letter-spacing: -1.4px; margin: 0 0 18px; color: var(--espresso); }
-.mkf-title span { color: var(--peach-strong); }
-.mkf-lede { font-size: 19px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 26px; max-width: 560px; }
-.mkf-tier { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; background: var(--card); color: var(--peach-strong); margin-bottom: 16px; }
-.mkf-shot { margin: 0; justify-self: center; max-width: 280px; }
-.mkf-shot img { display: block; width: 100%; height: auto; border-radius: 28px; border: 1px solid var(--line); box-shadow: 0 30px 60px -24px rgba(29,74,94,.35); }
-.mkf-shot figcaption { font-size: 14px; color: var(--ink-soft); text-align: center; margin-top: 14px; line-height: 1.5; }
-.mkf-body { max-width: 780px; margin: 0 auto; padding: 56px 24px 24px; }
-.mkf-body h2 { font-weight: 800; font-size: 28px; letter-spacing: -.5px; color: var(--espresso); margin: 44px 0 14px; line-height: 1.2; }
-.mkf-body h2:first-child { margin-top: 0; }
-.mkf-body p { font-size: 17px; line-height: 1.8; color: var(--ink-soft); margin: 0 0 16px; }
-.mkf-steps { list-style: none; counter-reset: s; padding: 0; margin: 0 0 8px; display: grid; gap: 14px; }
-.mkf-steps li { counter-increment: s; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px 18px 64px; }
-.mkf-steps li::before { content: counter(s); position: absolute; left: 18px; top: 18px; width: 32px; height: 32px; border-radius: 50%; background: var(--peach-strong); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
-.mkf-steps strong { display: block; font-size: 17px; color: var(--espresso); margin-bottom: 4px; }
-.mkf-steps span { font-size: 15.5px; line-height: 1.65; color: var(--ink-soft); }
-.mkf-uses { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-.mkf-use { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
-.mkf-use h3 { margin: 0 0 6px; font-size: 17px; font-weight: 700; color: var(--espresso); }
-.mkf-use p { margin: 0; font-size: 15px; line-height: 1.65; }
-.mkf-limits { background: #FFF4E0; border: 1px solid #F0D9A8; border-radius: 16px; padding: 18px 22px 18px 40px; margin: 0; }
-.mkf-limits li { font-size: 15.5px; line-height: 1.7; color: #5A4A2A; margin-bottom: 8px; }
-.mkf-faq { display: grid; gap: 12px; }
-.mkf-related { max-width: 1080px; margin: 0 auto; padding: 24px 24px 72px; }
-.mkf-related h2 { font-weight: 800; font-size: 26px; color: var(--espresso); margin: 0 0 18px; }
-.mkf-rel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-.mkf-rel { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
-.mkf-rel:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(29,74,94,.1); }
-.mkf-rel strong { display: block; font-size: 17px; color: var(--espresso); margin-bottom: 6px; }
-.mkf-rel span { font-size: 14.5px; line-height: 1.55; color: var(--ink-soft); }
-.mkf-answer { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--peach-strong); border-radius: 16px; padding: 18px 22px; margin: 0 0 20px; }
-.mkf-answer strong { display: block; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--peach-strong); margin-bottom: 6px; }
-.mkf-answer p { margin: 0; font-size: 17px; line-height: 1.7; color: var(--ink); }
-.mkf-facts { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; margin: 0 0 14px; }
-.mkf-facts caption { text-align: left; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--ink-faint); padding: 0 0 8px; }
-.mkf-facts th, .mkf-facts td { text-align: left; padding: 11px 16px; font-size: 15px; border-bottom: 1px solid var(--line); vertical-align: top; }
-.mkf-facts th { width: 34%; color: var(--espresso); font-weight: 700; background: var(--card-muted); }
-.mkf-facts td { color: var(--ink-soft); }
-.mkf-facts tr:last-child th, .mkf-facts tr:last-child td { border-bottom: 0; }
-.mkf-body p.mkf-updated { font-size: 14px; color: var(--ink-faint); margin: 0 0 8px; }
-.mkf-updated a { color: var(--peach-strong); font-weight: 700; text-decoration: none; }
-@media (max-width: 860px) {
-  .mkf-hero-inner { grid-template-columns: 1fr; gap: 32px; }
-  .mkf-shot { max-width: 230px; }
-  .mkf-body h2 { font-size: 24px; }
-}
-`;
 
 export default async function MeasureKitFeaturePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -97,6 +45,7 @@ export default async function MeasureKitFeaturePage({ params }: { params: Promis
   if (!f) notFound();
   const url = `${MK_BASE}/${f.slug}`;
   const geo = GEO[f.slug];
+  const tool = toolForFeature(f.slug);
   const related = f.related.map((s) => getFeature(s)).filter((x): x is NonNullable<typeof x> => Boolean(x));
 
   const jsonLd = [
@@ -178,6 +127,11 @@ export default async function MeasureKitFeaturePage({ params }: { params: Promis
               <p className="mkf-lede">{f.lede}</p>
               <StoreBadges playUrl={MK_PLAY_URL} />
               <p className="mk-soon-note">Available on Android. iPhone and iPad coming soon. No account, no ads.</p>
+              {tool && (
+                <p className="mk-soon-note">
+                  No phone handy? Try the <Link href={`/measure-kit/tools/${tool.slug}`}>free {tool.name.toLowerCase()} in your browser</Link>.
+                </p>
+              )}
             </div>
             <figure className="mkf-shot">
               <Image src={`/measure-kit/${f.shot.file}`} alt={f.shot.alt} title={f.shot.alt} width={720} height={1564} sizes="(max-width: 860px) 230px, 280px" priority />

@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Blocks, ExamenFooter, Nav, basePath, langOf, pageMeta } from '@/components/ExamenLegal';
 import StoreBadges from '@/components/StoreBadges';
 import { FEATURES } from '@/data/examen-civique/features';
+import { GUIDES } from '@/data/examen-civique/guides';
 import { examenStyles } from './examen-styles';
 import { APP, BRAND, LANDING, PLAY_URL } from './content';
 
@@ -225,6 +226,47 @@ export default async function ExamenLanding({ params }: Props) {
             <div className="ec-sec-sub" style={{ marginTop: 28 }}><Blocks blocks={[{ p: LANDING.officialText[lang] }]} lang={lang} /></div>
           </div>
         </section>
+
+        {lang === 'fr' && (
+          <section className="ec-sec">
+            <div className="ec-sec-inner">
+              <span className="ec-section-tag">Guides</span>
+              <h2 className="ec-section-title">L’examen civique 2026, expliqué</h2>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 12 }}>
+                <li>
+                  <Link href={`${b}/test-examen-civique-gratuit`} style={{ fontWeight: 800, color: 'var(--brand)', textDecoration: 'none' }}>Test examen civique gratuit</Link>
+                  <span style={{ color: 'var(--ink-soft)' }}> · Examen blanc en ligne : 40 questions, 45 minutes, score par thème et correction.</span>
+                </li>
+                <li>
+                  <Link href={`${b}/quiz-histoire-de-france`} style={{ fontWeight: 800, color: 'var(--brand)', textDecoration: 'none' }}>Quiz par thème</Link>
+                  <span style={{ color: 'var(--ink-soft)' }}> · <Link href={`${b}/quiz-valeurs-de-la-republique`}>valeurs</Link>, <Link href={`${b}/quiz-droits-et-devoirs`}>droits et devoirs</Link>, <Link href={`${b}/quiz-histoire-de-france`}>histoire</Link>, <Link href={`${b}/quiz-institutions-francaises`}>institutions</Link>, <Link href={`${b}/quiz-vivre-en-france`}>vivre en France</Link>.</span>
+                </li>
+                <li>
+                  <Link href={`${b}/examen-civique-pdf`} style={{ fontWeight: 800, color: 'var(--brand)', textDecoration: 'none' }}>Examen civique PDF gratuit</Link>
+                  <span style={{ color: 'var(--ink-soft)' }}> · 40 questions corrigées et les listes officielles avec réponses, à imprimer.</span>
+                </li>
+                <li>
+                  <Link href={`${b}/questions-reponses-examen-civique-csp`} style={{ fontWeight: 800, color: 'var(--brand)', textDecoration: 'none' }}>Questions et réponses CSP</Link>
+                  <span style={{ color: 'var(--ink-soft)' }}> · Les 190 questions officielles de la carte de séjour pluriannuelle, corrigées.</span>
+                </li>
+                <li>
+                  <Link href={`${b}/questions-reponses-examen-civique-carte-de-resident`} style={{ fontWeight: 800, color: 'var(--brand)', textDecoration: 'none' }}>Questions et réponses carte de résident</Link>
+                  <span style={{ color: 'var(--ink-soft)' }}> · Les 177 questions officielles de la carte de résident, corrigées.</span>
+                </li>
+                <li>
+                  <Link href={`${b}/questions-reponses-examen-civique-naturalisation`} style={{ fontWeight: 800, color: 'var(--brand)', textDecoration: 'none' }}>Questions et réponses naturalisation</Link>
+                  <span style={{ color: 'var(--ink-soft)' }}> · Les 258 questions officielles de la naturalisation, corrigées.</span>
+                </li>
+                {GUIDES.map((g) => (
+                  <li key={g.id}>
+                    <Link href={`${b}/${g.slug}`} style={{ fontWeight: 800, color: 'var(--brand)', textDecoration: 'none' }}>{g.name}</Link>
+                    <span style={{ color: 'var(--ink-soft)' }}> · {g.short}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
         <section className="ec-cta">
           <h2>{LANDING.ctaTitle[lang]}</h2>

@@ -1,5 +1,8 @@
 import { ARTICLES, citedIds, type Article } from './articles';
 import { SOURCES } from './sources';
+import { DE_LEBER_ARTICLES } from './de-leber';
+import { DE_TAGE_ARTICLES } from './de-tage';
+import { DE_WOCHEN_ARTICLES } from './de-wochen';
 
 // German guides, served at /de/sobergirl/<slug>. Each one is written for German search intent
 // (researched German keywords and People-Also-Ask questions), not translated from an English page.
@@ -179,7 +182,7 @@ export const DE_ARTICLES: Article[] = [
         a: 'Noch nicht. Die App ist derzeit auf Englisch, für iPhone und Android. Tageszähler, gespartes Geld und Check-in kommen mit wenig Text aus.',
       },
     ],
-    related: ['1-woche-ohne-alkohol'],
+    related: ['1-monat-ohne-alkohol', 'leberwerte-ohne-alkohol', '1-woche-ohne-alkohol', '2-monate-ohne-alkohol', '1-jahr-ohne-alkohol'],
     shots: [
       { file: 'milestones', alt: 'Sober-Girl-App mit dem freigeschalteten 90-Tage-Abzeichen, englische Oberfläche', title: '90-Tage-Abzeichen', caption: 'Ab 90 Tagen beginnt die pflaumenfarbene Abzeichen-Stufe. Beispieldaten, App auf Englisch.' },
       { file: 'home', alt: 'Startbildschirm der Sober-Girl-App mit Tageszähler, Check-in und gespartem Geld, englische Oberfläche', title: 'Tageszähler', caption: 'Tage und gespartes Geld auf einen Blick. Beispieldaten, App auf Englisch.' },
@@ -325,12 +328,268 @@ export const DE_ARTICLES: Article[] = [
         a: 'Noch nicht. Die App ist derzeit auf Englisch, für iPhone und Android. Tageszähler, gespartes Geld und Check-in kommen mit wenig Text aus.',
       },
     ],
-    related: ['3-monate-ohne-alkohol'],
+    related: ['3-tage-ohne-alkohol', '4-tage-ohne-alkohol', '5-tage-ohne-alkohol', '3-monate-ohne-alkohol', '14-tage-ohne-alkohol', 'leberwerte-ohne-alkohol'],
     shots: [
       { file: 'sos', alt: 'Craving-SOS in der Sober-Girl-App mit Atemübung und Timer, englische Oberfläche', title: 'Craving-SOS', caption: 'Für die Stunde, in der du sonst trinkst: Atemübung und 10-Minuten-Timer. Beispieldaten, App auf Englisch.' },
       { file: 'home', alt: 'Startbildschirm der Sober-Girl-App mit Tageszähler, Check-in und gespartem Geld, englische Oberfläche', title: 'Tageszähler', caption: 'Tage und gespartes Geld auf einen Blick. Beispieldaten, App auf Englisch.' },
     ],
   },
+  /* ------------------------------------------------------------------ 14 Tage ohne Alkohol */
+  {
+    slug: '14-tage-ohne-alkohol',
+    lang: 'de',
+    enSlug: '2-weeks-sober',
+    updated: '2026-10-22',
+    metaTitle: '14 Tage ohne Alkohol: Leberwerte und was sich messen lässt',
+    metaDescription:
+      'Zwei Wochen ohne Alkohol: was Studien zu Leberwerten (GGT) nach 2 bis 3 Wochen zeigen, warum der Schlaf noch holpern kann und wann sich ein Bluttest lohnt.',
+    h1: '14 Tage ohne Alkohol: was bei Leberwerten und Schlaf belegt ist',
+    dek: 'Kurz gesagt: Nach zwei Wochen ist der Entzug vorbei, und die Leberwerte beginnen sich in dem Zeitfenster zu bewegen, das frühere Studien nennen. Hier steht, was belegt ist, was nicht, und wann ein Bluttest sinnvoll ist.',
+    quickAnswer:
+      'Nach 14 Tagen ohne Alkohol liegt der Höhepunkt der Entzugszeichen, meist 24 bis 72 Stunden nach dem letzten Drink, weit hinter dir [[medline]]. Für die Leber verweist eine kleine Studie auf frühere Arbeiten, nach denen sich der Leberwert GGT bei Abstinenz innerhalb von 2 bis 3 Wochen normalisiert [[kethawath]]. Tag 14 liegt also mitten in diesem Fenster. Bei gesunden, moderaten Trinkern sank GGT nach einem Monat ohne Alkohol [[munsterman]]. Für einen fairen Vergleich lass die Werte am Anfang und nach 3 bis 4 Wochen messen.',
+    kicker: 'Meilenstein',
+    keywords: ['14 tage ohne alkohol', '14 tage ohne alkohol leberwerte', 'zwei wochen ohne alkohol', '2 wochen kein alkohol', '2 wochen ohne alkohol', '2 wochen keinen alkohol', 'leber 14 tage ohne alkohol'],
+    heroAlt: 'Ein junger Baum mit Blättern und einem pflaumenfarbenen 14-Tage-Abzeichen',
+    sources: ['medline', 'kethawath', 'munsterman', 'sleep', 'bmj', 'bioeg'],
+    sections: [
+      {
+        id: 'leberwerte',
+        h2: 'Leberwerte nach 14 Tagen ohne Alkohol',
+        blocks: [
+          {
+            t: 'p',
+            x: 'GGT ist ein Leberwert, den Ärztinnen und Ärzte als Hinweis auf kürzlichen Alkoholkonsum nutzen. In einer kleinen Studie mit 25 Männern im stationären Entzug wurden die Leberwerte an Tag 1, 5 und 10 gemessen. Die Autorinnen und Autoren verweisen auf frühere Studien, nach denen sich GGT bei Abstinenz innerhalb von 2 bis 3 Wochen normalisiert [[kethawath]].',
+          },
+          {
+            t: 'table',
+            head: ['Zeitraum', 'Was die Quellen zeigen'],
+            rows: [
+              ['Tag 1 bis 10', 'Kleine Entzugsstudie: GGT sank im Mittel, aber nicht statistisch sicher, AST sank deutlich [[kethawath]].'],
+              ['2 bis 3 Wochen', 'Fenster, in dem sich GGT nach früheren Studien normalisiert [[kethawath]]. Tag 14 liegt darin.'],
+              ['1 Monat', 'Bei gesunden, moderaten Trinkern sank GGT und stieg wieder, als sie erneut tranken [[munsterman]].'],
+            ],
+            caption: 'Es sind Studien an bestimmten Gruppen, keine Zusage für deine eigenen Werte. Stand der Quellen: 22. Oktober 2026.',
+          },
+          {
+            t: 'p',
+            x: 'Praktisch heißt das: Wenn du wissen willst, was die Pause für deine Leber gebracht hat, brauchst du einen Wert von vor dem Aufhören und eine zweite Messung nach 3 bis 4 Wochen. Nach genau 14 Tagen ist ein Test möglich, aber der Vergleich mit dem Monat ist sauberer. Wie sich die Werte nach einer Woche verhalten, steht in [1 Woche ohne Alkohol](/de/sobergirl/1-woche-ohne-alkohol), und nach drei Monaten in [3 Monate ohne Alkohol](/de/sobergirl/3-monate-ohne-alkohol). Alle Zeitpunkte von Tag 7 bis 4 Monate stehen in der Übersicht [Leberwerte ohne Alkohol](/de/sobergirl/leberwerte-ohne-alkohol).',
+          },
+        ],
+      },
+      {
+        id: 'schlaf',
+        h2: 'Warum der Schlaf nach zwei Wochen noch holpern kann',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Eine Übersichtsarbeit zum Schlaf zeigt, dass die Schlafeffizienz bei Menschen kurz nach dem Entzug meist geringer ist. Die untersuchten Studien deckten Zeiträume von 16 bis 46 Tagen Abstinenz ab [[sleep]]. Tag 14 liegt in dieser Spanne. Eine unruhige Nacht heißt also nicht, dass die Pause nicht wirkt.',
+          },
+          {
+            t: 'ul',
+            items: [
+              'Steh jeden Tag zur gleichen Zeit auf, auch nach einer schlechten Nacht, und lass die Schlafenszeit folgen.',
+              'Leg die Abendroutine früher an. Die Stunde, in der du sonst getrunken hast, eignet sich für Dusche oder Spaziergang.',
+              'Bewerte deinen Schlaf eine Woche lang jeden Morgen von 1 bis 5. Ein Verlauf sagt mehr als eine einzelne Nacht.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'ein-monat',
+        h2: 'Was erst nach einem Monat gemessen wurde',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Niedrigerer Blutdruck, weniger Insulinresistenz und etwas Gewichtsverlust sind in einer Studie mit Menschen belegt, die einen Monat lang auf Alkohol verzichteten [[bmj]]. Nach 14 Tagen bist du auf dem Weg dorthin, aber diese Werte wurden nicht zur Halbzeit erfasst. Das ist kein Grund zu zweifeln, sondern eine Erinnerung, dass zwei Wochen ein Zwischenstand sind.',
+          },
+          {
+            t: 'callout',
+            kind: 'safety',
+            title: 'Wann du ärztliche Hilfe brauchst',
+            x: 'Wer täglich oder viel getrunken hat, sollte vor dem Aufhören mit einer Ärztin oder einem Arzt sprechen, denn ein Entzug kann gefährlich sein. Bei Krampfanfällen, Fieber, starker Verwirrtheit oder Halluzinationen gilt: Notruf 112 [[medline]]. Rat bekommst du bei der Sucht & Drogen Hotline unter 01806 313031, täglich von 8 bis 24 Uhr [[bioeg]].',
+          },
+        ],
+      },
+      {
+        id: 'try-it',
+        h2: 'Deine zwei Wochen mit Sober Girl zählen',
+        blocks: [
+          {
+            t: 'cta',
+            title: 'Vom 14-Tage-Abzeichen zum Monat',
+            x: 'Sober Girl zählt deine Tage und dein gespartes Geld und fragt einmal am Tag nach deiner Stimmung. Nach 14 Tagen gibt es ein Abzeichen, und der Baum wächst zum jungen Baum. Die Grundfunktionen sind kostenlos. Die App ist derzeit nur auf Englisch.',
+          },
+        ],
+      },
+      { id: 'passt-sie', h2: 'Passt Sober Girl zu dir?', blocks: [{ t: 'fit' }] },
+    ],
+    faqs: [
+      {
+        q: 'Was passiert nach 14 Tagen ohne Alkohol?',
+        a: 'Die Entzugszeichen sind bei den meisten Menschen lange vorbei. Der Leberwert GGT beginnt sich nach früheren Studien innerhalb von 2 bis 3 Wochen zu normalisieren, und der Schlaf kann noch unruhig sein. Gut belegte Effekte wie niedrigerer Blutdruck stammen aus Studien über einen Monat.',
+      },
+      {
+        q: 'Sind die Leberwerte nach 14 Tagen ohne Alkohol besser?',
+        a: 'Möglicherweise. Eine kleine Studie verweist auf frühere Arbeiten, nach denen sich GGT innerhalb von 2 bis 3 Wochen normalisiert. Das sind Studien an bestimmten Gruppen. Für deinen eigenen Vergleich brauchst du einen Wert von vor dem Aufhören und eine Messung nach 3 bis 4 Wochen.',
+      },
+      {
+        q: 'Lohnt sich ein Bluttest nach zwei Wochen?',
+        a: 'Er ist möglich, aber der Vergleich nach 3 bis 4 Wochen ist aussagekräftiger. Sprich mit deiner Ärztin oder deinem Arzt, welche Werte sinnvoll sind.',
+      },
+      {
+        q: 'Ist es normal, nach zwei Wochen ohne Alkohol schlecht zu schlafen?',
+        a: 'Ja. Eine Übersichtsarbeit fand eine geringere Schlafeffizienz bei Menschen kurz nach dem Entzug, in Studien über 16 bis 46 Tage Abstinenz.',
+      },
+      {
+        q: 'Wann ist ein Entzug nach zwei Wochen noch gefährlich?',
+        a: 'Selten. Ein Delirium tremens beginnt meist 48 bis 96 Stunden nach dem letzten Drink. Wenn du dich plötzlich verwirrt, fiebrig oder zittrig fühlst, such sofort ärztliche Hilfe, Notruf 112.',
+      },
+      {
+        q: 'Gibt es Sober Girl auf Deutsch?',
+        a: 'Noch nicht. Die App ist derzeit auf Englisch, für iPhone und Android. Tageszähler, gespartes Geld und Check-in kommen mit wenig Text aus.',
+      },
+    ],
+    related: ['10-tage-ohne-alkohol', 'leberwerte-ohne-alkohol', '1-monat-ohne-alkohol', '1-woche-ohne-alkohol', '3-monate-ohne-alkohol', '5-tage-ohne-alkohol', '3-wochen-ohne-alkohol'],
+    shots: [
+      { file: 'milestones', alt: 'Meilensteine in der Sober-Girl-App mit Abzeichen von 1 bis 365 Tagen, englische Oberfläche', title: 'Abzeichen', caption: 'Abzeichen nach 1, 3, 7, 14, 30, 60, 90, 180 und 365 Tagen. Beispieldaten, App auf Englisch.' },
+      { file: 'home', alt: 'Startbildschirm der Sober-Girl-App mit Tageszähler, Check-in und gespartem Geld, englische Oberfläche', title: 'Tageszähler', caption: 'Tage und gespartes Geld auf einen Blick. Beispieldaten, App auf Englisch.' },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ 5 Tage ohne Alkohol */
+  {
+    slug: '5-tage-ohne-alkohol',
+    lang: 'de',
+    enSlug: '5-days-sober',
+    updated: '2026-10-22',
+    metaTitle: '5 Tage ohne Alkohol: Was nach dem Höhepunkt passiert',
+    metaDescription:
+      '5 Tage ohne Alkohol: was an Tag 3, 4 und 5 im Körper passiert, wann der Entzug am stärksten ist, was die Leberwerte zeigen und wann du Hilfe brauchst.',
+    h1: '5 Tage ohne Alkohol: was an Tag 3 bis 5 passiert',
+    dek: 'Kurz gesagt: Tag 5 liegt meist hinter dem Höhepunkt der Entzugszeichen. Der Schlaf kann noch unruhig sein, und zu Leberwerten nach nur 5 Tagen gibt es kaum belastbare Daten. Hier steht, was belegt ist.',
+    quickAnswer:
+      'Nach 5 Tagen ohne Alkohol ist der Höhepunkt der Entzugszeichen bei den meisten vorbei: Er liegt meist 24 bis 72 Stunden nach dem letzten Drink [[medline]]. Ein schwerer Entzug, das Delirium tremens, beginnt am häufigsten 48 bis 96 Stunden danach [[medlineDT]]. Der Schlaf kann noch Wochen gestört sein [[sleep]]. Für Leberwerte ist 1 Woche kurz, und Daten zu genau 5 Tagen sind dünn: Eine kleine Entzugsstudie maß die Werte an Tag 1, 5 und 10 [[kethawath]].',
+    kicker: 'Meilenstein',
+    keywords: ['5 tage ohne alkohol', '5 tag ohne alkohol', '5 tage ohne alkohol was passiert im körper', '5 tage ohne alkohol leberwerte', 'fünf tage ohne alkohol', 'tag 3 bis 5 ohne alkohol'],
+    heroAlt: 'Ein kleiner Baum mit ersten Blättern zwischen dem 3-Tage- und dem 7-Tage-Abzeichen',
+    sources: ['medline', 'medlineDT', 'sleep', 'kethawath', 'niaaaUrges', 'bioeg'],
+    sections: [
+      {
+        id: 'tag-3-bis-5',
+        h2: 'Tag 3, 4 und 5 ohne Alkohol im Überblick',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Wie sich diese Tage anfühlen, hängt davon ab, wie viel du vorher getrunken hast. Wer selten trinkt, spürt oft nur die fehlende Gewohnheit. Wer täglich oder viel getrunken hat, sollte genauer hinsehen. Die Tabelle ordnet die Tage in die Zeitfenster ein, die medizinische Quellen nennen.',
+          },
+          {
+            t: 'table',
+            head: ['Tag', 'Wo du im Zeitfenster stehst'],
+            rows: [
+              ['Tag 3 (48 bis 72 Stunden)', 'Ende des Höhepunkts der Entzugszeichen, der meist bei 24 bis 72 Stunden liegt [[medline]]. Das Delirium tremens beginnt am häufigsten 48 bis 96 Stunden nach dem letzten Drink [[medlineDT]].'],
+              ['Tag 4 (72 bis 96 Stunden)', 'Du bist am Ende des Fensters für das Delirium tremens [[medlineDT]]. Fühlst du dich schlechter als an Tag 2, ruf noch heute eine Ärztin oder einen Arzt an.'],
+              ['Tag 5 (96 bis 120 Stunden)', 'Hinter dem Höhepunkt. Selten beginnt ein Delirium tremens erst 7 bis 10 Tage nach dem letzten Drink [[medlineDT]].'],
+            ],
+            caption: 'Gilt vor allem für Menschen, die viel oder täglich getrunken haben. Nicht jeder hat Entzugszeichen. Stand der Quellen: 22. Oktober 2026.',
+          },
+          {
+            t: 'callout',
+            kind: 'safety',
+            title: 'Wann du sofort Hilfe brauchst',
+            x: 'Wer täglich oder viel trinkt, sollte vor dem Aufhören mit einer Ärztin oder einem Arzt sprechen. Bei Krampfanfällen, Fieber, starker Verwirrtheit, Halluzinationen oder unregelmäßigem Herzschlag gilt: Notruf 112 [[medline]]. Rat bekommst du bei der Sucht & Drogen Hotline unter 01806 313031, täglich von 8 bis 24 Uhr [[bioeg]].',
+          },
+        ],
+      },
+      {
+        id: 'leberwerte',
+        h2: 'Leberwerte nach 5 Tagen ohne Alkohol',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Viele suchen nach Leberwerten nach 5 Tagen, aber die ehrliche Antwort ist: Es gibt dazu wenig belastbare Daten. Eine kleine Studie mit 25 Männern im stationären Entzug maß die Werte an Tag 1, 5 und 10. Über die 10 Tage sank GGT im Mittel, aber nicht statistisch sicher, während AST deutlich sank [[kethawath]]. Zahlen nur für Tag 5 nennen wir nicht, weil uns dazu keine belastbare Angabe vorliegt.',
+          },
+          {
+            t: 'p',
+            x: 'Wenn du den Effekt der Pause auf deine Leber sehen willst, misst du besser nach 3 bis 4 Wochen als nach 5 Tagen. Die Einordnung dazu steht in [14 Tage ohne Alkohol](/de/sobergirl/14-tage-ohne-alkohol) und in [1 Woche ohne Alkohol](/de/sobergirl/1-woche-ohne-alkohol).',
+          },
+        ],
+      },
+      {
+        id: 'schlaf',
+        h2: 'Schlaf an Tag 5: noch unruhig ist normal',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Eine Übersichtsarbeit nennt Schlaflosigkeit und lebhafte Träume als häufige Beschwerden nach dem Aufhören, und je nach Studie berichten 36 bis 91 Prozent von Schlafproblemen beim Trinken oder in den Wochen danach [[sleep]]. Eine schlechte Nacht an Tag 5 sagt nichts über Tag 12.',
+          },
+        ],
+      },
+      {
+        id: 'verlangen',
+        h2: 'Das erste Wochenende ohne Alkohol',
+        blocks: [
+          {
+            t: 'p',
+            x: 'An Tag 5 ist oft schon Freitag oder Samstag, und die Gewohnheit richtet sich nicht nach dem Körper. Das US-Institut NIAAA beschreibt Verlangen als kurzlebig und beherrschbar und rät, sich an die eigenen Gründe zu erinnern, sich abzulenken oder es auszusitzen [[niaaaUrges]].',
+          },
+          {
+            t: 'ol',
+            items: [
+              '**Entscheide vorher, wo du um 18 Uhr bist.** Nicht erst, wenn die Uhr schlägt.',
+              '**Bestell das alkoholfreie Getränk zuerst.** Bevor jemand fragt.',
+              '**Nenn die Zahl.** „Heute ist Tag 5“, einer Person gesagt, macht Tag 6 wahrscheinlicher.',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'try-it',
+        h2: 'Deine ersten Tage mit Sober Girl zählen',
+        blocks: [
+          {
+            t: 'cta',
+            title: 'Auf dem Weg zum 7-Tage-Abzeichen',
+            x: 'Sober Girl zählt deine Tage und dein gespartes Geld, fragt einmal am Tag nach deiner Stimmung und hat einen Craving-SOS mit Atemübung und 10-Minuten-Timer. Nach 3 Tagen gibt es ein Abzeichen, das nächste kommt nach 7 Tagen. Die Grundfunktionen sind kostenlos. Die App ist derzeit nur auf Englisch.',
+          },
+        ],
+      },
+      { id: 'passt-sie', h2: 'Passt Sober Girl zu dir?', blocks: [{ t: 'fit' }] },
+    ],
+    faqs: [
+      {
+        q: 'Was passiert nach 5 Tagen ohne Alkohol im Körper?',
+        a: 'Bei Menschen, die viel getrunken haben, ist der Höhepunkt der Entzugszeichen nach 24 bis 72 Stunden meist vorbei. Der Schlaf kann noch Wochen gestört sein. Bei Menschen, die nur gelegentlich trinken, ist die Umstellung oft klein.',
+      },
+      {
+        q: 'Wie sind die Leberwerte nach 5 Tagen ohne Alkohol?',
+        a: 'Dazu gibt es wenig belastbare Daten. Eine kleine Entzugsstudie maß die Werte an Tag 1, 5 und 10, und über 10 Tage sank GGT im Mittel nicht statistisch sicher, AST sank deutlich. Für einen aussagekräftigen Vergleich lass die Werte nach 3 bis 4 Wochen messen.',
+      },
+      {
+        q: 'Was passiert nach 4 Tagen ohne Alkohol?',
+        a: 'Tag 4 liegt am Ende des Zeitfensters, in dem ein Delirium tremens am häufigsten beginnt, 48 bis 96 Stunden nach dem letzten Drink. Wenn es dir schlechter geht als an Tag 2, such noch heute ärztliche Hilfe.',
+      },
+      {
+        q: 'Wann ist der Entzug am schlimmsten?',
+        a: 'Meist nach 24 bis 72 Stunden. Nach 5 Tagen ist dieser Höhepunkt bei den meisten vorbei. Bei Krampfanfällen, Fieber, Verwirrtheit oder Halluzinationen: Notruf 112.',
+      },
+      {
+        q: 'Ist es normal, an Tag 5 Lust auf Alkohol zu haben?',
+        a: 'Ja. Verlangen ist nach NIAAA kurzlebig und beherrschbar. Erinnere dich an deine Gründe, lenk dich ab oder lass es vorbeiziehen.',
+      },
+      {
+        q: 'Gibt es Sober Girl auf Deutsch?',
+        a: 'Noch nicht. Die App ist derzeit auf Englisch, für iPhone und Android. Tageszähler, gespartes Geld und Check-in kommen mit wenig Text aus.',
+      },
+    ],
+    related: ['4-tage-ohne-alkohol', '1-woche-ohne-alkohol', '10-tage-ohne-alkohol', '14-tage-ohne-alkohol', 'leberwerte-ohne-alkohol', '3-monate-ohne-alkohol'],
+    shots: [
+      { file: 'sos', alt: 'Craving-SOS in der Sober-Girl-App mit Atemübung und Timer, englische Oberfläche', title: 'Craving-SOS', caption: 'Für die Stunde, in der du sonst trinkst. Beispieldaten, App auf Englisch.' },
+      { file: 'home', alt: 'Startbildschirm der Sober-Girl-App mit Tageszähler, Check-in und gespartem Geld, englische Oberfläche', title: 'Tageszähler', caption: 'Tage und gespartes Geld auf einen Blick. Beispieldaten, App auf Englisch.' },
+    ],
+  },
+  ...DE_LEBER_ARTICLES,
+  ...DE_TAGE_ARTICLES,
+  ...DE_WOCHEN_ARTICLES,
 ];
 
 // Same build-time checks as the English guides: sources numbered by first use, none missing or unused,

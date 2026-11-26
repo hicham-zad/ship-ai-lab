@@ -9,6 +9,11 @@ export const CHECKED_ON = '10 October 2026';
 /** Where the generated images for these pages live (see scripts/generate-sobergirl-pseo-assets.mjs). */
 export const img = (name: string) => `/sobergirl/pseo/${name}.svg`;
 
+/** A figure served as a keyword-named WebP (see scripts/generate-sobergirl-pseo-assets.mjs), for image search. */
+export function webpFigure(name: string, alt: string, title: string, caption: string, w = 1200, h = 675): Block {
+  return { t: 'figure', src: `/sobergirl/pseo/${name}.webp`, alt, title, caption, w, h };
+}
+
 export function figure(name: string, alt: string, title: string, caption: string, w = 1200, h = 675): Block {
   return { t: 'figure', src: img(name), alt, title, caption, w, h };
 }

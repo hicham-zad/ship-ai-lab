@@ -140,7 +140,7 @@ const ROWS: MilestoneRow[] = [
         a: 'Note what happened and start again tomorrow. Many people take more than one attempt. If you find you cannot stop once you start, that is worth telling a doctor about.',
       },
     ],
-    related: ['3-days-sober', 'how-to-quit-drinking-on-your-own', 'how-to-count-sober-days', '5-days-sober', '10-days-sober'],
+    related: ['3-days-sober', 'how-to-quit-drinking-on-your-own', 'how-to-count-sober-days', '5-days-sober', '10-days-sober', 'alcohol-weight-loss-calculator', '21-days-without-alcohol', 'pink-cloud-sobriety', '100-days-sober', '2-days-without-alcohol', '6-days-without-alcohol', 'paws-alcohol'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter, money saved and a check-in button', title: 'Day counter in Sober Girl', caption: 'Your counter starts the moment you set your date. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS screen with a breathing circle and a 10-minute timer', title: 'Craving SOS for the first evening', caption: 'Craving SOS: a guided breath, a 10-minute timer and your reason. Example data.' },
@@ -432,7 +432,7 @@ const ROWS: MilestoneRow[] = [
     dek: 'One month is the best-studied milestone in sobriety research. Here is what was measured, what people report, and the limits of both.',
     quickAnswer:
       'Thirty days is the milestone with the best evidence. In a BMJ Open study, 94 healthy people who stopped drinking for a month saw insulin resistance fall by 25.9%, systolic blood pressure by 6.6% and weight by 1.5%, with no matching changes in 47 people who kept drinking [[bmj]]. It was observational and excluded people with alcohol dependence. Separately, Dry January participants self-reported saving money (86%), sleeping better (70%) and having more energy (66%) [[acuk]].',
-    keywords: ['30 days sober', '30 days no alcohol', 'one month sober', 'what happens after 30 days of not drinking', '1 month without alcohol', '30 day sobriety chip'],
+    keywords: ['30 days sober', '30 days no alcohol', 'one month sober', 'what happens after 30 days of not drinking', '1 month without alcohol'],
     heroAlt: 'A budding tree with its first pink buds beside a full month calendar',
     safety: false,
     documented: {
@@ -700,7 +700,7 @@ const ROWS: MilestoneRow[] = [
     label: '6 months',
     metaTitle: '6 Month Sober Milestone: Half a Year Without Alcohol',
     metaDescription:
-      'Six months without alcohol: what follow-ups of month-long breaks found at six months, NIAAA’s early remission stage, long-term risks for women, and how to mark it.',
+      'Six months without alcohol: what follow-ups of month-long breaks found at six months, NIAAA’s early remission stage, risks for women, how to mark it.',
     h1: '6 months sober: half a year without alcohol',
     dek: 'Six months is long enough that the question shifts from "can I" to "who am I now". Here is the evidence there is, and what we could not find.',
     quickAnswer:
@@ -790,14 +790,14 @@ const ROWS: MilestoneRow[] = [
     days: 365,
     slug: '1-year-sober',
     label: '1 year',
-    metaTitle: '1 Year Sober: What a Year Without Alcohol Means, and How to Mark It',
+    metaTitle: '1 Year Sober: What Changes, What You Saved, How to Celebrate',
     metaDescription:
-      'One year without alcohol: NIAAA’s sustained remission stage, what you saved and skipped (worked out), how to mark your sober anniversary, and what comes next.',
+      'One year sober: about 730 drinks and 71,500 kcal skipped at 14 drinks a week, what NIAAA’s sustained remission means, and how to mark your soberversary.',
     h1: '1 year sober: what a year without alcohol means',
     dek: 'A year is the milestone people name when they talk about sobriety. Here is what research says about it, what you can work out yourself, and how to mark the day.',
     quickAnswer:
       'One year sober moves you into what NIAAA calls the sustained stage of remission or cessation, which runs from 1 to 5 years [[niaaaRecovery]]. In many twelve-step groups, a year earns the first annual coin [[coinWiki]]. The numbers are concrete: at 14 US standard drinks a week, a year without alcohol is 730 drinks, about 10 kg of alcohol and roughly 71,500 kcal from the alcohol alone [[niaaaStandard]] [[traversy]]. There is no study of what a year of sobriety feels like, and no need for one to mark it.',
-    keywords: ['1 year sober', 'one year sober', 'sober for 1 year', '365 days sober', 'one year without alcohol', 'soberversary', 'first sober birthday'],
+    keywords: ['1 year sober', 'one year sober', 'sober for 1 year', '365 days sober', 'one year without alcohol', 'first sober birthday'],
     heroAlt: 'An ancient tree with golden blossoms and a golden 365-day rosette badge',
     safety: false,
     documented: {

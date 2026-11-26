@@ -396,6 +396,8 @@ ${items([
 
 // Share cards (1200x630 PNG) for every guide: keyword title, plus a real app screen where it fits.
 export const OG_CARDS = [
+  ['aplikacja-podatnika-ksef', 'Aplikacja MF', 'Aplikacja Podatnika KSeF 2.0', 'start'],
+  ['co-to-jest-ksef', 'KSeF', 'Krajowy System e-Faktur: co to jest', 'start'],
   ['odbieranie-faktur-z-ksef', 'Odbieranie faktur', 'Odbieranie faktur z KSeF', 'start'],
   ['jak-pobrac-fakture-z-ksef', 'Pobieranie', 'Jak pobrać fakturę z KSeF', 'invoice'],
   ['jak-znalezc-fakture-w-ksef', 'Wyszukiwanie', 'Jak znaleźć fakturę w KSeF', 'invoices'],

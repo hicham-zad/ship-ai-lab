@@ -54,7 +54,7 @@ function Shots({ shots }: { shots: Shot[] }) {
 }
 
 function SoonPill({ dark }: { dark?: boolean }) {
-  return <span className={`nra-pill${dark ? ' on-dark' : ''}`}>Now on iPhone and Android</span>;
+  return <span className={`nra-pill${dark ? ' on-dark' : ''}`}>On Android now, iPhone soon</span>;
 }
 
 function renderBlock(b: Block, k: number, article: Article): ReactNode {
@@ -105,7 +105,7 @@ function renderBlock(b: Block, k: number, article: Article): ReactNode {
           <div className="nra-fit-col good">
             <strong>A good fit if you</strong>
             <ul>
-              <li>use an iPhone or Android phone</li>
+              <li>use an Android phone, or want the iPhone version once it is out</li>
               <li>want your dose history, sites and weight kept private on your own device</li>
               <li>do not want an account, ads or a subscription</li>
               <li>enter the dose your prescriber gave you and want a log, reminders and a clean report for appointments</li>
@@ -114,10 +114,9 @@ function renderBlock(b: Block, k: number, article: Article): ReactNode {
           <div className="nra-fit-col not">
             <strong>Not the right fit if you</strong>
             <ul>
-              <li>use Android (there is no Android version)</li>
               <li>want an app that tells you what dose to take. Nerra never does</li>
               <li>want a community feed, coaching or a prescriber marketplace</li>
-              <li>need it today. It is not on the App Store yet</li>
+              <li>need it on iPhone today. It is not on the App Store yet</li>
             </ul>
           </div>
         </div>
@@ -223,7 +222,7 @@ export default function NerraArticleView({ article }: { article: Article }) {
           <p>{renderInline(article.quickAnswer, article)}</p>
         </section>
         <div className="nra-meta">
-          By {NR_AUTHOR}, maker of Nerra · Updated {formatDate(NR_UPDATED)} · {article.sources.length > 0 ? `${article.sources.length} label${article.sources.length > 1 ? 's' : ''} cited` : 'Product facts from the Nerra pages'} · General information, not medical advice
+          By {NR_AUTHOR}, maker of Nerra · Updated {formatDate(NR_UPDATED)} · {article.sources.length > 0 ? `${article.sources.length} source${article.sources.length > 1 ? 's' : ''} cited` : 'Product facts from the Nerra pages'} · General information, not medical advice
         </div>
 
         <nav className="nra-toc" aria-label="Contents">
@@ -279,7 +278,7 @@ export default function NerraArticleView({ article }: { article: Article }) {
 
           <div className="nra-end">
             <h2>Your therapy, completely in view.</h2>
-            <p>Nerra is a private GLP-1 companion for iPhone and Android: doses you enter, injection sites, weight and check-ins. No account, no cloud, pay once.</p>
+            <p>Nerra is a private GLP-1 companion for Android, with iPhone coming soon: doses you enter, injection sites, weight and check-ins. No account, no cloud, pay once.</p>
             <SoonPill dark />
           </div>
           <p className="nra-legal">

@@ -225,7 +225,7 @@ export const GUIDES_RECEIVING: Guide[] = [
     slug: 'jak-znalezc-fakture-w-ksef',
     short: 'Jak znaleźć fakturę w KSeF',
     title: 'Jak znaleźć i sprawdzić fakturę w KSeF (także bez logowania)',
-    metaTitle: 'Jak znaleźć fakturę w KSeF i sprawdzić, czy jest w systemie',
+    metaTitle: 'Jak znaleźć fakturę w KSeF i zweryfikować ją bez logowania',
     description:
       'Jak wyszukać fakturę w KSeF po dacie, kontrahencie lub numerze, jak sprawdzić, czy faktura jest w KSeF, oraz jak działa anonimowe wyszukiwanie faktury i kod QR.',
     lede:

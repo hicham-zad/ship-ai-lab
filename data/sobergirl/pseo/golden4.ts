@@ -10,15 +10,18 @@ export const GOLDEN4_ARTICLES: Article[] = [
   /* ================================================================ bottle a day */
   page({
     slug: 'is-a-bottle-of-wine-a-day-too-much',
-    metaTitle: 'Is a Bottle of Wine a Day Too Much? What NIAAA Says',
+    metaTitle: 'Is a Bottle of Wine a Day Too Much? Yes: 5–6 Drinks Daily',
     metaDescription:
-      'A bottle of wine a day is about 5 to 6 standard drinks, above NIAAA’s heavy-drinking line for women every single day. What that means and how to cut back safely.',
+      'Yes. A 750 mL bottle is 5 to 6 US standard drinks, about 35 to 40 a week, against a heavy-drinking line of 8 for women. How to cut back safely.',
     h1: 'Is a bottle of wine a day too much?',
     dek: 'It is a very common habit and a question many women type quietly at night. Here is the plain answer with the numbers behind it, and what to do next without stopping dangerously.',
     quickAnswer:
       'Yes, by US guidelines. A 750 mL bottle of 12% wine is about 5 standard drinks, and closer to 6 at 13.5% [[niaaaStandard]]. NIAAA defines heavy drinking for women as 4 or more drinks on any day or 8 or more in a week [[niaaaPatterns]], so a bottle a day passes the daily line every day and the weekly line by the second evening, at about 35 to 40 drinks a week. NIAAA also says even one drink a day can raise a woman’s breast cancer risk by 5% to 15% [[niaaaWomen]]. If you drink this much every day, do not stop suddenly without talking to a doctor.',
     keywords: ['is a bottle of wine a day too much', 'bottle of wine a day', 'drinking a bottle of wine every night', 'is drinking a bottle of wine a day bad', 'how much wine is too much', 'is 2 glasses of wine a day too much', 'am i an alcoholic if i drink a bottle of wine a day'],
-    heroAlt: 'A wine bottle beside a week calendar with every evening filled, and a line marking the weekly limit',
+    heroAlt:
+      'Is a bottle of wine a day too much: bar chart of standard drinks a week, from 7 for one glass a night to 35 for a bottle of 12% wine and 43 at 14.5%, against the heavy drinking line of 8 a week for women',
+    heroImage: 'bottle-of-wine-a-day-drinks-per-week',
+    heroTitle: 'Is a bottle of wine a day too much?',
     sections: [
       {
         id: 'numbers',
@@ -45,6 +48,39 @@ export const GOLDEN4_ARTICLES: Article[] = [
           {
             t: 'p',
             x: 'Two glasses a night sounds moderate, but modern glasses are big and modern wines are strong. Two 8 oz pours of a 13.5% red add up to about 25 standard drinks a week, three times the weekly line.',
+          },
+        ],
+      },
+      {
+        id: 'weekly',
+        h2: 'What about a bottle a week, or three?',
+        blocks: [
+          {
+            t: 'p',
+            x: 'If a bottle a day is clearly too much, where does it stop being too much? Using the same arithmetic (about 5 standard drinks in a 12% bottle), you can see how a weekly habit compares with NIAAA’s line of 8 or more drinks a week for heavy drinking in women [[niaaaPatterns]].',
+          },
+          {
+            t: 'table',
+            caption: 'Bottles of 12% wine against the weekly heavy-drinking line for women. Our arithmetic: 750 mL, US standard drink of 14 g [[niaaaStandard]].',
+            head: ['Bottles a week', 'Standard drinks a week', 'Against the line of 8+ a week'],
+            rows: [
+              ['1', 'about 5', 'Under, if spread out and never more than 3 drinks in a day'],
+              ['2', 'about 10', 'Over'],
+              ['3', 'about 15', 'Over, almost double'],
+              ['7 (a bottle a day)', 'about 35', 'Over by more than four times'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'So three bottles a week, a habit many people consider ordinary, already sits well above the heavy-drinking line. One bottle a week stays under it only if it is spread over several evenings. Finishing it in one night is a binge for a woman, which NIAAA defines as 4 or more drinks in about two hours [[niaaaPatterns]].',
+          },
+          {
+            t: 'h3',
+            x: 'In the UK: units, not standard drinks',
+          },
+          {
+            t: 'p',
+            x: 'UK guidance counts units, where one unit is 10 mL of pure alcohol. A 750 mL bottle at 12% is 9 units (750 × 12 ÷ 1,000). The NHS advises men and women not to drink more than 14 units a week on a regular basis, and to spread it over 3 or more days [[nhs]], so a single bottle is already close to two-thirds of the weekly limit, and a bottle a day is about 63 units, four and a half times over.',
           },
         ],
       },
@@ -108,11 +144,13 @@ export const GOLDEN4_ARTICLES: Article[] = [
     faqs: [
       { q: 'Is a bottle of wine a day too much?', a: 'Yes, by US guidelines. A bottle is about 5 to 6 standard drinks, and NIAAA defines heavy drinking for women as 4 or more drinks on any day or 8 or more in a week.' },
       { q: 'Is 2 glasses of wine a night too much?', a: 'It depends on the glass. Two 5 oz glasses of 12% wine is 2 standard drinks a day and 14 a week, which is over the 8-a-week heavy-drinking line for women. Two large 8 oz glasses of a strong red is about 25 a week.' },
+      { q: 'Is 3 bottles of wine a week too much?', a: 'By US guidelines, yes for a woman. Three 12% bottles is about 15 standard drinks, almost double NIAAA’s weekly heavy-drinking line of 8. In UK units it is 27, nearly double the NHS limit of 14.' },
+      { q: 'How many units are in a bottle of wine?', a: 'A 750 mL bottle at 12% is 9 UK units, and at 13.5% it is about 10. The NHS limit is 14 units a week, so one bottle is most of it.' },
       { q: 'Can I stop drinking a bottle of wine a day on my own?', a: 'Talk to a doctor first. Stopping suddenly after heavy daily drinking can cause withdrawal, which can be dangerous. A doctor can help you taper or stop safely.' },
       { q: 'How long after stopping wine does the liver recover?', a: 'We did not find a reliable timeline. The research says fatty liver can be reversed when drinking stops, while more advanced disease can stabilise. A doctor can check your liver.' },
       { q: 'How many calories is a bottle of wine a day?', a: 'About 500 calories from the alcohol in a 12% bottle, so about 3,500 a week, before any sugar in the wine.' },
     ],
-    related: ['how-to-stop-drinking-wine-every-night', 'gray-area-drinking', 'how-much-alcohol-is-too-much-for-women'],
+    related: ['standard-drink-calculator', 'how-to-stop-drinking-wine-every-night', 'gray-area-drinking', 'how-much-alcohol-is-too-much-for-women', 'alcohol-weight-loss-calculator', 'hangover-cure', 'alcohol-poisoning-symptoms', 'does-alcohol-cause-cancer'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with alcohol-free days, money saved and a daily check-in', title: 'Count the nights off', caption: 'Each night without the bottle adds a day and the money you kept. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and a 10-minute timer', title: 'For the moment you reach for the bottle', caption: 'A breath, a timer and your own reason. Example data.' },
@@ -130,7 +168,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
     dek: 'You are past the 72-hour mark and not yet at a week. For many people this is the stretch where the body settles and the habit pushes back hardest.',
     quickAnswer:
       'By days 4 to 6 without alcohol you are usually past the worst of withdrawal: MedlinePlus says symptoms tend to peak by 24 to 72 hours, though they may go on for weeks [[medline]]. Two things still matter. Delirium tremens most often starts 48 to 96 hours after the last drink, so day 4 is still inside that window, and it can start as late as 7 to 10 days [[medlineDT]]. And sleep is often still poor: across studies, 36% to 91% of people in treatment report insomnia while drinking or within several weeks of stopping [[sleep]]. At 14 drinks a week, five days is 10 drinks skipped.',
-    keywords: ['5 days sober', '5 days no alcohol', '4 days no alcohol', '6 days no alcohol', 'no alcohol for 5 days', 'day 5 no alcohol', '4 days sober', '6 days sober', 'what happens after 5 days of not drinking'],
+    keywords: ['5 days sober', '5 days no alcohol', 'no alcohol for 5 days', 'day 5 no alcohol', 'what happens after 5 days of not drinking'],
     heroAlt: 'A seedling growing taller beside five ticked calendar days and a sixth almost ticked',
     sections: [
       {
@@ -229,7 +267,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
       { q: 'Why can I not sleep 5 days after quitting alcohol?', a: 'Insomnia is one of the most common complaints after stopping. A review found 36% to 91% of people in treatment report insomnia while drinking or within several weeks of stopping. It usually improves; tell a doctor if it does not.' },
       { q: 'Does Sober Girl have a 5-day badge?', a: 'No. The badges are at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days. Day 5 is between the 3-day and 7-day badges, and the counter shows every day.' },
     ],
-    related: ['3-days-sober', '1-week-sober', '10-days-sober', 'sleep-after-quitting-alcohol'],
+    related: ['3-days-sober', '1-week-sober', '10-days-sober', 'sleep-after-quitting-alcohol', '6-days-without-alcohol'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a five-day streak, money saved and a check-in', title: 'Day 5 on the counter', caption: 'Days, hours and money saved. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and a 10-minute timer', title: 'The 6 pm urge', caption: 'A guided breath and a 10-minute timer. Example data.' },
@@ -350,15 +388,19 @@ export const GOLDEN4_ARTICLES: Article[] = [
   page({
     slug: 'sobriety-quotes',
     kicker: 'Words',
-    metaTitle: 'Sobriety Quotes: 60 Short, Funny and Inspiring Lines',
+    updated: '2026-10-22',
+    metaTitle: 'Funny and Short Sobriety Quotes: 60 Original Lines',
     metaDescription:
-      '60 original sobriety quotes and affirmations, free to share: short ones, funny ones, lines for day one, cravings and milestones, plus image cards.',
+      '60 original sobriety quotes, free to share: short and funny lines, day one, cravings, milestones, proud-of-you messages and affirmations, with image cards.',
     h1: 'Sobriety quotes: 60 short, funny and inspiring lines to keep going',
     dek: 'Every line here is original, written by the Sober Girl team, so you can share it without wondering who really said it. Free to use, no credit needed.',
     quickAnswer:
       'Here are 60 original sobriety quotes and affirmations, sorted by moment: short lines, day one, cravings, milestones, proud-of-you messages and funny ones. They are free to share. A quote is most useful at the moment of an urge, and that matches NIAAA’s advice to remind yourself of your reasons for changing when a craving hits [[niaaaUrges]]. Save the one that fits you as your phone wallpaper or as the reason in your tracker, so it is in front of you when you need it.',
     keywords: ['sobriety quotes', 'quotes about sobriety', 'short sobriety quotes', 'funny sobriety quotes', 'inspirational sobriety quotes', 'sober quotes', 'recovery affirmations', 'proud of your sobriety quotes', 'motivational sobriety quotes', 'sobriety affirmations'],
-    heroAlt: 'Three quote cards in blush, sage and plum with short lines about staying sober',
+    heroAlt:
+      'Four funny sobriety quotes on cards, including my hangover and I broke up, it is not getting the house, and still the life of the party, now I also remember the party',
+    heroImage: 'funny-sobriety-quotes',
+    heroTitle: 'Funny sobriety quotes',
     sections: [
       {
         id: 'short',
@@ -387,6 +429,31 @@ export const GOLDEN4_ARTICLES: Article[] = [
             1080,
             1080,
           ),
+        ],
+      },
+      {
+        id: 'funny',
+        h2: 'Funny sobriety quotes and short funny sober quotes',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Funny works best as a caption, a reply in the group chat or a line on a card. For a card at a milestone, see our [soberversary messages](/sobergirl/sobriety-anniversary-messages), and for what each milestone means, [sobriety milestones](/sobergirl/sobriety-milestones).',
+          },
+          {
+            t: 'ul',
+            items: [
+              'My hangover and I broke up. It is not getting the house.',
+              'Sober me texts back at a reasonable hour and with full sentences.',
+              'Turns out I am not a morning person. I was just a hungover person.',
+              'I used to wake up and check my phone in fear. Now I just check the weather.',
+              'Still the life of the party. Now I also remember the party.',
+              'My new drink order is a sparkling water and a smug expression.',
+              'I tried moderation. It did not try me back.',
+              'The only thing I am pouring now is my heart. And oat milk.',
+              'Zero hangovers this year. My couch misses our Sundays.',
+              'Sober girls leave the party at 10 and still win the next day.',
+            ],
+          },
         ],
       },
       {
@@ -510,27 +577,6 @@ export const GOLDEN4_ARTICLES: Article[] = [
             1080,
             1080,
           ),
-        ],
-      },
-      {
-        id: 'funny',
-        h2: 'Funny sobriety quotes',
-        blocks: [
-          {
-            t: 'ul',
-            items: [
-              'My hangover and I broke up. It is not getting the house.',
-              'Sober me texts back at a reasonable hour and with full sentences.',
-              'Turns out I am not a morning person. I was just a hungover person.',
-              'I used to wake up and check my phone in fear. Now I just check the weather.',
-              'Still the life of the party. Now I also remember the party.',
-              'My new drink order is a sparkling water and a smug expression.',
-              'I tried moderation. It did not try me back.',
-              'The only thing I am pouring now is my heart. And oat milk.',
-              'Zero hangovers this year. My couch misses our Sundays.',
-              'Sober girls leave the party at 10 and still win the next day.',
-            ],
-          },
         ],
       },
       {

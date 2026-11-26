@@ -1,5 +1,37 @@
+export const PCOS_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.pcosendo.tracker';
 export const PCOS_BASE = 'https://shipailab.com/pcos';
-export const PCOS_FEATURES_UPDATED = '2026-10-07';
+export const PCOS_FEATURES_UPDATED = '2026-11-10';
+
+/** SoftwareApplication schema for the app. No rating on purpose: the store rating is not read from anywhere here. */
+export const PCOS_APP_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'PCOS & Endo Tracker',
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Android',
+  url: PCOS_BASE,
+  downloadUrl: PCOS_PLAY_URL,
+  description: 'Symptom, cycle, food and blood sugar tracker for PCOS and endometriosis. No account, data stays on the phone.',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  author: { '@type': 'Organization', name: 'Ship AI Solutions LLC', url: 'https://shipailab.com' },
+};
+
+/** The person who writes and checks the PCOS pages. Change here only; used on the landing and every guide. */
+export const PCOS_AUTHOR = {
+  name: 'Hicham Zaidi',
+  role: 'Maker of PCOS & Endo Tracker',
+};
+
+/** Person schema for the author, used in every page's Article/WebPage JSON-LD. */
+export const PCOS_AUTHOR_LD = {
+  '@type': 'Person',
+  name: PCOS_AUTHOR.name,
+  jobTitle: PCOS_AUTHOR.role,
+  url: PCOS_BASE,
+  worksFor: { '@type': 'Organization', name: 'Ship AI Solutions LLC', url: 'https://shipailab.com' },
+};
+
+export const pcosDate = (iso: string) => new Date(iso).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 export interface Shot {
   file: string; // file name in /public/pcos
@@ -37,6 +69,8 @@ export interface Feature {
   not: { t: string; p: string };
   faq: { q: string; a: string }[];
   related: string[];
+  /** an interactive calculator shown under the hero */
+  tool?: 'late';
 }
 
 export const SAMPLE_NOTE =
@@ -48,11 +82,11 @@ export const FEATURES: Feature[] = [
     name: 'Daily symptom log',
     short: 'Period, pain, symptoms, mood, energy, weight and blood sugar in about 20 seconds.',
     tier: 'Free',
-    metaTitle: 'PCOS & Endo Symptom Log: Track Period, Pain and Symptoms Daily',
+    metaTitle: 'PCOS Symptom Log: Track Period, Pain and Symptoms Daily',
     metaDescription:
-      'One daily check-in for PCOS and endometriosis: flow, clots, pain 0 to 10 and where, 12 symptoms, mood, energy, weight, blood sugar, supplements and notes. Free, stored on your phone.',
+      'PCOS and endo symptom log: flow, clots, pain 0 to 10 and where, 12 symptoms, mood, energy, weight and blood sugar. Free, kept on your phone.',
     keywords: ['PCOS symptom tracker', 'endometriosis symptom log', 'PCOS daily log app', 'period and pain tracker', 'PCOS journal app'],
-    h1: ['One daily check-in, ', 'built for PCOS and endo'],
+    h1: ['PCOS symptom tracker: ', 'one daily check-in for PCOS and endo'],
     lede:
       'Most period apps ask when you bled. PCOS and endometriosis need more: how heavy, how much pain and where, which symptoms, what you took. The daily log covers all of it on one screen and says honestly that it takes about 20 seconds.',
     hero: [
@@ -111,7 +145,7 @@ export const FEATURES: Feature[] = [
       { q: 'Can I add symptoms that are not in the list?', a: 'You can choose which of the built-in symptoms show up in your list. Anything else goes in the notes box.' },
       { q: 'Where is my data stored?', a: 'On your phone, in a local database. There is no account and no cloud copy. Delete all data in Settings removes it.' },
     ],
-    related: ['period-cycle-tracker', 'symptom-trends', 'endometriosis-pain-tracker'],
+    related: ['do-i-have-pcos-quiz', 'ferriman-gallwey-score', 'pcos-hair-loss', 'period-cycle-tracker'],
   },
 
   {
@@ -119,11 +153,11 @@ export const FEATURES: Feature[] = [
     name: 'Cycle tracker for irregular periods',
     short: 'Cycle history, period length and flags for cycles outside 21 to 35 days.',
     tier: 'Free',
-    metaTitle: 'Irregular Period Tracker for PCOS: Cycle History and Cycle Length',
+    metaTitle: 'Irregular Period Tracker for PCOS: Cycle History and Length',
     metaDescription:
-      'See every cycle length and period length, with cycles outside 21 to 35 days marked. Estimates only appear after 3 logged cycles. Free, private, built for PCOS and endometriosis.',
+      'Irregular period tracker for PCOS: every cycle and period length, cycles outside 21 to 35 days marked, estimates only after 3 cycles. Free.',
     keywords: ['irregular period tracker', 'PCOS cycle tracker', 'cycle length tracker', 'period tracker for PCOS', 'long cycle tracker'],
-    h1: ['A cycle tracker that expects ', 'your cycles to vary'],
+    h1: ['Irregular period tracker ', 'that expects your cycles to vary'],
     lede:
       'Standard period apps predict the next date from the last one and are wrong constantly when cycles run 30, 41, then 33 days. This one records what happened, shows it plainly, and only offers an estimate once there is enough data to justify one.',
     hero: [
@@ -173,7 +207,7 @@ export const FEATURES: Feature[] = [
       { q: 'Does spotting count as a period?', a: 'It is recorded, but it does not start a cycle. Light, medium and heavy flow do.' },
       { q: 'Can I add periods from before I installed the app?', a: 'You can set when your last period started during setup. After that the log records each day as you go, so history builds from the day you start.' },
     ],
-    related: ['late-period-check', 'daily-symptom-log', 'doctor-report'],
+    related: ['period-every-2-weeks', 'period-blood-clots', 'late-period-check', 'do-i-have-pcos-quiz'],
   },
 
   {
@@ -181,11 +215,12 @@ export const FEATURES: Feature[] = [
     name: 'Late period check',
     short: 'A straight answer to “my period is late, is that a problem?” without predicting or diagnosing.',
     tier: 'Free',
-    metaTitle: 'Late Period with PCOS: What a Long Cycle Can Mean',
+    metaTitle: 'Late or Missed Period with PCOS: What It Means + Calculator',
     metaDescription:
-      'When your cycle passes 35 days, the app shows a calm, honest note: long cycles are common with PCOS, when to mention it to your doctor, and when to take a pregnancy test. Free.',
-    keywords: ['late period PCOS', 'period late PCOS', 'long cycle PCOS', 'no period for 3 months PCOS', 'how long can a PCOS cycle be'],
-    h1: ['When your period is late, ', 'a straight answer'],
+      'Late or missed period with PCOS? What a long cycle can mean, when to take a pregnancy test and when to see a doctor. Plus a days-late calculator.',
+    keywords: ['late period PCOS', 'PCOS missed period', 'PCOS no period', 'period late PCOS', 'long cycle PCOS', 'no period for 3 months PCOS', 'how long can a PCOS cycle be'],
+    tool: 'late',
+    h1: ['Late or missed period with PCOS: ', 'a straight answer'],
     lede:
       'A late period with PCOS is stressful because it could mean several things. The app does not guess. Once your current cycle is longer than 35 days it shows one card on Home that says what a long cycle can mean and when it is worth speaking to your doctor.',
     hero: [
@@ -234,11 +269,14 @@ export const FEATURES: Feature[] = [
     },
     faq: [
       { q: 'Why 35 days?', a: '21 to 35 days is the commonly used range for a regular cycle. The card only appears after day 35.' },
+      { q: 'Is a missed period normal with PCOS?', a: 'Long gaps between periods are common with PCOS, because ovulation happens less often or not at all. Common is not the same as fine: a cycle over 45 days is worth mentioning to your doctor, and 3 months or more with no period is worth a visit.' },
+      { q: 'Why does PCOS cause late or no periods?', a: 'With PCOS, higher androgen and insulin levels can stop an egg from being released on schedule. Without ovulation the lining is not shed on time, so the period comes late or skips.' },
+      { q: 'My pregnancy test is negative and my period is still late. What now?', a: 'Note the date and keep logging. If the cycle passes 45 days, mention it to your doctor; if you still could be pregnant, test again in a few days, because a test taken too early can miss it.' },
       { q: 'Can the app tell me if I am pregnant?', a: 'No. If you could be pregnant, take a pregnancy test. The card says so at every stage.' },
       { q: 'I had a period but did not log it. Will the card be wrong?', a: 'It counts from the last period start the app knows about, so it can run ahead of reality. Log flow on the days it happens and the history stays accurate.' },
       { q: 'Does it replace seeing a doctor?', a: 'No. Its job is to say when a visit is worth it and to help you prepare for one.' },
     ],
-    related: ['period-cycle-tracker', 'doctor-report', 'daily-symptom-log'],
+    related: ['pcos-pregnancy-test', 'period-every-2-weeks', 'period-blood-clots', 'period-cycle-tracker', 'doctor-report'],
   },
 
   {
@@ -248,9 +286,9 @@ export const FEATURES: Feature[] = [
     tier: 'Free + Premium',
     metaTitle: 'PCOS Food Scanner: Barcode Grades A to E With the Reasons',
     metaDescription:
-      'Scan a barcode and see why a product scores the way it does for PCOS: added sugar, fiber, protein, refined flour, syrups and seed oils. 3 scans a day free. Rules shown on this page.',
+      'PCOS food scanner: scan a barcode for an A to E grade and the reasons (added sugar, fiber, protein, refined flour). 3 free scans a day.',
     keywords: ['PCOS food scanner', 'PCOS barcode scanner app', 'is this food good for PCOS', 'PCOS grocery app', 'added sugar scanner'],
-    h1: ['Scan the barcode, ', 'see why it scores that way'],
+    h1: ['PCOS food scanner: ', 'see why it scores that way'],
     lede:
       'Most food apps give a number and no explanation. This one gives a grade from A to E and the one to three reasons that moved it. The scoring rules are simple enough that they are written out below, so you can disagree with them.',
     hero: [
@@ -303,7 +341,7 @@ export const FEATURES: Feature[] = [
       { q: 'Can I scan without internet?', a: 'Not by barcode. You can still enter a food by hand and get a score offline.' },
       { q: 'Is the grade personalised?', a: 'No. Every user gets the same grade for the same numbers.' },
     ],
-    related: ['blood-sugar-weight-log', 'symptom-trends', 'pattern-insights'],
+    related: ['best-diet-for-pcos', 'blood-sugar-weight-log', 'symptom-trends'],
   },
 
   {
@@ -313,9 +351,9 @@ export const FEATURES: Feature[] = [
     tier: 'Free',
     metaTitle: 'PCOS Blood Sugar and Weight Log: mg/dL or mmol/L, kg or lb',
     metaDescription:
-      'Add blood sugar and weight to your daily PCOS log, in mg/dL or mmol/L and kg or lb. See weight change in Trends and averages in the doctor report. Manual entry, private, free.',
+      'Blood sugar and weight log for PCOS in mg/dL or mmol/L and kg or lb. See weight change in Trends and averages in your doctor report. Free.',
     keywords: ['PCOS blood sugar tracker', 'insulin resistance tracker app', 'PCOS weight tracker', 'blood glucose log app', 'mmol/L mg/dL tracker'],
-    h1: ['Blood sugar and weight, ', 'logged on your terms'],
+    h1: ['PCOS blood sugar and weight log, ', 'on your terms'],
     lede:
       'Insulin resistance is common with PCOS, so many people measure glucose and watch weight. This is a place to write those numbers down next to your symptoms, so you can see them together. It is a log, not a glucose monitor.',
     hero: [{ file: 'log-optional.png', alt: 'Optional section of the daily log with weight and blood sugar fields (sample entry)' }],
@@ -355,7 +393,7 @@ export const FEATURES: Feature[] = [
       { q: 'Can I switch between kg and lb later?', a: 'Yes. Your history is kept and shown in the unit you pick.' },
       { q: 'Does it tell me if my blood sugar is high?', a: 'No. It records and charts the numbers you enter and leaves the judgement to your doctor.' },
     ],
-    related: ['daily-symptom-log', 'symptom-trends', 'doctor-report'],
+    related: ['homa-ir-calculator', 'best-diet-for-pcos', 'doctor-report'],
   },
 
   {
@@ -363,11 +401,11 @@ export const FEATURES: Feature[] = [
     name: 'Symptom trends',
     short: 'Pain, weight, added sugar, symptom frequency and cycle history over a week, month or 3 months.',
     tier: 'Free + Premium',
-    metaTitle: 'PCOS Symptom Trends: Pain, Weight, Sugar and Symptom Frequency',
+    metaTitle: 'PCOS Symptom Trends: Pain, Weight, Sugar and Frequency',
     metaDescription:
-      'See average and highest pain, weight change, added sugar and how often each symptom shows up, over 7 days free or 1 to 3 months with Premium. Computed on your phone.',
+      'PCOS symptom trends: average and top pain, weight change, added sugar and how often each symptom shows up. 7 days free, 3 months with Premium.',
     keywords: ['PCOS symptom trends', 'symptom frequency tracker', 'pain tracker chart', 'PCOS progress tracker', 'period pain chart'],
-    h1: ['See what actually ', 'shows up, and how often'],
+    h1: ['PCOS symptom trends: ', 'what shows up, and how often'],
     lede:
       'Memory is unreliable when you are in pain, and doctors ask “how often?”. Trends turns your daily logs into counts and charts: how bad, how often, what changed. Nothing here is inferred. It is your own entries, added up.',
     hero: [
@@ -422,9 +460,9 @@ export const FEATURES: Feature[] = [
     tier: 'Premium',
     metaTitle: 'PCOS Pattern Insights: What Your Own Logs Show',
     metaDescription:
-      'Observations computed on your phone from your logs: which cycle days hurt most, symptoms on high-sugar days, energy on high-pain days. Observational wording, never medical advice.',
+      'PCOS pattern insights from your own logs: which cycle days hurt most, symptoms on high-sugar days, energy on high-pain days. Made on your phone.',
     keywords: ['PCOS symptom triggers', 'PCOS pattern tracker', 'what triggers my PCOS symptoms', 'cycle day pain pattern', 'sugar and symptoms tracker'],
-    h1: ['What your own logs ', 'say, in plain words'],
+    h1: ['PCOS pattern insights: ', 'what your own logs say'],
     lede:
       'After about five days of entries the app starts looking for patterns, and it only says something when the numbers back it up. There are five kinds of insight. They are all listed here, with the conditions that have to be met before one appears.',
     hero: [{ file: 'insights.png', alt: 'Insights block in Trends listing observations such as the cycle days with the highest pain and symptoms on high-sugar days (sample data)' }],
@@ -474,9 +512,9 @@ export const FEATURES: Feature[] = [
     tier: 'Free + Premium',
     metaTitle: 'PCOS Doctor Report: Symptom and Cycle Summary PDF',
     metaDescription:
-      'Turn months of logs into a one-page summary for your doctor or GP: cycle lengths, bleeding, pain, symptoms, weight, blood sugar and questions to ask. PDF export with Premium.',
+      'PCOS doctor report: a one-page summary of cycle lengths, bleeding, pain, symptoms, weight and blood sugar, with questions to ask. PDF in Premium.',
     keywords: ['PCOS doctor report', 'symptom summary for doctor', 'period tracker PDF export', 'PCOS appointment preparation', 'questions to ask doctor PCOS'],
-    h1: ['Walk into the appointment ', 'with the facts written down'],
+    h1: ['PCOS doctor report: ', 'walk in with the facts written down'],
     lede:
       'Appointments are short, and “my periods are irregular” is hard to act on. The report turns your logs into specifics: how many cycles, how long, how much pain, which symptoms, and four to five questions worth asking.',
     hero: [
@@ -537,11 +575,11 @@ export const FEATURES: Feature[] = [
     name: 'Endometriosis pain tracker',
     short: 'Pain 0 to 10 with locations, clots and heavy bleeding, ready to hand to a specialist.',
     tier: 'Free',
-    metaTitle: 'Endometriosis Pain Tracker: Pain Locations, Clots and Bleeding',
+    metaTitle: 'Endometriosis Pain Tracker: Pain Location, Clots, Bleeding',
     metaDescription:
-      'Log pain from 0 to 10 and where it hurts, including during sex and bowel movements, plus flow, clots and pad changes. Counts of high-pain days go straight into your doctor report. Free.',
+      'Endometriosis pain tracker: log pain 0 to 10 and where, incl. during sex and bowel movements, plus flow, clots and pad changes. Free.',
     keywords: ['endometriosis pain tracker', 'endo symptom tracker app', 'pelvic pain diary', 'endometriosis diary app', 'pain during sex tracker'],
-    h1: ['A pain diary that ', 'a specialist can use'],
+    h1: ['Endometriosis pain tracker: ', 'a pain diary a specialist can use'],
     lede:
       'Endometriosis is often diagnosed years late, and the evidence people bring is “it hurts a lot”. A diary with dates, scores and locations is more concrete. This is that diary, with the questions endometriosis care actually asks.',
     hero: [{ file: 'log-period.png', alt: 'Daily log with flow, clots and a pain slider from 0 to 10 (sample entry)' }],
@@ -580,7 +618,7 @@ export const FEATURES: Feature[] = [
       { q: 'Is it only for endometriosis?', a: 'No. It is built for PCOS and endometriosis together, which often overlap in symptoms.' },
       { q: 'Can I record pain during sex or bowel movements?', a: 'Yes. Both are options under “Where?” when you log pain.' },
     ],
-    related: ['doctor-report', 'daily-symptom-log', 'pattern-insights'],
+    related: ['endometriosis-quiz', 'endometriosis-flare-up', 'adenomyosis-vs-fibroids', 'pcos-vs-endometriosis'],
   },
 
   {
@@ -590,9 +628,9 @@ export const FEATURES: Feature[] = [
     tier: 'Free',
     metaTitle: 'Bloom: A Gentle Streak Plant for Your Symptom Log',
     metaDescription:
-      'Bloom grows from seed to full bloom as you log, droops if you miss a day, and never dies or loses a stage. A kinder streak for people whose bodies do not run on schedule.',
+      'Bloom is a streak plant for your PCOS and endo symptom log. It grows as you log, droops if you miss a day, and never dies or loses a stage.',
     keywords: ['gentle habit tracker', 'streak without guilt', 'symptom log habit', 'PCOS app motivation', 'plant streak app'],
-    h1: ['A streak that doesn’t ', 'punish a bad week'],
+    h1: ['A symptom log streak ', 'that doesn’t punish a bad week'],
     lede:
       'Daily-streak apps punish you for being ill, which is the worst possible design for a chronic condition. Bloom is a plant that grows with the total days you have logged, droops if you disappear for a day, and cannot die.',
     hero: [
@@ -652,9 +690,9 @@ export const FEATURES: Feature[] = [
     tier: 'Free + Premium',
     metaTitle: 'Shareable Recap Cards for Your PCOS and Endo Log',
     metaDescription:
-      'Create a daily progress card or a monthly recap image from your logs and share it to Stories or Messages, or save it to Photos. Premium removes the badge. Made on your phone.',
+      'Make a daily progress card or monthly recap image from your PCOS log and share it to Stories or save it to Photos. Premium removes the badge.',
     keywords: ['monthly recap card', 'share PCOS progress', 'health recap image', 'period app share card', 'symptom recap'],
-    h1: ['A recap you can ', 'share or keep to yourself'],
+    h1: ['PCOS tracker recap cards ', 'to share or keep to yourself'],
     lede:
       'Some people like to share their progress, with a friend or a support group, and some like a private monthly snapshot. Recap cards are images the app draws from your log. You choose whether they leave your phone.',
     hero: [
@@ -710,9 +748,9 @@ export const FEATURES: Feature[] = [
     tier: 'Free',
     metaTitle: 'Private PCOS Tracker: No Account, Data Stays on Your Phone',
     metaDescription:
-      'PCOS & Endo Tracker needs no account and keeps your log in a local database on your phone. What stays, what is sent (barcode lookups, purchases), and how to delete everything.',
+      'Private PCOS tracker with no account: your log stays in a database on your phone. What stays, what goes online and how to delete everything.',
     keywords: ['private period tracker', 'period tracker no account', 'PCOS app privacy', 'offline period tracker', 'health app no cloud'],
-    h1: ['Your health log stays ', 'on your phone'],
+    h1: ['Private PCOS tracker: ', 'your log stays on your phone'],
     lede:
       'Period and symptom data is sensitive. The simplest way to protect it is not to collect it. There is no sign-up, no login, no profile and no cloud database. Here is exactly what stays on the phone and the few things that do go online.',
     hero: [{ file: 'settings.png', alt: 'Settings screen with reminders, tracking lists, units and a Your data section including Delete all data (sample data)' }],
@@ -758,7 +796,7 @@ export const FEATURES: Feature[] = [
       { t: 'Standard storage', d: 'The log is kept in SQLite, a widely used on-device database, inside the app’s private storage.' },
     ],
     factsH2: 'Two more facts',
-    related: ['daily-symptom-log', 'doctor-report', 'pcos-food-scanner'],
+    related: ['best-pcos-apps', 'pcos-polly-alternative', 'daily-symptom-log'],
   },
 ];
 

@@ -1,0 +1,1297 @@
+{
+ "source": "https://www.immigration.interieur.gouv.fr/Integration-et-Acces-a-la-nationalite/La-nationalite-francaise/Les-procedures-d-acces-a-la-nationalite-francaise",
+ "mirror": "https://www.data.gouv.fr/datasets/69b8424c79191becedadf30f",
+ "note": "258 official NAT knowledge questions, verbatim (data.gouv v1.1, Etalab 2.0), cross-checked with the CCIP PDF (Dec 2025, 248). Refs N000.. in list order.",
+ "questions": [
+  {
+   "ref": "N000",
+   "topic": "principes",
+   "q": "Complétez les paroles de la Marseillaise \"Allons enfants de la patrie...\""
+  },
+  {
+   "ref": "N001",
+   "topic": "principes",
+   "q": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?"
+  },
+  {
+   "ref": "N002",
+   "topic": "principes",
+   "q": "Déclarer ses revenus aux services fiscaux est :"
+  },
+  {
+   "ref": "N003",
+   "topic": "principes",
+   "q": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?"
+  },
+  {
+   "ref": "N004",
+   "topic": "principes",
+   "q": "La liberté d'association est :"
+  },
+  {
+   "ref": "N005",
+   "topic": "principes",
+   "q": "La liberté d'expression sur les réseaux sociaux en France est :"
+  },
+  {
+   "ref": "N006",
+   "topic": "principes",
+   "q": "Lequel de ces prénoms évoque un symbole de la République ?"
+  },
+  {
+   "ref": "N007",
+   "topic": "principes",
+   "q": "Lequel de ces symboles représente la République française ?"
+  },
+  {
+   "ref": "N008",
+   "topic": "principes",
+   "q": "Où peut-on voir la devise de la République ?"
+  },
+  {
+   "ref": "N009",
+   "topic": "principes",
+   "q": "Lesquels sont des symboles officiels de la République française ?"
+  },
+  {
+   "ref": "N010",
+   "topic": "principes",
+   "q": "Peut-on brûler publiquement un drapeau français ?"
+  },
+  {
+   "ref": "N011",
+   "topic": "principes",
+   "q": "Quand la sécurité sociale a-t-elle été établie en France ?"
+  },
+  {
+   "ref": "N012",
+   "topic": "principes",
+   "q": "Que commémore la fête nationale ?"
+  },
+  {
+   "ref": "N013",
+   "topic": "principes",
+   "q": "Que porte Marianne sur la tête ?"
+  },
+  {
+   "ref": "N014",
+   "topic": "principes",
+   "q": "Que signifie le mot 'fraternité' dans la devise française ?"
+  },
+  {
+   "ref": "N015",
+   "topic": "principes",
+   "q": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?"
+  },
+  {
+   "ref": "N016",
+   "topic": "principes",
+   "q": "Quelle est la devise de l'Union européenne ?"
+  },
+  {
+   "ref": "N017",
+   "topic": "principes",
+   "q": "Quelle est la devise de la République française ?"
+  },
+  {
+   "ref": "N018",
+   "topic": "principes",
+   "q": "Qu'est-ce que la liberté d'association ?"
+  },
+  {
+   "ref": "N019",
+   "topic": "principes",
+   "q": "Qu'est-ce qu'une liberté ?"
+  },
+  {
+   "ref": "N020",
+   "topic": "principes",
+   "q": "Selon la Constitution, la France est une République..."
+  },
+  {
+   "ref": "N021",
+   "topic": "principes",
+   "q": "Sur quel document peut-on voir Marianne ?"
+  },
+  {
+   "ref": "N022",
+   "topic": "principes",
+   "q": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?"
+  },
+  {
+   "ref": "N023",
+   "topic": "principes",
+   "q": "Une personne peut-elle changer librement de religion en France ?"
+  },
+  {
+   "ref": "N024",
+   "topic": "principes",
+   "q": "Selon le principe de laïcité, que signifie la neutralité de l'Etat ?"
+  },
+  {
+   "ref": "N025",
+   "topic": "principes",
+   "q": "Que peut faire un usager du service public dans une mairie ?"
+  },
+  {
+   "ref": "N026",
+   "topic": "principes",
+   "q": "En France, il est possible pour l'État de financer :"
+  },
+  {
+   "ref": "N027",
+   "topic": "principes",
+   "q": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?"
+  },
+  {
+   "ref": "N028",
+   "topic": "principes",
+   "q": "Que dit la loi de 1905 ?"
+  },
+  {
+   "ref": "N029",
+   "topic": "principes",
+   "q": "Que garantit le principe de laïcité ?"
+  },
+  {
+   "ref": "N030",
+   "topic": "principes",
+   "q": "Quel jour célèbre-t-on officiellement la laïcité en France ?"
+  },
+  {
+   "ref": "N031",
+   "topic": "principes",
+   "q": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?"
+  },
+  {
+   "ref": "N032",
+   "topic": "principes",
+   "q": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?"
+  },
+  {
+   "ref": "N033",
+   "topic": "principes",
+   "q": "Quel texte est considéré comme le texte fondateur de la laïcité ?"
+  },
+  {
+   "ref": "N034",
+   "topic": "principes",
+   "q": "Quelle institution française doit rester neutre en matière de religion ?"
+  },
+  {
+   "ref": "N035",
+   "topic": "principes",
+   "q": "Qu'est-ce que la laïcité ?"
+  },
+  {
+   "ref": "N036",
+   "topic": "principes",
+   "q": "À l'école, la charte de la laïcité permet de :"
+  },
+  {
+   "ref": "N037",
+   "topic": "principes",
+   "q": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?"
+  },
+  {
+   "ref": "N038",
+   "topic": "principes",
+   "q": "Une personne déclare ne croire en aucun dieu. On peut dire :"
+  },
+  {
+   "ref": "N039",
+   "topic": "institutions",
+   "q": "Comment est désigné le Premier ministre ?"
+  },
+  {
+   "ref": "N040",
+   "topic": "institutions",
+   "q": "Qui peut se présenter aux élections présidentielles ?"
+  },
+  {
+   "ref": "N041",
+   "topic": "institutions",
+   "q": "À qui appartient la souveraineté nationale ?"
+  },
+  {
+   "ref": "N042",
+   "topic": "institutions",
+   "q": "Qui est élu lors des élections municipales ?"
+  },
+  {
+   "ref": "N043",
+   "topic": "institutions",
+   "q": "L'inscription sur les listes électorales est :"
+  },
+  {
+   "ref": "N044",
+   "topic": "institutions",
+   "q": "Quelle condition est nécessaire pour voter aux élections présidentielles ?"
+  },
+  {
+   "ref": "N045",
+   "topic": "institutions",
+   "q": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?"
+  },
+  {
+   "ref": "N046",
+   "topic": "institutions",
+   "q": "Parmi ces autorités, laquelle est élue ?"
+  },
+  {
+   "ref": "N047",
+   "topic": "institutions",
+   "q": "Quelles sont les fonctions du maire ?"
+  },
+  {
+   "ref": "N048",
+   "topic": "institutions",
+   "q": "Une personne, n'ayant pas d'accès à internet, veut s'inscrire sur les listes électorales pour pouvoir voter aux prochaines élections politiques. Où peut-elle s'inscrire ?"
+  },
+  {
+   "ref": "N049",
+   "topic": "institutions",
+   "q": "À quel âge peut-on devenir électeur ?"
+  },
+  {
+   "ref": "N050",
+   "topic": "institutions",
+   "q": "En France, est-ce obligatoire de voter ?"
+  },
+  {
+   "ref": "N051",
+   "topic": "institutions",
+   "q": "A-t-on le droit de ne pas respecter une loi ?"
+  },
+  {
+   "ref": "N052",
+   "topic": "institutions",
+   "q": "Comment sont désignés les députés ?"
+  },
+  {
+   "ref": "N053",
+   "topic": "institutions",
+   "q": "Qui vote les lois ?"
+  },
+  {
+   "ref": "N054",
+   "topic": "institutions",
+   "q": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?"
+  },
+  {
+   "ref": "N055",
+   "topic": "institutions",
+   "q": "Qu'est-ce que l'État de droit ?"
+  },
+  {
+   "ref": "N056",
+   "topic": "institutions",
+   "q": "Quelles sont les durées du mandat du conseil municipal et du maire ?"
+  },
+  {
+   "ref": "N057",
+   "topic": "institutions",
+   "q": "Qui est élu lors des élections législatives ?"
+  },
+  {
+   "ref": "N058",
+   "topic": "institutions",
+   "q": "Quelle est la durée du mandat du Président de la République française ?"
+  },
+  {
+   "ref": "N059",
+   "topic": "institutions",
+   "q": "Quelle est la durée du mandat des députés ?"
+  },
+  {
+   "ref": "N060",
+   "topic": "institutions",
+   "q": "Quelle est la durée du mandat des sénateurs ?"
+  },
+  {
+   "ref": "N061",
+   "topic": "institutions",
+   "q": "Qui dirige l'action du gouvernement ?"
+  },
+  {
+   "ref": "N062",
+   "topic": "institutions",
+   "q": "En France, est-ce possible d'adhérer à un parti politique ?"
+  },
+  {
+   "ref": "N063",
+   "topic": "institutions",
+   "q": "Qui sanctionne l'auteur d'un vol ?"
+  },
+  {
+   "ref": "N064",
+   "topic": "institutions",
+   "q": "Qui gère les collèges publics ?"
+  },
+  {
+   "ref": "N065",
+   "topic": "institutions",
+   "q": "Qui gère les écoles primaires et maternelles publiques ?"
+  },
+  {
+   "ref": "N066",
+   "topic": "institutions",
+   "q": "Comment sont désignés les maires ?"
+  },
+  {
+   "ref": "N067",
+   "topic": "institutions",
+   "q": "Quelle collectivité territoriale est responsable des transports régionaux ?"
+  },
+  {
+   "ref": "N068",
+   "topic": "institutions",
+   "q": "Quelle est l'une des voies possibles pour modifier la Constitution ?"
+  },
+  {
+   "ref": "N069",
+   "topic": "institutions",
+   "q": "Qui assure l'intérim du président de la République en cas de décès ?"
+  },
+  {
+   "ref": "N070",
+   "topic": "institutions",
+   "q": "Quel est le rôle du Conseil constitutionnel ?"
+  },
+  {
+   "ref": "N071",
+   "topic": "institutions",
+   "q": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?"
+  },
+  {
+   "ref": "N072",
+   "topic": "institutions",
+   "q": "Combien y a-t-il de départements en France ?"
+  },
+  {
+   "ref": "N073",
+   "topic": "institutions",
+   "q": "Comment est organisé le découpage administratif de la France ?"
+  },
+  {
+   "ref": "N074",
+   "topic": "institutions",
+   "q": "Qui représente l'État dans un département ?"
+  },
+  {
+   "ref": "N075",
+   "topic": "institutions",
+   "q": "Quel est le rôle du Président de la République ?"
+  },
+  {
+   "ref": "N076",
+   "topic": "institutions",
+   "q": "Quel est le rôle du Premier ministre ?"
+  },
+  {
+   "ref": "N077",
+   "topic": "institutions",
+   "q": "Quel est le rôle du Défenseur des droits ?"
+  },
+  {
+   "ref": "N078",
+   "topic": "institutions",
+   "q": "En quelle année la citoyenneté européenne a-t-elle été créée ?"
+  },
+  {
+   "ref": "N079",
+   "topic": "institutions",
+   "q": "Quel est le dernier Etat à avoir intégré l'Union Européenne en 2013 ?"
+  },
+  {
+   "ref": "N080",
+   "topic": "institutions",
+   "q": "Qui a composé l'hymne de l'Union européenne ?"
+  },
+  {
+   "ref": "N081",
+   "topic": "institutions",
+   "q": "Quand est célébrée la journée de l'Europe ?"
+  },
+  {
+   "ref": "N082",
+   "topic": "institutions",
+   "q": "Où est le siège de la Banque centrale européenne ?"
+  },
+  {
+   "ref": "N083",
+   "topic": "institutions",
+   "q": "Où est le siège de la Commission européenne ?"
+  },
+  {
+   "ref": "N084",
+   "topic": "institutions",
+   "q": "Qui siège au Parlement européen ?"
+  },
+  {
+   "ref": "N085",
+   "topic": "institutions",
+   "q": "Les citoyens de l'Union européenne peuvent-ils voter aux élections locales dans un autre Etat de l'Union ?"
+  },
+  {
+   "ref": "N086",
+   "topic": "institutions",
+   "q": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?"
+  },
+  {
+   "ref": "N087",
+   "topic": "institutions",
+   "q": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?"
+  },
+  {
+   "ref": "N088",
+   "topic": "institutions",
+   "q": "Quel traité concerne la construction de l'Union européenne ?"
+  },
+  {
+   "ref": "N089",
+   "topic": "institutions",
+   "q": "Quel État a quitté l'Union Européenne en 2020 ?"
+  },
+  {
+   "ref": "N090",
+   "topic": "institutions",
+   "q": "Quel est l'hymne de l'Union Européenne ?"
+  },
+  {
+   "ref": "N091",
+   "topic": "institutions",
+   "q": "De quoi est composé le drapeau européen ?"
+  },
+  {
+   "ref": "N092",
+   "topic": "institutions",
+   "q": "Qui élit les députés européens ?"
+  },
+  {
+   "ref": "N093",
+   "topic": "institutions",
+   "q": "Où est le siège du Parlement européen ?"
+  },
+  {
+   "ref": "N094",
+   "topic": "droits",
+   "q": "À quoi sert le droit de grève ?"
+  },
+  {
+   "ref": "N095",
+   "topic": "droits",
+   "q": "Au nom de quoi l'État justifie-t-il la restriction des droits ?"
+  },
+  {
+   "ref": "N096",
+   "topic": "droits",
+   "q": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'Homme et du Citoyen de 1789 ?"
+  },
+  {
+   "ref": "N097",
+   "topic": "droits",
+   "q": "L'article 4 de la Déclaration des droits de l'homme et du citoyen affirme que \"la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui\". Qu'est-ce que cela signifie ?"
+  },
+  {
+   "ref": "N098",
+   "topic": "droits",
+   "q": "Que dit l'article 1er de la Constitution française ?"
+  },
+  {
+   "ref": "N099",
+   "topic": "droits",
+   "q": "Que garantit la liberté de la presse ?"
+  },
+  {
+   "ref": "N100",
+   "topic": "droits",
+   "q": "Que permet la liberté de circulation ?"
+  },
+  {
+   "ref": "N101",
+   "topic": "droits",
+   "q": "Que signifie être citoyen d'un État ?"
+  },
+  {
+   "ref": "N102",
+   "topic": "droits",
+   "q": "Que sont les droits fondamentaux ?"
+  },
+  {
+   "ref": "N103",
+   "topic": "droits",
+   "q": "Quel droit protège une personne contre une arrestation arbitraire ?"
+  },
+  {
+   "ref": "N104",
+   "topic": "droits",
+   "q": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?"
+  },
+  {
+   "ref": "N105",
+   "topic": "droits",
+   "q": "Quel texte affirme que tous les hommes naissent libres et égaux en droits ?"
+  },
+  {
+   "ref": "N106",
+   "topic": "droits",
+   "q": "Quelle situation est une atteinte à la dignité humaine ?"
+  },
+  {
+   "ref": "N107",
+   "topic": "droits",
+   "q": "Qu'est-ce que la liberté d'expression ?"
+  },
+  {
+   "ref": "N108",
+   "topic": "droits",
+   "q": "Suite à une interpellation par la police, il est possible de :"
+  },
+  {
+   "ref": "N109",
+   "topic": "droits",
+   "q": "Tous les citoyens français ont-ils une religion ?"
+  },
+  {
+   "ref": "N110",
+   "topic": "droits",
+   "q": "À quel âge est la majorité numérique en France ?"
+  },
+  {
+   "ref": "N111",
+   "topic": "droits",
+   "q": "Dans lequel de ces endroits est-on autorisé à fumer ?"
+  },
+  {
+   "ref": "N112",
+   "topic": "droits",
+   "q": "En France, la conduite sans permis d'une moto est :"
+  },
+  {
+   "ref": "N113",
+   "topic": "droits",
+   "q": "En quoi consiste le devoir de solidarité ?"
+  },
+  {
+   "ref": "N114",
+   "topic": "droits",
+   "q": "Est-ce légal d'être marié à plusieurs personnes en même temps ?"
+  },
+  {
+   "ref": "N115",
+   "topic": "droits",
+   "q": "Est-ce obligatoire de déclarer ses impôts chaque année en France ?"
+  },
+  {
+   "ref": "N116",
+   "topic": "droits",
+   "q": "Est-il obligatoire de porter secours à une personne en danger ?"
+  },
+  {
+   "ref": "N117",
+   "topic": "droits",
+   "q": "Être juré d'assises est :"
+  },
+  {
+   "ref": "N118",
+   "topic": "droits",
+   "q": "La vente d'alcool en France est interdite aux personnes de moins de :"
+  },
+  {
+   "ref": "N119",
+   "topic": "droits",
+   "q": "Le non-respect du code de la route est :"
+  },
+  {
+   "ref": "N120",
+   "topic": "droits",
+   "q": "Lequel de ces crimes ou délits peut entrainer la privation des droits civils et politiques par un juge ?"
+  },
+  {
+   "ref": "N121",
+   "topic": "droits",
+   "q": "Pour obtenir une carte d'identité, il faut :"
+  },
+  {
+   "ref": "N122",
+   "topic": "droits",
+   "q": "Pour quel motif peut-on limiter la liberté d'expression ?"
+  },
+  {
+   "ref": "N123",
+   "topic": "droits",
+   "q": "Que doit faire un citoyen s'il est appelé à être juré dans un procès d'assises ?"
+  },
+  {
+   "ref": "N124",
+   "topic": "droits",
+   "q": "Quel est l'âge de la majorité civile en France ?"
+  },
+  {
+   "ref": "N125",
+   "topic": "droits",
+   "q": "Quel est l'un des devoirs principaux d'un citoyen français ?"
+  },
+  {
+   "ref": "N126",
+   "topic": "droits",
+   "q": "Quelle est l'infraction la plus grave ?"
+  },
+  {
+   "ref": "N127",
+   "topic": "droits",
+   "q": "Qu'est-ce que la citoyenneté numérique ?"
+  },
+  {
+   "ref": "N128",
+   "topic": "droits",
+   "q": "Qu'est-ce que le devoir de mémoire ?"
+  },
+  {
+   "ref": "N129",
+   "topic": "droits",
+   "q": "Qui peut être appelé à faire partie d'un jury d'assises en France ?"
+  },
+  {
+   "ref": "N130",
+   "topic": "droits",
+   "q": "Une personne est privée de ses droits civils et politiques pendant 5 ans suite à une condamnation. Parmi ces propositions laquelle est correcte ? Pendant 5 ans,..."
+  },
+  {
+   "ref": "N131",
+   "topic": "histoire",
+   "q": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?"
+  },
+  {
+   "ref": "N132",
+   "topic": "histoire",
+   "q": "Qui a été président de la Ve République ?"
+  },
+  {
+   "ref": "N133",
+   "topic": "histoire",
+   "q": "Quel est l'objectif des lois scolaires de la IIIe République ?"
+  },
+  {
+   "ref": "N134",
+   "topic": "histoire",
+   "q": "Que signifie la date du 14 juillet pour les Français ?"
+  },
+  {
+   "ref": "N135",
+   "topic": "histoire",
+   "q": "Pourquoi l'année 1958 est importante pour la France ?"
+  },
+  {
+   "ref": "N136",
+   "topic": "histoire",
+   "q": "Lequel de ces pays est un pays fondateur de l'Union Européenne ?"
+  },
+  {
+   "ref": "N137",
+   "topic": "histoire",
+   "q": "Simone Veil est une figure importante de l'histoire française. Elle a notamment :"
+  },
+  {
+   "ref": "N138",
+   "topic": "histoire",
+   "q": "Dans quelle région est située une partie des plages du débarquement ayant permis d'engager la libération de la France ?"
+  },
+  {
+   "ref": "N139",
+   "topic": "histoire",
+   "q": "Dans quelle ville les rois de France étaient-ils couronnés ?"
+  },
+  {
+   "ref": "N140",
+   "topic": "histoire",
+   "q": "Quel roi de France a été guillotiné pendant la Révolution française ?"
+  },
+  {
+   "ref": "N141",
+   "topic": "histoire",
+   "q": "En quelle année a débuté la Révolution française ?"
+  },
+  {
+   "ref": "N142",
+   "topic": "histoire",
+   "q": "En quelle année Napoléon Ier est-il devenu empereur ?"
+  },
+  {
+   "ref": "N143",
+   "topic": "histoire",
+   "q": "Lequel de ces personnages a un lien avec la République française ?"
+  },
+  {
+   "ref": "N144",
+   "topic": "histoire",
+   "q": "De quand date l'appel à la résistance du général de Gaulle ?"
+  },
+  {
+   "ref": "N145",
+   "topic": "histoire",
+   "q": "Qu'est-ce que la Shoah ?"
+  },
+  {
+   "ref": "N146",
+   "topic": "histoire",
+   "q": "Quel pays a été une colonie française ?"
+  },
+  {
+   "ref": "N147",
+   "topic": "histoire",
+   "q": "Qui a rendu l'école gratuite, laïque et obligatoire ?"
+  },
+  {
+   "ref": "N148",
+   "topic": "histoire",
+   "q": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?"
+  },
+  {
+   "ref": "N149",
+   "topic": "histoire",
+   "q": "En quelle année l'Union européenne a-t-elle été fondée?"
+  },
+  {
+   "ref": "N150",
+   "topic": "histoire",
+   "q": "Quand a eu lieu la Seconde guerre mondiale ?"
+  },
+  {
+   "ref": "N151",
+   "topic": "histoire",
+   "q": "Quand a eu lieu la Première guerre mondiale ?"
+  },
+  {
+   "ref": "N152",
+   "topic": "histoire",
+   "q": "Sous quel président a été abolie la peine de mort en France ?"
+  },
+  {
+   "ref": "N153",
+   "topic": "histoire",
+   "q": "Que célèbre-t-on le 8 mai ?"
+  },
+  {
+   "ref": "N154",
+   "topic": "histoire",
+   "q": "Quelle est la première étape de la construction européenne en 1951 ?"
+  },
+  {
+   "ref": "N155",
+   "topic": "histoire",
+   "q": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?"
+  },
+  {
+   "ref": "N156",
+   "topic": "histoire",
+   "q": "Le 11 novembre est un jour férié. À quoi correspond cette date ?"
+  },
+  {
+   "ref": "N157",
+   "topic": "histoire",
+   "q": "Depuis quand l'esclavage a-t-il été aboli en France ?"
+  },
+  {
+   "ref": "N158",
+   "topic": "histoire",
+   "q": "Qui a aboli l'esclavage en France ?"
+  },
+  {
+   "ref": "N159",
+   "topic": "histoire",
+   "q": "Depuis quelle année l'école publique est-elle gratuite ?"
+  },
+  {
+   "ref": "N160",
+   "topic": "histoire",
+   "q": "En 1944, qu'est-ce qui a changé pour les femmes ?"
+  },
+  {
+   "ref": "N161",
+   "topic": "histoire",
+   "q": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?"
+  },
+  {
+   "ref": "N162",
+   "topic": "histoire",
+   "q": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?"
+  },
+  {
+   "ref": "N163",
+   "topic": "histoire",
+   "q": "Lors de la seconde guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?"
+  },
+  {
+   "ref": "N164",
+   "topic": "histoire",
+   "q": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?"
+  },
+  {
+   "ref": "N165",
+   "topic": "histoire",
+   "q": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?"
+  },
+  {
+   "ref": "N166",
+   "topic": "histoire",
+   "q": "Quelle oeuvre a été écrite par Victor Hugo ?"
+  },
+  {
+   "ref": "N167",
+   "topic": "histoire",
+   "q": "Quel peintre est français ?"
+  },
+  {
+   "ref": "N168",
+   "topic": "histoire",
+   "q": "Quel plat est une spécialité de la cuisine française ?"
+  },
+  {
+   "ref": "N169",
+   "topic": "histoire",
+   "q": "Qui était Marie Curie ?"
+  },
+  {
+   "ref": "N170",
+   "topic": "histoire",
+   "q": "Qui a peint 'La liberté guidant le peuple' ?"
+  },
+  {
+   "ref": "N171",
+   "topic": "histoire",
+   "q": "Dans quel grand musée parisien est exposée la Joconde ?"
+  },
+  {
+   "ref": "N172",
+   "topic": "histoire",
+   "q": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?"
+  },
+  {
+   "ref": "N173",
+   "topic": "histoire",
+   "q": "Où peut-on voir des peintures préhistoriques en France ?"
+  },
+  {
+   "ref": "N174",
+   "topic": "histoire",
+   "q": "Quel peintre célèbre a peint les Nymphéas ?"
+  },
+  {
+   "ref": "N175",
+   "topic": "histoire",
+   "q": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?"
+  },
+  {
+   "ref": "N176",
+   "topic": "histoire",
+   "q": "Que symbolise le 1er mai ?"
+  },
+  {
+   "ref": "N177",
+   "topic": "histoire",
+   "q": "Qui était Monsieur Rouget de Lisle ?"
+  },
+  {
+   "ref": "N178",
+   "topic": "histoire",
+   "q": "À quelle occasion a été construite la Tour Eiffel ?"
+  },
+  {
+   "ref": "N179",
+   "topic": "histoire",
+   "q": "Quelle chaîne de montagne est située entre la France et l'Espagne ?"
+  },
+  {
+   "ref": "N180",
+   "topic": "histoire",
+   "q": "Quelle chaîne de montagnes est située entre la France et l'Italie ?"
+  },
+  {
+   "ref": "N181",
+   "topic": "histoire",
+   "q": "Qui était Molière ?"
+  },
+  {
+   "ref": "N182",
+   "topic": "histoire",
+   "q": "Qui était Charles Baudelaire ?"
+  },
+  {
+   "ref": "N183",
+   "topic": "histoire",
+   "q": "Qui était George Sand ?"
+  },
+  {
+   "ref": "N184",
+   "topic": "histoire",
+   "q": "Qui était Simone de Beauvoir ?"
+  },
+  {
+   "ref": "N185",
+   "topic": "histoire",
+   "q": "Qui était Albert Camus ?"
+  },
+  {
+   "ref": "N186",
+   "topic": "histoire",
+   "q": "Qui était Marguerite Yourcenar ?"
+  },
+  {
+   "ref": "N187",
+   "topic": "histoire",
+   "q": "Qui était Paul Cézanne ?"
+  },
+  {
+   "ref": "N188",
+   "topic": "histoire",
+   "q": "Qui était Auguste Rodin ?"
+  },
+  {
+   "ref": "N189",
+   "topic": "histoire",
+   "q": "Qui était un célèbre compositeur français ?"
+  },
+  {
+   "ref": "N190",
+   "topic": "histoire",
+   "q": "Qui était Auguste Renoir ?"
+  },
+  {
+   "ref": "N191",
+   "topic": "histoire",
+   "q": "Quel musée est situé à Paris ?"
+  },
+  {
+   "ref": "N192",
+   "topic": "histoire",
+   "q": "Quel monument historique se trouve sur une île en Normandie ?"
+  },
+  {
+   "ref": "N193",
+   "topic": "histoire",
+   "q": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?"
+  },
+  {
+   "ref": "N194",
+   "topic": "histoire",
+   "q": "Quelle île fait partie des Antilles françaises ?"
+  },
+  {
+   "ref": "N195",
+   "topic": "histoire",
+   "q": "Quelle île est française ?"
+  },
+  {
+   "ref": "N196",
+   "topic": "histoire",
+   "q": "Quelle est la plus haute montagne de France ?"
+  },
+  {
+   "ref": "N197",
+   "topic": "histoire",
+   "q": "Quelle île française est située dans l'océan indien ?"
+  },
+  {
+   "ref": "N198",
+   "topic": "histoire",
+   "q": "Quel département français a une frontière avec le Brésil ?"
+  },
+  {
+   "ref": "N199",
+   "topic": "histoire",
+   "q": "De quelle ville française décolle la fusée Ariane ?"
+  },
+  {
+   "ref": "N200",
+   "topic": "histoire",
+   "q": "Quelle mer ou océan borde la France métropolitaine ?"
+  },
+  {
+   "ref": "N201",
+   "topic": "histoire",
+   "q": "Quelle mer se situe entre la France et l'Angleterre ?"
+  },
+  {
+   "ref": "N202",
+   "topic": "histoire",
+   "q": "Quelle île est un département d'outre-mer français ?"
+  },
+  {
+   "ref": "N203",
+   "topic": "histoire",
+   "q": "Qu'est-ce que la France d'outre-mer ?"
+  },
+  {
+   "ref": "N204",
+   "topic": "histoire",
+   "q": "Quelle est la population approximative de la France en 2025 ?"
+  },
+  {
+   "ref": "N205",
+   "topic": "histoire",
+   "q": "Quel est le principal port maritime de France ?"
+  },
+  {
+   "ref": "N206",
+   "topic": "histoire",
+   "q": "Combien y a-t-il de régions en France métropolitaine ?"
+  },
+  {
+   "ref": "N207",
+   "topic": "histoire",
+   "q": "Quelle île française se trouve au sud-est du continent africain ?"
+  },
+  {
+   "ref": "N208",
+   "topic": "histoire",
+   "q": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?"
+  },
+  {
+   "ref": "N209",
+   "topic": "histoire",
+   "q": "Quel est le chef-lieu de la région Bretagne ?"
+  },
+  {
+   "ref": "N210",
+   "topic": "histoire",
+   "q": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?"
+  },
+  {
+   "ref": "N211",
+   "topic": "histoire",
+   "q": "Quel est le 101ème département français depuis 2011 ?"
+  },
+  {
+   "ref": "N212",
+   "topic": "histoire",
+   "q": "Quelle région française est réputée pour ses stations de ski ?"
+  },
+  {
+   "ref": "N213",
+   "topic": "histoire",
+   "q": "Quel fleuve traverse Paris ?"
+  },
+  {
+   "ref": "N214",
+   "topic": "societe",
+   "q": "Où faut-il déclarer la naissance d'un enfant ?"
+  },
+  {
+   "ref": "N215",
+   "topic": "societe",
+   "q": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?"
+  },
+  {
+   "ref": "N216",
+   "topic": "societe",
+   "q": "Quel mariage est reconnu légalement ?"
+  },
+  {
+   "ref": "N217",
+   "topic": "societe",
+   "q": "Le stationnement sur une place réservée aux personnes handicapées :"
+  },
+  {
+   "ref": "N218",
+   "topic": "societe",
+   "q": "Si une machine à laver est cassée, il est possible de :"
+  },
+  {
+   "ref": "N219",
+   "topic": "societe",
+   "q": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?"
+  },
+  {
+   "ref": "N220",
+   "topic": "societe",
+   "q": "Quand faut-il déclarer son enfant au service d'état civil ?"
+  },
+  {
+   "ref": "N221",
+   "topic": "societe",
+   "q": "Quel numéro d'urgence permet d'appeler la police ?"
+  },
+  {
+   "ref": "N222",
+   "topic": "societe",
+   "q": "Quel numéro d'urgence permet d'appeler le SAMU ?"
+  },
+  {
+   "ref": "N223",
+   "topic": "societe",
+   "q": "Auprès de quelle institution les parents peuvent inscrire leurs enfants à l'école publique ?"
+  },
+  {
+   "ref": "N224",
+   "topic": "societe",
+   "q": "En cas de divorce, qui exerce l'autorité parentale ?"
+  },
+  {
+   "ref": "N225",
+   "topic": "societe",
+   "q": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?"
+  },
+  {
+   "ref": "N226",
+   "topic": "societe",
+   "q": "Qui peut demander le divorce de personnes mariées ?"
+  },
+  {
+   "ref": "N227",
+   "topic": "societe",
+   "q": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?"
+  },
+  {
+   "ref": "N228",
+   "topic": "societe",
+   "q": "La contraception :"
+  },
+  {
+   "ref": "N229",
+   "topic": "societe",
+   "q": "Qu'est-ce que le principe de confidentialité dans le domaine de la santé ?"
+  },
+  {
+   "ref": "N230",
+   "topic": "societe",
+   "q": "À quoi sert la carte Vitale ?"
+  },
+  {
+   "ref": "N231",
+   "topic": "societe",
+   "q": "À quoi sert une mutuelle santé ?"
+  },
+  {
+   "ref": "N232",
+   "topic": "societe",
+   "q": "Qu'est-ce que le tiers payant ?"
+  },
+  {
+   "ref": "N233",
+   "topic": "societe",
+   "q": "L'inscription à l'Assurance maladie est :"
+  },
+  {
+   "ref": "N234",
+   "topic": "societe",
+   "q": "L'avortement est-il possible en France ?"
+  },
+  {
+   "ref": "N235",
+   "topic": "societe",
+   "q": "Travailler sans être déclaré est :"
+  },
+  {
+   "ref": "N236",
+   "topic": "societe",
+   "q": "Qu'est-ce que le SMIC ?"
+  },
+  {
+   "ref": "N237",
+   "topic": "societe",
+   "q": "Quelle est la première démarche à réaliser pour chercher un emploi ?"
+  },
+  {
+   "ref": "N238",
+   "topic": "societe",
+   "q": "Quelle est la durée légale du temps de travail par semaine ?"
+  },
+  {
+   "ref": "N239",
+   "topic": "societe",
+   "q": "Qui peut demander un congé parental d'éducation ?"
+  },
+  {
+   "ref": "N240",
+   "topic": "societe",
+   "q": "Une personne étrangère, en situation régulière, peut créer son entreprise :"
+  },
+  {
+   "ref": "N241",
+   "topic": "societe",
+   "q": "Une femme peut-elle créer son entreprise ?"
+  },
+  {
+   "ref": "N242",
+   "topic": "societe",
+   "q": "Quels sont les textes qui définissent les règles au travail ?"
+  },
+  {
+   "ref": "N243",
+   "topic": "societe",
+   "q": "Quelles sont les affaires traitées par le conseil de prud'hommes ?"
+  },
+  {
+   "ref": "N244",
+   "topic": "societe",
+   "q": "Qui a le droit de se syndiquer ?"
+  },
+  {
+   "ref": "N245",
+   "topic": "societe",
+   "q": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?"
+  },
+  {
+   "ref": "N246",
+   "topic": "societe",
+   "q": "L'instruction des enfants est obligatoire de :"
+  },
+  {
+   "ref": "N247",
+   "topic": "societe",
+   "q": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?"
+  },
+  {
+   "ref": "N248",
+   "topic": "societe",
+   "q": "Quelle est la définition de l'autorité parentale ?"
+  },
+  {
+   "ref": "N249",
+   "topic": "societe",
+   "q": "Quel motif d'absence est accepté par l'école ?"
+  },
+  {
+   "ref": "N250",
+   "topic": "societe",
+   "q": "Jusqu'à quel âge l'école est-elle obligatoire ?"
+  },
+  {
+   "ref": "N251",
+   "topic": "societe",
+   "q": "À quel âge commence l'instruction obligatoire des enfants ?"
+  },
+  {
+   "ref": "N252",
+   "topic": "societe",
+   "q": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?"
+  },
+  {
+   "ref": "N253",
+   "topic": "societe",
+   "q": "En tant que parent d'élève, il est possible de :"
+  },
+  {
+   "ref": "N254",
+   "topic": "societe",
+   "q": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?"
+  },
+  {
+   "ref": "N255",
+   "topic": "societe",
+   "q": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?"
+  },
+  {
+   "ref": "N256",
+   "topic": "societe",
+   "q": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?"
+  },
+  {
+   "ref": "N257",
+   "topic": "societe",
+   "q": "Est-ce possible de punir physiquement ses enfants ?"
+  }
+ ]
+}

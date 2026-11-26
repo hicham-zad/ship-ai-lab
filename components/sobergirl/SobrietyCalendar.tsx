@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-const LENGTHS = [30, 60, 90, 100, 365];
+const LENGTHS = [30, 31, 60, 90, 100, 365];
 
 function parseLocalDate(v: string) {
   const [y, m, d] = v.split('-').map(Number);

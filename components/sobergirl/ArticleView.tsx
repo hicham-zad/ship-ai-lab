@@ -2,15 +2,20 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { ARTICLES, type Article, type Block, type Shot } from '@/data/sobergirl/articles';
-import { SG_BASE, SG_SITE, SG_UPDATED, articleUrl, playUrlFor, updatedOf } from '@/data/sobergirl/config';
+import { SG_BASE, SG_SITE, SG_UPDATED, articleUrl, updatedOf } from '@/data/sobergirl/config';
 import { DE_ARTICLES } from '@/data/sobergirl/de';
 import { SOURCES } from '@/data/sobergirl/sources';
 import Chart, { chartSourceId } from './Charts';
+import GetAppButton from './GetAppButton';
+import AuditQuiz from './AuditQuiz';
+import ChipMaker from './ChipMaker';
 import LiveCounter from './LiveCounter';
 import MoneyCalculator from './MoneyCalculator';
 import SobrietyCalculator from './SobrietyCalculator';
 import SobrietyCalendar from './SobrietyCalendar';
 import StoreButtons from './StoreButtons';
+import WeightCalculator from './WeightCalculator';
+import DrinkCalculator from './DrinkCalculator';
 import { SG_ARTICLE_CSS } from './styles';
 
 // Interface text per page language. German pages are written in German; the app itself is English for now.
@@ -129,6 +134,14 @@ function renderBlock(b: Block, k: number, article: Article): ReactNode {
       return <SobrietyCalculator key={k} />;
     case 'counter':
       return <LiveCounter key={k} />;
+    case 'chipmaker':
+      return <ChipMaker key={k} />;
+    case 'quiz':
+      return <AuditQuiz key={k} />;
+    case 'weightcalc':
+      return <WeightCalculator key={k} />;
+    case 'drinkcalc':
+      return <DrinkCalculator key={k} />;
     case 'figure':
       return (
         <figure key={k} className="sga-figure">
@@ -185,6 +198,9 @@ function Shots({ shots }: { shots: Shot[] }) {
   );
 }
 
+/** Blocks that are interactive in-browser tools. */
+const TOOL_BLOCKS: Block['t'][] = ['sobcalc', 'counter', 'calc', 'sobcal', 'chipmaker', 'quiz', 'weightcalc', 'drinkcalc'];
+
 function figuresOf(a: Article) {
   return a.sections.flatMap((s) => s.blocks).filter((b): b is Extract<Block, { t: 'figure' }> => b.t === 'figure');
 }
@@ -201,6 +217,7 @@ export function articleJsonLd(a: Article) {
         headline: a.h1,
         description: a.metaDescription,
         image: [
+          ...(a.heroImage ? [`${SG_SITE}/sobergirl/pseo/${a.heroImage}.webp`] : []),
           `${SG_BASE}/${a.slug}-og.png`,
           ...figures.map((f) => `${SG_SITE}${f.src}`),
           ...(a.shots ?? []).map((sh) => `${SG_BASE}/screens/${sh.file}.png`),
@@ -208,11 +225,14 @@ export function articleJsonLd(a: Article) {
         datePublished: SG_UPDATED,
         dateModified: updatedOf(a),
         author: { '@type': 'Organization', name: 'Sober Girl by ShipAI Lab', url: SG_BASE },
-        abstract: a.quickAnswer.replace(/\[\[\w+\]\]/g, ''),
+        abstract: a.quickAnswer.replace(/\[\[\w+\]\]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'),
         publisher: { '@type': 'Organization', name: 'ShipAI Lab', url: SG_SITE },
         mainEntityOfPage: url,
         citation: a.sources.map((id) => SOURCES[id].url),
       },
+      ...(a.heroImage
+        ? [{ '@type': 'ImageObject', contentUrl: `${SG_SITE}/sobergirl/pseo/${a.heroImage}.webp`, url: `${SG_SITE}/sobergirl/pseo/${a.heroImage}.webp`, name: a.heroTitle ?? a.h1, description: a.heroAlt, width: 1200, height: 630 }]
+        : []),
       ...figures.map((f) => ({
         '@type': 'ImageObject',
         contentUrl: `${SG_SITE}${f.src}`,
@@ -236,6 +256,20 @@ export function articleJsonLd(a: Article) {
         creditText: 'Sober Girl',
         copyrightNotice: '© ShipAI Lab',
       })),
+      // Free in-browser tools are also described as web apps, so search and AI answers can surface them as tools.
+      ...(a.sections.some((s) => s.blocks.some((b) => TOOL_BLOCKS.includes(b.t)))
+        ? [{
+            '@type': 'WebApplication',
+            name: a.metaTitle.split(/[:(]/)[0].trim(),
+            url,
+            description: a.metaDescription,
+            applicationCategory: 'HealthApplication',
+            operatingSystem: 'Any (runs in the browser)',
+            isAccessibleForFree: true,
+            offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+            publisher: { '@type': 'Organization', name: 'ShipAI Lab', url: SG_SITE },
+          }]
+        : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -266,7 +300,7 @@ export default function ArticleView({ article }: { article: Article }) {
   const ctaIndex = article.sections.findIndex((s) => s.blocks.some((b) => b.t === 'cta'));
   const shotsIndex = ctaIndex === -1 ? 0 : ctaIndex;
   // On tool pages the tool sits right under the intro line, above the quick answer, hero and contents, so it is visible without scrolling on a phone.
-  const toolFirst = article.sections[0]?.blocks.some((b) => ['sobcalc', 'counter', 'calc', 'sobcal'].includes(b.t)) ?? false;
+  const toolFirst = article.sections[0]?.blocks.some((b) => TOOL_BLOCKS.includes(b.t)) ?? false;
   const renderSection = (s: Article['sections'][number], si: number) => (
     <section key={s.id} id={s.id}>
       <h2>{s.h2}</h2>
@@ -291,7 +325,7 @@ export default function ArticleView({ article }: { article: Article }) {
             ))}
             <Link href="/sobergirl/support">{t.support}</Link>
           </div>
-          <a href={playUrlFor(`${article.slug}-nav`)} className="sga-btn" target="_blank" rel="noopener noreferrer">{t.getApp}</a>
+          <GetAppButton campaign={`${article.slug}-nav`} lang={article.lang} />
         </nav>
 
         <main className="sga-wrap">
@@ -311,7 +345,7 @@ export default function ArticleView({ article }: { article: Article }) {
           </div>
 
           <div className="sga-hero">
-            <img src={`/sobergirl/${article.slug}-hero.svg`} alt={article.heroAlt} width={1200} height={630} fetchPriority="high" />
+            <img src={article.heroImage ? `/sobergirl/pseo/${article.heroImage}.webp` : `/sobergirl/${article.slug}-hero.svg`} alt={article.heroAlt} width={1200} height={630} fetchPriority="high" />
           </div>
 
           <nav className="sga-toc" aria-label={t.toc}>
@@ -378,7 +412,7 @@ export default function ArticleView({ article }: { article: Article }) {
 
         <div className="sga-sticky" role="complementary" aria-label={t.stickyLabel}>
           <span>{t.sticky}</span>
-          <a href={playUrlFor(`${article.slug}-sticky`)} className="sga-btn" target="_blank" rel="noopener noreferrer">{t.getApp}</a>
+          <GetAppButton campaign={`${article.slug}-sticky`} lang={article.lang} />
         </div>
 
         <footer className="sga-foot">

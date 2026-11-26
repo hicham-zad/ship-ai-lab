@@ -126,7 +126,7 @@ export const GOLDEN_ARTICLES: Article[] = [
       { q: 'What are the benefits of stopping drinking alcohol?', a: 'Measured in a month-off study: lower insulin resistance, blood pressure and weight. Self-reported in Dry January: saving money, better sleep and more energy. Long term, you stop adding risks such as breast cancer, which NIAAA says rises 5% to 15% with one drink a day.' },
       { q: 'Is it safe to stop drinking suddenly?', a: 'Not always. If you drink heavily or every day, alcohol withdrawal can be dangerous and a doctor should be involved. MedlinePlus says to call 911 for seizures, fever, severe confusion, hallucinations or an irregular heartbeat.' },
     ],
-    related: ['benefits-of-quitting-alcohol', 'sobriety-milestones', 'sobriety-counter'],
+    related: ['alcohol-withdrawal-timeline', 'liver-recovery-after-quitting-alcohol', 'benefits-of-quitting-alcohol', 'sobriety-milestones', 'sobriety-counter', 'delirium-tremens', 'paws-alcohol'],
     shots: [
       { file: 'milestones', alt: 'Sober Girl milestones screen with badges from 1 to 365 days', title: 'Milestones in Sober Girl', caption: 'Nine badges from day 1 to day 365. Example data.' },
       { file: 'home', alt: 'Sober Girl home screen with days sober, money saved and a daily check-in', title: 'Your own timeline', caption: 'Days, savings and a one-tap daily check-in. Example data.' },
@@ -137,13 +137,13 @@ export const GOLDEN_ARTICLES: Article[] = [
   page({
     slug: 'sobriety-counter',
     kicker: 'Tool',
-    metaTitle: 'Sobriety Counter: Free Live Sober Days Counter',
+    metaTitle: 'Sober Days Counter: Free Live Sobriety Counter and Clock',
     metaDescription:
-      'Free live sobriety counter. Enter your sober date to see days, hours, minutes and seconds sober, weeks, money saved and your next milestone. Runs in your browser.',
+      'Free live sobriety counter. Enter your sober date to see days, hours, minutes and seconds sober, money saved and your next milestone. Runs in your browser.',
     h1: 'Sobriety counter: your days, hours and seconds sober',
     dek: 'Enter your sober date and watch the count tick. It shows days, hours, minutes and seconds, what you have saved, and how far you are from your next milestone.',
     quickAnswer:
-      'A sobriety counter counts the time since your sober date. Enter yours below to see days, hours, minutes and seconds ticking live, plus weeks, money saved if you add your weekly spend, and how far you are from the next of the nine milestone badges in the Sober Girl app (days 1, 3, 7, 14, 30, 60, 90, 180 and 365). It runs in your browser and stores nothing on a server. Bookmark the page after entering your date and the date is kept in the address. For a counter that lives on your phone, the app does the same with reminders and a daily check-in.',
+      'A sobriety counter counts the time since your sober date. Enter yours below to see days, hours, minutes and seconds ticking live, plus weeks, money saved if you add your weekly spend, and how far you are from the next of the nine milestone badges in the Sober Girl app (days 1, 3, 7, 14, 30, 60, 90, 180 and 365). It runs in your browser and stores nothing on a server. Bookmark the page after entering your date and the date is kept in the address. To work out a total for any past date, such as a friend’s anniversary, use the [sobriety calculator](/sobergirl/sobriety-calculator). For a counter that lives on your phone, the app does the same with reminders and a daily check-in.',
     keywords: ['sobriety counter', 'sober counter', 'sobriety counter app', 'sober day counter', 'sober days counter', 'days sober counter', 'sober clock', 'sober streak counter'],
     heroAlt: 'Four counter tiles showing days, hours, minutes and seconds beside a small tree',
     sections: [
@@ -230,7 +230,7 @@ export const GOLDEN_ARTICLES: Article[] = [
       { q: 'What should I do if I slip and my counter has to restart?', a: 'Many people restart the count and keep a separate total of alcohol-free days. Our guide on lapse vs relapse explains why a slip is not the end of your progress.' },
       { q: 'Which day is day one?', a: 'Most people count from the first full day without a drink. Either convention works if you are consistent.' },
     ],
-    related: ['how-to-count-sober-days', 'sobriety-calculator', 'sobriety-milestones'],
+    related: ['how-to-count-sober-days', 'sobriety-calculator', 'sobriety-milestones', 'nomo-app-review'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter, hours, money saved and a check-in button', title: 'The counter in Sober Girl', caption: 'The same count on your phone, with a daily check-in. Example data.' },
       { file: 'milestones', alt: 'Sober Girl milestone screen with nine badges from 1 to 365 days', title: 'Nine milestone badges', caption: 'Days 1, 3, 7, 14, 30, 60, 90, 180 and 365. Example data.' },
@@ -243,7 +243,7 @@ export const GOLDEN_ARTICLES: Article[] = [
     kicker: 'Explainer',
     metaTitle: 'Lapse vs Relapse: What a Slip Means and What to Do Next',
     metaDescription:
-      'Lapse vs relapse explained from NIAAA research: what each term means, why a slip is not an inevitable relapse, what to do in the first 24 hours, and your count.',
+      'Lapse vs relapse, from NIAAA research: what each term means, why a slip is not an inevitable relapse, what to do in the first 24 hours, and your count.',
     h1: 'Lapse vs relapse: what a slip means, and what to do next',
     dek: 'You drank after a stretch without. Before you decide what it says about you, here is what the research distinguishes, and what NIAAA recommends doing next.',
     quickAnswer:
@@ -357,7 +357,7 @@ export const GOLDEN_ARTICLES: Article[] = [
       { q: 'What should I do right after a slip?', a: 'Stop drinking right away, tell a supportive person or your healthcare provider, work out what led to it when you have some distance, remove alcohol from the house, and keep busy with other things.' },
       { q: 'Should I reset my sober counter after a slip?', a: 'It is your choice. Some people restart; others keep a running total of alcohol-free days. Choose the version that keeps you going.' },
     ],
-    related: ['how-to-count-sober-days', 'urge-surfing', 'how-to-stop-alcohol-cravings'],
+    related: ['how-to-count-sober-days', 'urge-surfing', 'how-to-stop-alcohol-cravings', 'pink-cloud-sobriety'],
     shots: [
       { file: 'sos', alt: 'Sober Girl craving SOS screen with a breathing circle, a 10-minute timer and your reason', title: 'Craving SOS', caption: 'One tap to a guided breath, a timer and your reason. Example data.' },
       { file: 'tree', alt: 'Sober Girl tree screen with a tree that fades when check-ins are missed and recovers when you return', title: 'The tree never dies', caption: 'Missing days fades the tree; it never takes growth away. Example data.' },
@@ -368,9 +368,9 @@ export const GOLDEN_ARTICLES: Article[] = [
   page({
     slug: '100-days-sober',
     kicker: 'Milestone',
-    metaTitle: '100 Days Sober: What Changes, What Is Known and How to Mark It',
+    metaTitle: '100 Days Sober: What Changes and How to Mark It',
     metaDescription:
-      '100 days without alcohol: where day 100 sits between the 90-day and 6-month milestones, what research says, the drinks and money skipped, and how to mark it.',
+      '100 days without alcohol: where day 100 sits between the 90-day and 6-month marks, what research says, the drinks and money skipped, and how to mark it.',
     h1: '100 days sober: the milestone nobody marks for you',
     dek: 'Day 100 is a round number with no official meaning. It is 14 weeks and 2 days, and it falls in the quiet stretch between three months and six.',
     quickAnswer:
@@ -563,7 +563,7 @@ export const GOLDEN_ARTICLES: Article[] = [
       { q: 'How common is it to be sober for 2 years?', a: 'In a US survey, 9.1% of adults said they used to have a problem with alcohol or drugs but no longer did. That covers alcohol and drugs together.' },
       { q: 'Does Sober Girl have a 2-year badge?', a: 'No. The milestone list ends at 365 days. The counter and money saved keep going beyond that.' },
     ],
-    related: ['1-year-sober', '3-years-sober', 'sobriety-anniversary-messages'],
+    related: ['1-year-sober', '3-years-sober', 'sobriety-anniversary-messages', '5-years-sober'],
     shots: [
       { file: 'tree', alt: 'Sober Girl tree screen with the largest tree stage and golden blossoms', title: 'Ancient tree stage', caption: 'The tree reaches its final stage at 365 days. Example data.' },
       { file: 'private', alt: 'Sober Girl privacy screen explaining that your journal and streak stay on your phone', title: 'Private for years', caption: 'Your streak and journal stay on your phone. Example data.' },
@@ -576,7 +576,7 @@ export const GOLDEN_ARTICLES: Article[] = [
     kicker: 'Milestone',
     metaTitle: '3 Years Sober: What Research Says About Staying Sober',
     metaDescription:
-      'Three years without alcohol: why researchers use the 3-year mark, what a 16-year follow-up found about relapse after remission, and how to mark three years.',
+      'Three years without alcohol: why researchers use the 3-year mark, what a 16-year follow-up found about relapse after remission, and how to mark it.',
     h1: '3 years sober: why researchers use this mark',
     dek: 'Three years is a number researchers chose on purpose. Here is why, what the longest follow-up found, and what it suggests for staying power.',
     quickAnswer:
@@ -771,7 +771,7 @@ export const GOLDEN_ARTICLES: Article[] = [
     dek: 'Searching "4 months sober" or "9 months sober" gets very little. Here is each month converted to days, with what is documented and what is not.',
     quickAnswer:
       'Months are just days under another name: 2 months is about 60 days, 3 months 90, 4 months 120, 5 months 150, 9 months 270 and 18 months 548. NIAAA’s research definitions put the first 3 months in an "initial" stage, 3 months to a year in "early", and 1 to 5 years in "sustained" [[niaaaRecovery]]. The firmest figure at the months scale is Alcohol Change UK’s: six months after Dry January, seven in ten participants were still drinking less riskily [[acukAbout]]. Apart from that, little research is dated to a specific month, and this page says so.',
-    keywords: ['2 months sober', '3 months sober', '4 months sober', '5 months sober', '9 months sober', '18 months sober', 'months sober', 'how many days is 4 months sober'],
+    keywords: ['4 months sober', '5 months sober', '9 months sober', '18 months sober', 'months sober', 'how many days is 4 months sober'],
     heroAlt: 'A row of six month markers from 2 to 18 months along a growing tree path',
     sections: [
       {
@@ -1059,7 +1059,7 @@ export const GOLDEN_ARTICLES: Article[] = [
       { q: 'How do I drink less alcohol?', a: 'Decide the number before the first drink, notice what is behind the urge, keep little alcohol at home, and track your days. If you cannot cut down, speak to a doctor.' },
       { q: 'Who is mindful drinking not for?', a: 'People who drink heavily or every day, or who have had withdrawal symptoms, should speak to a doctor before changing how they drink.' },
     ],
-    related: ['gray-area-drinking', 'alcohol-free-days', 'best-app-to-quit-drinking', 'moderation-management'],
+    related: ['gray-area-drinking', 'alcohol-free-days', 'best-app-to-quit-drinking', 'moderation-management', 'hangover-cure', 'sinclair-method', 'does-alcohol-cause-cancer', 'alcohol-and-gout', 'how-to-taper-off-alcohol', 'drinkcontrol-app-review'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with alcohol-free days, money saved and a check-in', title: 'Alcohol-free days in Sober Girl', caption: 'Days, money saved and a one-tap daily check-in. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and a timer', title: 'A pause before you pour', caption: 'A guided breath and a 10-minute timer. Example data.' },
@@ -1072,12 +1072,12 @@ export const GOLDEN_ARTICLES: Article[] = [
     kicker: 'Explainer',
     metaTitle: 'Alcohol Face: What Is Proven About Drinking and Skin',
     metaDescription:
-      'Alcohol face is a popular term, not a diagnosis. What dermatology research supports about flushing, rosacea and acne, and what is not proven about puffy faces.',
+      'Alcohol face is a popular term, not a diagnosis. What dermatology research supports about flushing, rosacea and acne, and what is unproven about puffiness.',
     h1: 'Alcohol face: what is proven about drinking and your skin',
     dek: 'Red, puffy, dull. "Alcohol face" is everywhere online. Here is what the research supports, what it does not, and what we could not find.',
     quickAnswer:
       'Alcohol face is a popular label, not a medical diagnosis. What research supports is narrower. A 2023 dermatology review proposes that alcohol increases microvascular permeability, which may directly cause flushing [[liuChen]], and a cohort of 82,737 US women followed for 14 years found alcohol intake was associated with a higher risk of rosacea [[rosacea]]. The same review calls the rosacea link controversial and finds the acne evidence inconsistent [[liuChen]]. We found no controlled study of how your face changes after you stop, so before-and-after claims are anecdotes.',
-    keywords: ['alcohol face', 'alcohol puffy face', 'alcohol and skin', 'red face alcohol', 'face after quitting alcohol', 'booze face', 'does alcohol cause rosacea'],
+    keywords: ['alcohol face', 'alcohol puffy face', 'alcohol and skin', 'face after quitting alcohol', 'booze face', 'does alcohol cause rosacea'],
     heroAlt: 'A face outline with a small question mark beside the cheeks, next to a skin research summary card',
     sections: [
       {
@@ -1168,7 +1168,7 @@ export const GOLDEN_ARTICLES: Article[] = [
       { q: 'Why does my face get red when I drink?', a: 'A 2023 dermatology review proposes that alcohol increases microvascular permeability in the skin, which may directly cause flushing. If it is strong, painful or persistent, speak to a doctor.' },
       { q: 'Does quitting alcohol clear acne?', a: 'The evidence is inconsistent. A review found some studies linked alcohol to acne and others found no increased risk in adults.' },
     ],
-    related: ['what-happens-when-you-stop-drinking-alcohol', 'sleep-after-quitting-alcohol', 'benefits-of-quitting-alcohol'],
+    related: ['what-happens-when-you-stop-drinking-alcohol', 'sleep-after-quitting-alcohol', 'benefits-of-quitting-alcohol', 'alcohol-and-hair-loss', 'alcohol-flush-reaction'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter and a daily check-in button', title: 'A daily check-in', caption: 'A daily check-in shows patterns memory misses. Example data.' },
       { file: 'journal', alt: 'Sober Girl private journal with short entries and mood faces', title: 'Private notes (Plus)', caption: 'Short notes about sleep and skin stay on your phone. Example data.' },

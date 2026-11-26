@@ -19,7 +19,10 @@ export const GOLDEN3_ARTICLES: Article[] = [
     quickAnswer:
       'An easy mocktail is three parts: something sour (lime or lemon), something sweet (juice, honey or a little sugar) and something long (soda water, ginger ale or tonic), poured over ice with a garnish. The twelve recipes below follow that pattern and take about five minutes. You are in good company: Gallup found 54% of US adults drank in 2025, down from 67% in 2022 [[gallup]]. One caution if you are in recovery: a 2026 commentary says drinks that imitate alcohol can be a cue for some people [[holmes]], so the recipes here lean on fruit and fizz rather than copies of a favourite drink.',
     keywords: ['easy mocktails', 'mocktails', 'mocktail drinks', 'best mocktails', 'virgin mojito', 'virgin margarita', 'virgin strawberry daiquiri', 'shirley temple mocktail', 'halloween mocktails', 'holiday mocktails', 'virgin drinks'],
-    heroAlt: 'Three tall glasses with lime, berry and orange drinks, ice and mint, beside a small bloom',
+    heroAlt:
+      'Easy mocktail recipe formula: sour (20 to 30 mL lime or lemon) plus sweet (1 to 2 teaspoons or 60 mL juice) plus long (about 150 mL soda, ginger ale or tonic) plus a garnish, poured over ice',
+    heroImage: 'easy-mocktail-formula',
+    heroTitle: 'Easy mocktail formula',
     sections: [
       {
         id: 'formula',
@@ -163,7 +166,10 @@ export const GOLDEN3_ARTICLES: Article[] = [
     quickAnswer:
       'In the US, a beer labelled “non-alcoholic” may contain up to just under 0.5% alcohol by volume and must say so: TTB allows the term only with the statement “contains less than 0.5 percent (or .5%) alcohol by volume” beside it. Only “alcohol free” means no alcohol at all [[ttbBeer]]. Labels are not always right: an analysis summarised in Canadian Family Physician found 13 of 45 drinks sold as non-alcoholic or low-alcohol held more alcohol than declared, some labelled 0.0% up to 1.8% [[adiong]]. In recovery, the evidence is mixed: one study of men treated for alcohol dependence found one-year abstinence of 51.2% among non-users of NA beer against 15.3% among users [[yokoyama]].',
     keywords: ['non alcoholic beer', 'na beer', 'alcohol free beer', 'is non alcoholic beer alcohol free', 'zero alcohol beer', 'no alcohol beer', 'non alcoholic beer sobriety', '0.0 beer'],
-    heroAlt: 'A beer glass beside three label tags reading under 0.5 percent, 0.0 and alcohol free',
+    heroAlt:
+      'Non-alcoholic beer label meaning in the US: alcohol free means 0%, non-alcoholic means less than 0.5% alcohol, and low alcohol means less than 2.5%',
+    heroImage: 'non-alcoholic-beer-label-meaning',
+    heroTitle: 'Non-alcoholic beer: what the label means',
     sections: [
       {
         id: 'label',
@@ -193,7 +199,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
       },
       {
         id: 'tests',
-        h2: 'Are the labels accurate?',
+        h2: 'How much alcohol is in non-alcoholic beer, really?',
         blocks: [
           {
             t: 'p',
@@ -258,7 +264,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
       { q: 'Can alcoholics drink non-alcoholic beer?', a: 'There is no single answer, and it is worth asking your clinician. A 2026 commentary warned that no and low alcohol drinks may carry a significant relapse risk for people recovering from alcohol use disorder, and a study of 198 Japanese men treated for alcohol dependence found lower one-year abstinence among those who drank non-alcoholic beer.' },
       { q: 'What is the difference between 0.0 and 0.5 beer?', a: 'A 0.5% label in the US is under the non-alcoholic rule and can contain a trace of alcohol. 0.0 is a marketing claim of essentially none; only “alcohol free” on a US label promises no alcohol.' },
     ],
-    related: ['non-alcoholic-wine', 'easy-mocktails', 'how-to-count-sober-days', 'lapse-vs-relapse'],
+    related: ['non-alcoholic-wine', 'does-kombucha-have-alcohol', 'easy-mocktails', 'how-to-count-sober-days', 'lapse-vs-relapse', 'antabuse'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter set from your own date', title: 'Your date, your rule', caption: 'You choose the sober date and what counts. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and your own reason for stopping', title: 'When the taste brings a craving', caption: 'Craving SOS: a breath, a timer and your reason. Example data.' },
@@ -586,7 +592,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
       { q: 'Who is Moderation Management not for?', a: 'MM says it is best suited to people who are concerned about their drinking and are not experiencing signs of physical withdrawal. If moderation does not prove sustainable, it suggests abstinence or professional treatment.' },
       { q: 'Does Moderation Management work?', a: 'In a trial of 80 non-dependent problem drinkers, both groups using MM resources drank less after a year, and adding a web program raised alcohol-free days further. The authors called it partial evidence.' },
     ],
-    related: ['mindful-drinking', 'alcohol-free-days', '30-day-no-alcohol-challenge', 'gray-area-drinking'],
+    related: ['mindful-drinking', 'alcohol-free-days', '30-day-no-alcohol-challenge', 'gray-area-drinking', 'sinclair-method', 'how-to-taper-off-alcohol', 'drinkcontrol-app-review'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a run of alcohol-free days, money saved and a check-in', title: 'Count the alcohol-free days', caption: 'Days in a row and money saved. Example data.' },
       { file: 'milestones', alt: 'Sober Girl milestones screen with sobriety badges', title: 'The 30-day badge', caption: 'The milestone list includes a 30-day badge for an optional month off. Example data.' },

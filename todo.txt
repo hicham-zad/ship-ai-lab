@@ -55,3 +55,11 @@ GSC RICH RESULTS (fixes deployed 2026-10-15)
 - [ ] GSC UI: Extraits d'avis → "Valider la correction" (9 locale homepages)
 - [ ] GSC UI: Image metadata → "Valider" (Nerra guides)
 - [ ] ~2026-10-29: re-run URL Inspection rich-results check, confirm FAIL → PASS (key ~/Downloads/jobzeni-43accbafc640.json, site sc-domain:shipailab.com)
+
+GSC WATCH (set up 2026-10-30; script scripts/gsc-watch.py, baseline research/gsc/watch-2026-10-28.json = 15 to 28 Oct)
+- [ ] ~2026-11-13: python3 scripts/gsc-watch.py --compare research/gsc/watch-2026-10-28.json
+      Days group = the "without alcohol" retitles (1-week-sober 52.5, 3-days-sober 61.5, 10-days-sober 70.2, 4-days-without-alcohol 40.3, 21-days-without-alcohol 44.5). Judge on position, not clicks: most have under 35 impressions.
+      Head group = best-app-to-quit-drinking (65.0, 73 impr), sobriety-calculator (38.4, 81 impr), best-sober-tracker-apps (37.3, 54 impr).
+      De group = /de/sobergirl/14-tage-ohne-alkohol (8.6, 48 impr; "N tage ohne alkohol leberwerte" queries). 3-monate-ohne-alkohol and 1-woche-ohne-alkohol have no GSC impressions yet: run URL Inspection and Request indexing in the GSC UI.
+- [ ] Off-page links for the head pages: docs/sobergirl-link-building-2026-10.md
+- Internal links to best-app-to-quit-drinking added 2026-10-30 (was 0 inline links): needs a deploy + IndexNow of the touched pages

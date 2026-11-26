@@ -2,15 +2,18 @@ import type { Metadata } from 'next';
 import { BottomLinks, PCOS_EMAIL, PcosShell } from '@/components/PcosLegal';
 
 export const metadata: Metadata = {
-  title: 'Support | PCOS & Endo Tracker',
-  description: 'Get help with PCOS & Endo Tracker: subscriptions, restoring purchases, food scans and your data.',
+  title: 'Support and Help | PCOS & Endo Tracker App',
+  description: 'Get help with PCOS & Endo Tracker: restoring Premium, subscriptions, food scans, exports and your data. Answers to common questions and how to reach us.',
   alternates: { canonical: 'https://shipailab.com/pcos/support' },
   openGraph: {
-    title: 'Support | PCOS & Endo Tracker',
-    description: 'Get help with PCOS & Endo Tracker.',
+    title: 'Support and Help | PCOS & Endo Tracker App',
+    description: 'Restoring Premium, subscriptions, food scans, exports and your data.',
     url: 'https://shipailab.com/pcos/support',
+    siteName: 'PCOS & Endo Tracker',
     type: 'website',
+    images: [{ url: '/pcos/og/pcos.png', width: 1200, height: 630, alt: 'PCOS & Endo Tracker' }],
   },
+  twitter: { card: 'summary_large_image', title: 'Support and Help | PCOS & Endo Tracker App', images: ['/pcos/og/pcos.png'] },
 };
 
 const faqs: { q: string; a: string }[] = [

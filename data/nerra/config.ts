@@ -5,5 +5,5 @@ export const NR_BASE = `${NR_SITE}/nerra`;
 // and change the "iPhone coming soon" lines on app/[locale]/nerra/page.tsx back to "iPhone and Android".
 export const NR_APP_STORE_URL: string | undefined = undefined;
 export const NR_PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=app.pendra.companion';
-export const NR_UPDATED = '2026-10-06';
+export const NR_UPDATED = '2026-10-22';
 export const NR_AUTHOR = 'Hicham Zaidi';

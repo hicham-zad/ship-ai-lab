@@ -3,6 +3,9 @@
 import type { Source } from './guides';
 
 export const SRC = {
+  aplikacjaPodatnika: { title: 'Aplikacja Podatnika KSeF 2.0', url: 'https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/', meta: 'ksef.podatki.gov.pl, Ministerstwo Finansów, zmodyfikowano 15.10.2026' },
+  aplikacjaTest: { title: 'Aplikacja Podatnika KSeF 2.0 – wersja testowa', url: 'https://ksef.podatki.gov.pl/aplikacja-podatnika-ksef-20/aplikacja-podatnika-ksef-20-wersja-testowa/', meta: 'ksef.podatki.gov.pl, Ministerstwo Finansów, zmodyfikowano 16.01.2026' },
+  apiDok: { title: 'Publikacja dokumentacji API KSeF 2.0 oraz struktury logicznej FA(3)', url: 'https://ksef.podatki.gov.pl/wyjasnienia/publikacja-dokumentacji-api-ksef-20-oraz-struktury-logicznej-fa-3-30062025/', meta: 'ksef.podatki.gov.pl, Ministerstwo Finansów, 30.06.2025' },
   etapy: { title: 'Etapy wdrożenia KSeF 2.0', url: 'https://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/', meta: 'ksef.podatki.gov.pl, Ministerstwo Finansów' },
   zakres: { title: 'Zakres obowiązkowego KSeF', url: 'https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/', meta: 'ksef.podatki.gov.pl, Ministerstwo Finansów' },
   podstawy: { title: 'Podstawy prawne oraz kluczowe terminy', url: 'https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/podstawy-prawne-oraz-kluczowe-terminy/', meta: 'ksef.podatki.gov.pl, zmodyfikowano 29.05.2026' },

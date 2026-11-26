@@ -1,5 +1,5 @@
 import { PSEO_ARTICLES } from './pseo';
-import { SAFETY_WITHDRAWAL } from './pseo/shared';
+import { SAFETY_WITHDRAWAL, webpFigure } from './pseo/shared';
 
 export type Block =
   | { t: 'p'; x: string }
@@ -13,6 +13,14 @@ export type Block =
   | { t: 'sobcalc' }
   | { t: 'sobcal' }
   | { t: 'fit' }
+  /** The free digital chip maker (client component). */
+  | { t: 'chipmaker' }
+  /** The AUDIT-C self-check quiz (client component). */
+  | { t: 'quiz' }
+  /** The quit-drinking weight loss calculator (client component). */
+  | { t: 'weightcalc' }
+  /** The standard drink calculator, US / UK / AU / CA (client component). */
+  | { t: 'drinkcalc' }
   /** A live, second-by-second sober counter (client component). */
   | { t: 'counter' }
   | { t: 'cta'; title: string; x: string }
@@ -45,6 +53,10 @@ export interface Article {
   kicker: string;
   keywords: string[];
   heroAlt: string;
+  /** Info hero: basename of a 1200x630 webp in /sobergirl/pseo/ that replaces the decorative SVG hero (and the OG card). */
+  heroImage?: string;
+  /** Title of the info hero, used in ImageObject schema. */
+  heroTitle?: string;
   /** Shown in the meta line when an article cites no external sources. */
   metaNote?: string;
   /** Source ids from SOURCES, in the order they are first cited. Numbering follows this order. */
@@ -70,25 +82,21 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'best-sober-tracker-apps',
-    metaTitle: 'Best Sober Tracker Apps (2026): Compared by Use',
+    updated: '2026-10-26',
+    metaTitle: 'Best Sobriety Apps 2026: 6 Sober Trackers Compared by Use',
     metaDescription:
-      'Six sober tracker apps compared by what each is best for, cost, devices and ratings, from their store listings, plus what trials say about whether apps work.',
+      'Best sobriety apps 2026 compared: I Am Sober, Reframe, Try Dry, Sunflower and Sober Girl on cost, ratings and privacy, with a quick pick for each goal.',
     h1: 'Best sober tracker apps in 2026: which one for which person',
     dek: 'Six apps compared on what each is best for, what it costs and where it runs. Facts come from store listings, dated and linked, with a plain summary of what the research says about apps.',
     quickAnswer:
-      'The best sober tracker app depends on the job. I Am Sober has the widest reach (4.9 from 189K App Store ratings) and runs on iPhone and Android [[asIAmSober]]. Try Dry is free with no ads and suits cutting down or a month off [[asTryDry]]. Reframe is a structured 160-day program from $13.99 a month [[asReframe]]. Sunflower adds an AI sponsor [[asSunflower]]. Sober: Sobriety Tracker handles several substances [[asSober]]. Sober Girl, which we make, is a private tracker for women, on iPhone and Android. Prices are from US listings retrieved 6 October 2026.',
+      'No single sober tracker app is best for everyone, but the choice is simple once you know your goal. As of 26 October 2026, I Am Sober is the most used, with 189,706 US App Store ratings at 4.88 and 10M+ Google Play downloads [[asLookupOct26]] [[playDataOct26]]. Try Dry is the only app of the six with no paid tier and no ads, and it suits cutting down [[asTryDry]] [[playDataOct26]]. Reframe is a paid 160-day program at $13.99 a month or $79.99 a year, and 31% of its latest 500 written reviews are one-star, the highest share of the apps we checked [[asReframe]] [[asReviewStarsOct26]]. Sunflower adds an AI sponsor [[asSunflower]]. Sober: Sobriety Tracker handles several substances [[asSober]]. Sober Girl, which we make, is a private tracker for women. Prices come from US store listings read between 6 and 26 October 2026.',
     kicker: 'Comparison',
-    keywords: [
-      'best sober tracker app',
-      'best sobriety app',
-      'best sober app',
-      'sobriety tracker apps',
-      'best quit drinking app',
-      'free sober tracker app',
-      'I Am Sober alternative',
-    ],
-    heroAlt: 'Four stylised app cards in a row, one highlighted, with check marks',
-    sources: ['asIAmSober', 'playIAmSober', 'asTryDry', 'asSober', 'asReframe', 'asSunflower', 'playSunflower', 'oldham', 'khairuddin', 'nsduh', 'navigator', 'samhsa'],
+    keywords: ['best sober tracker app', 'best sobriety app', 'best sober app', 'sobriety tracker apps'],
+    heroAlt:
+      'Best sober tracker apps in 2026 by goal: I Am Sober for the biggest community (4.88 from 189,706 ratings), Try Dry to cut down, Reframe for a course, Sunflower for an AI companion, Sober Girl for a private tracker for women',
+    heroImage: 'best-sober-tracker-apps-2026',
+    heroTitle: 'Best sober tracker apps in 2026',
+    sources: ['asIAmSober', 'playIAmSober', 'asTryDry', 'asSober', 'asReframe', 'asSunflower', 'playSunflower', 'asLookupOct26', 'asReviewStarsOct26', 'playDataOct26', 'asSoberTime', 'asIAmSoberOct', 'oldham', 'khairuddin', 'nsduh', 'navigator', 'samhsa'],
     sections: [
       {
         id: 'disclosure',
@@ -99,6 +107,26 @@ export const ARTICLES: Article[] = [
             kind: 'disclosure',
             title: 'Disclosure',
             x: 'We build Sober Girl, so we are not a neutral party. Every fact about the other five apps comes from that app’s own store listing (US App Store, retrieved 6 October 2026) and links to it. We do not repeat the marketing claims on their websites, and we have not scored the apps. The labels below say what each is best for, not which is better. Prices and ratings change, so check the listing before you pay.',
+          },
+        ],
+      },
+      {
+        id: 'picks',
+        h2: 'Quick picks by goal',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'One pick per goal, with the listing fact behind it. “Best for” means best fit for that goal, not a score. Data read 6 to 26 October 2026.',
+            head: ['If you want…', 'Pick', 'The fact behind it'],
+            rows: [
+              ['The biggest community and track record', 'I Am Sober', '189,706 US App Store ratings at 4.88, and 10M+ Google Play downloads [[asLookupOct26]] [[playDataOct26]]'],
+              ['A free app with no ads and no purchases', 'Try Dry', 'No paid tier on the App Store, and no ads or in-app purchases on Google Play [[asTryDry]] [[playDataOct26]]'],
+              ['To cut down rather than quit', 'Try Dry', 'Tracks units, calories and money as well as dry days [[asTryDry]]'],
+              ['A structured course', 'Reframe', 'A 160-day program, $13.99 a month or $79.99 a year after a 7-day trial [[asReframe]]'],
+              ['An AI companion at any hour', 'Sunflower', 'An AI sponsor, guided exercises and community, with subscriptions from $8.95 monthly [[asSunflower]]'],
+              ['Several substances in one app', 'Sober: Sobriety Tracker', 'Separate counters for multiple substances, with a forum and meeting finder [[asSober]]'],
+              ['A quiet, private tracker for women', 'Sober Girl (ours)', 'The journal stays on your device and there is no community feed. It is a newer app with no track record'],
+            ],
           },
         ],
       },
@@ -158,6 +186,82 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
+        id: 'data',
+        h2: 'Rating and listing data for six of these apps',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Prices and “best for” labels only go so far, so here is the public store data for Try Dry, I Am Sober, Reframe and Sunflower, plus Sober Time and Nomo, read on 26 October 2026 [[asLookupOct26]]. Sober: Sobriety Tracker is not in the table because we did not pull it on that date.',
+          },
+          {
+            t: 'table',
+            caption: 'US App Store data for six sober apps, read 26 October 2026 [[asLookupOct26]]. File sizes are Apple’s download size in MB (our conversion).',
+            head: ['App', 'Ratings', 'Average', 'Last updated', 'Languages listed', 'Download size', 'Age rating'],
+            rows: [
+              ['I Am Sober', '189,706', '4.88', '22 Oct 2026', '24', '87 MB', '17+'],
+              ['Reframe', '45,307', '4.73', '24 Oct 2026', '3', '376 MB', '17+'],
+              ['Sober Time', '43,012', '4.85', '15 Oct 2026', '8', '110 MB', '12+'],
+              ['Nomo', '16,803', '4.79', '23 Oct 2026', '9', '11 MB', '17+'],
+              ['Sunflower', '6,365', '4.84', '24 Oct 2026', '1', '161 MB', '17+'],
+              ['Try Dry', '2,959', '4.82', '7 Oct 2026', '1', '41 MB', '17+'],
+            ],
+          },
+          webpFigure('sober-apps-app-store-rating-counts-2026', 'Bar chart of US App Store rating counts: I Am Sober 189,706, Reframe 45,307, Sober Time 43,012, Nomo 16,803, Sunflower 6,365 and Try Dry 2,959, with averages between 4.73 and 4.88', 'How many people rated each app', 'US App Store rating counts and averages, read 26 October 2026 [[asLookupOct26]].'),
+          webpFigure('sober-apps-review-star-split-2026', 'Stacked bars of the star split in the latest written US App Store reviews: Nomo 97% five-star, I Am Sober 74%, Sober Time 76%, Sunflower 80%, Reframe 58% and Try Dry 52%, with one-star shares of 0%, 8%, 9%, 14%, 31% and 11%', 'Star split of the latest written reviews', 'Latest written US App Store reviews by stars, read 26 October 2026. Written reviews only, not all ratings [[asReviewStarsOct26]].'),
+          {
+            t: 'p',
+            x: 'Two things stand out. First, scale: I Am Sober has 189,706 ratings, more than Reframe, Sober Time, Nomo and Sunflower combined (111,487) [[asLookupOct26]]. Second, the written-review split differs a lot even when averages are close. All six average between 4.73 and 4.88 stars, yet 31% of Reframe’s latest written reviews are one-star against 0% to 14% for the others [[asReviewStarsOct26]]. That is a reason to read the recent reviews, not just the average. Written reviews are a self-selected sample, so treat the percentages as a signal, not a verdict.',
+          },
+        ],
+      },
+      {
+        id: 'play',
+        h2: 'On Google Play',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Android is where the apps differ most. I Am Sober is in a class of its own at 10M+ downloads, while Reframe and Sunflower sit at 500K+ and Try Dry and Nomo at 100K+ [[playDataOct26]]. Reframe has the lowest Play rating of the six, 4.5 against 4.7 to 4.9 for the rest. Sober Time and Nomo are the two that show ads [[playDataOct26]].',
+          },
+          {
+            t: 'table',
+            caption: 'Google Play (US) listings, read 26 October 2026 [[playDataOct26]]. Review counts are rounded by Google.',
+            head: ['App', 'Downloads', 'Rating', 'Reviews', 'Contains ads', 'In-app purchases'],
+            rows: [
+              ['I Am Sober', '10M+', '4.7', 'about 143K', 'No', 'Yes'],
+              ['Sober Time', '1M+', '4.8', 'about 66.1K', 'Yes', 'Yes'],
+              ['Sunflower', '500K+', '4.7', 'about 6.5K', 'No', 'Yes'],
+              ['Reframe', '500K+', '4.5', 'about 6K', 'No', 'Yes'],
+              ['Try Dry', '100K+', '4.7', 'about 4.3K', 'No', 'No'],
+              ['Nomo', '100K+', '4.9', 'about 2.07K', 'Yes', 'No'],
+            ],
+          },
+          webpFigure('sober-apps-google-play-downloads-2026', 'Bar chart of Google Play download bands on a log scale: I Am Sober 10M+, Sober Time 1M+, Sunflower 500K+, Reframe 500K+, Try Dry 100K+ and Nomo 100K+, with ratings from 4.5 to 4.9', 'Google Play downloads by app', 'Download bands on the US Google Play listings, read 26 October 2026 [[playDataOct26]].'),
+        ],
+      },
+      {
+        id: 'price',
+        h2: 'What a year costs',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Yearly plans as listed on US App Store pages read in October 2026. Prices change, so check the live listing.',
+            head: ['App', 'Yearly plan listed', 'Other plans listed'],
+            rows: [
+              ['Try Dry', 'None. No paid tier', 'None [[asTryDry]]'],
+              ['Sober Time', '$29.99 (Premium Annual) [[asSoberTime]]', 'Premium Monthly $4.99 [[asSoberTime]]'],
+              ['I Am Sober', '$29.99 and $39.99 (two 12-month options) [[asIAmSoberOct]]', '$9.99 a month, $27.49 for 6 months [[asIAmSoberOct]]'],
+              ['Sober: Sobriety Tracker', '$39.99 (Sober Premium) [[asSober]]', 'Not compared here'],
+              ['Reframe', '$79.99 (Reframe Access) [[asReframe]]', '$13.99 a month, plans up to $119.99 a year [[asReframe]]'],
+              ['Sunflower', 'Not compared here', '$8.95 monthly [[asSunflower]]'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'The spread is wide. Among the apps with a listed yearly plan, the cheapest is $29.99 and the dearest is $79.99, about 2.7 times as much. Price does not track ratings: the six apps in the data table above all average between 4.73 and 4.88 stars on the App Store [[asLookupOct26]]. For a worked comparison of monthly against yearly billing, see [Reframe app cost](/sobergirl/reframe-app-cost).',
+          },
+        ],
+      },
+      {
         id: 'which',
         h2: 'Best for: how to pick one',
         blocks: [
@@ -194,6 +298,23 @@ export const ARTICLES: Article[] = [
           {
             t: 'p',
             x: 'Going deeper on one app? See [I Am Sober alternatives](/sobergirl/i-am-sober-alternative), [Reframe alternatives](/sobergirl/reframe-alternative), [Sunflower alternatives](/sobergirl/sunflower-alternative), [Try Dry alternatives](/sobergirl/try-dry-alternative), or the head-to-heads [I Am Sober vs Reframe](/sobergirl/i-am-sober-vs-reframe) and [Reframe vs Try Dry](/sobergirl/reframe-vs-try-dry). On Android, start with [sobriety apps for Android](/sobergirl/sobriety-app-android).',
+          },
+        ],
+      },
+      {
+        id: 'method',
+        h2: 'How we compiled this',
+        blocks: [
+          {
+            t: 'ul',
+            items: [
+              '**Sources.** US App Store listings (read 6 October 2026, re-checked later), Apple’s public lookup API and customer-reviews feed (26 October 2026), and Google Play store pages (26 October 2026). Every figure links to its source below.',
+              '**No scores and no ranking.** We do not give the apps a points score. The “best for” labels say which goal an app fits, not which is better overall.',
+              '**What we did not do.** We did not install and test the other apps, and we do not repeat claims from their own websites. Everything about them comes from public store data.',
+              '**Written reviews are a sample.** The star split covers the latest written reviews only (500 for most apps, 268 for Sunflower, and 151 for Try Dry, which reaches back to 2018), not all ratings. Billing-complaint shares are our keyword counts of reviewers’ own claims, which we could not verify.',
+              '**We have a conflict of interest.** We make Sober Girl. It has no row in the rating tables because we do not rate ourselves.',
+              '**Dates matter.** Prices, ratings and download bands change, and the date of each reading is shown beside it. If a number looks stale, check the live listing.',
+            ],
           },
         ],
       },
@@ -241,7 +362,27 @@ export const ARTICLES: Article[] = [
     faqs: [
       {
         q: 'What is the best sober tracker app?',
-        a: 'There is no single best. I Am Sober has the widest reach and ratings, Try Dry is free and suits cutting down, Reframe is a structured program, Sunflower adds an AI sponsor and Sober Girl is a private tracker for women. Pick by your goal, cost and device.',
+        a: 'It depends on your goal. As of 26 October 2026, I Am Sober is the most used (189,706 US App Store ratings, 10M+ Google Play downloads), Try Dry is free with no ads and suits cutting down, Reframe is a paid 160-day program, Sunflower adds an AI sponsor, and Sober Girl is a private tracker for women. We do not score the apps.',
+      },
+      {
+        q: 'Which sober app has the most users?',
+        a: 'I Am Sober. It has 189,706 US App Store ratings and 10M+ Google Play downloads, against 45,307 ratings and 500K+ downloads for Reframe and 43,012 ratings and 1M+ downloads for Sober Time, as of 26 October 2026.',
+      },
+      {
+        q: 'Which sober tracker apps show ads?',
+        a: 'On Google Play, Sober Time and Nomo show “Contains ads”. I Am Sober, Sunflower, Reframe and Try Dry do not, as of 26 October 2026. Check the listing for your store, because ad labels can differ between iPhone and Android.',
+      },
+      {
+        q: 'How much do sober tracker apps cost?',
+        a: 'From nothing to about $80 a year. Try Dry has no paid tier. I Am Sober’s Sober Plus is listed at $9.99 a month or $39.99 a year, Sunflower from $8.95 monthly, and Reframe Access at $13.99 a month or $79.99 a year, all US App Store prices read in October 2026.',
+      },
+      {
+        q: 'What is the cheapest paid sober app?',
+        a: 'Among the apps we checked, Sober Time Premium Annual is listed at $29.99 a year, and I Am Sober lists a 12-month option at $29.99 as well as one at $39.99. Reframe Access is $79.99 a year. Prices are US App Store listings read in October 2026 and change.',
+      },
+      {
+        q: 'Which sober app is best on Android?',
+        a: 'I Am Sober has the widest reach on Google Play at 10M+ downloads and 4.7 stars. Sober Time (1M+, 4.8) and Nomo (100K+, 4.9) rate slightly higher but show ads. Reframe has the lowest Play rating of the six at 4.5. All as of 26 October 2026.',
       },
       {
         q: 'Is there a free sober tracker app?',
@@ -260,7 +401,7 @@ export const ARTICLES: Article[] = [
         a: 'No. If you drink heavily or have withdrawal symptoms, speak to a doctor first. The NIAAA Alcohol Treatment Navigator and the SAMHSA National Helpline can help you find care.',
       },
     ],
-    related: ['best-app-to-quit-drinking', 'sober-app-for-women', 'sobriety-milestones'],
+    related: ['best-app-to-quit-drinking', 'sober-app-for-women', 'sobriety-milestones', 'sobriety-app-with-journal', 'sober-time-alternative', 'aa-apps'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen showing a sober days counter at 92 days, a check-in button, a craving help button and money saved', title: 'Sober Girl days counter and money saved', caption: 'Your days, your savings and a daily check-in on one calm screen. Example data.' },
     ],
@@ -277,16 +418,7 @@ export const ARTICLES: Article[] = [
     quickAnswer:
       'There is no universal sobriety timeline. MedlinePlus says alcohol withdrawal symptoms tend to start within 8 hours of the last drink and peak between 24 and 72 hours [[medline]]. The best-studied milestone is one month: in a BMJ Open study of 94 people, insulin resistance fell 25.9% and systolic blood pressure 6.6% after a month without alcohol [[bmj]]. Beyond a month, we found no study we trust for specific dates, so this guide says so.',
     kicker: 'Guide',
-    keywords: [
-      'sobriety milestones',
-      'sober milestones',
-      'sobriety timeline',
-      'sober for 1 year',
-      'one year sober',
-      '30 days no alcohol',
-      'sobriety counter app',
-      'sobriety coins',
-    ],
+    keywords: ['sobriety milestones', 'sober milestones', 'sobriety timeline'],
     heroAlt: 'A winding path with six stepping stones from 1 day to 1 year, ending in a bloom',
     sources: ['medline', 'samhsa', 'sleep', 'bmj', 'acuk', 'acukAbout', 'liver', 'niaaaBasics', 'coinWiki'],
     sections: [
@@ -424,7 +556,7 @@ export const ARTICLES: Article[] = [
         a: 'We cannot give a reliable number. MedlinePlus notes that sleep disturbance after stopping can last for months for some people. If sleep stays poor, tell a doctor.',
       },
     ],
-    related: ['what-happens-when-you-stop-drinking-alcohol', '30-days-sober', '1-year-sober'],
+    related: ['what-happens-when-you-stop-drinking-alcohol', '30-days-sober', '1-year-sober', 'months-sober', '5-years-sober', '100-days-sober'],
     shots: [
       { file: 'milestones', alt: 'Sober Girl milestones screen with badges from 1 day to 365 days, seven of nine unlocked', title: 'Milestones in Sober Girl', caption: 'Nine milestones from day 1 to day 365, shown as badges you unlock. Example data.' },
     ],
@@ -541,7 +673,7 @@ export const ARTICLES: Article[] = [
         a: 'For many people yes, but if you drink heavily or daily, withdrawal can be dangerous. Speak to a doctor before you stop.',
       },
     ],
-    related: ['sober-september', 'sobriety-milestones', 'sober-curious', 'easy-mocktails'],
+    related: ['sober-september', 'sobriety-milestones', 'sober-curious', 'easy-mocktails', 'dry-january-app', 'delirium-tremens'],
     shots: [
       { file: 'milestones', alt: 'Sober Girl milestones screen with badges from 1 day to 365 days, seven of nine unlocked', title: 'Milestones in Sober Girl', caption: 'Nine milestones from day 1 to day 365, shown as badges you unlock. Example data.' },
     ],
@@ -550,9 +682,10 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'dry-january-app',
-    metaTitle: 'Dry January App: Free Options and What to Look For',
+    updated: '2026-11-09',
+    metaTitle: 'Best Dry January Apps for 2027: Free Try Dry and 4 Others',
     metaDescription:
-      'Which apps help you track Dry January, including the free Try Dry app. A checklist for choosing one, plus what the research on a month off shows.',
+      'Best apps for Dry January 2027 (1 to 31 January), starting with free Try Dry. How to choose one, plus what research shows a month off does.',
     h1: 'The best apps for Dry January, and what to look for',
     dek: 'A free option from the people who run Dry January, a few paid ones, and a checklist for choosing. With the research on what a month off does.',
     quickAnswer:
@@ -560,7 +693,7 @@ export const ARTICLES: Article[] = [
     kicker: 'Guide',
     keywords: ['dry january app', 'dry january apps', 'try dry app', 'free dry january app', 'alcohol free month app'],
     heroAlt: 'A 31-day January calendar grid with a frosted snowflake marker',
-    sources: ['acukAbout', 'acuk', 'bmj', 'asTryDry', 'asIAmSober', 'asReframe', 'asSunflower', 'medline', 'samhsa'],
+    sources: ['acukAbout', 'acuk', 'bmj', 'asTryDry', 'asIAmSober', 'asReframe', 'asSunflower', 'asSunnyside', 'asTryDryReviewsNov9', 'asSunflowerReviewsNov9', 'asReviewStarsOct26', 'medline', 'samhsa'],
     sections: [
       {
         id: 'about',
@@ -599,10 +732,49 @@ export const ARTICLES: Article[] = [
             t: 'p',
             x: 'A sober-day tracker with guided exercises and an AI sponsor, free to download with subscriptions [[asSunflower]].',
           },
+          { t: 'h3', x: 'Sunnyside' },
+          {
+            t: 'p',
+            x: 'A drink tracker with a personalized plan and coaching, built for drinking less rather than stopping. It is free to download, with a membership listed at $99.99 and a 15-day free trial [[asSunnyside]]. Our [Sunnyside app review](/sobergirl/sunnyside-app-review) has the detail.',
+          },
           { t: 'h3', x: 'Sober Girl (ours)' },
           {
             t: 'p',
             x: 'A private tracker, on iPhone and Android, with a day counter, money saved, craving SOS and a tree that grows as you go. Core tools are free. We make it, so see our full comparison for how it differs from the others.',
+          },
+        ],
+      },
+      {
+        id: 'compare',
+        h2: 'Dry January apps compared for 2027: cost and what reviewers flag',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Prices from each US App Store listing (Sunflower re-checked 9 November 2026). Review figures are our counts of the latest written US reviews, read 26 October and 9 November 2026 [[asReviewStarsOct26]] [[asTryDryReviewsNov9]] [[asSunflowerReviewsNov9]]. Reviews are claims we could not verify.',
+            head: ['App', 'Built for', 'Cost', 'What written reviews flag'],
+            rows: [
+              ['Try Dry', 'A drinking diary: dry days, units, calories, money [[asTryDry]]', 'Free, no ads, no in-app purchases [[asTryDry]]', 'Reliability: 25 of 33 low-rated reviews mention crashes, freezing or a wrong count. 43% of all its reviews are written in January [[asTryDryReviewsNov9]]'],
+              ['I Am Sober', 'A day counter with a daily pledge [[asIAmSober]]', 'Free; Sober Plus from $9.99 a month [[asIAmSober]]', '8% of its latest 500 written reviews are 1 star, against 14% for Sunflower and 31% for Reframe [[asReviewStarsOct26]]'],
+              ['Reframe', 'A 160-day course with tracking [[asReframe]]', '7-day trial, then $13.99 a month or $79.99 a year [[asReframe]]', 'Billing: 31% of its latest 500 written reviews are 1 star, and 124 of 180 low-rated ones mention money [[asReviewStarsOct26]]'],
+              ['Sunflower', 'A day counter with an AI sponsor and a feed [[asSunflower]]', 'Free to download; in-app purchases from $2.95 to $44.95 [[asSunflower]]', 'Paying: 32 of its 43 low-rated reviews mention a trial, subscription or paywall [[asSunflowerReviewsNov9]]'],
+              ['Sunnyside', 'Drinking less, with coaching [[asSunnyside]]', 'Membership listed at $99.99, 15-day trial [[asSunnyside]]', 'See our Sunnyside review'],
+              ['Sober Girl (ours)', 'A private day counter with money saved and a Craving SOS', 'Core tools free', 'Too new to have ratings; we do not rate ourselves'],
+            ],
+          },
+          { t: 'h3', x: 'Which one for which January' },
+          {
+            t: 'ul',
+            items: [
+              '**You want to cut back, or you like counting units:** Try Dry, which is free and made by the charity that runs Dry January. Our [Try Dry app review](/sobergirl/try-dry-app-review) covers what its reviewers say.',
+              '**You want 31 straight days and a number that goes up:** a day counter, such as I Am Sober or Sober Girl.',
+              '**You want lessons, not only a count:** Reframe, if you are happy to pay after the trial and set a reminder before it ends.',
+              '**You want someone to talk to at night:** Sunflower’s AI sponsor, which needs a subscription for unlimited messages [[asSunflower]]. See our [Sunflower app review](/sobergirl/sunflower-app-review).',
+            ],
+          },
+          { t: 'h3', x: 'Set it up before 1 January' },
+          {
+            t: 'p',
+            x: 'Dry January 2027 runs from Friday 1 to Sunday 31 January. Install the app in the last week of December, set 1 January as your start date, and enter what you usually spend on drinks in a week so the money count is real from day one. Decide your rule for a slip in advance, so one drink on day 12 does not end the month. Our [Dry January 2027 guide](/sobergirl/dry-january-guide) has a week-by-week plan, and the [printable sobriety calendar](/sobergirl/sobriety-calendar) works if you would rather tick days on paper.',
           },
         ],
       },
@@ -646,6 +818,14 @@ export const ARTICLES: Article[] = [
     ],
     faqs: [
       {
+        q: 'What is the best free Dry January app?',
+        a: 'Try Dry, from Alcohol Change UK, is the official one and is fully free, with no ads and no in-app purchases. Its reviewers love the tracking but report crashes and wrong counts in most of its low-rated reviews. If you only want a day count, free counters such as Sober Girl and the free tier of I Am Sober also work.',
+      },
+      {
+        q: 'When is Dry January 2027?',
+        a: 'Friday 1 January to Sunday 31 January 2027. Set up your app in late December so the count starts on the 1st.',
+      },
+      {
         q: 'Is there a free Dry January app?',
         a: 'Yes. Try Dry, from Alcohol Change UK, is free and tracks dry days, units, calories and money saved. Several other apps have free tiers, including I Am Sober and Sober Girl.',
       },
@@ -662,7 +842,7 @@ export const ARTICLES: Article[] = [
         a: 'Many people still report benefits, and Alcohol Change UK says six months after the campaign, seven in ten participants were drinking less riskily. Log the slip, note what led to it and carry on.',
       },
     ],
-    related: ['best-sober-tracker-apps', 'sober-october', 'sobriety-milestones'],
+    related: ['dry-january-guide', 'try-dry-app-review', 'best-sober-tracker-apps', '30-day-no-alcohol-challenge', 'sobriety-milestones'],
     shots: [
       { file: 'milestones', alt: 'Sober Girl milestones screen with badges from 1 day to 365 days, seven of nine unlocked', title: 'Milestones in Sober Girl', caption: 'Nine milestones from day 1 to day 365, shown as badges you unlock. Example data.' },
     ],
@@ -783,28 +963,31 @@ export const ARTICLES: Article[] = [
         a: 'No, but a tracker makes the experiment concrete by showing the days and money saved. Sober Girl is a free option built around that, on iPhone and Android.',
       },
     ],
-    related: ['sobriety-milestones', 'sober-october', 'best-sober-tracker-apps'],
+    related: ['sobriety-milestones', 'sober-october', 'best-sober-tracker-apps', 'gray-area-drinking', 'sober-meaning', 'sober-books-and-podcasts', 'does-alcohol-cause-cancer', 'sober-dating-apps', 'california-sober'],
   },
 
   /* ------------------------------------------------------------------ */
   {
     slug: 'reframe-app-cost',
-    updated: '2026-10-13',
-    metaTitle: 'Is Reframe Free? Reframe App Cost and Free Trial (2026)',
+    updated: '2026-10-30',
+    metaTitle: 'Is Reframe Free? 7-Day Trial, Then $13.99/mo or $79.99/yr',
     metaDescription:
-      'Reframe is free to download with a 7-day trial, then $13.99 a month or $79.99 a year (US App Store). I Am Sober, Sunflower and Sober prices too, and how to cancel.',
+      'Is Reframe free? Free to download with a 7-day trial, then $13.99 a month or $79.99 a year (US App Store, 30 Oct 2026). Versus I Am Sober, how to cancel.',
     h1: 'Is the Reframe app free? Reframe and I Am Sober costs, compared',
     dek: 'Both apps are free to download, but both charge for the full experience. Here are the prices from each App Store listing, dated, and how to avoid paying for something you did not mean to.',
     quickAnswer:
-      'Reframe is free to download with a 7-day free trial. The US App Store listing shows Reframe Access at $13.99 a month or $79.99 a year, with higher coaching tiers [[asReframe]]. I Am Sober is free, with its Sober Plus tier listed at $9.99 a month or $39.99 a year [[asIAmSober]]. Prices are from listings retrieved 6 October 2026 and change.',
+      'Reframe is free to download with a 7-day free trial. The US App Store listing shows Reframe Access at $13.99 a month or $79.99 a year, with higher coaching tiers [[asReframe]]. I Am Sober is free, with its Sober Plus tier listed at $9.99 a month or $39.99 a year [[asIAmSober]]. Prices are from listings retrieved 6 October 2026 and re-checked on 30 October 2026, and they change.',
     kicker: 'Pricing',
     keywords: ['reframe app cost', 'is reframe app free', 'how much is reframe app', 'reframe app subscription', 'i am sober app free', 'is i am sober app free'],
-    heroAlt: 'Four price tags in a row, each with a different shape and a small tick',
-    sources: ['asReframe', 'asIAmSober', 'asSunflower', 'asSober', 'appleCancel', 'oldham', 'khairuddin', 'samhsa'],
+    heroAlt:
+      'Is the Reframe app free: no, it is free to download with a 7-day trial, then Reframe Access costs $13.99 a month or $79.99 a year. I Am Sober is free, with Sober Plus at $9.99 a month or $39.99 a year',
+    heroImage: 'is-reframe-app-free-price',
+    heroTitle: 'Is the Reframe app free?',
+    sources: ['asReframe', 'asReframeReviews', 'asIAmSober', 'asSunflower', 'asSober', 'appleCancel', 'oldham', 'khairuddin', 'samhsa'],
     sections: [
       {
         id: 'short',
-        h2: 'The short answer',
+        h2: 'Is the Reframe app free? The short answer',
         blocks: [
           {
             t: 'p',
@@ -814,7 +997,7 @@ export const ARTICLES: Article[] = [
             t: 'callout',
             kind: 'disclosure',
             title: 'Disclosure and date',
-            x: 'We make Sober Girl, a competitor. Prices below are copied from US App Store listings retrieved on 6 October 2026. They change, and prices outside the US differ, so check the listing before you buy.',
+            x: 'We make Sober Girl, a competitor. Prices below are copied from US App Store listings retrieved on 6 October 2026 and re-checked on 30 October 2026. They change, and prices outside the US differ, so check the listing before you buy.',
           },
         ],
       },
@@ -824,7 +1007,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'table',
-            caption: 'US App Store in-app purchase lists, retrieved 6 October 2026.',
+            caption: 'US App Store in-app purchase lists, retrieved 6 October 2026 and re-checked 30 October 2026.',
             head: ['', 'Reframe', 'I Am Sober', 'Sunflower', 'Sober: Sobriety Tracker'],
             rows: [
               [
@@ -836,7 +1019,7 @@ export const ARTICLES: Article[] = [
               ],
               [
                 'Paid plans listed',
-                'Reframe Access $13.99 a month or $79.99 a year, plus higher coaching tiers [[asReframe]]',
+                'Reframe Access $13.99 a month or $79.99 a year. Higher coaching tiers: Reframe Silver $24.99 a month or $119.99 a year, and Reframe Premium $99.99 [[asReframe]]',
                 'Sober Plus $9.99 a month, $27.49 for 6 months, $39.99 a year. Motivation packs $0.99 each [[asIAmSober]]',
                 'Several, including $8.95 monthly [[asSunflower]]',
                 'Sober Premium, with $39.99 a year listed [[asSober]]',
@@ -849,6 +1032,29 @@ export const ARTICLES: Article[] = [
                 'Check the listing',
               ],
             ],
+          },
+        ],
+      },
+      {
+        id: 'yearly',
+        h2: 'What a year costs, monthly versus yearly',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Yearly cost worked out from the US App Store prices above (retrieved 6 October 2026). Our arithmetic: monthly price × 12, and yearly price ÷ 12.',
+            head: ['Plan', 'Paying monthly for a year', 'Paying yearly', 'Yearly plan per month', 'You save by choosing yearly'],
+            rows: [
+              ['Reframe Access [[asReframe]]', '$167.88', '$79.99', 'about $6.67', 'about $87.89, roughly 52%'],
+              ['I Am Sober, Sober Plus [[asIAmSober]]', '$119.88', '$39.99', 'about $3.33', 'about $79.89, roughly 67%'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'Two things follow. Paying monthly for a full year costs about double the yearly plan, so if you know you will keep an app, the yearly plan is cheaper; if you are not sure, the monthly plan limits what you can lose. And at the listed prices, a year of I Am Sober Plus costs about half a year of Reframe Access. That compares price only, not what each app offers: Reframe is a structured course, and the cheaper plan is not necessarily the better fit.',
+          },
+          {
+            t: 'p',
+            x: 'The trap with yearly plans is the renewal. A yearly plan charges again after twelve months unless you cancel, so set a reminder a week before the date. Cancel in your Apple account settings, as described below, because deleting the app does not cancel the subscription [[appleCancel]].',
           },
         ],
       },
@@ -872,6 +1078,16 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
+        id: 'reviews',
+        h2: 'What reviewers say about the cost',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Written reviews are a useful check on a price page. Of Reframe’s 500 most recent US App Store reviews, read on 22 October 2026, 36% are 1 or 2 stars, and about two in three of those mention charges, trials, cancelling or refunds [[asReframeReviews]]. These are reviewers’ own claims and we could not verify them, but they point to two habits worth having: note the day the 7-day trial ends, and cancel in your Apple account settings, not only inside the app [[appleCancel]]. The full star split and the themes on both sides are in [Reframe app reviews](/sobergirl/reframe-app-reviews).',
+          },
+        ],
+      },
+      {
         id: 'work',
         h2: 'Does Reframe work?',
         blocks: [
@@ -887,7 +1103,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Sober Girl’s day counter, money saved, daily check-in, Craving SOS and tree are free, with Plus adding the journal, mood insights and shareable milestone cards. It is on iPhone and Android. For a longer comparison, read our guide to the best sober tracker apps. If you are worried about your drinking, an app is not treatment: the SAMHSA National Helpline (1-800-662-4357) is free, confidential and open 24/7 [[samhsa]].',
+            x: 'Sober Girl’s day counter, money saved, daily check-in, Craving SOS and tree are free, with Plus adding the journal, mood insights and shareable milestone cards. It is on iPhone and Android. For a longer comparison, read our guide to the best sober tracker apps, or the [best app to quit drinking](/sobergirl/best-app-to-quit-drinking) guide if you are choosing by goal. If you are worried about your drinking, an app is not treatment: the SAMHSA National Helpline (1-800-662-4357) is free, confidential and open 24/7 [[samhsa]].',
           },
         ],
       },
@@ -906,11 +1122,43 @@ export const ARTICLES: Article[] = [
         a: 'Yes, you can download and use it free. Sober Plus is the paid tier, listed at $9.99 a month, $27.49 for 6 months or $39.99 a year.',
       },
       {
+        q: 'Is there a free version of Reframe?',
+        a: 'The US listing describes a 7-day free trial followed by paid plans, and we did not see a permanent free tier on it. Some recent reviewers say they hit a paywall when they wanted to use it for free. If you only want a free day counter, several apps offer one.',
+      },
+      {
+        q: 'Does the Reframe app cost money?',
+        a: 'Yes, after the free trial. Downloading is free and the listing offers a 7-day free trial, then a paid plan: Reframe Access at $13.99 a month or $79.99 a year. Coaching tiers cost more, with Reframe Silver listed at $24.99 a month or $119.99 a year and Reframe Premium at $99.99 (US App Store, checked 30 October 2026).',
+      },
+      {
+        q: 'How much is the Reframe app a month?',
+        a: 'Reframe Access is listed at $13.99 a month. Paying yearly works out at about $6.67 a month ($79.99 a year), so the yearly plan is the cheaper way to use it if you will stay for twelve months.',
+      },
+      {
+        q: 'I Am Sober vs Reframe: which costs less?',
+        a: 'I Am Sober. Its Sober Plus tier is listed at $9.99 a month or $39.99 a year, against $13.99 a month or $79.99 a year for Reframe Access, and the free version of I Am Sober needs no purchase. Reframe is a structured course and I Am Sober is mainly a tracker, so price is only part of the choice.',
+      },
+      {
+        q: 'Is Reframe worth the money?',
+        a: 'It depends on what you want. Reviewers who rate it highly describe a structured daily course and a community. Many low reviews are about charges and cancelling. Our Reframe app reviews page has the star split and the themes.',
+      },
+      {
         q: 'How do I cancel a subscription on iPhone?',
         a: 'Open Settings, tap your name, choose Subscriptions, select the subscription and tap Cancel Subscription.',
       },
+      {
+        q: 'Is Reframe cheaper monthly or yearly?',
+        a: 'Yearly. At the listed US prices, $13.99 a month comes to $167.88 over a year, against $79.99 for the yearly plan, a saving of about 52%. Choose monthly only if you are unsure you will keep using it.',
+      },
+      {
+        q: 'Which is cheaper, Reframe or I Am Sober?',
+        a: 'I Am Sober. Its yearly Sober Plus plan is listed at $39.99, against $79.99 for Reframe Access, and the free version of I Am Sober needs no purchase. They differ in what they offer, so compare features as well as price.',
+      },
+      {
+        q: 'Does deleting the Reframe app stop the charges?',
+        a: 'No. Deleting an app does not cancel a subscription. Cancel it in Settings, under your name and Subscriptions, before the trial or renewal date.',
+      },
     ],
-    related: ['reframe-alternative', 'i-am-sober-vs-reframe', 'free-sobriety-tracker-app'],
+    related: ['reframe-app-reviews', 'reframe-alternative', 'i-am-sober-vs-reframe', 'free-sobriety-tracker-app', 'best-app-to-quit-drinking'],
     shots: [
       { file: 'benefits', alt: 'Sober Girl feature list showing what is free (days, craving SOS, tree) and what is Plus (milestone cards, journal)', title: 'Free and Plus in Sober Girl', caption: 'What you get free, and what Plus adds.' },
     ],
@@ -919,17 +1167,21 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'gray-area-drinking',
-    metaTitle: 'Gray Area Drinking: What It Means and What to Do',
+    updated: '2026-11-07',
+    metaTitle: 'Gray Area Drinking: Meaning, Signs and a Free Test',
     metaDescription:
-      'What gray area drinking means, who popularised the term, why some experts question the label, how NIAAA defines heavy and binge drinking, and where to get help.',
+      'What gray area drinking means, the measurable lines for women, and a free 3-question gray area drinking test (AUDIT-C, used in clinics) in your browser.',
     h1: 'Gray area drinking: what it means, and what to do with the question',
     dek: 'It describes drinking that is not at rock bottom but that you are not comfortable with. Here is where the term comes from, the measurable lines, and a better question than “which label am I?”.',
     quickAnswer:
       'Gray area drinking is a popular label for drinking between occasional and dependent, popularised by Jolene Park; it is not a clinical diagnosis [[greyAcuk]]. NIAAA defines binge drinking for women as 4 or more drinks within about 2 hours, and heavy drinking as 4 or more on any day or 8 or more in a week [[niaaaBasics]]. Alcohol Change UK suggests a simpler question than a label: are you happy with how much you drink?',
     kicker: 'Explainer',
-    keywords: ['gray area drinking', 'grey area drinking', 'gray-area drinking', 'mindful drinking', 'am i drinking too much'],
-    heroAlt: 'A spectrum bar from occasional drinking to dependence with a wide gray zone in the middle',
-    sources: ['greyAcuk', 'niaaaBasics', 'bmj', 'nsduh', 'medline', 'navigator', 'samhsa'],
+    keywords: ['gray area drinking', 'grey area drinking', 'gray-area drinking', 'gray area drinking test', 'grey area drinking quiz', 'am i a gray area drinker', 'am i drinking too much'],
+    heroAlt:
+      'Gray area drinking meaning: a spectrum from occasional drinking to dependence with the gray area in the middle. Not a diagnosis; NIAAA binge and heavy drinking lines for women and the AUDIT-C screen',
+    heroImage: 'gray-area-drinking-meaning',
+    heroTitle: 'Gray area drinking: what it means',
+    sources: ['greyAcuk', 'niaaaBasics', 'delaney', 'bmj', 'nsduh', 'medline', 'navigator', 'samhsa'],
     sections: [
       {
         id: 'what',
@@ -970,6 +1222,21 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
+        id: 'test',
+        h2: 'Gray area drinking test: a 3-question self-check',
+        blocks: [
+          {
+            t: 'p',
+            x: 'There is no validated test for gray area drinking itself, because it is not a clinical category. The closest useful tool is the AUDIT-C, a three-question screen used in clinics and scored from 0 to 12. A score of 3 or more for women, or 4 or more for men, is treated as a positive screen [[delaney]]. A positive screen is not a diagnosis. It means your drinking is worth a conversation with a doctor.',
+          },
+          { t: 'quiz' },
+          {
+            t: 'p',
+            x: 'Your answers stay in your browser and are not saved. For more on what each score means, see the [drinking problem quiz](/sobergirl/drinking-problem-quiz) page.',
+          },
+        ],
+      },
+      {
         id: 'questions',
         h2: 'Questions that are more useful than a label',
         blocks: [
@@ -1006,6 +1273,10 @@ export const ARTICLES: Article[] = [
         a: 'A popular label for drinking that sits between occasional drinking and physical dependence: not at rock bottom, but not something you feel comfortable with. It is not a clinical diagnosis.',
       },
       {
+        q: 'Is there a gray area drinking test?',
+        a: 'Not one made for the label, since gray area drinking is not a diagnosis. The 3-question AUDIT-C on this page is a clinical screen: a score of 3 or more for women, or 4 or more for men, is a positive screen worth discussing with a doctor.',
+      },
+      {
         q: 'Who coined the term gray area drinking?',
         a: 'Jolene Park, a self-described functional nutritionist, popularised it through a TEDx talk, according to Alcohol Change UK.',
       },
@@ -1018,7 +1289,7 @@ export const ARTICLES: Article[] = [
         a: 'They overlap. Gray area drinking describes a pattern people are uneasy about, while sober curious describes the choice to question it and try time without alcohol.',
       },
     ],
-    related: ['mindful-drinking', 'sober-curious', 'sobriety-milestones', 'moderation-management'],
+    related: ['drinking-problem-quiz', 'high-functioning-alcoholic', 'how-much-alcohol-is-too-much-for-women', 'mindful-drinking', 'sober-curious', 'moderation-management', 'drinking-alone', 'alcohol-tolerance'],
     shots: [
       { file: 'journal', alt: 'Sober Girl journal screen with five mood faces, a one-line note field and weekly check-in insights', title: 'Mood journal in Sober Girl', caption: 'Pick a mood, write one line, and see your week at a glance. Example data.' },
     ],
@@ -1027,16 +1298,19 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'best-app-to-quit-drinking',
-    metaTitle: 'Best App to Quit Drinking: How to Choose (2026)',
+    metaTitle: 'Best App to Quit Drinking or Cut Back (2026): Pick by Goal',
     metaDescription:
-      'Whether you want to stop, cut down or take a month off, which kind of app fits, what a large trial found, and when an app is not enough.',
+      'No one app fits everyone. Which kind suits quitting, cutting down or a month off, what a large trial found, and when an app is not enough.',
     h1: 'The best app to quit drinking depends on your goal',
     dek: 'Stopping completely, cutting down and taking a month off are different goals with different tools. Here is how to match the app to the goal, what the evidence says, and when to get real help.',
     quickAnswer:
       'There is no single best app to quit drinking, and an app is a support tool rather than treatment. To stop completely, look for a day counter with a craving tool, such as I Am Sober [[asIAmSober]] or Sober Girl. To cut down, look for unit tracking and goals, as in Try Dry [[asTryDry]]. A 5,602-person trial of the Drink Less app found a 2.00-unit greater weekly reduction than the NHS web page in one pre-registered analysis, but a non-significant 0.98 units in the strictest one [[oldham]]. If you drink heavily, see a doctor before stopping [[medline]].',
     kicker: 'Guide',
     keywords: ['best app to quit drinking', 'app to quit drinking', 'quit drinking app', 'app to help quit drinking', 'best quit drinking app', 'free quit drinking app'],
-    heroAlt: 'Three signposts pointing to stop completely, cut down and take a month off',
+    heroAlt:
+      'Best app to quit drinking by goal: stop completely with I Am Sober or Sober Girl, cut down or take a month off with Try Dry, follow a program with Reframe, and see a person first if you drink heavily',
+    heroImage: 'best-app-to-quit-drinking-by-goal',
+    heroTitle: 'The best app to quit drinking, by goal',
     sources: ['medline', 'samhsa', 'asIAmSober', 'asTryDry', 'asSober', 'asReframe', 'oldham', 'khairuddin', 'navigator', 'nsduh'],
     sections: [
       {
@@ -1046,7 +1320,7 @@ export const ARTICLES: Article[] = [
       },
       {
         id: 'goal',
-        h2: 'Match the app to your goal',
+        h2: 'Apps to help you stop drinking, matched to your goal',
         blocks: [
           {
             t: 'table',
@@ -1125,6 +1399,10 @@ export const ARTICLES: Article[] = [
     ],
     faqs: [
       {
+        q: 'What is the best app to reduce drinking?',
+        a: 'To reduce drinking rather than stop, look for unit or drink tracking, a weekly goal and a way to separate planned from unplanned drinks, as in Try Dry. A 5,602-person trial of the Drink Less app found a 2.00-unit greater weekly reduction than the NHS web page in one pre-registered analysis, but a non-significant 0.98 units in the strictest one. An app supports a plan and is not treatment.',
+      },
+      {
         q: 'What is the best app to quit drinking?',
         a: 'It depends on whether you want to stop, cut down or take a month off. Day counters such as I Am Sober and Sober Girl suit stopping, Try Dry suits cutting down, and Reframe is a structured program. None replaces treatment.',
       },
@@ -1141,7 +1419,7 @@ export const ARTICLES: Article[] = [
         a: 'If you drink heavily or every day, no. Withdrawal can be dangerous, so speak to a doctor first.',
       },
     ],
-    related: ['best-sober-tracker-apps', 'sober-october', 'sobriety-milestones'],
+    related: ['best-sober-tracker-apps', 'sober-october', 'sobriety-milestones', 'sobriety-app-with-journal', 'sober-curious'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen showing a sober days counter at 92 days, a check-in button, a craving help button and money saved', title: 'Sober Girl days counter and money saved', caption: 'Your days, your savings and a daily check-in on one calm screen. Example data.' },
     ],
@@ -1158,7 +1436,7 @@ export const ARTICLES: Article[] = [
     quickAnswer:
       'Most sobriety apps are built for everyone, and we found few designed specifically for women. Women-specific support mostly exists outside apps: Women for Sobriety is a nonprofit founded in 1975 that runs free weekly meetings for women [[wfs]]. Sober Girl, which we make, is a tracker designed for women, on iPhone and Android. It has no community or coaching, and it has not been tested in a trial.',
     kicker: 'Guide',
-    keywords: ['sober app for women', 'sobriety app for women', 'best sobriety app for women', 'quit drinking app for women', 'alcohol free app for women', 'sober girl app'],
+    keywords: ['sober app for women', 'sobriety app for women', 'best sobriety app for women', 'quit drinking app for women', 'alcohol free app for women'],
     heroAlt: 'A phone card with a bloom on its screen, surrounded by soft circles',
     sources: ['wfs', 'gallup', 'niaaaBasics', 'nsduh', 'surgeon', 'asIAmSober', 'asSunflower', 'asTryDry', 'navigator', 'samhsa'],
     sections: [
@@ -1281,7 +1559,7 @@ export const ARTICLES: Article[] = [
         a: 'No. It is a private tracker. For treatment, use the NIAAA Alcohol Treatment Navigator or the SAMHSA National Helpline.',
       },
     ],
-    related: ['sober-mom', 'best-sober-tracker-apps', 'gray-area-drinking'],
+    related: ['sober-mom', 'best-sober-tracker-apps', 'gray-area-drinking', 'sobriety-app-with-journal', 'best-app-to-quit-drinking'],
     shots: [
       { file: 'private', alt: 'Sober Girl privacy screen listing stored only on your phone, no account, works offline and no ads', title: 'Sober Girl keeps your data on your phone', caption: 'No account, no ads, and your journal never leaves your device.' },
       { file: 'home', alt: 'Sober Girl app home screen with the sober day count, daily check-in button and money saved so far', title: 'Sober days counter in Sober Girl', caption: 'See exactly how many days you have kept, and what you have saved. Example data.' },
@@ -1418,7 +1696,7 @@ export const ARTICLES: Article[] = [
         a: 'Your journal, streak and personal reasons stay on your device and are never synced or shared.',
       },
     ],
-    related: ['sober-girl-vs-i-am-sober', 'private-sobriety-tracker', 'sobriety-app-android'],
+    related: ['sober-girl-vs-i-am-sober', 'private-sobriety-tracker', 'sobriety-app-android', 'sober-meaning'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen showing a sober days counter at 92 days, a check-in button, a craving help button and money saved', title: 'Sober Girl days counter and money saved', caption: 'Your days, your savings and a daily check-in on one calm screen. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS screen with a breathing circle, a 10-minute timer and your own reason for stopping', title: 'Craving SOS in Sober Girl', caption: 'A guided breath, a 10-minute timer and your own reason, for when a craving hits. Example data.' },
@@ -1430,15 +1708,16 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'alcohol-free-days',
-    metaTitle: 'Alcohol-Free Days: How Many a Week and How to Track',
+    updated: '2026-10-22',
+    metaTitle: 'What Is an Alcohol-Free Day? How Many a Week (NHS, NIAAA)',
     metaDescription:
-      'What counts as an alcohol-free day, what NHS and NIAAA guidance says, and a simple way to track your drinking pattern, with an app or without.',
-    h1: 'Alcohol-free days: how many to aim for, and how to track them',
+      'An alcohol-free day has no drinks at all. How many to aim for each week per NHS and NIAAA guidance, and a simple way to track them, with or without an app.',
+    h1: 'What is an alcohol-free day? How many to aim for, and how to track them',
     dek: 'Counting alcohol-free days is the simplest way to see your pattern. Here is what official guidance says and how to track it, with an app or on paper.',
     quickAnswer:
       'The NHS advises people not to drink more than 14 units a week on a regular basis, to spread drinking over 3 or more days if they drink that much, and, to cut down, to have several drink-free days each week [[nhs]]. In the US, NIAAA defines heavy drinking for women as 4 or more drinks on any day or 8 or more in a week, and says the less alcohol, the better [[niaaaBasics]]. Tracking alcohol-free days takes one tick a day.',
     kicker: 'Guide',
-    keywords: ['alcohol free days', 'alcohol free days per week', 'how to drink less', 'drink less app', 'days without alcohol', 'alcohol tracker'],
+    keywords: ['alcohol free days', 'alcohol free days per week', 'how to drink less', 'days without alcohol', 'alcohol tracker'],
     heroAlt: 'A week of seven circles, some filled and some outlined, labelled by day',
     sources: ['nhs', 'niaaaBasics', 'bmj', 'asTryDry', 'medline', 'samhsa'],
     sections: [
@@ -1449,6 +1728,30 @@ export const ARTICLES: Article[] = [
           {
             t: 'p',
             x: 'A day with no alcohol at all. That is the whole definition, and its simplicity is the point: you do not need to measure anything to know whether a day was alcohol-free, which makes it the easiest thing to track honestly.',
+          },
+          {
+            t: 'p',
+            x: 'You may also see it called a drink-free day or a dry day. A day with one drink in it does not count, even a small one. If you drink non-alcoholic beer or wine, decide your own rule first: our guides to [non-alcoholic beer](/sobergirl/non-alcoholic-beer) and [non-alcoholic wine](/sobergirl/non-alcoholic-wine) explain what the label means.',
+          },
+        ],
+      },
+      {
+        id: 'terms',
+        h2: 'Alcohol-free day, dry day, sober day: how the terms differ',
+        blocks: [
+          {
+            t: 'table',
+            head: ['Term', 'What it usually means', 'Typical length'],
+            rows: [
+              ['Alcohol-free day (drink-free day, dry day)', 'A single day with no alcohol, as part of a weekly pattern of cutting down', 'One day, repeated each week'],
+              ['Sober days', 'An unbroken run since your last drink, often counted as a streak', 'Open-ended'],
+              ['Dry January, Sober October', 'A fixed month with no alcohol', 'About 30 days'],
+              ['Alcohol-free drink', 'A drink sold as non-alcoholic. Labels differ, so check the percentage', 'Not a day type'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'The practical difference: alcohol-free days suit someone who wants to drink less and keep a drink on some days, while sober days suit someone who has stopped. Neither is better in itself. Pick the one that matches your goal, because the tracking tool and the target follow from it. Our [Dry January guide](/sobergirl/dry-january-app) covers the month version.',
           },
         ],
       },
@@ -1480,6 +1783,28 @@ export const ARTICLES: Article[] = [
               '**Review monthly.** Count the days, notice the trend, and adjust the target.',
             ],
           },
+          {
+            t: 'p',
+            x: 'A printable [sobriety calendar](/sobergirl/sobriety-calendar) covers the paper version. If you are counting a single unbroken run, the [sobriety calculator](/sobergirl/sobriety-calculator) gives your exact days from a start date.',
+          },
+        ],
+      },
+      {
+        id: 'saving',
+        h2: 'Can I save my drinks for the weekend?',
+        blocks: [
+          {
+            t: 'p',
+            x: 'The point of the NHS advice is to spread drinking out, not to bank it. If you regularly drink as much as 14 units, the NHS says to spread it over 3 or more days [[nhs]]. Alcohol-free weekdays followed by a heavy weekend leave the weekly total unchanged and add a binge: NIAAA defines it for women as 4 or more drinks in about 2 hours [[niaaaBasics]]. Alcohol-free days help most when the days you do drink are lighter too.',
+          },
+          {
+            t: 'h3',
+            x: 'If you drink every day now',
+          },
+          {
+            t: 'p',
+            x: 'Do not jump from daily drinking to many days off in a week. Add one or two alcohol-free days, hold that for a few weeks, then add another. If you feel shaky or anxious on a day off, that is a sign to talk to a doctor before going further, and the safety note below applies to you.',
+          },
         ],
       },
       {
@@ -1510,6 +1835,14 @@ export const ARTICLES: Article[] = [
     ],
     faqs: [
       {
+        q: 'What is an alcohol-free day?',
+        a: 'A day with no alcohol at all, also called a drink-free or dry day. It is the simplest thing to track because you do not need to measure anything to know whether a day qualifies.',
+      },
+      {
+        q: 'Does non-alcoholic beer count as an alcohol-free day?',
+        a: 'It depends on the label and on your own rules. Some drinks sold as non-alcoholic still contain a small amount of alcohol, and our non-alcoholic beer guide explains what the label means. Pick a rule you can keep and use it every time.',
+      },
+      {
         q: 'How many alcohol-free days a week should I have?',
         a: 'The NHS advises that if you want to cut down you try to have several drink-free days each week, and to spread drinking over 3 or more days if you regularly drink as much as 14 units. There is no single US number; NIAAA says the less alcohol, the better.',
       },
@@ -1522,11 +1855,23 @@ export const ARTICLES: Article[] = [
         a: 'Tick each day you did not drink on a calendar or in an app. Count a baseline week first, then set a small target and review monthly.',
       },
       {
+        q: 'How many alcohol-free days is enough?',
+        a: 'There is no single proven number. The NHS says several drink-free days each week if you want to cut down, and NIAAA says the less alcohol, the better. A realistic target is one more than your baseline week.',
+      },
+      {
+        q: 'Do alcohol-free days make up for heavy drinking on other days?',
+        a: 'No. The weekly total and the size of each drinking day both matter. The NHS advises spreading drinking over 3 or more days, and NIAAA counts 4 or more drinks in about 2 hours as binge drinking for a woman.',
+      },
+      {
+        q: 'What is the difference between an alcohol-free day and a sober day?',
+        a: 'An alcohol-free day is one day off within a weekly pattern of cutting down. Sober days usually means an unbroken run since your last drink.',
+      },
+      {
         q: 'Is there a free app for tracking alcohol-free days?',
         a: 'Yes. Try Dry is free with no ads, and Sober Girl’s day counter is free.',
       },
     ],
-    related: ['sober-october', 'dry-january-app', 'gray-area-drinking'],
+    related: ['sobriety-calendar', 'sobriety-calculator', 'non-alcoholic-beer', 'sober-october', 'dry-january-app', 'gray-area-drinking', 'drinkcontrol-app-review'],
     shots: [
       { file: 'home', alt: 'Sober Girl app home screen with the sober day count, daily check-in button and money saved so far', title: 'Sober days counter in Sober Girl', caption: 'See exactly how many days you have kept, and what you have saved. Example data.' },
     ],
@@ -1536,17 +1881,20 @@ export const ARTICLES: Article[] = [
   {
     slug: 'sobriety-calculator',
     updated: '2026-10-19',
-    metaTitle: 'Sobriety Calculator: How Many Days Sober Am I?',
+    metaTitle: 'Sobriety Date Calculator: How Many Days Sober Am I?',
     metaDescription:
-      'Free sobriety date calculator. Enter your last drink date to see days sober, weeks, months, money saved and your next milestone. Runs in your browser and stores nothing.',
+      'Free sobriety date calculator: enter your last drink to see days, weeks and months sober, money saved and your next milestone. Stores nothing.',
     h1: 'Sobriety calculator: how many days sober are you?',
     dek: 'Enter the date of your last drink. See your days sober, the same time in years, months and days, your next milestones with their dates, and a card you can share.',
     quickAnswer:
-      'To work out how many days sober you are, count the whole days from the date of your last drink to today. Enter that date below to see your total days, the same time as years, months and days, your hours, an optional money-saved total and the dates of your next three milestones. It runs in your browser and nothing you enter is stored or sent anywhere. Counting conventions vary, so this calculator counts whole days since the date you enter.',
+      'To work out how many days sober you are, count the whole days from the date of your last drink to today. Enter that date in the sobriety calculator below to see your total days, the same time as years, months and days, your hours, an optional money-saved total and the dates of your next three milestones. It runs in your browser and nothing you enter is stored or sent anywhere. Counting conventions vary, so this calculator counts whole days since the date you enter.',
     kicker: 'Tool',
     metaNote: 'A calculator, no external sources needed',
-    keywords: ['sobriety calculator', 'sobriety date calculator', 'days sober calculator', 'sober date calculator', 'how many days sober', 'how many days sober am i', 'how many days have i been sober', 'sober days counter', 'sobriety days calculator', 'aa sobriety calculator'],
-    heroAlt: 'A progress ring with a small bloom at its end and chips for weeks, money saved and next milestone',
+    keywords: ['sobriety calculator', 'sobriety date calculator', 'days sober calculator', 'sober date calculator', 'how many days sober', 'how many days sober am i', 'how many days have i been sober', 'sobriety days calculator', 'aa sobriety calculator'],
+    heroAlt:
+      'Sobriety calculator milestones in days: 1 week is 7 days, 1 month 28 to 31, 60 days, 3 months 90, 100 days, 6 months 181 to 184 and 1 year 365 days',
+    heroImage: 'sobriety-milestones-in-days',
+    heroTitle: 'How many days sober is that?',
     sources: [],
     sections: [
       {
@@ -1621,6 +1969,10 @@ export const ARTICLES: Article[] = [
     ],
     faqs: [
       {
+        q: 'Is there a sobriety calculator app?',
+        a: 'This page is a calculator that runs in your browser. If you want the count on your phone every day, Sober Girl is a free sobriety tracker for iPhone and Android with a day counter, money saved, milestone badges and a Craving SOS. It is made by the same team as this page.',
+      },
+      {
         q: 'How many days sober am I?',
         a: 'Enter the date of your last drink in the calculator above and it shows your days, weeks, months and years sober. By hand: count the whole days from that date to today.',
       },
@@ -1661,7 +2013,7 @@ export const ARTICLES: Article[] = [
         a: 'Your weekly spend divided by seven and multiplied by your days sober. It is simple arithmetic based on your own estimate.',
       },
     ],
-    related: ['how-to-count-sober-days', 'money-saved-not-drinking-calculator', 'sobriety-milestones'],
+    related: ['how-to-count-sober-days', 'money-saved-not-drinking-calculator', 'sobriety-milestones', 'months-sober', 'years-sober'],
     shots: [
       { file: 'home', alt: 'Sober Girl app home screen with the sober day count, daily check-in button and money saved so far', title: 'Sober days counter in Sober Girl', caption: 'See exactly how many days you have kept, and what you have saved. Example data.' },
     ],
@@ -1670,15 +2022,15 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'urge-surfing',
-    metaTitle: 'Urge Surfing: What It Is and How to Do It',
+    metaTitle: 'Urge Surfing: 6 Steps to Ride Out an Alcohol Craving',
     metaDescription:
-      'Urge surfing means watching a craving rise and fall without acting on it. What it is, how to do it step by step, and what the evidence does and does not show.',
+      'Urge surfing: notice the craving, find it in your body, breathe, watch it change, set a 10-minute timer. How to do it, and what the evidence shows.',
     h1: 'Urge surfing: how to ride out a craving without giving in',
     dek: 'A craving is not a command. Urge surfing is a way to watch one rise and fall without acting on it. Here is how it works, how to try it, and what the research does and does not show.',
     quickAnswer:
       'Urge surfing is a relapse-prevention technique in which you notice a craving, observe it like a wave as it rises and falls, and do not act on it. NIAAA’s Rethinking Drinking advises accepting an urge as normal and temporary, and says urges to drink are short-lived, predictable and controllable [[niaaaUrges]]. The research is early: in a randomised study of 123 student smokers, a brief urge-surfing instruction did not reduce urges but reduced cigarettes smoked over seven days [[urgeSurf]].',
     kicker: 'Guide',
-    keywords: ['urge surfing', 'urge surfing alcohol', 'how to stop alcohol cravings', 'craving technique', 'ride out a craving'],
+    keywords: ['urge surfing', 'urge surfing alcohol', 'craving technique', 'ride out a craving'],
     heroAlt: 'A single wave rising to a crest and falling, with a small marker riding the top',
     sources: ['niaaaUrges', 'urgeSurf', 'niaaaSupport', 'samhsa'],
     sections: [
@@ -1780,7 +2132,7 @@ export const ARTICLES: Article[] = [
         a: 'Talk to a doctor. Medications are available for alcohol use disorder, and the SAMHSA National Helpline can point you to help.',
       },
     ],
-    related: ['how-to-stop-alcohol-cravings', 'how-to-quit-drinking-on-your-own', 'sobriety-milestones', 'sobriety-quotes'],
+    related: ['how-to-stop-alcohol-cravings', 'how-to-quit-drinking-on-your-own', 'sobriety-milestones', 'sobriety-quotes', 'paws-alcohol'],
     shots: [
       { file: 'sos', alt: 'Sober Girl craving SOS screen with a breathing circle, a 10-minute timer and your own reason for stopping', title: 'Craving SOS in Sober Girl', caption: 'A guided breath, a 10-minute timer and your own reason, for when a craving hits. Example data.' },
     ],
@@ -1914,7 +2266,7 @@ export const ARTICLES: Article[] = [
         a: 'Not if you drink heavily or every day. Withdrawal can be dangerous, so speak to a doctor first.',
       },
     ],
-    related: ['urge-surfing', 'how-to-quit-drinking-on-your-own', 'what-to-do-instead-of-drinking'],
+    related: ['urge-surfing', 'naltrexone-for-alcohol', 'how-to-quit-drinking-on-your-own', 'what-to-do-instead-of-drinking', 'paws-alcohol'],
     shots: [
       { file: 'sos', alt: 'Sober Girl craving timer showing 9:53 left, a breathing prompt and a personal reason written by the user', title: 'Ride out a craving with Sober Girl', caption: 'Cravings pass. The screen gives you something to do while you wait. Example data.' },
     ],
@@ -1989,7 +2341,7 @@ export const ARTICLES: Article[] = [
               '**Find treatment.** The NIAAA Alcohol Treatment Navigator helps adults find evidence-based care [[navigator]].',
               '**A helpline.** The SAMHSA National Helpline: 1-800-662-4357, free, confidential, 24/7 [[samhsa]].',
               '**A women’s program.** Women for Sobriety is a nonprofit offering free weekly meetings for women, in person and online [[wfs]].',
-              '**A tracker.** An app can keep your count and give you a tool for hard moments, but it does not replace any of the above. See our guide to the best app to quit drinking.',
+              '**A tracker.** An app can keep your count and give you a tool for hard moments, but it does not replace any of the above. See our guide to the [best app to quit drinking](/sobergirl/best-app-to-quit-drinking).',
             ],
           },
         ],
@@ -2013,7 +2365,7 @@ export const ARTICLES: Article[] = [
         a: 'The SAMHSA National Helpline (1-800-662-4357) is free, confidential and open 24/7. The NIAAA Alcohol Treatment Navigator helps you find care.',
       },
     ],
-    related: ['what-happens-when-you-stop-drinking-alcohol', 'alcohol-face', 'sobriety-milestones'],
+    related: ['what-happens-when-you-stop-drinking-alcohol', 'alcohol-face', 'sobriety-milestones', 'antabuse', 'acamprosate-for-alcohol', 'delirium-tremens', 'gabapentin-for-alcohol', 'how-to-taper-off-alcohol'],
     shots: [
       { file: 'tree', alt: 'Sober Girl tree screen with a flowering tree on day 92 and progress toward the next tree stage', title: 'The Sober Girl growing tree', caption: 'A tree you water daily that grows as your days add up. Example data.' },
     ],
@@ -2024,7 +2376,7 @@ export const ARTICLES: Article[] = [
     slug: 'benefits-of-quitting-alcohol',
     metaTitle: 'Benefits of Quitting Alcohol: What the Evidence Supports',
     metaDescription:
-      'The measured benefits of a month without alcohol, what people self-report, and what the evidence says about sleep, liver and cancer risk. With sources and limits.',
+      'The measured benefits of a month without alcohol, what people self-report, and what the evidence says about sleep, liver and cancer risk. With sources.',
     h1: 'Benefits of quitting alcohol: what the evidence supports',
     dek: 'Plenty of lists promise dramatic changes. This one sticks to what studies measured, separates it from what people report, and says where the evidence stops.',
     quickAnswer:
@@ -2124,7 +2476,7 @@ export const ARTICLES: Article[] = [
         a: 'The Surgeon General names alcohol a cause of seven cancers. We did not find a trustworthy figure for how quickly risk falls after quitting, so we do not state one.',
       },
     ],
-    related: ['sobriety-milestones', 'sober-october', 'sobriety-calculator'],
+    related: ['sobriety-milestones', 'alcohol-and-blood-pressure', 'sober-october', 'sobriety-calculator', 'alcohol-weight-loss-calculator', 'alcohol-and-hair-loss', 'hangover-cure', 'does-alcohol-cause-cancer', 'alcohol-and-diabetes', 'alcohol-and-gout'],
     shots: [
       { file: 'tree', alt: 'Sober Girl tree screen with a flowering tree on day 92 and progress toward the next tree stage', title: 'The Sober Girl growing tree', caption: 'A tree you water daily that grows as your days add up. Example data.' },
     ],
@@ -2135,7 +2487,7 @@ export const ARTICLES: Article[] = [
     slug: 'sober-journal-prompts',
     metaTitle: 'Sober Journal Prompts: 30 Questions for Early Sobriety',
     metaDescription:
-      '30 journal prompts for early sobriety, grouped by moment: day one, cravings, social events, mood, and milestones. Plus how to keep a sober journal that you will stick with.',
+      '30 sober journal prompts for early sobriety, grouped by moment: day one, cravings, social events, mood and milestones. Plus how to make the habit stick.',
     h1: 'Sober journal prompts: 30 questions for the first months',
     dek: 'A sober journal turns a vague feeling into something you can see and learn from. These prompts are grouped by the moment you are in, with a few tips on keeping the habit.',
     quickAnswer:
@@ -2287,7 +2639,7 @@ export const ARTICLES: Article[] = [
         a: 'We have not cited a study showing that, so we do not claim it. Many people find it a useful way to notice patterns and remember their reasons.',
       },
     ],
-    related: ['sobriety-milestones', 'how-to-stop-alcohol-cravings', 'sober-girl-app', 'sobriety-quotes'],
+    related: ['sobriety-milestones', 'how-to-stop-alcohol-cravings', 'sober-girl-app', 'sobriety-quotes', 'sober-books-and-podcasts', 'drunk-words-sober-thoughts'],
     shots: [
       { file: 'journal', alt: 'Sober Girl journal screen with five mood faces, a one-line note field and weekly check-in insights', title: 'Mood journal in Sober Girl', caption: 'Pick a mood, write one line, and see your week at a glance. Example data.' },
     ],
@@ -2298,7 +2650,7 @@ export const ARTICLES: Article[] = [
     slug: 'what-to-do-instead-of-drinking',
     metaTitle: 'What to Do Instead of Drinking: Evenings, Events, Drinks',
     metaDescription:
-      'Practical ideas for what to do instead of drinking: evening routines, social plans, alcohol-free drinks, and how to fill the time you used to spend drinking.',
+      'What to do instead of drinking: evening routines, social plans, alcohol-free drinks, and how to fill the time you used to spend drinking.',
     h1: 'What to do instead of drinking: evenings, events and drinks',
     dek: 'The hardest part of not drinking is often the time and ritual it leaves empty. Here are practical ideas by situation, so you are not inventing a plan in the moment.',
     quickAnswer:
@@ -2414,7 +2766,7 @@ export const ARTICLES: Article[] = [
         a: 'Have an alcohol-free drink in your hand, decide an end time, drive yourself and suggest plans that are not built around alcohol.',
       },
     ],
-    related: ['non-alcoholic-wine', 'how-to-stop-alcohol-cravings', 'sober-girl-app', 'easy-mocktails'],
+    related: ['non-alcoholic-wine', 'how-to-stop-alcohol-cravings', 'sober-girl-app', 'easy-mocktails', 'sober-books-and-podcasts'],
     shots: [
       { file: 'sos', alt: 'Sober Girl craving SOS screen with a breathing circle, a 10-minute timer and your own reason for stopping', title: 'Craving SOS in Sober Girl', caption: 'A guided breath, a 10-minute timer and your own reason, for when a craving hits. Example data.' },
     ],
@@ -2522,6 +2874,10 @@ export const ARTICLES: Article[] = [
     ],
     faqs: [
       {
+        q: 'Is hangover anxiety the same as post-alcohol anxiety?',
+        a: 'Yes. Hangxiety, hangover anxiety, post-drinking anxiety and "the fear" are all names for anxiety in the hours or day after drinking. None is a diagnosis. If it keeps happening, or it feels like more than a bad morning, talk to a doctor.',
+      },
+      {
         q: 'What is hangxiety?',
         a: 'An informal word for anxiety during a hangover, the day after drinking. It is not a diagnosis. In a UCL and Exeter study, highly shy people felt less anxious while drinking but significantly more anxious the next morning.',
       },
@@ -2538,7 +2894,7 @@ export const ARTICLES: Article[] = [
         a: 'We did not find a reliable figure, so we do not give one. If anxiety persists or gets worse, speak to a doctor or mental health professional.',
       },
     ],
-    related: ['gray-area-drinking', 'benefits-of-quitting-alcohol', 'how-much-alcohol-is-too-much-for-women'],
+    related: ['gray-area-drinking', 'benefits-of-quitting-alcohol', 'how-much-alcohol-is-too-much-for-women', 'hangover-cure', 'drunk-words-sober-thoughts'],
     shots: [
       { file: 'sos', alt: 'Sober Girl craving timer showing 9:53 left, a breathing prompt and a personal reason written by the user', title: 'Ride out a craving with Sober Girl', caption: 'Cravings pass. The screen gives you something to do while you wait. Example data.' },
     ],
@@ -2549,7 +2905,7 @@ export const ARTICLES: Article[] = [
     slug: 'sober-books-and-podcasts',
     metaTitle: 'Sober Books and Podcasts for Women: What Exists',
     metaDescription:
-      'A facts-only directory of sober podcasts and books, including Quit Like a Woman, This Naked Mind and Sober Curious, with hosts, episode counts and listing dates.',
+      'A facts-only list of sober podcasts and books, including Quit Like a Woman, This Naked Mind and Sober Curious, with hosts, episode counts and dates.',
     h1: 'Sober books and podcasts for women: a facts-only directory',
     dek: 'Podcasts and books can add company and ideas to a tracker. This is a directory of what exists, with details taken from Apple Podcasts and library catalogues, not a set of reviews.',
     quickAnswer:
@@ -2628,7 +2984,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'If you drink heavily or feel unwell when you stop, speak to a doctor. The SAMHSA National Helpline (1-800-662-4357) is free, confidential and open 24/7 [[samhsa]]. A tracker can sit alongside listening or reading: see our guide to the best sober tracker apps.',
+            x: 'If you drink heavily or feel unwell when you stop, speak to a doctor. The SAMHSA National Helpline (1-800-662-4357) is free, confidential and open 24/7 [[samhsa]]. A tracker can sit alongside listening or reading: see our guide to the best sober tracker apps, or how to pick the [best app to quit drinking](/sobergirl/best-app-to-quit-drinking) for your goal.',
           },
         ],
       },
@@ -2657,15 +3013,16 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'dry-january-guide',
-    metaTitle: 'Dry January: Benefits, Rules and Tips for 2027',
+    updated: '2026-11-07',
+    metaTitle: 'Dry January 2027: Dates, a 31-Day Plan, Benefits and Rules',
     metaDescription:
-      'What Dry January is, the benefits people report and what a study measured, how to set your rules, tips to get through the month, and what to do if you slip.',
-    h1: 'Dry January: benefits, rules and tips',
+      'Dry January 2027 runs Friday 1 to Sunday 31 January. A week-by-week 31-day plan, the benefits a study measured, how to set rules, what to do if you slip.',
+    h1: 'Dry January 2027: dates, a 31-day plan and tips',
     dek: 'A month off alcohol is simple to describe and harder to do. Here is where it comes from, what it has been shown to do, how to set your rules, and what to do if you slip.',
     quickAnswer:
-      'Dry January is a month without alcohol that began in 2013 with Alcohol Change UK and has grown from 4,000 participants to 200,000 app and tool users worldwide in 2025 [[acukAbout]]. Participants in a 2019 evaluation self-reported saving money (86%), sleeping better (70%) and having more energy (66%) [[acuk]]. In a BMJ Open study of 94 people, a month off cut insulin resistance by 25.9% and systolic blood pressure by 6.6% [[bmj]]. If you drink heavily, speak to a doctor before stopping suddenly [[medline]].',
+      'Dry January 2027 runs for 31 days, from Friday 1 to Sunday 31 January. Dry January is a month without alcohol that began in 2013 with Alcohol Change UK and has grown from 4,000 participants to 200,000 app and tool users worldwide in 2025 [[acukAbout]]. Participants in a 2019 evaluation self-reported saving money (86%), sleeping better (70%) and having more energy (66%) [[acuk]]. In a BMJ Open study of 94 people, a month off cut insulin resistance by 25.9% and systolic blood pressure by 6.6% [[bmj]]. If you drink heavily, speak to a doctor before stopping suddenly [[medline]].',
     kicker: 'Guide',
-    keywords: ['dry january', 'dry january meaning', 'what does dry january mean', 'dry january benefits', 'how to do dry january', 'dry january tips', 'dry january rules', 'what is dry january'],
+    keywords: ['dry january', 'dry january 2027', 'dry january plan', '31 day dry january', 'sober 2027', 'dry january meaning', 'what does dry january mean', 'dry january benefits', 'how to do dry january', 'dry january tips', 'dry january rules', 'what is dry january'],
     heroAlt: 'A January calendar page with a frosted snowflake and a row of ticked days',
     sources: ['acukAbout', 'acuk', 'bmj', 'medline', 'samhsa'],
     sections: [
@@ -2676,6 +3033,83 @@ export const ARTICLES: Article[] = [
           {
             t: 'p',
             x: 'Dry January is a challenge to go the month without alcohol. It began in 2013 with Emily Robinson, who had given up alcohol in January 2011 while training for a half marathon and later joined Alcohol Change UK, where the campaign was developed. It started with 4,000 participants and reached 200,000 people using its app and tools worldwide in 2025 [[acukAbout]]. The charity reports that 17.5 million people were planning a month off alcohol in January 2026 [[acuk]].',
+          },
+        ],
+      },
+      {
+        id: 'dates',
+        h2: 'Dry January 2027 dates',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Dates from the 2027 calendar.',
+            head: ['', 'Date'],
+            rows: [
+              ['Last evening before you start', 'Thursday 31 December 2026 (New Year’s Eve)'],
+              ['Day 1', 'Friday 1 January 2027'],
+              ['Halfway (day 16)', 'Saturday 16 January'],
+              ['Last day (day 31)', 'Sunday 31 January'],
+              ['Weekends in the month', 'Five full weekends, the first on 1 to 3 January'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'Two things stand out in 2027. Day 1 is a Friday straight after New Year’s Eve, so your first test is a weekend, not a work day. And the month holds five full weekends, which is where most people find it hardest. Plan those first.',
+          },
+        ],
+      },
+      {
+        id: 'plan',
+        h2: 'A 31-day Dry January plan, week by week',
+        blocks: [
+          {
+            t: 'p',
+            x: 'A simple plan you can follow from the 1st. It is practical advice, not a research protocol.',
+          },
+          { t: 'h3', x: 'Before the 1st: set up' },
+          {
+            t: 'ul',
+            items: [
+              '**Clear the house** of alcohol, or put it out of sight.',
+              '**Stock a replacement drink** for the time you usually pour one: sparkling water, tea, a mocktail.',
+              '**Mark the hard dates** in January: birthdays, dinners, the five weekends.',
+              '**Tell one person** and ask them to check in at the end of week 1.',
+            ],
+          },
+          { t: 'h3', x: 'Days 1 to 7: get through the first weekend' },
+          {
+            t: 'ul',
+            items: [
+              '**Plan the evenings, not the month.** Decide each morning what you will do at the time you would normally drink.',
+              '**Expect cravings around the old routine,** often after work and at the weekend. Most pass within minutes if you wait them out. See [urge surfing](/sobergirl/urge-surfing).',
+              '**Sleep may be patchy at first.** That is common and usually settles.',
+            ],
+          },
+          { t: 'h3', x: 'Days 8 to 14: build the new routine' },
+          {
+            t: 'ul',
+            items: [
+              '**Keep the replacement ritual** even when you do not feel like drinking. It is what protects the harder days.',
+              '**Write down one thing that is better,** such as a morning, a conversation or money in your account.',
+              '**Have your line ready** for social plans: "I am doing Dry January" is enough.',
+            ],
+          },
+          { t: 'h3', x: 'Days 15 to 21: the middle stretch' },
+          {
+            t: 'ul',
+            items: [
+              '**This is where motivation dips** for many people. The novelty has gone and the end is not yet close.',
+              '**Look back at what you wrote** in week 2, and check your money saved.',
+              '**Plan a small reward** for day 21 that has nothing to do with alcohol.',
+            ],
+          },
+          { t: 'h3', x: 'Days 22 to 31: finish, then decide' },
+          {
+            t: 'ul',
+            items: [
+              '**Do not plan a big drink for 1 February.** Many people find they do not want it, and a heavy first night undoes the feeling of the month.',
+              '**Before the 31st, decide what comes next:** back to how it was, fewer drinking days, or carrying on. See below.',
+            ],
           },
         ],
       },
@@ -2734,7 +3168,7 @@ export const ARTICLES: Article[] = [
               '**Mark the hard dates.** Look at January for birthdays, dinners and weekends away, and decide what you will drink and when you will leave.',
               '**Have a replacement ritual.** If you pour a glass while cooking, pour something else. See our guide to what to do instead of drinking.',
               '**Make a craving plan.** Our guides to urge surfing and to stopping alcohol cravings help.',
-              '**Make it visible.** Use a calendar or a tracker so you can see the streak. Our printable sobriety calendar and sobriety calculator are free.',
+              '**Make it visible.** Use a calendar or a tracker so you can see the streak. Our [Dry January 2027 tracker](/sobergirl/dry-january-tracker), printable sobriety calendar and sobriety calculator are free.',
             ],
           },
         ],
@@ -2749,6 +3183,25 @@ export const ARTICLES: Article[] = [
           },
         ],
       },
+      {
+        id: 'after',
+        h2: 'After January: staying sober in 2027',
+        blocks: [
+          {
+            t: 'p',
+            x: 'For some people, Dry January is a reset. For others, it is the start of a sober year. If you want to keep going, nothing has to change on 1 February: keep the same count and the same routine. Common next steps:',
+          },
+          {
+            t: 'ul',
+            items: [
+              '**Carry on to a milestone.** [60 days](/sobergirl/60-days-sober) and [90 days sober](/sobergirl/90-days-sober) are natural next targets.',
+              '**Run straight into Dry February,** the shorter month, if you want a second fixed finish line. See [Dry February 2027](/sobergirl/dry-february).',
+              '**Cut back instead.** If you return to drinking, plan [alcohol-free days](/sobergirl/alcohol-free-days) each week rather than going back to the old pattern.',
+              '**Aim for a sober year.** If "sober in 2027" is your goal, count from 1 January and look at [what 1 year sober looks like](/sobergirl/1-year-sober).',
+            ],
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -2758,6 +3211,14 @@ export const ARTICLES: Article[] = [
       {
         q: 'What is Dry January?',
         a: 'A challenge to go the month of January without alcohol, started in 2013 by Alcohol Change UK. It grew from 4,000 participants that year to 200,000 app and tool users worldwide in 2025.',
+      },
+      {
+        q: 'When is Dry January 2027?',
+        a: 'Dry January 2027 runs from Friday 1 January to Sunday 31 January 2027. That is 31 days, including five full weekends.',
+      },
+      {
+        q: 'What should I do after Dry January?',
+        a: 'Decide before the 31st. You can carry on to 60 or 90 days, do Dry February too, or go back to drinking with planned alcohol-free days each week. Avoid planning a big drink for 1 February.',
       },
       {
         q: 'What are the benefits of Dry January?',
@@ -2772,7 +3233,7 @@ export const ARTICLES: Article[] = [
         a: 'Log it and carry on. Alcohol Change UK reports that six months after the campaign, seven in ten participants were still drinking less riskily.',
       },
     ],
-    related: ['dry-february', '30-day-no-alcohol-challenge', 'sobriety-calendar'],
+    related: ['dry-january-app', 'dry-february', '30-day-no-alcohol-challenge', 'sobriety-calendar', '1-year-sober'],
     shots: [
       { file: 'milestones', alt: 'Sober Girl milestones screen with badges from 1 day to 365 days, seven of nine unlocked', title: 'Milestones in Sober Girl', caption: 'Nine milestones from day 1 to day 365, shown as badges you unlock. Example data.' },
     ],
@@ -2783,7 +3244,7 @@ export const ARTICLES: Article[] = [
     slug: 'sobriety-calendar',
     metaTitle: 'Printable Sobriety Calendar: 30, 60, 90, 100, 365 Days',
     metaDescription:
-      'Free printable sobriety calendar. Choose 30, 60, 90, 100 or 365 days, add your start date, and print or save as PDF. Runs in your browser and stores nothing.',
+      'Free printable sobriety calendar. Pick 30, 60, 90, 100 or 365 days, add your start date, and print or save as PDF. Runs in your browser, stores nothing.',
     h1: 'Printable sobriety calendar: 30, 60, 90, 100 or 365 days',
     dek: 'A paper calendar you can stick on the fridge and tick each day. Choose a length, add a start date if you like, then print it or save it as a PDF.',
     quickAnswer:
@@ -2836,7 +3297,7 @@ export const ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Sober Girl is a private tracker for women with a day counter, money saved, a daily check-in and milestone badges, on iPhone and Android. For other options, see our comparison of the best sober tracker apps.',
+            x: 'Sober Girl is a private tracker for women with a day counter, money saved, a daily check-in and milestone badges, on iPhone and Android. For other options, see our comparison of the best sober tracker apps, or the [best app to quit drinking](/sobergirl/best-app-to-quit-drinking) guide.',
           },
         ],
       },
@@ -2868,16 +3329,20 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'how-much-alcohol-is-too-much-for-women',
-    metaTitle: 'How Much Alcohol Is Too Much for a Woman? NIAAA Limits',
+    updated: '2026-11-07',
+    metaTitle: 'How Much Alcohol Is Too Much for a Woman? Limits',
     metaDescription:
-      'For women, NIAAA calls 4 or more drinks (shots, glasses of wine or beers) in about two hours binge drinking, and 8 or more a week heavy drinking. NHS limits too.',
+      'For women, NIAAA calls 4 or more drinks (shots, wine or beers) in about two hours binge drinking, and 8 or more a week heavy drinking. NHS limits too.',
     h1: 'How much alcohol is too much for a woman?',
     dek: 'The numbers in official guidance are lower for women than for men, and they are easy to miscount. Here are the definitions from NIAAA and the NHS, and how to count your own week.',
     quickAnswer:
-      'NIAAA defines binge drinking for a woman as 4 or more drinks in about two hours, and heavy drinking as 4 or more on any day or 8 or more in a week, with the figures higher for men [[niaaaPatterns]]. A US standard drink holds 14 grams of pure alcohol: a 12-ounce regular beer, a 5-ounce glass of wine or a 1.5-ounce shot of spirits [[niaaaStandard]]. NIAAA also says the less alcohol, the better [[niaaaBasics]]. The NHS advises not regularly drinking more than 14 UK units a week [[nhs]].',
+      'NIAAA defines binge drinking for a woman as 4 or more drinks in about two hours, and heavy drinking as 4 or more on any day or 8 or more in a week, with the figures higher for men [[niaaaPatterns]]. A US standard drink holds 14 grams of pure alcohol: a 12-ounce regular beer, a 5-ounce glass of wine or a 1.5-ounce shot of spirits [[niaaaStandard]]. In practice, 4 shots, 4 small glasses of wine, 3 large glasses or most of one bottle in an evening crosses the binge line. NIAAA also says the less alcohol, the better [[niaaaBasics]]. The NHS advises not regularly drinking more than 14 UK units a week [[nhs]].',
     kicker: 'Explainer',
     keywords: ['how much alcohol is too much for a woman', 'how much alcohol is safe for women', 'standard drink', 'binge drinking women', 'heavy drinking women', 'how many drinks a week for a woman'],
-    heroAlt: 'Three glasses showing a beer, a glass of wine and a shot, each labelled as one standard drink',
+    heroAlt:
+      'How much alcohol is too much for a woman: NIAAA binge drinking is 4 or more drinks in about 2 hours and heavy drinking is 4 or more a day or 8 or more a week. The binge line is 4 shots, 4 small glasses of wine, 3 large glasses, four-fifths of a bottle, 4 cans or 3 pints of beer',
+    heroImage: 'how-much-alcohol-is-too-much-for-a-woman',
+    heroTitle: 'How much alcohol is too much for a woman?',
     sources: ['niaaaStandard', 'niaaaPatterns', 'niaaaBasics', 'nhs', 'surgeon', 'nsduh', 'navigator', 'samhsa'],
     sections: [
       {
@@ -2901,7 +3366,7 @@ export const ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'This is where counting goes wrong. A generous pour at home, a large wine glass or a strong craft beer can hold more than one standard drink, so your real count may be higher than the number of glasses.',
+            x: 'This is where counting goes wrong. A generous pour at home, a large wine glass or a strong craft beer can hold more than one standard drink, so your real count may be higher than the number of glasses. Our [standard drink calculator](/sobergirl/standard-drink-calculator) works it out from the size and ABV.',
           },
         ],
       },
@@ -2921,6 +3386,33 @@ export const ARTICLES: Article[] = [
           {
             t: 'p',
             x: 'NIAAA also states that the less alcohol, the better [[niaaaBasics]]. So these are lines to stay under, not targets, and being under them does not mean drinking is risk-free.',
+          },
+        ],
+      },
+      {
+        id: 'in-drinks',
+        h2: 'How many shots, glasses or bottles is too much for a woman?',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Real drinks rarely match the standard sizes. Here is where the NIAAA lines for women fall in the drinks people actually pour.',
+          },
+          {
+            t: 'table',
+            caption: 'Our arithmetic from the US standard drink of 14 g of alcohol [[niaaaStandard]] and NIAAA’s lines for women [[niaaaPatterns]], with alcohol at about 0.79 g per mL. Rounded.',
+            head: ['Drink', 'Standard drinks in each', 'Binge line (4 in about 2 hours) reached at', 'Weekly heavy line (8) reached at'],
+            rows: [
+              ['Shot of 40% spirits (1.5 fl oz)', '1', '4 shots', '8 shots'],
+              ['Small glass of 12% wine (5 fl oz, 150 mL)', '1', '4 glasses', '8 glasses'],
+              ['Large glass of 13% wine (250 mL)', 'about 1.8', '3 glasses', '5 glasses'],
+              ['Bottle of 12% wine (750 mL)', 'about 5.1', 'about four-fifths of a bottle', 'about 1½ bottles'],
+              ['Can of 5% beer (12 fl oz)', '1', '4 cans', '8 cans'],
+              ['Pint of 5% beer (16 fl oz)', 'about 1.3', '3 pints', '6 pints'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'The bottle row is the one that surprises people: a whole bottle of wine in an evening is over the daily line on its own. For the full numbers, see [is a bottle of wine a day too much?](/sobergirl/is-a-bottle-of-wine-a-day-too-much).',
           },
         ],
       },
@@ -2973,6 +3465,22 @@ export const ARTICLES: Article[] = [
     ],
     faqs: [
       {
+        q: 'How many shots is too much for a woman?',
+        a: 'A 1.5-ounce shot of spirits is one US standard drink. NIAAA defines binge drinking for a woman as 4 or more drinks in about two hours, so 4 shots in that time counts, and heavy drinking as 4 or more on any day or 8 or more in a week. It also says the less alcohol, the better.',
+      },
+      {
+        q: 'How many glasses of wine is too much for a woman?',
+        a: 'By NIAAA’s lines, 4 small (5 oz, 12%) glasses in about two hours is binge drinking, and 8 in a week is heavy drinking. A large 250 mL glass is nearly 2 standard drinks, so 3 large glasses crosses the binge line and 5 a week crosses the weekly one.',
+      },
+      {
+        q: 'How many beers is too much for a woman?',
+        a: 'Four 12 oz cans of 5% beer in about two hours is binge drinking for a woman by NIAAA’s definition, and 8 in a week is heavy drinking. A 16 oz pint is about 1.3 standard drinks, so the lines are reached at 3 pints and 6 pints.',
+      },
+      {
+        q: 'How many units of alcohol should a woman drink a week?',
+        a: 'The NHS advises that men and women should not regularly drink more than 14 UK units a week. UK units are smaller than US standard drinks (14 g of alcohol each), so the numbers are not interchangeable. NIAAA defines heavy drinking for a woman as 4 or more drinks on any day or 8 or more in a week. The less alcohol, the better.',
+      },
+      {
         q: 'How much alcohol is too much for a woman?',
         a: 'NIAAA defines binge drinking for women as 4 or more drinks in about 2 hours and heavy drinking as 4 or more on any day or 8 or more in a week. It also says the less alcohol, the better.',
       },
@@ -2989,7 +3497,7 @@ export const ARTICLES: Article[] = [
         a: 'NIAAA says the less alcohol, the better, and the NHS advises several drink-free days each week for people who want to cut down. If you cannot skip a night, speak to a doctor.',
       },
     ],
-    related: ['alcohol-free-days', 'gray-area-drinking', 'sober-curious', 'alcohol-and-menopause'],
+    related: ['standard-drink-calculator', 'is-a-bottle-of-wine-a-day-too-much', 'alcohol-free-days', 'gray-area-drinking', 'sober-curious', 'alcohol-and-menopause', 'alcohol-poisoning-symptoms', 'does-alcohol-cause-cancer', 'alcohol-and-gout'],
   },
 
   /* ------------------------------------------------------------------ */
@@ -2997,7 +3505,7 @@ export const ARTICLES: Article[] = [
     slug: 'how-to-stop-drinking-wine-every-night',
     metaTitle: 'How to Stop Drinking Wine Every Night: A Practical Plan',
     metaDescription:
-      'Is a glass of wine every night too much? What one glass really counts as, how it compares with NIAAA and NHS guidance, and a practical plan to cut back or stop.',
+      'Is a glass of wine every night too much? What one glass counts as, how it compares with NIAAA and NHS guidance, and a practical plan to cut back or stop.',
     h1: 'How to stop drinking wine every night: what it counts as, and a plan',
     dek: 'A glass of wine most nights can feel ordinary. Here is how to count what you actually pour, how that compares with official guidance, and how to break the nightly habit.',
     quickAnswer:
@@ -3102,7 +3610,7 @@ export const ARTICLES: Article[] = [
         a: 'It can be if you drink heavily or every night. Withdrawal symptoms include shakiness, sweating, anxiety and, in severe cases, seizures. Speak to a doctor before stopping.',
       },
     ],
-    related: ['is-red-wine-good-for-you', 'alcohol-free-days', 'gray-area-drinking', 'is-a-bottle-of-wine-a-day-too-much'],
+    related: ['is-red-wine-good-for-you', 'alcohol-free-days', 'gray-area-drinking', 'is-a-bottle-of-wine-a-day-too-much', 'drinking-alone'],
     shots: [
       { file: 'home', alt: 'Sober Girl app home screen with the sober day count, daily check-in button and money saved so far', title: 'Sober days counter in Sober Girl', caption: 'See exactly how many days you have kept, and what you have saved. Example data.' },
     ],
@@ -3207,7 +3715,7 @@ export const ARTICLES: Article[] = [
         a: 'In a 2019 evaluation summarised by Alcohol Change UK, 54% of participants self-reported losing weight. The amount was not stated in our source.',
       },
     ],
-    related: ['alcohol-belly-and-bloating', 'how-much-alcohol-is-too-much-for-women', 'what-to-do-instead-of-drinking'],
+    related: ['alcohol-belly-and-bloating', 'how-much-alcohol-is-too-much-for-women', 'what-to-do-instead-of-drinking', 'alcohol-weight-loss-calculator', 'alcohol-and-diabetes'],
   },
 
   /* ------------------------------------------------------------------ */
@@ -3416,7 +3924,7 @@ export const ARTICLES: Article[] = [
         a: 'It can make you drowsy at first, but it can fragment sleep later in the night and reduce REM sleep.',
       },
     ],
-    related: ['what-happens-when-you-stop-drinking-alcohol', 'benefits-of-quitting-alcohol', 'what-to-do-instead-of-drinking', 'alcohol-and-menopause'],
+    related: ['what-happens-when-you-stop-drinking-alcohol', 'alcohol-withdrawal-timeline', 'benefits-of-quitting-alcohol', 'what-to-do-instead-of-drinking', 'alcohol-and-menopause', 'paws-alcohol'],
     shots: [
       { file: 'journal', alt: 'Sober Girl journal screen with five mood faces, a one-line note field and weekly check-in insights', title: 'Mood journal in Sober Girl', caption: 'Pick a mood, write one line, and see your week at a glance. Example data.' },
     ],
@@ -3523,7 +4031,7 @@ export const ARTICLES: Article[] = [
         a: 'Yes, and a doctor can help with both. Do not stop suddenly on your own if you drink heavily.',
       },
     ],
-    related: ['alcohol-and-adhd', 'benefits-of-quitting-alcohol', 'sobriety-milestones', 'alcohol-and-antidepressants'],
+    related: ['alcohol-and-adhd', 'benefits-of-quitting-alcohol', 'sobriety-milestones', 'alcohol-and-antidepressants', 'drinking-alone'],
     shots: [
       { file: 'journal', alt: 'Sober Girl journal screen with five mood faces, a one-line note field and weekly check-in insights', title: 'Mood journal in Sober Girl', caption: 'Pick a mood, write one line, and see your week at a glance. Example data.' },
     ],
@@ -3659,7 +4167,7 @@ export const ARTICLES: Article[] = [
         a: 'Note what led to it and carry on. A slip does not erase your days. If you cannot stop once you start, speak to a doctor.',
       },
     ],
-    related: ['dry-january-guide', 'how-to-stop-alcohol-cravings', 'what-to-do-instead-of-drinking', 'easy-mocktails'],
+    related: ['blackout-wednesday', 'dry-january-guide', 'how-to-stop-alcohol-cravings', 'what-to-do-instead-of-drinking', 'easy-mocktails', 'hangover-cure'],
     shots: [
       { file: 'sos', alt: 'Sober Girl craving SOS screen with a breathing circle, a 10-minute timer and your own reason for stopping', title: 'Craving SOS in Sober Girl', caption: 'A guided breath, a 10-minute timer and your own reason, for when a craving hits. Example data.' },
     ],
@@ -3668,6 +4176,14 @@ export const ARTICLES: Article[] = [
 
 // Programmatic pages (milestones, comparisons, use cases, challenges) live in ./pseo.
 ARTICLES.push(...PSEO_ARTICLES);
+
+// 2026-11-13 refresh: info hero (image search) + on-page fixes. Bumps dateModified for these guides only.
+const REFRESHED_2026_11_13 = new Set([
+  'how-much-alcohol-is-too-much-for-women', 'alcohol-flush-reaction', 'reframe-app-cost', 'i-am-sober-alternative', 'best-sober-tracker-apps',
+  'i-am-sober-vs-reframe', 'sobriety-chips', 'sobriety-quotes', 'sobriety-anniversary-messages', 'how-to-count-sober-days', 'sobriety-calculator',
+  'best-app-to-quit-drinking', 'easy-mocktails', 'non-alcoholic-beer', 'non-alcoholic-wine', 'is-a-bottle-of-wine-a-day-too-much', 'gray-area-drinking', 'dry-february',
+]);
+for (const a of ARTICLES) if (!a.lang && REFRESHED_2026_11_13.has(a.slug)) a.updated = '2026-11-13';
 
 /** Which source each chart cites. Charts.tsx holds the data; this keeps numbering in sync. */
 export const CHART_SOURCE: Record<string, string> = { gallup: 'gallup', bmj: 'bmj', dryjan: 'acuk' };
@@ -3734,6 +4250,18 @@ for (const a of ARTICLES) {
     for (const r of a.related) if (!pages.has(`/sobergirl/${r}`)) broken.push(`${a.slug} -> related ${r}`);
   }
   if (broken.length) throw new Error(`Broken Sober Girl links:\n${broken.join('\n')}`);
+}
+
+// Search snippets: description 70-155 chars (longer gets cut and SEO extensions flag it), title 30-60.
+{
+  const bad: string[] = [];
+  for (const a of ARTICLES) {
+    const d = a.metaDescription.length;
+    const t = a.metaTitle.length;
+    if (d < 70 || d > 155) bad.push(`${a.slug}: metaDescription is ${d} chars (need 70-155)`);
+    if (t < 30 || t > 60) bad.push(`${a.slug}: metaTitle is ${t} chars (need 30-60)`);
+  }
+  if (bad.length) throw new Error(`Sober Girl meta length check failed:\n${bad.join('\n')}`);
 }
 
 export function getArticle(slug: string): Article | undefined {

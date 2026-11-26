@@ -1,0 +1,7002 @@
+[
+{
+"k": "flight tracker",
+"vol": 1220000,
+"cpc": 2,
+"kd": 77,
+"intent": "informational"
+},
+{
+"k": "f o r t n i t e tracker",
+"vol": 823000,
+"cpc": 5.22,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "tracker with number",
+"vol": 673000,
+"cpc": 0.67,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "gofo tracker",
+"vol": 450000,
+"cpc": 0.1,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quote inspirational quotes",
+"vol": 450000,
+"cpc": 2.27,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes about inspirational quotes",
+"vol": 450000,
+"cpc": 2.27,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes of inspirational",
+"vol": 368000,
+"cpc": 1.92,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "tracker",
+"vol": 368000,
+"cpc": 2.05,
+"kd": 32,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes",
+"vol": 368000,
+"cpc": 1.92,
+"kd": 46,
+"intent": "informational"
+},
+{
+"k": "quotes that is inspiring",
+"vol": 368000,
+"cpc": 1.81,
+"kd": 24,
+"intent": "informational"
+},
+{
+"k": "tracker cta bus",
+"vol": 368000,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "siege tracker",
+"vol": 246000,
+"cpc": 5.4,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "flight tracker 24 radar",
+"vol": 201000,
+"cpc": 1,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "rl tracker",
+"vol": 135000,
+"cpc": null,
+"kd": 34,
+"intent": "informational"
+},
+{
+"k": "google flight tracker",
+"vol": 135000,
+"cpc": 3.75,
+"kd": 23,
+"intent": "informational"
+},
+{
+"k": "flight tracker sw",
+"vol": 135000,
+"cpc": 1.67,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "rocket league tracker",
+"vol": 90500,
+"cpc": 6.25,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "work inspiring quotes",
+"vol": 74000,
+"cpc": 1.26,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "work quotes motivation",
+"vol": 74000,
+"cpc": 1.26,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes about life",
+"vol": 60500,
+"cpc": 1.72,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "cta rail tracker",
+"vol": 60500,
+"cpc": 0.26,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "gps tracker",
+"vol": 60500,
+"cpc": 3.55,
+"kd": 38,
+"intent": "transactional"
+},
+{
+"k": "gps location and tracker",
+"vol": 60500,
+"cpc": 3.55,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "fitbit app",
+"vol": 60500,
+"cpc": 1.64,
+"kd": 38,
+"intent": "transactional"
+},
+{
+"k": "tracker gps tracking",
+"vol": 60500,
+"cpc": 3.55,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "flight status tracker",
+"vol": 60500,
+"cpc": 1.69,
+"kd": 68,
+"intent": "informational"
+},
+{
+"k": "fitness band fitness tracker",
+"vol": 49500,
+"cpc": 2.63,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "tile tracker",
+"vol": 49500,
+"cpc": 0.75,
+"kd": 17,
+"intent": "transactional"
+},
+{
+"k": "tracker live flight",
+"vol": 49500,
+"cpc": 3.09,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "fitness tracker",
+"vol": 49500,
+"cpc": 2.81,
+"kd": 62,
+"intent": "transactional"
+},
+{
+"k": "period tracker",
+"vol": 49500,
+"cpc": 2.78,
+"kd": 69,
+"intent": "transactional"
+},
+{
+"k": "evite free",
+"vol": 49500,
+"cpc": 2.34,
+"kd": 53,
+"intent": "informational"
+},
+{
+"k": "day inspirational quotes",
+"vol": 49500,
+"cpc": 2.72,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes about life and",
+"vol": 40500,
+"cpc": 3.71,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "remove background free",
+"vol": 40500,
+"cpc": 2.09,
+"kd": 66,
+"intent": "informational"
+},
+{
+"k": "quotes about what is life",
+"vol": 40500,
+"cpc": 3.71,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "life quotes",
+"vol": 40500,
+"cpc": 3.71,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "flightaware tracker",
+"vol": 40500,
+"cpc": 1.09,
+"kd": 80,
+"intent": "navigational"
+},
+{
+"k": "car gps tracker",
+"vol": 40500,
+"cpc": 6.42,
+"kd": 33,
+"intent": "transactional"
+},
+{
+"k": "gps car tracker system",
+"vol": 40500,
+"cpc": 6.42,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "geo tracker",
+"vol": 40500,
+"cpc": 1.29,
+"kd": 8,
+"intent": "transactional"
+},
+{
+"k": "gps tracker on vehicles",
+"vol": 33100,
+"cpc": 6.68,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "wearable fitness tracker",
+"vol": 33100,
+"cpc": 2.76,
+"kd": 62,
+"intent": "transactional"
+},
+{
+"k": "inspirational life motivational quotes",
+"vol": 33100,
+"cpc": 2.59,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "inspire short quotes",
+"vol": 33100,
+"cpc": 1.92,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "leadership quotes leadership quotes",
+"vol": 33100,
+"cpc": 3.09,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "short motivational inspirational quotes",
+"vol": 33100,
+"cpc": 1.92,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes short",
+"vol": 33100,
+"cpc": 1.92,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "tracker gg",
+"vol": 33100,
+"cpc": 3.89,
+"kd": 53,
+"intent": "informational"
+},
+{
+"k": "inspirational and motivational life quotes",
+"vol": 33100,
+"cpc": 2.59,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "google santa tracker",
+"vol": 33100,
+"cpc": null,
+"kd": 38,
+"intent": "informational"
+},
+{
+"k": "fitness tracker with heart rate",
+"vol": 33100,
+"cpc": 2.07,
+"kd": 37,
+"intent": "transactional"
+},
+{
+"k": "heart rate fitness tracker",
+"vol": 33100,
+"cpc": 1.26,
+"kd": 37,
+"intent": "informational"
+},
+{
+"k": "short inspirational quotes",
+"vol": 33100,
+"cpc": 1.75,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "tracker for dominos",
+"vol": 27100,
+"cpc": 0.13,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "quotes for changing",
+"vol": 27100,
+"cpc": 4.71,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about change",
+"vol": 27100,
+"cpc": 4.71,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "pace bus tracker",
+"vol": 27100,
+"cpc": 0.79,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "daily affirmations",
+"vol": 27100,
+"cpc": 5.25,
+"kd": 42,
+"intent": "informational"
+},
+{
+"k": "va claim tracker",
+"vol": 27100,
+"cpc": 5.65,
+"kd": 10,
+"intent": "navigational"
+},
+{
+"k": "lightning tracker",
+"vol": 27100,
+"cpc": 1.8,
+"kd": 49,
+"intent": "transactional"
+},
+{
+"k": "domino's tracker",
+"vol": 27100,
+"cpc": 0.13,
+"kd": 7,
+"intent": "navigational"
+},
+{
+"k": "positive motivational quotes",
+"vol": 22200,
+"cpc": 3.67,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "strava app",
+"vol": 22200,
+"cpc": 1.06,
+"kd": 100,
+"intent": "transactional"
+},
+{
+"k": "garmin connect app",
+"vol": 22200,
+"cpc": 2.31,
+"kd": 50,
+"intent": "navigational"
+},
+{
+"k": "inspiring womens quotes",
+"vol": 22200,
+"cpc": 0.62,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "women quotes inspirational",
+"vol": 22200,
+"cpc": 0.62,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "flight tracker map",
+"vol": 22200,
+"cpc": 1.43,
+"kd": 79,
+"intent": "informational"
+},
+{
+"k": "quotes about success",
+"vol": 22200,
+"cpc": 1.91,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "follower tracker",
+"vol": 22200,
+"cpc": 2.23,
+"kd": 35,
+"intent": "commercial"
+},
+{
+"k": "inspirational quotes for women",
+"vol": 22200,
+"cpc": 0.62,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "nc tracker",
+"vol": 22200,
+"cpc": null,
+"kd": 20,
+"intent": "navigational"
+},
+{
+"k": "help suicide prevention",
+"vol": 22200,
+"cpc": 21.28,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "auto tracker device",
+"vol": 22200,
+"cpc": 2.54,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "tracker phone tracker",
+"vol": 22200,
+"cpc": 2.7,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "motivation inspirational positive quotes",
+"vol": 22200,
+"cpc": 3.67,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "ovulation tracker",
+"vol": 22200,
+"cpc": 6.53,
+"kd": 51,
+"intent": "informational"
+},
+{
+"k": "calorie tracker",
+"vol": 22200,
+"cpc": 2.63,
+"kd": 86,
+"intent": "transactional"
+},
+{
+"k": "powerful motivational quotes",
+"vol": 22200,
+"cpc": 6.08,
+"kd": 42,
+"intent": "informational"
+},
+{
+"k": "powerful encouragement quotes",
+"vol": 22200,
+"cpc": 5.01,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes about inspiring women",
+"vol": 22200,
+"cpc": 0.59,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes females",
+"vol": 22200,
+"cpc": 0.62,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "help with pornography addiction",
+"vol": 22200,
+"cpc": 14.04,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "how to sober up fast",
+"vol": 22200,
+"cpc": 5.11,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "dhlink tracker",
+"vol": 18100,
+"cpc": 0.79,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "iss tracker",
+"vol": 18100,
+"cpc": 0.68,
+"kd": 53,
+"intent": "navigational"
+},
+{
+"k": "17track package tracker",
+"vol": 18100,
+"cpc": 0.19,
+"kd": 30,
+"intent": "informational"
+},
+{
+"k": "best fitness tracker",
+"vol": 18100,
+"cpc": 3.11,
+"kd": 48,
+"intent": "commercial"
+},
+{
+"k": "dog gps tracker",
+"vol": 18100,
+"cpc": 4.87,
+"kd": 42,
+"intent": "transactional"
+},
+{
+"k": "motivational monday quotes",
+"vol": 18100,
+"cpc": 0.93,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "clear my activities",
+"vol": 18100,
+"cpc": null,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "fitness tracker fitbit charge",
+"vol": 18100,
+"cpc": 0.43,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "trimet tracker",
+"vol": 18100,
+"cpc": null,
+"kd": 4,
+"intent": "navigational"
+},
+{
+"k": "strava running app",
+"vol": 18100,
+"cpc": 2.66,
+"kd": 79,
+"intent": "transactional"
+},
+{
+"k": "habit tracker",
+"vol": 18100,
+"cpc": 0.71,
+"kd": 52,
+"intent": "informational"
+},
+{
+"k": "metra tracker",
+"vol": 18100,
+"cpc": null,
+"kd": 11,
+"intent": "navigational"
+},
+{
+"k": "rl tracker network",
+"vol": 18100,
+"cpc": null,
+"kd": 36,
+"intent": "navigational"
+},
+{
+"k": "nice quotes about motivation",
+"vol": 18100,
+"cpc": 7.03,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "airplane tracker live map",
+"vol": 18100,
+"cpc": 1.51,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "tracker device for a car",
+"vol": 18100,
+"cpc": 2.46,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "mata tracker",
+"vol": 18100,
+"cpc": null,
+"kd": 10,
+"intent": "navigational"
+},
+{
+"k": "ice tracker",
+"vol": 18100,
+"cpc": 3.19,
+"kd": 32,
+"intent": "informational"
+},
+{
+"k": "how to stop porn addiction",
+"vol": 18100,
+"cpc": 4.16,
+"kd": 27,
+"intent": "informational"
+},
+{
+"k": "map live flight tracker",
+"vol": 18100,
+"cpc": 1.51,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "mobile tracker free",
+"vol": 18100,
+"cpc": 3.27,
+"kd": 26,
+"intent": "informational"
+},
+{
+"k": "best motivational quotes",
+"vol": 18100,
+"cpc": 7.03,
+"kd": 18,
+"intent": "informational"
+},
+{
+"k": "uninstall that app",
+"vol": 14800,
+"cpc": 1.09,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "good quotes about life",
+"vol": 14800,
+"cpc": 2.81,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "good morning motivational quotes",
+"vol": 14800,
+"cpc": 0.68,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "unfollowers tracker",
+"vol": 14800,
+"cpc": 2.13,
+"kd": 30,
+"intent": "commercial"
+},
+{
+"k": "spirit flight tracker",
+"vol": 14800,
+"cpc": 0.95,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "best quotes about life",
+"vol": 14800,
+"cpc": 2.46,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "selflove quotes",
+"vol": 14800,
+"cpc": 0.62,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "best about life quotes",
+"vol": 14800,
+"cpc": 2.46,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "self love quotes",
+"vol": 14800,
+"cpc": 0.62,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "uninstalling the app",
+"vol": 14800,
+"cpc": 1.02,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "quotes of motivation and success",
+"vol": 14800,
+"cpc": 1.66,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "greyhound bus tracker",
+"vol": 14800,
+"cpc": 1.39,
+"kd": 23,
+"intent": "navigational"
+},
+{
+"k": "daily motivational quotes",
+"vol": 14800,
+"cpc": 2.05,
+"kd": 51,
+"intent": "informational"
+},
+{
+"k": "bus tracker grtc",
+"vol": 14800,
+"cpc": null,
+"kd": 7,
+"intent": "navigational"
+},
+{
+"k": "encouragement quotes from bible",
+"vol": 14800,
+"cpc": 2.42,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "bluetooth tracker",
+"vol": 14800,
+"cpc": 1.32,
+"kd": 14,
+"intent": "transactional"
+},
+{
+"k": "uninstall the app",
+"vol": 14800,
+"cpc": 1.09,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "marathon new york tracker",
+"vol": 14800,
+"cpc": 2.13,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "delta baggage tracker",
+"vol": 14800,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "earthquake tracker",
+"vol": 14800,
+"cpc": 2.39,
+"kd": 75,
+"intent": "informational"
+},
+{
+"k": "encourage quotes for success",
+"vol": 14800,
+"cpc": 1.66,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "uninstalled the app",
+"vol": 14800,
+"cpc": 1.09,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "oura ring 4 sleep tracker",
+"vol": 12100,
+"cpc": 0.67,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "remove app from iphone",
+"vol": 12100,
+"cpc": 0.65,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "goon tracker",
+"vol": 12100,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "present ideas for your wife",
+"vol": 12100,
+"cpc": 2.83,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "short quotes about life",
+"vol": 12100,
+"cpc": 1.12,
+"kd": 26,
+"intent": "informational"
+},
+{
+"k": "morning motivation quotes",
+"vol": 12100,
+"cpc": 0.79,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "dog tracker",
+"vol": 12100,
+"cpc": 4.34,
+"kd": 29,
+"intent": "transactional"
+},
+{
+"k": "mdt tracker",
+"vol": 12100,
+"cpc": 1.65,
+"kd": 1,
+"intent": "navigational"
+},
+{
+"k": "the power of positive thinking",
+"vol": 12100,
+"cpc": 1.01,
+"kd": 55,
+"intent": "informational"
+},
+{
+"k": "motivational quotes for success",
+"vol": 12100,
+"cpc": 1.28,
+"kd": 28,
+"intent": "informational"
+},
+{
+"k": "starlink tracker",
+"vol": 12100,
+"cpc": 1.93,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "short and life quotes",
+"vol": 12100,
+"cpc": 1.12,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "metro bus tracker",
+"vol": 12100,
+"cpc": 1.98,
+"kd": 16,
+"intent": "navigational"
+},
+{
+"k": "sleep tracker",
+"vol": 12100,
+"cpc": 2.64,
+"kd": 54,
+"intent": "transactional"
+},
+{
+"k": "emotional freedom techniques wiki",
+"vol": 12100,
+"cpc": null,
+"kd": 22,
+"intent": "informational"
+},
+{
+"k": "friday motivational quotes",
+"vol": 12100,
+"cpc": 0.73,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about motivation success",
+"vol": 12100,
+"cpc": 1.28,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "present ideas for the wife",
+"vol": 12100,
+"cpc": 2.83,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "app closes",
+"vol": 12100,
+"cpc": 0.96,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "marc tracker",
+"vol": 12100,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+{
+"k": "confidence quotes",
+"vol": 9900,
+"cpc": 1.84,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "air cargo tracker",
+"vol": 9900,
+"cpc": 8.66,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes for working out motivation",
+"vol": 9900,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "navigation app gps",
+"vol": 9900,
+"cpc": 1.21,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "bass tracker",
+"vol": 9900,
+"cpc": 0.7,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "quotes and hard work",
+"vol": 9900,
+"cpc": 2.57,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes on persevering",
+"vol": 9900,
+"cpc": 2.54,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "pregnancy tracker",
+"vol": 9900,
+"cpc": 1.93,
+"kd": 55,
+"intent": "informational"
+},
+{
+"k": "gps navigation app",
+"vol": 9900,
+"cpc": 0.96,
+"kd": 66,
+"intent": "transactional"
+},
+{
+"k": "exercises motivational quotes",
+"vol": 9900,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "wallet tracker",
+"vol": 9900,
+"cpc": 2.51,
+"kd": 7,
+"intent": "transactional"
+},
+{
+"k": "tracker network",
+"vol": 9900,
+"cpc": null,
+"kd": 28,
+"intent": "informational"
+},
+{
+"k": "patience quotes quotes",
+"vol": 9900,
+"cpc": 0.74,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "ge tracker",
+"vol": 9900,
+"cpc": null,
+"kd": 33,
+"intent": "navigational"
+},
+{
+"k": "whoop fitness tracker",
+"vol": 9900,
+"cpc": 1.57,
+"kd": 40,
+"intent": "transactional"
+},
+{
+"k": "number tracker",
+"vol": 9900,
+"cpc": 4.1,
+"kd": 16,
+"intent": "informational"
+},
+{
+"k": "self care ideas",
+"vol": 9900,
+"cpc": 1.36,
+"kd": 35,
+"intent": "informational"
+},
+{
+"k": "chevy tracker",
+"vol": 9900,
+"cpc": 1.31,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "resilience quotes",
+"vol": 9900,
+"cpc": 3.1,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "bluetooth tracker device",
+"vol": 8100,
+"cpc": 1.04,
+"kd": 14,
+"intent": "transactional"
+},
+{
+"k": "stat tracker",
+"vol": 8100,
+"cpc": 2.01,
+"kd": 77,
+"intent": "informational"
+},
+{
+"k": "tractive gps tracker",
+"vol": 8100,
+"cpc": 1.82,
+"kd": 16,
+"intent": "transactional"
+},
+{
+"k": "how to avoid alcohol",
+"vol": 8100,
+"cpc": 6.47,
+"kd": 38,
+"intent": "informational"
+},
+{
+"k": "iphone tracker",
+"vol": 8100,
+"cpc": 2.48,
+"kd": 55,
+"intent": "transactional"
+},
+{
+"k": "delete app on mac",
+"vol": 8100,
+"cpc": 0.83,
+"kd": 22,
+"intent": "informational"
+},
+{
+"k": "how to stop drinking alcohol",
+"vol": 8100,
+"cpc": 8,
+"kd": 30,
+"intent": "informational"
+},
+{
+"k": "uninstall app mac os x",
+"vol": 8100,
+"cpc": 0.89,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "inspirational teacher quotes",
+"vol": 8100,
+"cpc": 1.51,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "fitness tracker watch",
+"vol": 8100,
+"cpc": 2.32,
+"kd": 26,
+"intent": "transactional"
+},
+{
+"k": "life quotes famous quotes",
+"vol": 8100,
+"cpc": 3.01,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "time tracking tracker",
+"vol": 8100,
+"cpc": 10.69,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "morning affirmations",
+"vol": 8100,
+"cpc": 3.37,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "food tracker application",
+"vol": 8100,
+"cpc": 4.07,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "famous quotes about life",
+"vol": 8100,
+"cpc": 3.38,
+"kd": 22,
+"intent": "informational"
+},
+{
+"k": "tracker marks",
+"vol": 8100,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "inspiration quotes for men",
+"vol": 8100,
+"cpc": 0.58,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "jetblue tracker",
+"vol": 8100,
+"cpc": 0.04,
+"kd": 33,
+"intent": "navigational"
+},
+{
+"k": "quotes about courage",
+"vol": 8100,
+"cpc": 0.81,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes to live by",
+"vol": 8100,
+"cpc": 3.04,
+"kd": 18,
+"intent": "informational"
+},
+{
+"k": "cat gps tracker",
+"vol": 8100,
+"cpc": 1.77,
+"kd": 24,
+"intent": "transactional"
+},
+{
+"k": "deleting an app on mac",
+"vol": 8100,
+"cpc": 0.89,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "uninstall app on a mac",
+"vol": 8100,
+"cpc": 1.12,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "free revo uninstall",
+"vol": 8100,
+"cpc": 2.48,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "wearable health tracker",
+"vol": 8100,
+"cpc": 6.24,
+"kd": 44,
+"intent": "transactional"
+},
+{
+"k": "how to stop from drinking alcohol",
+"vol": 8100,
+"cpc": 6.47,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "cronometer app",
+"vol": 8100,
+"cpc": 0.93,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "starlink satellite tracker",
+"vol": 8100,
+"cpc": 3,
+"kd": 38,
+"intent": "transactional"
+},
+{
+"k": "ups truck tracker",
+"vol": 8100,
+"cpc": 1.32,
+"kd": 40,
+"intent": "transactional"
+},
+{
+"k": "unique quotes on life",
+"vol": 8100,
+"cpc": 4.07,
+"kd": 26,
+"intent": "informational"
+},
+{
+"k": "quotes about loving yourself",
+"vol": 8100,
+"cpc": 0.77,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "delete app mac os x",
+"vol": 8100,
+"cpc": 0.89,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "thursday motivational quotes",
+"vol": 8100,
+"cpc": 0.78,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "satellite tracker",
+"vol": 8100,
+"cpc": 1.41,
+"kd": 57,
+"intent": "transactional"
+},
+{
+"k": "macbook app delete",
+"vol": 8100,
+"cpc": 0.89,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "tracker car",
+"vol": 8100,
+"cpc": 2.27,
+"kd": 13,
+"intent": "transactional"
+},
+{
+"k": "pedometer app",
+"vol": 6600,
+"cpc": 2.15,
+"kd": 55,
+"intent": "transactional"
+},
+{
+"k": "motivational quotes for men",
+"vol": 6600,
+"cpc": 1.19,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "self motivation quotes",
+"vol": 6600,
+"cpc": 2.64,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "quotes about new beginnings",
+"vol": 6600,
+"cpc": 0.88,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracking cycle app",
+"vol": 6600,
+"cpc": 6.2,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "bluetooth item tracker",
+"vol": 6600,
+"cpc": 1.54,
+"kd": 13,
+"intent": "transactional"
+},
+{
+"k": "goons tracker",
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "mobile tracker",
+"vol": 6600,
+"cpc": 4.56,
+"kd": 37,
+"intent": "informational"
+},
+{
+"k": "flight tracker app",
+"vol": 6600,
+"cpc": 1.37,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "how to sober up fast from alcohol",
+"vol": 6600,
+"cpc": 8.9,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "helicopter tracker",
+"vol": 6600,
+"cpc": 1.6,
+"kd": 79,
+"intent": "transactional"
+},
+{
+"k": "pedometer app for apple watch",
+"vol": 6600,
+"cpc": 0.5,
+"kd": 30,
+"intent": "transactional"
+},
+{
+"k": "run tracker",
+"vol": 6600,
+"cpc": 2,
+"kd": 79,
+"intent": "transactional"
+},
+{
+"k": "pet gps tracker",
+"vol": 6600,
+"cpc": 2.43,
+"kd": 20,
+"intent": "transactional"
+},
+{
+"k": "fertility tracker",
+"vol": 6600,
+"cpc": 11.84,
+"kd": 51,
+"intent": "informational"
+},
+{
+"k": "quotes on life",
+"vol": 6600,
+"cpc": 3.39,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "clue period tracker",
+"vol": 6600,
+"cpc": 3.36,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "wearable health and fitness tracker",
+"vol": 6600,
+"cpc": 1.31,
+"kd": 62,
+"intent": "transactional"
+},
+{
+"k": "parade tracker",
+"vol": 6600,
+"cpc": null,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "quotes about growth",
+"vol": 6600,
+"cpc": 5.35,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "force quit app mac",
+"vol": 6600,
+"cpc": 0.04,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "menstrual cycle tracker",
+"vol": 6600,
+"cpc": 3.51,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "daily affirmations for women",
+"vol": 6600,
+"cpc": 1.44,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "quotes of empowerment for women",
+"vol": 6600,
+"cpc": 0.66,
+"kd": 8,
+"intent": "informational"
+},
+{
+"k": "famous inspirational quotes",
+"vol": 6600,
+"cpc": 3.73,
+"kd": 33,
+"intent": "informational"
+},
+{
+"k": "waze navigation app",
+"vol": 6600,
+"cpc": 1.02,
+"kd": 63,
+"intent": "transactional"
+},
+{
+"k": "aircraft tracking app",
+"vol": 6600,
+"cpc": 1.36,
+"kd": 64,
+"intent": "informational"
+},
+{
+"k": "flight radar tracker",
+"vol": 6600,
+"cpc": 1.04,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "empowering quotes women",
+"vol": 6600,
+"cpc": 0.66,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "give me ideas",
+"vol": 6600,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "cycle tracking app",
+"vol": 6600,
+"cpc": 4.55,
+"kd": 71,
+"intent": "transactional"
+},
+{
+"k": "growth mindset quotes",
+"vol": 6600,
+"cpc": 1.53,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "wrta bus tracker",
+"vol": 6600,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "deep quotes on life",
+"vol": 6600,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "empowering quotes about women",
+"vol": 6600,
+"cpc": 0.66,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "apple airtag tracker",
+"vol": 6600,
+"cpc": 1.15,
+"kd": 59,
+"intent": "transactional"
+},
+{
+"k": "flyradar 24 live flight tracker",
+"vol": 6600,
+"cpc": 0.97,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "how i quit drinking alcohol",
+"vol": 6600,
+"cpc": 7.92,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "google tracker",
+"vol": 6600,
+"cpc": 2,
+"kd": 75,
+"intent": "navigational"
+},
+{
+"k": "how can i stop drinking alcohol",
+"vol": 6600,
+"cpc": 7.92,
+"kd": 30,
+"intent": "informational"
+},
+{
+"k": "blue dart location tracker",
+"vol": 6600,
+"cpc": 0.06,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "quotes never giving up",
+"vol": 6600,
+"cpc": 1.96,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "running gps app",
+"vol": 5400,
+"cpc": 1.57,
+"kd": 77,
+"intent": "informational"
+},
+{
+"k": "rainbow tracker",
+"vol": 5400,
+"cpc": 0.3,
+"kd": 31,
+"intent": "informational"
+},
+{
+"k": "universal tracker",
+"vol": 5400,
+"cpc": 1.95,
+"kd": 100,
+"intent": "transactional"
+},
+{
+"k": "real time flight status tracker",
+"vol": 5400,
+"cpc": 1.64,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "hidden gps tracker for car",
+"vol": 5400,
+"cpc": 1.87,
+"kd": 6,
+"intent": "transactional"
+},
+{
+"k": "mindfulness activities for anxiety",
+"vol": 5400,
+"cpc": 4.53,
+"kd": 26,
+"intent": "informational"
+},
+{
+"k": "distance tracker",
+"vol": 5400,
+"cpc": 1.94,
+"kd": 51,
+"intent": "transactional"
+},
+{
+"k": "run gps app",
+"vol": 5400,
+"cpc": 3.55,
+"kd": 77,
+"intent": "informational"
+},
+{
+"k": "quotes about creativity",
+"vol": 5400,
+"cpc": 1.14,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "how to become sober",
+"vol": 5400,
+"cpc": 9.22,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "gps app running",
+"vol": 5400,
+"cpc": 3.55,
+"kd": 60,
+"intent": "informational"
+},
+{
+"k": "gps for running app",
+"vol": 5400,
+"cpc": 1.82,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "clear app cache",
+"vol": 5400,
+"cpc": 1.8,
+"kd": 16,
+"intent": "informational"
+},
+{
+"k": "flixbus tracker",
+"vol": 5400,
+"cpc": 1.95,
+"kd": 25,
+"intent": "navigational"
+},
+{
+"k": "how to quit alcohol",
+"vol": 5400,
+"cpc": 7.9,
+"kd": 30,
+"intent": "informational"
+},
+{
+"k": "ye tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "calories burned fitness tracker",
+"vol": 5400,
+"cpc": 1.62,
+"kd": 33,
+"intent": "informational"
+},
+{
+"k": "the tracker",
+"vol": 5400,
+"cpc": 0.26,
+"kd": 43,
+"intent": "informational"
+},
+{
+"k": "synonym for tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "you row kelsey tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "golf rangefinder app",
+"vol": 5400,
+"cpc": 3.52,
+"kd": 62,
+"intent": "transactional"
+},
+{
+"k": "trolley tracker",
+"vol": 5400,
+"cpc": 0.82,
+"kd": 17,
+"intent": "navigational"
+},
+{
+"k": "minimal fitness tracker",
+"vol": 5400,
+"cpc": 1.56,
+"kd": 44,
+"intent": "transactional"
+},
+{
+"k": "ais tracker",
+"vol": 5400,
+"cpc": 1.57,
+"kd": 67,
+"intent": "navigational"
+},
+{
+"k": "cta tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 11,
+"intent": "navigational"
+},
+{
+"k": "positive reinforcement examples",
+"vol": 5400,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "runners gps app",
+"vol": 5400,
+"cpc": 3.55,
+"kd": 79,
+"intent": "transactional"
+},
+{
+"k": "running app with gps",
+"vol": 5400,
+"cpc": 1.57,
+"kd": 60,
+"intent": "informational"
+},
+{
+"k": "motivational quotes for a teamwork",
+"vol": 5400,
+"cpc": 1.5,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "lightweight fitness tracker",
+"vol": 5400,
+"cpc": 1.27,
+"kd": 28,
+"intent": "commercial"
+},
+{
+"k": "gps running app",
+"vol": 5400,
+"cpc": 3.55,
+"kd": 99,
+"intent": "informational"
+},
+{
+"k": "tft tracker",
+"vol": 5400,
+"cpc": 1.94,
+"kd": 25,
+"intent": "navigational"
+},
+{
+"k": "my radar app",
+"vol": 5400,
+"cpc": 1.49,
+"kd": 28,
+"intent": "navigational"
+},
+{
+"k": "runner gps app",
+"vol": 5400,
+"cpc": 3.55,
+"kd": 98,
+"intent": "transactional"
+},
+{
+"k": "mileage tracker app",
+"vol": 5400,
+"cpc": 4.87,
+"kd": 66,
+"intent": "transactional"
+},
+{
+"k": "deep quotes about life",
+"vol": 5400,
+"cpc": 15.7,
+"kd": 18,
+"intent": "informational"
+},
+{
+"k": "self care quotes",
+"vol": 5400,
+"cpc": 1.13,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "real time flight tracker",
+"vol": 5400,
+"cpc": 1.64,
+"kd": 80,
+"intent": "informational"
+},
+{
+"k": "tobii eye tracker",
+"vol": 5400,
+"cpc": 1.13,
+"kd": 31,
+"intent": "transactional"
+},
+{
+"k": "gps app for running",
+"vol": 5400,
+"cpc": 3.55,
+"kd": 77,
+"intent": "transactional"
+},
+{
+"k": "how to sober up",
+"vol": 5400,
+"cpc": 4.03,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "southwest tracker",
+"vol": 5400,
+"cpc": 1.12,
+"kd": 19,
+"intent": "navigational"
+},
+{
+"k": "self inspirational quotes",
+"vol": 5400,
+"cpc": 0.33,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "health and fitness tracker",
+"vol": 5400,
+"cpc": 3.37,
+"kd": 62,
+"intent": "informational"
+},
+{
+"k": "journey tracker",
+"vol": 5400,
+"cpc": 7.43,
+"kd": 14,
+"intent": "informational"
+},
+{
+"k": "running app gps",
+"vol": 5400,
+"cpc": 3.55,
+"kd": 60,
+"intent": "informational"
+},
+{
+"k": "quotes about perseverance",
+"vol": 5400,
+"cpc": 4.96,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "macro tracker",
+"vol": 5400,
+"cpc": 3.22,
+"kd": 57,
+"intent": "transactional"
+},
+{
+"k": "new year motivational quotes",
+"vol": 5400,
+"cpc": 6.42,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "gps tracker hidden in cars",
+"vol": 5400,
+"cpc": 1.87,
+"kd": 6,
+"intent": "transactional"
+},
+{
+"k": "synonyms for tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "believe in yourself quotes",
+"vol": 5400,
+"cpc": 1.02,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tile mate tracker",
+"vol": 5400,
+"cpc": 0.83,
+"kd": 9,
+"intent": "transactional"
+},
+{
+"k": "ddot bus tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "journal prompts for mental health",
+"vol": 5400,
+"cpc": 1.39,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "tracker device",
+"vol": 5400,
+"cpc": 2.63,
+"kd": 17,
+"intent": "transactional"
+},
+{
+"k": "ups tracker tool",
+"vol": 5400,
+"cpc": 0.58,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "tracker for car",
+"vol": 5400,
+"cpc": 1.7,
+"kd": 7,
+"intent": "transactional"
+},
+{
+"k": "trn tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 46,
+"intent": "navigational"
+},
+{
+"k": "ripley fieldwork tracker",
+"vol": 5400,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "vehicle tracker tracking",
+"vol": 4400,
+"cpc": 12.03,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "quotes about life's changes",
+"vol": 4400,
+"cpc": 5.48,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "metronome app for running",
+"vol": 4400,
+"cpc": 2.3,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "strava bike app",
+"vol": 4400,
+"cpc": 0.55,
+"kd": 82,
+"intent": "transactional"
+},
+{
+"k": "inspiration quotes for teens",
+"vol": 4400,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "know your worth quotes",
+"vol": 4400,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "changes about life quotes",
+"vol": 4400,
+"cpc": 5.48,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "mileage tracker",
+"vol": 4400,
+"cpc": 5.21,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "google tracker phone",
+"vol": 4400,
+"cpc": 2.52,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "phone google tracker",
+"vol": 4400,
+"cpc": 2.52,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "flight tracker lax",
+"vol": 4400,
+"cpc": 0.97,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "flightradar24 app",
+"vol": 4400,
+"cpc": 0.82,
+"kd": 58,
+"intent": "navigational"
+},
+{
+"k": "localization tracker",
+"vol": 4400,
+"cpc": 4.94,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "amazon truck tracker",
+"vol": 4400,
+"cpc": 0.69,
+"kd": 28,
+"intent": "navigational"
+},
+{
+"k": "rank tracker",
+"vol": 4400,
+"cpc": 14.04,
+"kd": 88,
+"intent": "informational"
+},
+{
+"k": "best gps tracker for car",
+"vol": 4400,
+"cpc": 3.86,
+"kd": 31,
+"intent": "commercial"
+},
+{
+"k": "walk tracker",
+"vol": 4400,
+"cpc": 2.03,
+"kd": 50,
+"intent": "transactional"
+},
+{
+"k": "rover--dog walking app",
+"vol": 4400,
+"cpc": 1.47,
+"kd": 39,
+"intent": "transactional"
+},
+{
+"k": "metal tracker",
+"vol": 4400,
+"cpc": 0.49,
+"kd": 13,
+"intent": "informational"
+},
+{
+"k": "car tracker device",
+"vol": 4400,
+"cpc": 1.82,
+"kd": 33,
+"intent": "transactional"
+},
+{
+"k": "free up space",
+"vol": 4400,
+"cpc": 2.91,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "goals quotes",
+"vol": 4400,
+"cpc": 6.51,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "food tracker",
+"vol": 4400,
+"cpc": 3.01,
+"kd": 65,
+"intent": "informational"
+},
+{
+"k": "uninstall app on mac",
+"vol": 4400,
+"cpc": 1.81,
+"kd": 14,
+"intent": "informational"
+},
+{
+"k": "break free clp",
+"vol": 4400,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "rover dog walking app",
+"vol": 4400,
+"cpc": 1.47,
+"kd": 46,
+"intent": "navigational"
+},
+{
+"k": "quotes about not giving up",
+"vol": 4400,
+"cpc": 3.33,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "great leadership quotes",
+"vol": 4400,
+"cpc": 2.46,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracker for iphones",
+"vol": 4400,
+"cpc": 2.34,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "pet tracker",
+"vol": 4400,
+"cpc": 2.24,
+"kd": 42,
+"intent": "navigational"
+},
+{
+"k": "trimet transit tracker",
+"vol": 4400,
+"cpc": null,
+"kd": 21,
+"intent": "navigational"
+},
+{
+"k": "quotes on thinking positively",
+"vol": 4400,
+"cpc": 1.19,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "strava cycling app",
+"vol": 4400,
+"cpc": 0.55,
+"kd": 77,
+"intent": "navigational"
+},
+{
+"k": "best quotes of leaders",
+"vol": 4400,
+"cpc": 2.56,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "garmin connect mobile app",
+"vol": 4400,
+"cpc": 1.76,
+"kd": 81,
+"intent": "navigational"
+},
+{
+"k": "positive thinking quotes",
+"vol": 4400,
+"cpc": 1.19,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "backgrounds with inspirational quotes",
+"vol": 4400,
+"cpc": 0.37,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "self worth quotes",
+"vol": 4400,
+"cpc": 0.75,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "sky tracker",
+"vol": 4400,
+"cpc": 2.95,
+"kd": 70,
+"intent": "transactional"
+},
+{
+"k": "tracker jacker",
+"vol": 4400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "halo tracker",
+"vol": 4400,
+"cpc": 2.94,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "quotes about winning",
+"vol": 4400,
+"cpc": 5.47,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes for today",
+"vol": 4400,
+"cpc": 1.71,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "location tracker",
+"vol": 4400,
+"cpc": 4.94,
+"kd": 44,
+"intent": "transactional"
+},
+{
+"k": "gps app",
+"vol": 4400,
+"cpc": 1.42,
+"kd": 100,
+"intent": "transactional"
+},
+{
+"k": "optimus tracker",
+"vol": 4400,
+"cpc": 1.14,
+"kd": 10,
+"intent": "transactional"
+},
+{
+"k": "delete app on ipad",
+"vol": 4400,
+"cpc": 0.35,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "health tracker ring",
+"vol": 4400,
+"cpc": 2.37,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "delete recovery software",
+"vol": 4400,
+"cpc": 5.74,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "inspirational quotes with images",
+"vol": 4400,
+"cpc": 0.36,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "chevrolet tracker",
+"vol": 4400,
+"cpc": 1.48,
+"kd": 10,
+"intent": "transactional"
+},
+{
+"k": "pic of inspirational quotes",
+"vol": 4400,
+"cpc": 0.36,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "garmin golf app",
+"vol": 4400,
+"cpc": 1.77,
+"kd": 5,
+"intent": "transactional"
+},
+{
+"k": "vehicle tracking tracker",
+"vol": 4400,
+"cpc": 12.03,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "inspirational quotes for teenagers",
+"vol": 4400,
+"cpc": 0.69,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "encouragement quotes for teens",
+"vol": 4400,
+"cpc": 0.69,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "garmin app",
+"vol": 4400,
+"cpc": 2.52,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "life changing quotes",
+"vol": 4400,
+"cpc": 5.48,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "life is short quotes",
+"vol": 4400,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "motivational work quotes",
+"vol": 4400,
+"cpc": 1.36,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "tracker key finder",
+"vol": 3600,
+"cpc": 3.22,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "flight status and tracker",
+"vol": 3600,
+"cpc": 1.63,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "tracker means",
+"vol": 3600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "fitbit air tracker",
+"vol": 3600,
+"cpc": 0.87,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "sun tracker",
+"vol": 3600,
+"cpc": 0.89,
+"kd": 45,
+"intent": "transactional"
+},
+{
+"k": "quotes of lessons of life",
+"vol": 3600,
+"cpc": 2.61,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "gas tracker",
+"vol": 3600,
+"cpc": 2.83,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "strava app for apple watch",
+"vol": 3600,
+"cpc": 1.5,
+"kd": 16,
+"intent": "transactional"
+},
+{
+"k": "tracker for motorcycle",
+"vol": 3600,
+"cpc": 1.91,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "tracker bill",
+"vol": 3600,
+"cpc": 4.06,
+"kd": 40,
+"intent": "transactional"
+},
+{
+"k": "quotes about being yourself",
+"vol": 3600,
+"cpc": 0.81,
+"kd": 13,
+"intent": "informational"
+},
+{
+"k": "application tracker",
+"vol": 3600,
+"cpc": 2.02,
+"kd": 27,
+"intent": "transactional"
+},
+{
+"k": "quotes for men",
+"vol": 3600,
+"cpc": 1.29,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about knowing your worth",
+"vol": 3600,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "motivational quotes to keep going",
+"vol": 3600,
+"cpc": 1.97,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "ideas for new years resolutions",
+"vol": 3600,
+"cpc": 0.89,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "gps hunting app",
+"vol": 3600,
+"cpc": 6.77,
+"kd": 69,
+"intent": "transactional"
+},
+{
+"k": "speed tracker",
+"vol": 3600,
+"cpc": 1.75,
+"kd": 41,
+"intent": "informational"
+},
+{
+"k": "oura ring fitness tracker",
+"vol": 3600,
+"cpc": 1.03,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "satellite tracker app",
+"vol": 3600,
+"cpc": 0.77,
+"kd": 33,
+"intent": "transactional"
+},
+{
+"k": "sobriety quotes",
+"vol": 3600,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about optimism",
+"vol": 3600,
+"cpc": 4.6,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "new year resolution ideas",
+"vol": 3600,
+"cpc": 0.89,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "best quotes to live by in life",
+"vol": 3600,
+"cpc": 2.87,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes about stress",
+"vol": 3600,
+"cpc": 1.14,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "how to drink",
+"vol": 3600,
+"cpc": 0.94,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "how to break a addiction",
+"vol": 3600,
+"cpc": 9.24,
+"kd": 37,
+"intent": "informational"
+},
+{
+"k": "quotes about focus",
+"vol": 3600,
+"cpc": 0.17,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "motivational work quotes for employees",
+"vol": 3600,
+"cpc": 1.27,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "gps vehicle tracker",
+"vol": 3600,
+"cpc": 18.61,
+"kd": 40,
+"intent": "transactional"
+},
+{
+"k": "luggage tracker",
+"vol": 3600,
+"cpc": 1.78,
+"kd": 8,
+"intent": "transactional"
+},
+{
+"k": "go tracker",
+"vol": 3600,
+"cpc": 0.74,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "tile pro tracker",
+"vol": 3600,
+"cpc": 0.81,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "quotes about leadership and inspiration",
+"vol": 3600,
+"cpc": 3.1,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes of changes in life",
+"vol": 3600,
+"cpc": 3.33,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "mileage tracking app",
+"vol": 3600,
+"cpc": 5.48,
+"kd": 59,
+"intent": "commercial"
+},
+{
+"k": "g c tracker",
+"vol": 3600,
+"cpc": 9.66,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "quotes about growing up",
+"vol": 3600,
+"cpc": 2.98,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "quotes about life lessons",
+"vol": 3600,
+"cpc": 2.61,
+"kd": 8,
+"intent": "informational"
+},
+{
+"k": "benefits of quitting alcohol",
+"vol": 3600,
+"cpc": 0.5,
+"kd": 32,
+"intent": "informational"
+},
+{
+"k": "quotes about life living",
+"vol": 3600,
+"cpc": 2.17,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes on living life",
+"vol": 3600,
+"cpc": 2.6,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "knowing your worth quotes",
+"vol": 3600,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "best wearable health tracker",
+"vol": 3600,
+"cpc": 4.92,
+"kd": 44,
+"intent": "commercial"
+},
+{
+"k": "project tracker",
+"vol": 3600,
+"cpc": 33.98,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "strava app on apple watch",
+"vol": 3600,
+"cpc": 1.5,
+"kd": 22,
+"intent": "transactional"
+},
+{
+"k": "inspirational running quotes",
+"vol": 3600,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "good quotes to live by",
+"vol": 3600,
+"cpc": 2.87,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "obd ii car tracker",
+"vol": 3600,
+"cpc": 4.06,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "geo tracker for sale",
+"vol": 3600,
+"cpc": 1.97,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "quotes about hard work",
+"vol": 3600,
+"cpc": 5.23,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "udfa tracker",
+"vol": 3600,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+{
+"k": "step tracker watch",
+"vol": 3600,
+"cpc": 1.19,
+"kd": 26,
+"intent": "transactional"
+},
+{
+"k": "famous quotes about success",
+"vol": 3600,
+"cpc": 2.27,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "spider tracker",
+"vol": 3600,
+"cpc": 5.07,
+"kd": 4,
+"intent": "transactional"
+},
+{
+"k": "strava walking app",
+"vol": 3600,
+"cpc": 1.54,
+"kd": 77,
+"intent": "transactional"
+},
+{
+"k": "how to drink more water",
+"vol": 3600,
+"cpc": 0.92,
+"kd": 53,
+"intent": "informational"
+},
+{
+"k": "how to drink water more",
+"vol": 3600,
+"cpc": 0.79,
+"kd": 53,
+"intent": "informational"
+},
+{
+"k": "quotes about self love",
+"vol": 3600,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes from famous people",
+"vol": 3600,
+"cpc": 3.18,
+"kd": 22,
+"intent": "informational"
+},
+{
+"k": "life360 tracker",
+"vol": 3600,
+"cpc": 0.97,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "work hard quotes",
+"vol": 3600,
+"cpc": 3.36,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "friday motivational quotes for work",
+"vol": 3600,
+"cpc": 0.43,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "know your value quotes",
+"vol": 3600,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "how to stop addiction",
+"vol": 3600,
+"cpc": 5.38,
+"kd": 40,
+"intent": "informational"
+},
+{
+"k": "ring tracker",
+"vol": 3600,
+"cpc": 2.24,
+"kd": 31,
+"intent": "transactional"
+},
+{
+"k": "gps tracker detector",
+"vol": 3600,
+"cpc": 1.57,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "tuesday motivational quotes for work",
+"vol": 3600,
+"cpc": 0.7,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about changing lives",
+"vol": 3600,
+"cpc": 3.33,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "flight tracker google",
+"vol": 3600,
+"cpc": 2.1,
+"kd": 23,
+"intent": "informational"
+},
+{
+"k": "fastest way to sober up",
+"vol": 3600,
+"cpc": 6.77,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "quotes about hard workers",
+"vol": 3600,
+"cpc": 5.23,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "weight tracker",
+"vol": 3600,
+"cpc": 2.27,
+"kd": 38,
+"intent": "transactional"
+},
+{
+"k": "quotes on suicide prevention",
+"vol": 2900,
+"cpc": 9.41,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "android tracker",
+"vol": 2900,
+"cpc": 1.3,
+"kd": 28,
+"intent": "transactional"
+},
+{
+"k": "weatherbug lightning tracker",
+"vol": 2900,
+"cpc": 1.79,
+"kd": 23,
+"intent": "informational"
+},
+{
+"k": "being a mother quotes",
+"vol": 2900,
+"cpc": 0.94,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "t mobile tracker",
+"vol": 2900,
+"cpc": 0.93,
+"kd": 4,
+"intent": "navigational"
+},
+{
+"k": "app garmin express",
+"vol": 2900,
+"cpc": 1.88,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "tracker card",
+"vol": 2900,
+"cpc": 3.34,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "best fitness tracker watch",
+"vol": 2900,
+"cpc": 2.04,
+"kd": 50,
+"intent": "commercial"
+},
+{
+"k": "gbt bus tracker",
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "task tracker",
+"vol": 2900,
+"cpc": 28.24,
+"kd": 30,
+"intent": "transactional"
+},
+{
+"k": "ads-b tracker",
+"vol": 2900,
+"cpc": 2.51,
+"kd": 44,
+"intent": "navigational"
+},
+{
+"k": "wisdom words quotes",
+"vol": 2900,
+"cpc": 1.52,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "challenge overcome quotes",
+"vol": 2900,
+"cpc": 3.1,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "bouncie tracker",
+"vol": 2900,
+"cpc": 4.61,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "flightradar24 live tracker",
+"vol": 2900,
+"cpc": 1.42,
+"kd": 85,
+"intent": "informational"
+},
+{
+"k": "empowering quotes",
+"vol": 2900,
+"cpc": 6.53,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "prevention of suicide quotes",
+"vol": 2900,
+"cpc": 5.97,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracker app",
+"vol": 2900,
+"cpc": 3.53,
+"kd": 35,
+"intent": "transactional"
+},
+{
+"k": "garmin connect iq store app",
+"vol": 2900,
+"cpc": null,
+"kd": 40,
+"intent": "navigational"
+},
+{
+"k": "power quotes for women",
+"vol": 2900,
+"cpc": 0.92,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "how to improve emotional intelligence",
+"vol": 2900,
+"cpc": 2.61,
+"kd": 16,
+"intent": "informational"
+},
+{
+"k": "smallest tracker gps",
+"vol": 2900,
+"cpc": 1.73,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "inspirational and motivational quotes",
+"vol": 2900,
+"cpc": 0.62,
+"kd": 29,
+"intent": "informational"
+},
+{
+"k": "quitting alcohol",
+"vol": 2900,
+"cpc": 8.59,
+"kd": 40,
+"intent": "informational"
+},
+{
+"k": "garmin explore app",
+"vol": 2900,
+"cpc": 5.79,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "health fitness tracker",
+"vol": 2900,
+"cpc": 4.7,
+"kd": 62,
+"intent": "commercial"
+},
+{
+"k": "alibaba tracker",
+"vol": 2900,
+"cpc": 2.16,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "how to sober up from weed",
+"vol": 2900,
+"cpc": null,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "best health tracker",
+"vol": 2900,
+"cpc": 4.89,
+"kd": 41,
+"intent": "informational"
+},
+{
+"k": "quotes to uplift and inspire",
+"vol": 2900,
+"cpc": 0.33,
+"kd": 45,
+"intent": "informational"
+},
+{
+"k": "inspirational uplifting quotes",
+"vol": 2900,
+"cpc": 0.33,
+"kd": 38,
+"intent": "informational"
+},
+{
+"k": "mental health motivational quotes",
+"vol": 2900,
+"cpc": 1.28,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "suicide prevention quotes",
+"vol": 2900,
+"cpc": 9.41,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "thursday motivational quotes for work",
+"vol": 2900,
+"cpc": 1.15,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "activity tracker",
+"vol": 2900,
+"cpc": 4.42,
+"kd": 62,
+"intent": "commercial"
+},
+{
+"k": "monday motivational quotes for work",
+"vol": 2900,
+"cpc": 0.18,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "attendance tracker",
+"vol": 2900,
+"cpc": 19.96,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "fitness tracker ring",
+"vol": 2900,
+"cpc": 2.07,
+"kd": 23,
+"intent": "transactional"
+},
+{
+"k": "best calorie tracker",
+"vol": 2900,
+"cpc": 3.96,
+"kd": 28,
+"intent": "commercial"
+},
+{
+"k": "inspirational quotes for workplace teamwork",
+"vol": 2900,
+"cpc": 0.96,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "passion project ideas",
+"vol": 2900,
+"cpc": 7.93,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "screenless wearable fitness tracker",
+"vol": 2900,
+"cpc": 1.33,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "give me some ideas",
+"vol": 2900,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "quotes about staying strong",
+"vol": 2900,
+"cpc": 0.65,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "smallest gps tracker",
+"vol": 2900,
+"cpc": 1.73,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "powerful quotes for women",
+"vol": 2900,
+"cpc": 0.92,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "chicago marathon tracker",
+"vol": 2900,
+"cpc": null,
+"kd": 14,
+"intent": "informational"
+},
+{
+"k": "motivating and inspiring quotes",
+"vol": 2900,
+"cpc": 0.98,
+"kd": 29,
+"intent": "informational"
+},
+{
+"k": "stop suicide quotes",
+"vol": 2900,
+"cpc": 9.41,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "saturday motivational quotes",
+"vol": 2900,
+"cpc": 0.39,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "best tracker for car",
+"vol": 2900,
+"cpc": 2.71,
+"kd": 31,
+"intent": "commercial"
+},
+{
+"k": "portable gps tracker",
+"vol": 2900,
+"cpc": 1.78,
+"kd": 3,
+"intent": "transactional"
+},
+{
+"k": "workout tracker",
+"vol": 2900,
+"cpc": 1.69,
+"kd": 63,
+"intent": "transactional"
+},
+{
+"k": "close app",
+"vol": 2900,
+"cpc": 2.25,
+"kd": 58,
+"intent": "transactional"
+},
+{
+"k": "mindfulness quotes",
+"vol": 2900,
+"cpc": 2.97,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "leadership motivational quotes",
+"vol": 2900,
+"cpc": 1.61,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "quotes about motivation in life",
+"vol": 2900,
+"cpc": 2.3,
+"kd": 39,
+"intent": "informational"
+},
+{
+"k": "gps speedometer app",
+"vol": 2900,
+"cpc": 1.05,
+"kd": 18,
+"intent": "transactional"
+},
+{
+"k": "dfw flight tracker",
+"vol": 2900,
+"cpc": 1,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "syncup tracker",
+"vol": 2900,
+"cpc": 1.2,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "best dog gps tracker",
+"vol": 2900,
+"cpc": 5.17,
+"kd": 27,
+"intent": "commercial"
+},
+{
+"k": "quotes about change and growth",
+"vol": 2900,
+"cpc": 2.92,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "quit drinking alcohol",
+"vol": 2900,
+"cpc": 12.29,
+"kd": 40,
+"intent": "informational"
+},
+{
+"k": "tracker gps phone",
+"vol": 2900,
+"cpc": 2.6,
+"kd": 24,
+"intent": "transactional"
+},
+{
+"k": "tracker tag",
+"vol": 2900,
+"cpc": 3.08,
+"kd": 8,
+"intent": "informational"
+},
+{
+"k": "words of wisdom quotes",
+"vol": 2900,
+"cpc": 1.52,
+"kd": 23,
+"intent": "informational"
+},
+{
+"k": "prevent suicide quotes",
+"vol": 2900,
+"cpc": 9.41,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "weight loss tracker",
+"vol": 2900,
+"cpc": 2.28,
+"kd": 55,
+"intent": "transactional"
+},
+{
+"k": "tile bluetooth tracker",
+"vol": 2900,
+"cpc": 0.74,
+"kd": 38,
+"intent": "transactional"
+},
+{
+"k": "flightradar live tracker",
+"vol": 2900,
+"cpc": 1.42,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "quotes about vision board",
+"vol": 2900,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "golf swing analyzer app",
+"vol": 2900,
+"cpc": 4.81,
+"kd": 37,
+"intent": "transactional"
+},
+{
+"k": "how to get sober from weed",
+"vol": 2900,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+{
+"k": "tracker series",
+"vol": 2900,
+"cpc": 0.5,
+"kd": 39,
+"intent": "informational"
+},
+{
+"k": "garmin dog tracker",
+"vol": 2900,
+"cpc": 2.11,
+"kd": 16,
+"intent": "transactional"
+},
+{
+"k": "what are positive reinforcement",
+"vol": 2900,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "short inspirational work quotes",
+"vol": 2900,
+"cpc": 2.47,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "hustle quotes",
+"vol": 2900,
+"cpc": 3.63,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "life motto quotes",
+"vol": 2900,
+"cpc": 2.63,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "quotes about moving forward",
+"vol": 2900,
+"cpc": 2.56,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "flight radar 24 flight tracker",
+"vol": 2900,
+"cpc": 0.91,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "bluetooth tracker for nintendo switch",
+"vol": 2900,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "mindset quotes",
+"vol": 2900,
+"cpc": 2.37,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "andriod tracker",
+"vol": 2900,
+"cpc": 1.56,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "quotes about overcoming challenges",
+"vol": 2900,
+"cpc": 3.1,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "tracker down",
+"vol": 2900,
+"cpc": null,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "gps and phone tracker",
+"vol": 2900,
+"cpc": 2.68,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes motivation inspiration",
+"vol": 2900,
+"cpc": 0.98,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "cs tracker",
+"vol": 2900,
+"cpc": 5.17,
+"kd": 40,
+"intent": "navigational"
+},
+{
+"k": "fitbit fitness tracker",
+"vol": 2900,
+"cpc": 0.78,
+"kd": 33,
+"intent": "transactional"
+},
+{
+"k": "be yourself quotes",
+"vol": 2900,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "moon tracker",
+"vol": 2900,
+"cpc": 1.56,
+"kd": 60,
+"intent": "transactional"
+},
+{
+"k": "habit tracker printout",
+"vol": 2900,
+"cpc": 0.11,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "life wise quotes",
+"vol": 2900,
+"cpc": 7.46,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "life 360 tracker",
+"vol": 2900,
+"cpc": 0.95,
+"kd": 49,
+"intent": "transactional"
+},
+{
+"k": "phone gps tracker",
+"vol": 2900,
+"cpc": 2.68,
+"kd": 24,
+"intent": "transactional"
+},
+{
+"k": "bike tracker",
+"vol": 2900,
+"cpc": 0.92,
+"kd": 19,
+"intent": "transactional"
+},
+{
+"k": "ideas to hang out",
+"vol": 2900,
+"cpc": 0.25,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "tracker phone gps",
+"vol": 2900,
+"cpc": 2.6,
+"kd": 24,
+"intent": "transactional"
+},
+{
+"k": "vision board quotes",
+"vol": 2900,
+"cpc": 0.22,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "norad tracker",
+"vol": 2900,
+"cpc": null,
+"kd": 40,
+"intent": "navigational"
+},
+{
+"k": "save the date ideas",
+"vol": 2900,
+"cpc": 1.68,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "geo tracker 1995",
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "police tracker",
+"vol": 2400,
+"cpc": 1.28,
+"kd": 51,
+"intent": "informational"
+},
+{
+"k": "best laid plans quotes",
+"vol": 2400,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "flight tracker ek211",
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes on motivation and hard work",
+"vol": 2400,
+"cpc": 2.18,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "journal for self-care",
+"vol": 2400,
+"cpc": 0.71,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "cube tracker",
+"vol": 2400,
+"cpc": 1.04,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "coaching quotes",
+"vol": 2400,
+"cpc": 2.38,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "request tracker system",
+"vol": 2400,
+"cpc": 2.8,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "best dog tracker",
+"vol": 2400,
+"cpc": 4.99,
+"kd": 23,
+"intent": "commercial"
+},
+{
+"k": "quotes about volunteering",
+"vol": 2400,
+"cpc": 4.94,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about persistence",
+"vol": 2400,
+"cpc": 2.5,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "floyd tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "mini gps tracker",
+"vol": 2400,
+"cpc": 1.63,
+"kd": 6,
+"intent": "transactional"
+},
+{
+"k": "delta tracker",
+"vol": 2400,
+"cpc": 0.63,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "examples of positive punishment in psychology",
+"vol": 2400,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "wise quotes about life",
+"vol": 2400,
+"cpc": 5.34,
+"kd": 42,
+"intent": "informational"
+},
+{
+"k": "fitness tracker bracelet",
+"vol": 2400,
+"cpc": 2.25,
+"kd": 60,
+"intent": "transactional"
+},
+{
+"k": "meaningful quotes about life",
+"vol": 2400,
+"cpc": 1.59,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "airtag tracker",
+"vol": 2400,
+"cpc": 1.78,
+"kd": 39,
+"intent": "transactional"
+},
+{
+"k": "goal tracker",
+"vol": 2400,
+"cpc": 3.76,
+"kd": 12,
+"intent": "transactional"
+},
+{
+"k": "self confidence quotes",
+"vol": 2400,
+"cpc": 1.3,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "wellness quotes",
+"vol": 2400,
+"cpc": 4.6,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "positive mindset quotes",
+"vol": 2400,
+"cpc": 1.34,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "snap tracker",
+"vol": 2400,
+"cpc": 0.71,
+"kd": 1,
+"intent": "navigational"
+},
+{
+"k": "license plate tracker",
+"vol": 2400,
+"cpc": 1.59,
+"kd": 29,
+"intent": "transactional"
+},
+{
+"k": "navionics app",
+"vol": 2400,
+"cpc": 3.49,
+"kd": 47,
+"intent": "transactional"
+},
+{
+"k": "mac uninstall app",
+"vol": 2400,
+"cpc": 1.2,
+"kd": 20,
+"intent": "navigational"
+},
+{
+"k": "marathon tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 29,
+"intent": "transactional"
+},
+{
+"k": "women quotes about life",
+"vol": 2400,
+"cpc": 0.72,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "arc tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "tracker fitness bracelet",
+"vol": 2400,
+"cpc": 2.25,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "travel tracker",
+"vol": 2400,
+"cpc": 2.36,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "quotes about being a mom",
+"vol": 2400,
+"cpc": 0.3,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "alcohol ankle monitor",
+"vol": 2400,
+"cpc": 4.86,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "whoop tracker",
+"vol": 2400,
+"cpc": 1.83,
+"kd": 36,
+"intent": "informational"
+},
+{
+"k": "1995 tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "fleet tracker",
+"vol": 2400,
+"cpc": 166.1,
+"kd": 49,
+"intent": "navigational"
+},
+{
+"k": "radar app",
+"vol": 2400,
+"cpc": 2.28,
+"kd": 87,
+"intent": "informational"
+},
+{
+"k": "backcountry navigator app",
+"vol": 2400,
+"cpc": 6.21,
+"kd": 24,
+"intent": "navigational"
+},
+{
+"k": "real-time bus tracker",
+"vol": 2400,
+"cpc": 1.83,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracker detect app",
+"vol": 2400,
+"cpc": 2.36,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "fitbit sleep tracker",
+"vol": 2400,
+"cpc": 1.13,
+"kd": 11,
+"intent": "transactional"
+},
+{
+"k": "quotes best laid plans",
+"vol": 2400,
+"cpc": null,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "boston marathon runner tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "protein tracker",
+"vol": 2400,
+"cpc": 2.5,
+"kd": 56,
+"intent": "transactional"
+},
+{
+"k": "bouncie gps tracker",
+"vol": 2400,
+"cpc": 4.32,
+"kd": 17,
+"intent": "transactional"
+},
+{
+"k": "daily affirmations for men",
+"vol": 2400,
+"cpc": 3.72,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "android tracker gps",
+"vol": 2400,
+"cpc": 1.3,
+"kd": 3,
+"intent": "transactional"
+},
+{
+"k": "waterproof fitness tracker",
+"vol": 2400,
+"cpc": 1.28,
+"kd": 3,
+"intent": "transactional"
+},
+{
+"k": "vdot plow tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 3,
+"intent": "navigational"
+},
+{
+"k": "spot tracker",
+"vol": 2400,
+"cpc": 1.82,
+"kd": 24,
+"intent": "transactional"
+},
+{
+"k": "breachers tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "life quotes for women",
+"vol": 2400,
+"cpc": 0.32,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "gps car tracker",
+"vol": 2400,
+"cpc": 7.94,
+"kd": 5,
+"intent": "transactional"
+},
+{
+"k": "quotes about opportunity",
+"vol": 2400,
+"cpc": 13.86,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about wellness",
+"vol": 2400,
+"cpc": 5.81,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "flight radar 24 app",
+"vol": 2400,
+"cpc": 0.92,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "quotes overcome challenges",
+"vol": 2400,
+"cpc": 1.62,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "garmin sleep tracker",
+"vol": 2400,
+"cpc": 1.29,
+"kd": 10,
+"intent": "transactional"
+},
+{
+"k": "exercise tracker wristband",
+"vol": 2400,
+"cpc": 2.25,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "how to spell positive",
+"vol": 2400,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "cheap fitness tracker",
+"vol": 2400,
+"cpc": 0.81,
+"kd": 15,
+"intent": "transactional"
+},
+{
+"k": "android gps tracker",
+"vol": 2400,
+"cpc": 1.3,
+"kd": 3,
+"intent": "transactional"
+},
+{
+"k": "mbta tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 29,
+"intent": "navigational"
+},
+{
+"k": "positive punishments examples",
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "angelsense tracker",
+"vol": 2400,
+"cpc": 1.56,
+"kd": 12,
+"intent": "navigational"
+},
+{
+"k": "self positive quotes",
+"vol": 2400,
+"cpc": 0.17,
+"kd": 22,
+"intent": "informational"
+},
+{
+"k": "best tracker for steps",
+"vol": 2400,
+"cpc": 2.35,
+"kd": 25,
+"intent": "commercial"
+},
+{
+"k": "obd gps tracker",
+"vol": 2400,
+"cpc": 7.75,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "women quotes on life",
+"vol": 2400,
+"cpc": 0.72,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "flight path tracker",
+"vol": 2400,
+"cpc": 2.58,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "life quotes women",
+"vol": 2400,
+"cpc": 0.72,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "quotes about struggle in life",
+"vol": 2400,
+"cpc": 0.86,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes of the week",
+"vol": 2400,
+"cpc": 3.49,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "flight tracker radar",
+"vol": 2400,
+"cpc": 0.38,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "spirit week ideas for work",
+"vol": 2400,
+"cpc": 2.23,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "cover quotes for linkedin",
+"vol": 2400,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "gps tracks app",
+"vol": 2400,
+"cpc": 4.13,
+"kd": 31,
+"intent": "transactional"
+},
+{
+"k": "gps tracker obdii",
+"vol": 2400,
+"cpc": 7.24,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "tile gps tracker",
+"vol": 2400,
+"cpc": 0.92,
+"kd": 39,
+"intent": "transactional"
+},
+{
+"k": "women's quotes about life",
+"vol": 2400,
+"cpc": 0.72,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "plane radar tracker",
+"vol": 2400,
+"cpc": 1.9,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "quotes about taking risks",
+"vol": 2400,
+"cpc": 12.97,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "ironman tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 34,
+"intent": "informational"
+},
+{
+"k": "very short quotes on life",
+"vol": 2400,
+"cpc": 3.48,
+"kd": 22,
+"intent": "informational"
+},
+{
+"k": "quotes about struggling in life",
+"vol": 2400,
+"cpc": 0.86,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "ice cream truck tracker",
+"vol": 2400,
+"cpc": 2.04,
+"kd": 9,
+"intent": "transactional"
+},
+{
+"k": "gps dog tracker",
+"vol": 2400,
+"cpc": 4.22,
+"kd": 42,
+"intent": "transactional"
+},
+{
+"k": "ek201 flight tracker",
+"vol": 2400,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "real time bus tracker",
+"vol": 2400,
+"cpc": 0.72,
+"kd": 28,
+"intent": "informational"
+},
+{
+"k": "journal for self care",
+"vol": 2400,
+"cpc": 0.26,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "flightaware tracker live",
+"vol": 2400,
+"cpc": 2.06,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "best step tracker",
+"vol": 2400,
+"cpc": 2.24,
+"kd": 39,
+"intent": "commercial"
+},
+{
+"k": "motivational quotes on friendship",
+"vol": 2400,
+"cpc": 0.76,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "mileiq mileage tracker",
+"vol": 2400,
+"cpc": 10.63,
+"kd": 13,
+"intent": "transactional"
+},
+{
+"k": "mac os boot into recovery mode",
+"vol": 2400,
+"cpc": 1.96,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "affirmations meaning",
+"vol": 2400,
+"cpc": 0.2,
+"kd": 42,
+"intent": "informational"
+},
+{
+"k": "iphone step tracker",
+"vol": 2400,
+"cpc": 4.71,
+"kd": 41,
+"intent": "transactional"
+},
+{
+"k": "what are affirmations",
+"vol": 2400,
+"cpc": 4.46,
+"kd": 41,
+"intent": "informational"
+},
+{
+"k": "quotes about health and wellness",
+"vol": 2400,
+"cpc": 5.81,
+"kd": 18,
+"intent": "informational"
+},
+{
+"k": "diy presents ideas",
+"vol": 2400,
+"cpc": 0.7,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "tracker serie",
+"vol": 2400,
+"cpc": 1.01,
+"kd": 39,
+"intent": "transactional"
+},
+{
+"k": "activities to do when your bored at home",
+"vol": 2400,
+"cpc": 0.17,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes about effort",
+"vol": 2400,
+"cpc": 7.13,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes on perspective",
+"vol": 2400,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "sleep tracker for fitbit",
+"vol": 2400,
+"cpc": 1.13,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "altitude app",
+"vol": 2400,
+"cpc": 0.89,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "screenless fitness and health tracker",
+"vol": 2400,
+"cpc": 0.69,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "health and activity tracker",
+"vol": 2400,
+"cpc": 5.13,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "val tracker gg",
+"vol": 1900,
+"cpc": 2.43,
+"kd": 54,
+"intent": "informational"
+},
+{
+"k": "good quotes for work",
+"vol": 1900,
+"cpc": 1.59,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about planning",
+"vol": 1900,
+"cpc": 4.22,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "know thyself quotes",
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "best fitness tracker watches 2025",
+"vol": 1900,
+"cpc": null,
+"kd": 59,
+"intent": "commercial"
+},
+{
+"k": "marine vessel tracker",
+"vol": 1900,
+"cpc": 2.02,
+"kd": 62,
+"intent": "informational"
+},
+{
+"k": "united tracker",
+"vol": 1900,
+"cpc": 15.92,
+"kd": 29,
+"intent": "navigational"
+},
+{
+"k": "best fitness tracker watch 2025",
+"vol": 1900,
+"cpc": null,
+"kd": 32,
+"intent": "commercial"
+},
+{
+"k": "accomplishing goal quotes",
+"vol": 1900,
+"cpc": 1.48,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "relatable quotes",
+"vol": 1900,
+"cpc": 14.27,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "stride mileage tracker",
+"vol": 1900,
+"cpc": 9.46,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "gps tracker for bike",
+"vol": 1900,
+"cpc": 0.93,
+"kd": 12,
+"intent": "transactional"
+},
+{
+"k": "gps tracker for trailer",
+"vol": 1900,
+"cpc": 22.93,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "health tracker watch",
+"vol": 1900,
+"cpc": 4.05,
+"kd": 62,
+"intent": "transactional"
+},
+{
+"k": "ice tracking app",
+"vol": 1900,
+"cpc": null,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "affirmations for anxiety",
+"vol": 1900,
+"cpc": 4.79,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "alienware tobii eye tracker",
+"vol": 1900,
+"cpc": null,
+"kd": 2,
+"intent": "transactional"
+},
+{
+"k": "best gps tracker",
+"vol": 1900,
+"cpc": 3.11,
+"kd": 16,
+"intent": "commercial"
+},
+{
+"k": "how to get rid of porn addiction",
+"vol": 1900,
+"cpc": 5.48,
+"kd": 13,
+"intent": "informational"
+},
+{
+"k": "real time gps tracker",
+"vol": 1900,
+"cpc": 5.86,
+"kd": 22,
+"intent": "transactional"
+},
+{
+"k": "pc app store removal",
+"vol": 1900,
+"cpc": 5.37,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "flight tracker 24 hour",
+"vol": 1900,
+"cpc": 2.59,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "flightview flight tracker",
+"vol": 1900,
+"cpc": 1.41,
+"kd": 57,
+"intent": "navigational"
+},
+{
+"k": "garmin tracker",
+"vol": 1900,
+"cpc": 1.65,
+"kd": 25,
+"intent": "transactional"
+},
+{
+"k": "procrastination quotes",
+"vol": 1900,
+"cpc": 0.27,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tile wallet tracker",
+"vol": 1900,
+"cpc": 0.78,
+"kd": 18,
+"intent": "navigational"
+},
+{
+"k": "evite app",
+"vol": 1900,
+"cpc": 1.35,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "fitbit charge 6 health tracker",
+"vol": 1900,
+"cpc": 0.91,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "goodyear blimp tracker",
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "inspirational quotes never giving up",
+"vol": 1900,
+"cpc": 4.4,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "route 66 navigation app",
+"vol": 1900,
+"cpc": 2.61,
+"kd": 7,
+"intent": "navigational"
+},
+{
+"k": "benefits of not drinking alcohol",
+"vol": 1900,
+"cpc": 0.28,
+"kd": 33,
+"intent": "informational"
+},
+{
+"k": "work ethic quotes",
+"vol": 1900,
+"cpc": 3.62,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "best fitness tracker 2026",
+"vol": 1900,
+"cpc": 2.75,
+"kd": 59,
+"intent": "commercial"
+},
+{
+"k": "shed organize ideas",
+"vol": 1900,
+"cpc": 0.55,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "ridge wallet tracker",
+"vol": 1900,
+"cpc": 0.92,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "heart rate tracker",
+"vol": 1900,
+"cpc": 2.42,
+"kd": 42,
+"intent": "transactional"
+},
+{
+"k": "mira hormone tracker",
+"vol": 1900,
+"cpc": 2.77,
+"kd": 12,
+"intent": "transactional"
+},
+{
+"k": "emotional intelligence: why it can matter more than iq",
+"vol": 1900,
+"cpc": 0.64,
+"kd": 20,
+"intent": "informational"
+},
+{
+"k": "wearable fitness and health tracker",
+"vol": 1900,
+"cpc": 14.87,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "rainbow 6 tracker",
+"vol": 1900,
+"cpc": 3.77,
+"kd": 36,
+"intent": "informational"
+},
+{
+"k": "tracker tonight",
+"vol": 1900,
+"cpc": null,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "quotes about know thyself",
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "smart watch fitness tracker",
+"vol": 1900,
+"cpc": 2.42,
+"kd": 59,
+"intent": "transactional"
+},
+{
+"k": "slim fitness tracker",
+"vol": 1900,
+"cpc": 1.52,
+"kd": 17,
+"intent": "transactional"
+},
+{
+"k": "inspirational quotes about not giving up",
+"vol": 1900,
+"cpc": 4.4,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "quotes about procrastinators",
+"vol": 1900,
+"cpc": 0.27,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "gps tracker for cars magnetic",
+"vol": 1900,
+"cpc": 2.95,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "affirmations for men",
+"vol": 1900,
+"cpc": 2.55,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "carlock 4g car tracker",
+"vol": 1900,
+"cpc": 0.9,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "flight tracker flightview",
+"vol": 1900,
+"cpc": 1.41,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "twitch follower tracker",
+"vol": 1900,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "bus 36 tracker",
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "quotes about setting goals",
+"vol": 1900,
+"cpc": 3.3,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "point tracker",
+"vol": 1900,
+"cpc": 6.91,
+"kd": 8,
+"intent": "transactional"
+},
+{
+"k": "recovery quotes inspirational",
+"vol": 1900,
+"cpc": 1.24,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "military ship tracker",
+"vol": 1900,
+"cpc": 2.53,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "quotes about achieving goals",
+"vol": 1900,
+"cpc": 0.11,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "quotes related life",
+"vol": 1900,
+"cpc": 3.25,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes for life",
+"vol": 1900,
+"cpc": 2.41,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "best short life quotes",
+"vol": 1900,
+"cpc": 1.26,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "get well basket ideas for men",
+"vol": 1900,
+"cpc": 5.32,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "flight tracker ek231",
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "logan flight tracker",
+"vol": 1900,
+"cpc": 0.98,
+"kd": 13,
+"intent": "navigational"
+},
+{
+"k": "tracker for watch",
+"vol": 1900,
+"cpc": 2.94,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "yacht tracker",
+"vol": 1900,
+"cpc": 3.54,
+"kd": 80,
+"intent": "informational"
+},
+{
+"k": "grr flight tracker",
+"vol": 1900,
+"cpc": 0.16,
+"kd": 8,
+"intent": "informational"
+},
+{
+"k": "living sober",
+"vol": 1900,
+"cpc": 2.5,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "flight tracker 24 hours",
+"vol": 1900,
+"cpc": 2.59,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "homework tracker",
+"vol": 1900,
+"cpc": 8.19,
+"kd": 22,
+"intent": "informational"
+},
+{
+"k": "magnetic gps tracker for car",
+"vol": 1900,
+"cpc": 2.95,
+"kd": 23,
+"intent": "transactional"
+},
+{
+"k": "best ovulation tracker",
+"vol": 1900,
+"cpc": 16.94,
+"kd": 28,
+"intent": "commercial"
+},
+{
+"k": "fitness tracker for heart rate monitoring",
+"vol": 1900,
+"cpc": 0.67,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "emotional intelligence why it can matter more than",
+"vol": 1900,
+"cpc": 0.64,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "flight number tracker",
+"vol": 1900,
+"cpc": 1.17,
+"kd": 62,
+"intent": "informational"
+},
+{
+"k": "fitbit finder app",
+"vol": 1900,
+"cpc": 1.91,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "living in the moment quotes",
+"vol": 1900,
+"cpc": 1.22,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "trust the process quotes",
+"vol": 1900,
+"cpc": 0.21,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "gps for bike tracker",
+"vol": 1900,
+"cpc": 0.93,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "uninstall app os x",
+"vol": 1900,
+"cpc": 2.44,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "weather tracker radar",
+"vol": 1900,
+"cpc": 1.21,
+"kd": 56,
+"intent": "informational"
+},
+{
+"k": "rocket league tracker app",
+"vol": 1900,
+"cpc": null,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "rtc tracker",
+"vol": 1900,
+"cpc": 1.57,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "quotes about finding myself",
+"vol": 1900,
+"cpc": 1.74,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about starting over",
+"vol": 1900,
+"cpc": 30.9,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "ovulation tracker kit",
+"vol": 1900,
+"cpc": 6.26,
+"kd": 33,
+"intent": "transactional"
+},
+{
+"k": "wallet bluetooth tracker",
+"vol": 1900,
+"cpc": 1.84,
+"kd": 15,
+"intent": "transactional"
+},
+{
+"k": "how to sober up from alcohol",
+"vol": 1900,
+"cpc": 8.61,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "real time tracking gps tracker",
+"vol": 1900,
+"cpc": 5.86,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "gps tracker tile",
+"vol": 1900,
+"cpc": 0.99,
+"kd": 39,
+"intent": "transactional"
+},
+{
+"k": "truck gps app",
+"vol": 1900,
+"cpc": 6.65,
+"kd": 12,
+"intent": "transactional"
+},
+{
+"k": "seed tracker",
+"vol": 1900,
+"cpc": null,
+"kd": 20,
+"intent": "informational"
+},
+{
+"k": "quotes about purpose",
+"vol": 1900,
+"cpc": 3.58,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "dsa tracker",
+"vol": 1900,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "score tracker",
+"vol": 1900,
+"cpc": 3.94,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "quotes about determination",
+"vol": 1900,
+"cpc": 2.57,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about finding yourself",
+"vol": 1900,
+"cpc": 1.74,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "knotts crowd tracker",
+"vol": 1900,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "imei tracker",
+"vol": 1900,
+"cpc": 2.07,
+"kd": 47,
+"intent": "informational"
+},
+{
+"k": "challenge quotes",
+"vol": 1900,
+"cpc": 2.03,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "golf ball tracker",
+"vol": 1900,
+"cpc": 2.13,
+"kd": 9,
+"intent": "transactional"
+},
+{
+"k": "quotes about mentorship",
+"vol": 1900,
+"cpc": 2.34,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "habit tracker journal",
+"vol": 1600,
+"cpc": 0.67,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "self respect quotes",
+"vol": 1600,
+"cpc": 1.04,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspiration senior quotes",
+"vol": 1600,
+"cpc": 4.31,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "quotes about choices",
+"vol": 1600,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "geo 1996 tracker",
+"vol": 1600,
+"cpc": 0.29,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "apex tracker network",
+"vol": 1600,
+"cpc": null,
+"kd": 27,
+"intent": "navigational"
+},
+{
+"k": "inspirational dance quotes",
+"vol": 1600,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "fitbit tracker",
+"vol": 1600,
+"cpc": 1.01,
+"kd": 34,
+"intent": "transactional"
+},
+{
+"k": "how to get over porn addiction",
+"vol": 1600,
+"cpc": 4.31,
+"kd": 13,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes for nurses",
+"vol": 1600,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "airpod tracker",
+"vol": 1600,
+"cpc": 2.72,
+"kd": 17,
+"intent": "transactional"
+},
+{
+"k": "quotes about hard work and success",
+"vol": 1600,
+"cpc": 1.32,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "motorcycle gps tracker",
+"vol": 1600,
+"cpc": 2,
+"kd": 22,
+"intent": "transactional"
+},
+{
+"k": "adopt me profile ideas",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "9 bus tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "air france baggage tracker",
+"vol": 1600,
+"cpc": 1.38,
+"kd": 4,
+"intent": "navigational"
+},
+{
+"k": "truck tracker",
+"vol": 1600,
+"cpc": 37.2,
+"kd": 22,
+"intent": "transactional"
+},
+{
+"k": "gas tracker gasbuddy",
+"vol": 1600,
+"cpc": null,
+"kd": 69,
+"intent": "transactional"
+},
+{
+"k": "fitness tracker strava",
+"vol": 1600,
+"cpc": 1.44,
+"kd": 30,
+"intent": "transactional"
+},
+{
+"k": "tracker streaming",
+"vol": 1600,
+"cpc": 6.53,
+"kd": 31,
+"intent": "informational"
+},
+{
+"k": "quotes for encouragement for women",
+"vol": 1600,
+"cpc": 0.51,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "ripley tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "d2 tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 48,
+"intent": "informational"
+},
+{
+"k": "360 tracking app",
+"vol": 1600,
+"cpc": 1.95,
+"kd": 54,
+"intent": "transactional"
+},
+{
+"k": "metrobus tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 16,
+"intent": "navigational"
+},
+{
+"k": "gasbuddy gas tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 69,
+"intent": "transactional"
+},
+{
+"k": "how to overcome porn addiction",
+"vol": 1600,
+"cpc": 4.19,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "car tracker magnet",
+"vol": 1600,
+"cpc": 1.75,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "famous quotes about leadership",
+"vol": 1600,
+"cpc": 4.7,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "close ipad app",
+"vol": 1600,
+"cpc": 0.03,
+"kd": 13,
+"intent": "informational"
+},
+{
+"k": "gasbuddy tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 52,
+"intent": "navigational"
+},
+{
+"k": "how to recover from porn addiction",
+"vol": 1600,
+"cpc": 4.91,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "how to sober up from edibles",
+"vol": 1600,
+"cpc": null,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "ipad close app",
+"vol": 1600,
+"cpc": 0.01,
+"kd": 9,
+"intent": "informational"
+},
+{
+"k": "quotes about ambition",
+"vol": 1600,
+"cpc": 6.42,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "pr 104 flight tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "childrens fitness tracker",
+"vol": 1600,
+"cpc": 1.22,
+"kd": 8,
+"intent": "transactional"
+},
+{
+"k": "friday morning motivational quotes",
+"vol": 1600,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "msp flight tracker",
+"vol": 1600,
+"cpc": 1.22,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "uninstaller app on mac",
+"vol": 1600,
+"cpc": 1.3,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "map my walk app",
+"vol": 1600,
+"cpc": 1.29,
+"kd": 21,
+"intent": "navigational"
+},
+{
+"k": "vision board inspirational quotes",
+"vol": 1600,
+"cpc": 0.12,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspirational senior quotes",
+"vol": 1600,
+"cpc": 4.31,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "show me ideas",
+"vol": 1600,
+"cpc": null,
+"kd": 27,
+"intent": "informational"
+},
+{
+"k": "live train tracker",
+"vol": 1600,
+"cpc": 3.84,
+"kd": 38,
+"intent": "informational"
+},
+{
+"k": "wuwa pull tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes unique",
+"vol": 1600,
+"cpc": 0.16,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "day tracker",
+"vol": 1600,
+"cpc": 1.52,
+"kd": 15,
+"intent": "informational"
+},
+{
+"k": "spiritual inspirational quotes",
+"vol": 1600,
+"cpc": 1.42,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracker gasbuddy",
+"vol": 1600,
+"cpc": 1.82,
+"kd": 48,
+"intent": "transactional"
+},
+{
+"k": "arc event tracker",
+"vol": 1600,
+"cpc": null,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "short powerful quotes",
+"vol": 1600,
+"cpc": 10.36,
+"kd": 25,
+"intent": "informational"
+},
+{
+"k": "health and motivation quotes",
+"vol": 1600,
+"cpc": 1.32,
+"kd": 18,
+"intent": "informational"
+},
+{
+"k": "row kelsey tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 1,
+"intent": "navigational"
+},
+{
+"k": "activity tracker strava",
+"vol": 1600,
+"cpc": 1.24,
+"kd": 30,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes of encouragement",
+"vol": 1600,
+"cpc": 1,
+"kd": 18,
+"intent": "informational"
+},
+{
+"k": "android bluetooth tracker",
+"vol": 1600,
+"cpc": 1.18,
+"kd": 39,
+"intent": "transactional"
+},
+{
+"k": "qr725 flight tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "doordash order tracker",
+"vol": 1600,
+"cpc": 3.21,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "dolphin tracker",
+"vol": 1600,
+"cpc": 2.41,
+"kd": 4,
+"intent": "transactional"
+},
+{
+"k": "down tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 12,
+"intent": "transactional"
+},
+{
+"k": "rtc bus tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "bus 9 tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "ship tracker app",
+"vol": 1600,
+"cpc": 1.29,
+"kd": 66,
+"intent": "transactional"
+},
+{
+"k": "how to stop emotional eating",
+"vol": 1600,
+"cpc": 3.17,
+"kd": 29,
+"intent": "informational"
+},
+{
+"k": "dating tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "cancel a subscription app",
+"vol": 1600,
+"cpc": 11.38,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "eureka tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "walk distance tracker",
+"vol": 1600,
+"cpc": 2.54,
+"kd": 36,
+"intent": "transactional"
+},
+{
+"k": "stay focused quotes",
+"vol": 1600,
+"cpc": 0.45,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "break point quotes",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "live location tracker free",
+"vol": 1600,
+"cpc": 3.43,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "quotes about decision making",
+"vol": 1600,
+"cpc": 0.85,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "adsb flight tracker",
+"vol": 1600,
+"cpc": 1.61,
+"kd": 51,
+"intent": "informational"
+},
+{
+"k": "fitness tracker band",
+"vol": 1600,
+"cpc": 3.18,
+"kd": 44,
+"intent": "transactional"
+},
+{
+"k": "monday motivation quotes for work",
+"vol": 1600,
+"cpc": 1.89,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "mental peace quotes",
+"vol": 1600,
+"cpc": 0.31,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "forbes top 100 inspirational quotes",
+"vol": 1600,
+"cpc": null,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "google fitness tracker",
+"vol": 1600,
+"cpc": 1.12,
+"kd": 62,
+"intent": "informational"
+},
+{
+"k": "good advice quotes",
+"vol": 1600,
+"cpc": 2.95,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "tracker for people",
+"vol": 1600,
+"cpc": 3.17,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "magnetic gps tracker",
+"vol": 1600,
+"cpc": 3.31,
+"kd": 7,
+"intent": "transactional"
+},
+{
+"k": "quotes about success and hardwork",
+"vol": 1600,
+"cpc": 1.32,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "gamestop order tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 9,
+"intent": "navigational"
+},
+{
+"k": "unique inspiration quotes",
+"vol": 1600,
+"cpc": 0.16,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "strong motivational quotes",
+"vol": 1600,
+"cpc": 0.47,
+"kd": 35,
+"intent": "informational"
+},
+{
+"k": "what does force stop do to an app",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "fitme app cancel subscription",
+"vol": 1600,
+"cpc": 3.87,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "d2-tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 31,
+"intent": "navigational"
+},
+{
+"k": "fitness tracker for strava",
+"vol": 1600,
+"cpc": 1.37,
+"kd": 30,
+"intent": "informational"
+},
+{
+"k": "motivational quotes for vision board",
+"vol": 1600,
+"cpc": 1.65,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "traffic tracker",
+"vol": 1600,
+"cpc": 2.02,
+"kd": 67,
+"intent": "informational"
+},
+{
+"k": "strava activity tracker",
+"vol": 1600,
+"cpc": 1.44,
+"kd": 50,
+"intent": "transactional"
+},
+{
+"k": "fitness tracker for weight loss",
+"vol": 1600,
+"cpc": null,
+"kd": 18,
+"intent": "commercial"
+},
+{
+"k": "motivational quotes about life challenges",
+"vol": 1600,
+"cpc": 3,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "live life to the fullest quotes",
+"vol": 1600,
+"cpc": 1.02,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "powerful short quotes",
+"vol": 1600,
+"cpc": 14.38,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "marinetraffic ais tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 23,
+"intent": "navigational"
+},
+{
+"k": "fitbit sense 2 fitness tracker",
+"vol": 1600,
+"cpc": null,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "most inspirational quotes",
+"vol": 1600,
+"cpc": 1.67,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "lego tracker",
+"vol": 1600,
+"cpc": 0.75,
+"kd": 6,
+"intent": "transactional"
+},
+{
+"k": "ek215 flight tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "fi tracker",
+"vol": 1600,
+"cpc": 2.74,
+"kd": 33,
+"intent": "navigational"
+},
+{
+"k": "watch tracker",
+"vol": 1600,
+"cpc": 3.56,
+"kd": 27,
+"intent": "navigational"
+},
+{
+"k": "apple watch step tracker",
+"vol": 1600,
+"cpc": 2.75,
+"kd": 43,
+"intent": "transactional"
+},
+{
+"k": "inspirational quotes about change",
+"vol": 1600,
+"cpc": 2.72,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "united starlink tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 6,
+"intent": "navigational"
+},
+{
+"k": "freight train tracker",
+"vol": 1600,
+"cpc": 3.95,
+"kd": 13,
+"intent": "transactional"
+},
+{
+"k": "how to beat porn addiction",
+"vol": 1600,
+"cpc": 2.42,
+"kd": 16,
+"intent": "informational"
+},
+{
+"k": "inspirational quotes for testing",
+"vol": 1600,
+"cpc": 0.17,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "benefit of not drinking alcohol",
+"vol": 1600,
+"cpc": 0.09,
+"kd": 33,
+"intent": "informational"
+},
+{
+"k": "garmin activity tracker",
+"vol": 1600,
+"cpc": 1.24,
+"kd": 21,
+"intent": "transactional"
+},
+{
+"k": "self growth quotes",
+"vol": 1600,
+"cpc": 0.65,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "spring inspirational quotes",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "pinterest quotes inspirational",
+"vol": 1600,
+"cpc": 1.53,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "quotes on working hard and success",
+"vol": 1600,
+"cpc": 1.32,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "bus 22 tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "jeep tracker",
+"vol": 1600,
+"cpc": 1.42,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "ek202 flight tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "selfie quotes and sayings",
+"vol": 1600,
+"cpc": 0.02,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "smartwatch health tracker",
+"vol": 1600,
+"cpc": 2.79,
+"kd": 48,
+"intent": "transactional"
+},
+{
+"k": "tracker detect",
+"vol": 1600,
+"cpc": 2.16,
+"kd": 27,
+"intent": "informational"
+},
+{
+"k": "dancer motivation quotes",
+"vol": 1600,
+"cpc": 0.37,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "flock tracker",
+"vol": 1600,
+"cpc": 4.56,
+"kd": 51,
+"intent": "informational"
+},
+{
+"k": "black inspirational quotes",
+"vol": 1600,
+"cpc": 0.66,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "nutrition tracker",
+"vol": 1600,
+"cpc": 3.46,
+"kd": 65,
+"intent": "transactional"
+},
+{
+"k": "bike navigation app",
+"vol": 1600,
+"cpc": 2.69,
+"kd": 57,
+"intent": "transactional"
+},
+{
+"k": "fog tracker",
+"vol": 1600,
+"cpc": 0.65,
+"kd": 35,
+"intent": "informational"
+},
+{
+"k": "play tracker",
+"vol": 1600,
+"cpc": 0.47,
+"kd": 100,
+"intent": "informational"
+},
+{
+"k": "rtc ride tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "positive mental health quotes",
+"vol": 1600,
+"cpc": 2.52,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "another word for tracker",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about mindset",
+"vol": 1600,
+"cpc": 4.66,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "free golf gps app",
+"vol": 1600,
+"cpc": 3.17,
+"kd": 50,
+"intent": "transactional"
+},
+{
+"k": "free gps app for truckers",
+"vol": 1600,
+"cpc": 3.74,
+"kd": 22,
+"intent": "transactional"
+},
+{
+"k": "casio step tracker watch",
+"vol": 1600,
+"cpc": 0.27,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "quotes for people who are selfish",
+"vol": 1600,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "take care of yourself quotes",
+"vol": 1600,
+"cpc": 0.37,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "best car tracker",
+"vol": 1600,
+"cpc": 2.12,
+"kd": 13,
+"intent": "commercial"
+},
+{
+"k": "inspirational quotes for encouragement",
+"vol": 1600,
+"cpc": 1,
+"kd": 17,
+"intent": "informational"
+},
+{
+"k": "inspiration quotes pinterest",
+"vol": 1600,
+"cpc": 0.48,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "quotes that make you think",
+"vol": 1600,
+"cpc": 3.8,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "self love quotes for women",
+"vol": 1600,
+"cpc": 0.14,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "amazon live tracker",
+"vol": 1600,
+"cpc": 0.72,
+"kd": 39,
+"intent": "navigational"
+},
+{
+"k": "fun fact ideas about yourself",
+"vol": 1600,
+"cpc": 0.11,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "meal tracker",
+"vol": 1600,
+"cpc": 3.03,
+"kd": 67,
+"intent": "transactional"
+},
+{
+"k": "steps tracker",
+"vol": 1300,
+"cpc": 1.93,
+"kd": 43,
+"intent": "transactional"
+},
+{
+"k": "1994 tracker",
+"vol": 1300,
+"cpc": 1.59,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "master tracker",
+"vol": 1300,
+"cpc": 8.64,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "tracker pro 170",
+"vol": 1300,
+"cpc": 1.3,
+"kd": 0,
+"intent": "commercial"
+},
+{
+"k": "get to know you activities",
+"vol": 1300,
+"cpc": 1.28,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "daughter inspirational quotes",
+"vol": 1300,
+"cpc": 0.34,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "mobile rank tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 8,
+"intent": "informational"
+},
+{
+"k": "pool tracker",
+"vol": 1300,
+"cpc": 10.15,
+"kd": 44,
+"intent": "informational"
+},
+{
+"k": "mph tracker",
+"vol": 1300,
+"cpc": 1.48,
+"kd": 19,
+"intent": "informational"
+},
+{
+"k": "god quotes in life",
+"vol": 1300,
+"cpc": 0.62,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "plow nyc tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "psychic questions to ask free",
+"vol": 1300,
+"cpc": 5.47,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracker grizzly 1648",
+"vol": 1300,
+"cpc": 0.99,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "sacrt bus tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 10,
+"intent": "navigational"
+},
+{
+"k": "up 4014 tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 6,
+"intent": "navigational"
+},
+{
+"k": "wallet gps tracker",
+"vol": 1300,
+"cpc": 2.25,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "garmin inreach enabled plan",
+"vol": 1300,
+"cpc": 0.75,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "farrow pars tracker",
+"vol": 1300,
+"cpc": 5.02,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "ice tracker website",
+"vol": 1300,
+"cpc": 3.09,
+"kd": 32,
+"intent": "informational"
+},
+{
+"k": "best flight tracker",
+"vol": 1300,
+"cpc": 1.54,
+"kd": 74,
+"intent": "commercial"
+},
+{
+"k": "state tracker",
+"vol": 1300,
+"cpc": 0.03,
+"kd": 6,
+"intent": "informational"
+},
+{
+"k": "fitness step tracker",
+"vol": 1300,
+"cpc": 2.36,
+"kd": 63,
+"intent": "transactional"
+},
+{
+"k": "force quit an app on mac",
+"vol": 1300,
+"cpc": 0.02,
+"kd": 5,
+"intent": "informational"
+},
+{
+"k": "ot tracker",
+"vol": 1300,
+"cpc": 14.92,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "status tracker",
+"vol": 1300,
+"cpc": 0.08,
+"kd": 18,
+"intent": "informational"
+},
+{
+"k": "tracker grizzly 2072",
+"vol": 1300,
+"cpc": 0.93,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "celebrate recovery 12 steps",
+"vol": 1300,
+"cpc": 1.8,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "quotes about strength in hard times",
+"vol": 1300,
+"cpc": 2.88,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "live tracker utmb",
+"vol": 1300,
+"cpc": null,
+"kd": null,
+"intent": "navigational"
+},
+{
+"k": "running tracking app",
+"vol": 1300,
+"cpc": 2.66,
+"kd": 98,
+"intent": "informational"
+},
+{
+"k": "vessel marine tracker",
+"vol": 1300,
+"cpc": 2.26,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "inspirational quotes about perseverance",
+"vol": 1300,
+"cpc": 3,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "inspirational summer quotes",
+"vol": 1300,
+"cpc": 0.18,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracker synonym",
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "solar tracker",
+"vol": 1300,
+"cpc": 1.11,
+"kd": 4,
+"intent": "transactional"
+},
+{
+"k": "twitch statistics tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 46,
+"intent": "informational"
+},
+{
+"k": "best cat gps tracker",
+"vol": 1300,
+"cpc": 2.25,
+"kd": 41,
+"intent": "commercial"
+},
+{
+"k": "garmin drive app",
+"vol": 1300,
+"cpc": 1.49,
+"kd": 23,
+"intent": "transactional"
+},
+{
+"k": "wearable sleep tracker",
+"vol": 1300,
+"cpc": 2.81,
+"kd": 41,
+"intent": "transactional"
+},
+{
+"k": "8 bus tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 11,
+"intent": "informational"
+},
+{
+"k": "google maps car tracker",
+"vol": 1300,
+"cpc": 5.31,
+"kd": 20,
+"intent": "navigational"
+},
+{
+"k": "4 tracker",
+"vol": 1300,
+"cpc": 14.73,
+"kd": 28,
+"intent": "transactional"
+},
+{
+"k": "xbox tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 37,
+"intent": "navigational"
+},
+{
+"k": "best gps tracker for cars without subscription",
+"vol": 1300,
+"cpc": 2.11,
+"kd": null,
+"intent": "commercial"
+},
+{
+"k": "santa google tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 23,
+"intent": "informational"
+},
+{
+"k": "p tracker",
+"vol": 1300,
+"cpc": 1.2,
+"kd": 54,
+"intent": "informational"
+},
+{
+"k": "mco flight tracker",
+"vol": 1300,
+"cpc": 2.68,
+"kd": 1,
+"intent": "navigational"
+},
+{
+"k": "quotes about expectations",
+"vol": 1300,
+"cpc": 6.32,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracker 04",
+"vol": 1300,
+"cpc": 0.3,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "overcoming adversity quotes",
+"vol": 1300,
+"cpc": 3.09,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "running gps tracker",
+"vol": 1300,
+"cpc": 1.5,
+"kd": 60,
+"intent": "transactional"
+},
+{
+"k": "self reflection quotes",
+"vol": 1300,
+"cpc": 0.65,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "how to avoid gambling addiction",
+"vol": 1300,
+"cpc": 7.3,
+"kd": 47,
+"intent": "informational"
+},
+{
+"k": "val stat tracker",
+"vol": 1300,
+"cpc": 8.86,
+"kd": 31,
+"intent": "informational"
+},
+{
+"k": "gps tracker for equipment",
+"vol": 1300,
+"cpc": 43.81,
+"kd": 24,
+"intent": "transactional"
+},
+{
+"k": "best gps cat tracker",
+"vol": 1300,
+"cpc": 2.25,
+"kd": 41,
+"intent": "commercial"
+},
+{
+"k": "verizon gps tracker",
+"vol": 1300,
+"cpc": 28.54,
+"kd": 8,
+"intent": "navigational"
+},
+{
+"k": "exam inspiration quotes",
+"vol": 1300,
+"cpc": 0.6,
+"kd": null,
+"intent": "informational"
+},
+{
+"k": "best rank tracker",
+"vol": 1300,
+"cpc": 17.83,
+"kd": 38,
+"intent": "commercial"
+},
+{
+"k": "ask psychic questions free",
+"vol": 1300,
+"cpc": 5.47,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "progress tracker",
+"vol": 1300,
+"cpc": 9.05,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "how to find positive solution",
+"vol": 1300,
+"cpc": null,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "tanker tracker",
+"vol": 1300,
+"cpc": 1.38,
+"kd": 9,
+"intent": "navigational"
+},
+{
+"k": "how to sober up from being high",
+"vol": 1300,
+"cpc": null,
+"kd": 21,
+"intent": "informational"
+},
+{
+"k": "s-2 tracker",
+"vol": 1300,
+"cpc": 0.15,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "2004 tracker",
+"vol": 1300,
+"cpc": 0.3,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "mantis issue tracker",
+"vol": 1300,
+"cpc": 25.02,
+"kd": 42,
+"intent": "navigational"
+},
+{
+"k": "infinite flight tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "pace tracker",
+"vol": 1300,
+"cpc": 4.82,
+"kd": 20,
+"intent": "transactional"
+},
+{
+"k": "lojack tracker",
+"vol": 1300,
+"cpc": 4.43,
+"kd": 45,
+"intent": "informational"
+},
+{
+"k": "gps tracker for running",
+"vol": 1300,
+"cpc": 1.5,
+"kd": 60,
+"intent": "transactional"
+},
+{
+"k": "jiobit tracker",
+"vol": 1300,
+"cpc": 5.14,
+"kd": 10,
+"intent": "informational"
+},
+{
+"k": "tattle life tim tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "ideas for 100 day project",
+"vol": 1300,
+"cpc": 0.41,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "tracking sharks app",
+"vol": 1300,
+"cpc": 3.5,
+"kd": 41,
+"intent": "transactional"
+},
+{
+"k": "tuesday morning motivational quotes",
+"vol": 1300,
+"cpc": 0.12,
+"kd": 2,
+"intent": "informational"
+},
+{
+"k": "waze gps app",
+"vol": 1300,
+"cpc": 1.21,
+"kd": 57,
+"intent": "transactional"
+},
+{
+"k": "quotes about trying",
+"vol": 1300,
+"cpc": 6.76,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about learning from mistakes",
+"vol": 1300,
+"cpc": 7.6,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "quotes about self healing",
+"vol": 1300,
+"cpc": 0.2,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "evry jewels tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 13,
+"intent": "navigational"
+},
+{
+"k": "ask a question to a psychic for free",
+"vol": 1300,
+"cpc": 7.31,
+"kd": null,
+"intent": "transactional"
+},
+{
+"k": "tracker list",
+"vol": 1300,
+"cpc": null,
+"kd": 63,
+"intent": "informational"
+},
+{
+"k": "kelsey row tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 8,
+"intent": "navigational"
+},
+{
+"k": "utmb live tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 54,
+"intent": "navigational"
+},
+{
+"k": "work life balance quotes",
+"vol": 1300,
+"cpc": 1.31,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "motivational quotes from jesus",
+"vol": 1300,
+"cpc": 2.5,
+"kd": 7,
+"intent": "informational"
+},
+{
+"k": "fitness rings tracker",
+"vol": 1300,
+"cpc": 1.75,
+"kd": 23,
+"intent": "commercial"
+},
+{
+"k": "leadership quotes for work",
+"vol": 1300,
+"cpc": 3.16,
+"kd": 4,
+"intent": "informational"
+},
+{
+"k": "gps app for hunting",
+"vol": 1300,
+"cpc": 4.93,
+"kd": 69,
+"intent": "transactional"
+},
+{
+"k": "inspirational quotes about life and struggles",
+"vol": 1300,
+"cpc": 4.13,
+"kd": 12,
+"intent": "informational"
+},
+{
+"k": "health tracker bracelet",
+"vol": 1300,
+"cpc": 4.56,
+"kd": 28,
+"intent": "transactional"
+},
+{
+"k": "monday motivational quotes",
+"vol": 1300,
+"cpc": 0.45,
+"kd": 1,
+"intent": "informational"
+},
+{
+"k": "free route planner",
+"vol": 1300,
+"cpc": 3.98,
+"kd": 26,
+"intent": "informational"
+},
+{
+"k": "confidence quotes for women",
+"vol": 1300,
+"cpc": 0.62,
+"kd": 0,
+"intent": "informational"
+},
+{
+"k": "free location tracker",
+"vol": 1300,
+"cpc": 4.42,
+"kd": 44,
+"intent": "transactional"
+},
+{
+"k": "quotes about self improvement",
+"vol": 1300,
+"cpc": 2.55,
+"kd": 14,
+"intent": "informational"
+},
+{
+"k": "tube tracker",
+"vol": 1300,
+"cpc": 6.84,
+"kd": 0,
+"intent": "transactional"
+},
+{
+"k": "tracker image",
+"vol": 1300,
+"cpc": 0.53,
+"kd": 3,
+"intent": "informational"
+},
+{
+"k": "bus 8 tracker",
+"vol": 1300,
+"cpc": null,
+"kd": 0,
+"intent": "navigational"
+},
+{
+"k": "ice map tracker",
+"vol": 1300,
+"cpc": 2.98,
+"kd": 24,
+"intent": "informational"
+},
+{
+"k": "motivation quotes to start the day",
+"vol": 1300,
+"cpc": 8.5,
+"kd": 34,
+"intent": "informational"
+}
+]

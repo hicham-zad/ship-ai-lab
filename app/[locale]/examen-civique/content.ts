@@ -17,7 +17,8 @@ export const BRAND = 'Ship AI Solutions';
 export const EMAIL = 'integrateopenai@gmail.com';
 export const BUNDLE_ID = 'app.examencivique.prep';
 export const UPDATED: L<string> = { fr: '4 octobre 2026', en: 'October 4, 2026' };
-export const PLAY_URL = 'https://play.google.com/store/apps/details?id=' + BUNDLE_ID;
+// The referrer makes site installs show up as utm_source=shipailab in Play Console > Acquisition reports.
+export const PLAY_URL = 'https://play.google.com/store/apps/details?id=' + BUNDLE_ID + '&referrer=utm_source%3Dshipailab%26utm_medium%3Dseo%26utm_campaign%3Dexamen-civique';
 export const SOURCE_URL = 'https://formation-civique.interieur.gouv.fr/';
 export const ARRETE_URL = 'https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052381620';
 

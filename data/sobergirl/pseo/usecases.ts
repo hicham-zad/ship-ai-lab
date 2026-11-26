@@ -1,5 +1,5 @@
 import type { Article } from '../articles';
-import { CHECKED_ON, SAFETY_WITHDRAWAL, figure } from './shared';
+import { CHECKED_ON, SAFETY_WITHDRAWAL, figure, webpFigure } from './shared';
 
 // "I want a tracker that does X" pages. Only claims the app source or store listings support.
 
@@ -10,13 +10,13 @@ export const USECASE_ARTICLES: Article[] = [
   page({
     slug: 'sobriety-app-android',
     kicker: 'Comparison',
-    metaTitle: 'Best Sobriety Apps for Android (2026): 5 Compared',
+    metaTitle: 'Best Sobriety Apps for Android (2026): 7 Compared',
     metaDescription:
-      'Sobriety and sober tracker apps on Android compared from their Google Play listings: ratings, downloads, cost and what each Data safety label says.',
-    h1: 'Sobriety apps for Android: five compared from Google Play',
+      'Seven sober tracker apps on Android compared from Google Play, read 26 Oct 2026: ratings, downloads, ads, last update and what each Data safety label says.',
+    h1: 'Sobriety apps for Android: seven compared from Google Play',
     dek: 'Most “best sober app” lists are written for iPhone. This one uses Google Play listings only, so every rating, download count and Data safety summary is the Android one.',
     quickAnswer:
-      'Five sober tracker apps with Android versions: I Am Sober has the most users, with over 10 million downloads and a 4.7 rating from about 143K reviews [[playIAmSober]]. Sunflower (4.7, 500K+ downloads) says it collects no data [[playSunflower]]. Reframe (4.5, 500K+) is a paid program for cutting back [[playReframe]]. Try Dry (4.7, 100K+) is free from a charity [[playTryDry]]. Sober Girl, which we make, launched on Google Play in October 2026 as a private tracker for women [[playSoberGirl]]. All figures are from Google Play, read on 10 October 2026.',
+      'Seven sober tracker apps with Android versions, from Google Play on 26 October 2026: I Am Sober has the most users, over 10 million downloads and a 4.7 rating from about 143K reviews [[playDataOct26]]. Nomo has the highest rating, 4.9, but shows ads and was last updated on 9 May 2026 [[playDataOct26]]. Sunflower and Nomo both declare that they collect no data [[playDataOct26]]. Try Dry (4.7, 100K+) is free with no ads, from a charity [[playTryDry]]. Reframe (4.5, 500K+) is a paid program for cutting back [[playReframe]]. Sober Time (4.8, 1M+) shows ads [[playDataOct26]]. Sober Girl, which we make, is a private tracker for women [[playSoberGirl]].',
     keywords: ['sobriety app android', 'sober tracker android', 'best sober app for android', 'sobriety counter android', 'quit drinking app android', 'sober app google play'],
     heroAlt: 'An Android phone showing a list of five sober app cards with star ratings',
     sections: [
@@ -28,7 +28,7 @@ export const USECASE_ARTICLES: Article[] = [
             t: 'callout',
             kind: 'disclosure',
             title: 'Disclosure',
-            x: `We make Sober Girl, one of the apps below. Figures come from each app’s US Google Play listing, read on ${CHECKED_ON}. We do not rate the apps ourselves. Store numbers change, so check before you install.`,
+            x: `We make Sober Girl, one of the apps below. Figures come from each app’s US Google Play listing, read on ${CHECKED_ON} for the first table and on 26 October 2026 for the refresh below it. We do not rate the apps ourselves. Store numbers change, so check before you install.`,
           },
         ],
       },
@@ -45,15 +45,56 @@ export const USECASE_ARTICLES: Article[] = [
               ['Sober Day Counter - Sunflower', '4.7, about 6.3K reviews [[playSunflower]]', '500K+ [[playSunflower]]', 'None [[playSunflower]]', 'None [[playSunflower]]'],
               ['Reframe: Cut Back on Alcohol', '4.5, about 5.9K reviews [[playReframe]]', '500K+ [[playReframe]]', 'None [[playReframe]]', 'Personal info, photos and videos, and others [[playReframe]]'],
               ['Try Dry: Dry January® & beyond', '4.7, about 4.3K reviews [[playTryDry]]', '100K+ [[playTryDry]]', 'None [[playTryDry]]', 'Personal info, financial info, and others [[playTryDry]]'],
-              ['Drink Less: Alcohol Free Days (Sober Girl)', 'Too new for a rating [[playSoberGirl]]', '5+, launched October 2026 [[playSoberGirl]]', 'None [[playSoberGirl]]', 'Financial info and device or other IDs [[playSoberGirl]]'],
+              ['Drink Less: Alcohol Free Days (Sober Girl)', 'Too new for a rating [[playSoberGirl]]', '10+, launched October 2026 [[playSoberGirl]]', 'None [[playSoberGirl]]', 'Financial info and device or other IDs [[playSoberGirl]]'],
             ],
           },
-          figure(
-            'sobriety-app-android-card',
-            'Chart of five Android sober apps by Google Play download band, from 100K+ to 10M+, with Sober Girl marked as new',
-            'Android sober apps by Google Play downloads',
-            `Google Play download bands, ${CHECKED_ON}.`,
-          ),
+        ],
+      },
+      {
+        id: 'refresh',
+        h2: 'The 26 October 2026 refresh: ads, updates and Data safety',
+        blocks: [
+          {
+            t: 'p',
+            x: 'We read the seven Google Play pages again on 26 October 2026, adding Sober Time and Nomo, which also run on Android, and capturing three things the first table lacks: when each app was last updated, whether it shows ads, and what its Data safety section says [[playDataOct26]].',
+          },
+          {
+            t: 'table',
+            caption: 'US Google Play listings read 26 October 2026 [[playDataOct26]]. Review counts are rounded by Google. “Updated” is the date shown on the listing.',
+            head: ['App', 'Rating', 'Downloads', 'Updated', 'Contains ads', 'In-app purchases'],
+            rows: [
+              ['I Am Sober', '4.7, about 143K reviews', '10M+', '22 Oct 2026', 'No', 'Yes'],
+              ['Sober Time', '4.8, about 66.1K reviews', '1M+', '15 Oct 2026', 'Yes', 'Yes'],
+              ['Sunflower', '4.7, about 6.5K reviews', '500K+', '22 Oct 2026', 'No', 'Yes'],
+              ['Reframe', '4.5, about 6K reviews', '500K+', '23 Oct 2026', 'No', 'Yes'],
+              ['Try Dry', '4.7, about 4.3K reviews', '100K+', '7 Oct 2026', 'No', 'No'],
+              ['Nomo', '4.9, about 2.07K reviews', '100K+', '9 May 2026', 'Yes', 'No'],
+              ['Sober Girl (ours)', 'Too new for a rating', '10+', '24 Sep 2026', 'No', 'Yes'],
+            ],
+          },
+          webpFigure('sober-apps-google-play-downloads-2026', 'Bar chart of Google Play download bands on a log scale: I Am Sober 10M+, Sober Time 1M+, Sunflower 500K+, Reframe 500K+, Try Dry 100K+ and Nomo 100K+, with ratings from 4.5 to 4.9', 'Google Play downloads by app', 'Download bands on the US Google Play listings, read 26 October 2026 [[playDataOct26]].'),
+          {
+            t: 'p',
+            x: 'Three points stand out. First, the highest ratings come with ads: Nomo (4.9) and Sober Time (4.8) are the two apps that show them, and Reframe has the lowest rating of the seven at 4.5. Second, Nomo has not been updated since 9 May 2026, 170 days before we read it, while I Am Sober, Sunflower, Reframe and Sober Time were all updated within two weeks of our reading, Try Dry on 7 October and our own app on 24 September. An app can work fine without updates, but a long gap is worth knowing about on a phone whose operating system changes every year. Third, the only app with neither ads nor in-app purchases is Try Dry [[playDataOct26]].',
+          },
+          {
+            t: 'table',
+            caption: 'What each developer declares in the Data safety section of its Google Play listing, read 26 October 2026 [[playDataOct26]]. These are the developers’ own declarations, not verified by Google.',
+            head: ['App', 'Data shared with third parties', 'Data collected', 'Deletion on request'],
+            rows: [
+              ['I Am Sober', 'May share some data types', 'Yes, including personal info', 'Yes'],
+              ['Sober Time', 'None', 'Not checked', 'Yes'],
+              ['Sunflower', 'None', 'None', 'Yes'],
+              ['Reframe', 'None', 'Yes, including personal info', 'Yes'],
+              ['Try Dry', 'None', 'Yes, including personal info and financial info', 'Yes'],
+              ['Nomo', 'None', 'None', 'Yes'],
+              ['Sober Girl (ours)', 'None', 'Yes, financial info and device IDs', 'No, data cannot be deleted on request'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'Only two apps declare that they collect no data: Sunflower and Nomo. I Am Sober is the only one that says it may share some data types with third parties. Our own app declares that it collects financial info and device IDs and that data cannot be deleted on request, which is the weakest line in this table for us. The sobriety data itself stays on your phone in our app. For how to read these labels, see [private sobriety tracker apps](/sobergirl/private-sobriety-tracker).',
+          },
         ],
       },
       {
@@ -105,8 +146,12 @@ export const USECASE_ARTICLES: Article[] = [
       },
     ],
     faqs: [
+      { q: 'Which sober apps for Android show ads?', a: 'On Google Play, Sober Time and Nomo show “Contains ads”. I Am Sober, Sunflower, Reframe, Try Dry and Sober Girl do not, as of 26 October 2026.' },
+      { q: 'Which Android sober app has the highest rating?', a: 'Nomo, at 4.9 from about 2.07K reviews, then Sober Time at 4.8 from about 66.1K. Both show ads. I Am Sober, Sunflower and Try Dry are at 4.7 and Reframe is at 4.5. All as of 26 October 2026.' },
+      { q: 'Which Android sober apps collect no data?', a: 'Sunflower and Nomo both declare in their Google Play Data safety sections that they collect no data and share none. These are the developers’ own declarations, read on 26 October 2026.' },
+      { q: 'Which Android sober apps are still being updated?', a: 'I Am Sober, Sunflower and Reframe were updated between 22 and 23 October 2026, Sober Time on 15 October, and Try Dry on 7 October. Nomo’s last update was 9 May 2026.' },
       { q: 'What is the best sobriety app for Android?', a: 'I Am Sober has the most users on Google Play. Try Dry is free from a charity, Sunflower says it collects no data, Reframe is a paid program for cutting back, and Sober Girl is a private tracker for women. Pick by what you need.' },
-      { q: 'Is there a free sober tracker on Android?', a: 'Yes. Try Dry is free. I Am Sober, Sunflower and Sober Girl have free trackers with optional paid features.' },
+      { q: 'Is there a free sober tracker on Android?', a: 'Yes. Try Dry is free with no ads and no in-app purchases, and Nomo has no in-app purchases but shows ads. I Am Sober, Sunflower and Sober Girl have free trackers with optional paid features.' },
       { q: 'Why can I not find Sober Girl on Google Play?', a: 'It is listed as "Drink Less: Alcohol Free Days", published under package com.sobergirl.app. The link on this page goes straight to it.' },
       { q: 'Is Sober Girl on iPhone?', a: 'Yes. It is on the App Store for iPhone and on Google Play for Android.' },
       { q: 'Do Android sober apps work offline?', a: 'Day counters generally work offline because the count is based on your start date. Sober Girl stores your streak and journal on the phone, so it works without a connection.' },
@@ -128,8 +173,8 @@ export const USECASE_ARTICLES: Article[] = [
     h1: 'Free sobriety tracker apps: what is actually free',
     dek: '“Free” on an app store usually means free to download. Here is what each sober tracker lets you do without paying, from its own listing.',
     quickAnswer:
-      'Only one popular sober app is free with nothing to buy: Try Dry, which lists no upfront costs, no hidden costs and no ads [[asTryDry]]. I Am Sober’s day tracker is free, with Sober Plus for groups, a Face ID lock and cloud backup [[asIAmSober]]. Sunflower is free to download, but unlimited AI sponsor messages need a subscription [[asSunflower]]. Reframe is a subscription after a 7-day trial [[asReframe]]. Sober Girl’s counter, money saved, check-in, Craving SOS, milestones and tree are free; Plus adds the journal, insights and cards.',
-    keywords: ['free sobriety tracker app', 'free sober tracker app', 'free quit drinking app', 'free sobriety app', 'free sober counter app', 'sobriety app no subscription'],
+      'Two sober apps list no in-app purchases: Try Dry, with no ads, run by the charity Alcohol Change UK [[asTryDry]] [[playDataOct26]], and Nomo, which shows ads on Android [[asNomo]] [[playDataOct26]]. I Am Sober’s day tracker is free, with Sober Plus for groups, a Face ID lock and cloud backup [[asIAmSober]]. Sunflower needs a subscription for unlimited AI sponsor messages [[asSunflower]], and Reframe is a subscription after a 7-day trial [[asReframe]]. Reviewers back this up: on 26 October 2026, 12.4% of Reframe’s written reviews mention a paywall or unexpected charge, against 5.8% for I Am Sober and 0% for Try Dry [[asPaidMentionsOct26]]. Sober Girl’s counter, check-in, Craving SOS, milestones and tree are free; Plus adds the journal and insights.',
+    keywords: ['free sobriety tracker app', 'free sober tracker app', 'free sobriety app', 'free sober counter app', 'sobriety app no subscription'],
     heroAlt: 'A free tag tied to a day counter, with a small padlock on a separate premium card',
     sections: [
       {
@@ -143,8 +188,10 @@ export const USECASE_ARTICLES: Article[] = [
             rows: [
               ['Try Dry', 'Everything: tracking units, calories and money, goals, badges, insights, reminders [[asTryDry]]', 'Nothing listed [[asTryDry]]'],
               ['I Am Sober', 'Day tracker, pledge, money and time saved, milestones, journaling [[asIAmSober]]', 'Sober Plus: groups, Face ID lock, cloud backup, more habits; from $9.99 a month [[asIAmSober]]'],
-              ['Sunflower', 'Day counter, sunflowers, milestones, exercises [[asSunflower]]', 'Subscriptions including $8.95 monthly; needed for unlimited AI sponsor messages [[asSunflower]]'],
+              ['Sunflower', 'Day counter, sunflowers, milestones, exercises, per the listing. 30 of 43 low-rated reviews say a trial or subscription screen blocked them [[asSunflower]] [[asSunflowerLowReviewsOct26]]', 'Subscriptions including $8.95 monthly; needed for unlimited AI sponsor messages [[asSunflower]]'],
               ['Reframe', 'A 7-day free trial [[asReframe]]', 'Reframe Access $13.99 a month or $79.99 a year, other plans up to $119.99 [[asReframe]]'],
+              ['Nomo', 'Everything: sobriety clocks and chips, partners; no in-app purchases listed [[asNomo]]', 'Nothing listed. Contains ads on Google Play [[playDataOct26]]'],
+              ['Sober Time', 'The sobriety counter, with the core features [[asSoberTime]]', 'Premium: $4.99 monthly or $29.99 annual [[asSoberTime]]. Contains ads on Google Play [[playSoberTime]]'],
               ['Sober Girl', 'Day counter, money saved, daily check-in, Craving SOS, milestone badges, the tree, reminders, data export', 'Plus: private journal, mood insights, shareable milestone cards. Price shown in the app'],
             ],
           },
@@ -154,6 +201,34 @@ export const USECASE_ARTICLES: Article[] = [
             'How much of each sober app is free',
             `What each app lets you do without paying, from the listings, ${CHECKED_ON}.`,
           ),
+        ],
+      },
+      {
+        id: 'complaints',
+        h2: 'How often reviewers say it is not really free',
+        blocks: [
+          {
+            t: 'p',
+            x: 'Store listings say what an app charges. Written reviews show whether people feel misled. We searched the latest written US App Store reviews of six sober apps on 26 October 2026 for payment-complaint words [[asPaidMentionsOct26]].',
+          },
+          webpFigure('sober-apps-paywall-complaints-in-reviews-2026', 'Bar chart of the share of written App Store reviews that mention a paywall or unexpected charge: Try Dry 0.0%, Nomo 0.4%, Sober Time 1.6%, I Am Sober 5.8%, Sunflower 6.0% and Reframe 12.4%', 'Reviews that say it is not really free', 'Share of written US App Store reviews that mention a paywall or an unexpected charge, read 26 October 2026 [[asPaidMentionsOct26]].'),
+          {
+            t: 'table',
+            caption: 'Reviews containing any of: paywall, not free, isn’t free, no free, used to be free, have to pay, need to pay, must pay, gotta pay, charged [[asPaidMentionsOct26]]. A match is not proof of what happened.',
+            head: ['App', 'Written reviews read', 'Mention a payment complaint', 'Share'],
+            rows: [
+              ['Try Dry', '151', '0', '0.0%'],
+              ['Nomo', '500', '2', '0.4%'],
+              ['Sober Time', '500', '8', '1.6%'],
+              ['I Am Sober', '500', '29', '5.8%'],
+              ['Sunflower', '268', '16', '6.0%'],
+              ['Reframe', '500', '62', '12.4%'],
+            ],
+          },
+          {
+            t: 'p',
+            x: 'The order matches the listings. The two apps with no paid tier, Try Dry and Nomo, almost never draw the complaint. Sober Time has a modest premium tier and few complaints. I Am Sober and Sunflower, both free to start with features behind a subscription, sit near 6%. Reframe, which asks for a subscription after a 7-day trial, is at 12.4%, about twice as high as the next app [[asPaidMentionsOct26]]. These are reviewers’ own claims and we have not verified them. The point is not that any app acts unfairly. It is that, for a person who wants something free, the apps differ a lot in how often that expectation is met.',
+          },
         ],
       },
       {
@@ -187,13 +262,16 @@ export const USECASE_ARTICLES: Article[] = [
       },
     ],
     faqs: [
-      { q: 'What is the best free sobriety app?', a: 'Try Dry is the only one fully free with no in-app purchases listed. For a free day counter with optional extras, I Am Sober and Sober Girl both offer their core tracker free.' },
+      { q: 'Which sober app is the most free?', a: 'Try Dry and Nomo list no in-app purchases. Try Dry has no ads. Nomo shows ads on Google Play. Reviewers also rarely say either is not free: 0 of 151 and 2 of 500 written reviews mention a paywall or unexpected charge, as of 26 October 2026.' },
+      { q: 'Is there a sober app with no ads and no subscription?', a: 'Try Dry, which lists no in-app purchases and shows no ads on Google Play. It is run by the charity Alcohol Change UK. Sober Girl also has no ads, but its Plus tier is paid.' },
+      { q: 'Which free sober apps show ads?', a: 'On Google Play, Nomo and Sober Time show “Contains ads”. I Am Sober, Sunflower, Reframe and Try Dry do not, as of 26 October 2026.' },
+      { q: 'Which sober app do reviewers say is not really free?', a: 'Reframe most often. In its 500 latest written App Store reviews, 62 (12.4%) mention a paywall or unexpected charge, against 29 of 500 (5.8%) for I Am Sober and 16 of 268 (6.0%) for Sunflower. These are reviewers’ claims, counted by keyword.' },
+      { q: 'What is the best free sobriety app?', a: 'Try Dry has no in-app purchases and no ads. For a free day counter with optional extras, I Am Sober and Sober Girl both offer their core tracker free.' },
       { q: 'Is I Am Sober free?', a: 'The tracker is free. Sober Plus, which adds groups, a Face ID lock and cloud backup, is listed from $9.99 a month on the US App Store.' },
       { q: 'Is Sober Girl free?', a: 'Yes. The day counter, money saved, check-in, Craving SOS, milestones and tree are free. Plus adds the journal, insights and milestone cards.' },
-      { q: 'Is there a sobriety app with no ads?', a: 'Try Dry’s listing says it has no ads. Sober Girl has no ads either.' },
       { q: 'Does deleting an app cancel the subscription?', a: 'No. Google Play says uninstalling does not cancel a subscription. Cancel in the store.' },
     ],
-    related: ['sobriety-app-android', 'reframe-app-cost', 'best-sober-tracker-apps'],
+    related: ['sobriety-app-android', 'reframe-app-cost', 'best-sober-tracker-apps', 'best-app-to-quit-drinking'],
     shots: [
       { file: 'home', alt: 'Sober Girl free home screen with sober days, money saved and a daily check-in', title: 'Free in Sober Girl', caption: 'The counter, money saved and check-in are free. Example data.' },
       { file: 'benefits', alt: 'Sober Girl screen listing free features and what Plus adds', title: 'Free and Plus', caption: 'What is free and what Plus adds. Example data.' },
@@ -206,7 +284,7 @@ export const USECASE_ARTICLES: Article[] = [
     kicker: 'Guide',
     metaTitle: 'Private Sobriety Tracker: Apps and Their Privacy Labels',
     metaDescription:
-      'What “private” means for a sobriety app, how to read App Store privacy labels and Google Play Data safety, and what five sober apps declare. Dated and sourced.',
+      'What “private” means for a sobriety app, how to read App Store privacy labels and Google Play Data safety, and what five sober apps declare. Sourced.',
     h1: 'Private sobriety tracker apps: what the privacy labels say',
     dek: 'Sobriety is personal. Here is how to read an app’s privacy labels, and what five sober trackers declare about your data, in their own words.',
     quickAnswer:
@@ -410,7 +488,7 @@ export const USECASE_ARTICLES: Article[] = [
     kicker: 'Guide',
     metaTitle: 'Sobriety App With a Journal: What to Look For (2026)',
     metaDescription:
-      'Sober tracker apps with a built-in journal: which ones have one, how private the entries are, and how to keep a short daily sobriety journal you will stick with.',
+      'Sober tracker apps with a built-in journal: which have one, how private the entries are, and how to keep a short daily sobriety journal you keep.',
     h1: 'Sobriety apps with a journal: what to look for',
     dek: 'A journal turns a day count into a record of what actually happened. Here is which sober apps include one, and how to keep a journal that lasts longer than a week.',
     quickAnswer:
@@ -505,13 +583,16 @@ export const USECASE_ARTICLES: Article[] = [
     kicker: 'Guide',
     metaTitle: 'How to Count Sober Days: When Day 1 Starts, and Slips',
     metaDescription:
-      'How to count sober days: whether day one is the day of your last drink or the day after, how apps count, what to do after a slip, and a free calculator.',
+      'Is day one the day of your last drink or the day after? How AA groups and apps count sober time, what a slip does to your count, and a quick way to check.',
     h1: 'How to count sober days',
     dek: 'Does day one start the morning after your last drink? What if you slip? Here are the common conventions, how Sober Girl counts, and a calculator.',
     quickAnswer:
-      'Most people count sober days from the first full day without a drink, so if your last drink was on Friday evening, Saturday is day one. Twelve-step groups often mark 24 hours, then 30, 60 and 90 days and a year [[coinWiki]]. Sober Girl counts from midnight at the start of the date you pick, or from the moment you set it if you pick today, and a day is a full 24 hours. After a slip, you can restart the count or keep a separate tally of alcohol-free days. Neither erases what you have done.',
+      'Most people count sober days from the first full day without a drink, so if your last drink was on Friday evening, Saturday is day one. Twelve-step groups often mark 24 hours, then 30, 60 and 90 days and a year [[coinWiki]]. Sober Girl counts from midnight at the start of the date you pick, or from the moment you set it if you pick today, and a day is a full 24 hours. After a slip, you can restart the count or keep a separate tally of alcohol-free days. Neither erases what you have done. To get the number for your own date, use the [sobriety calculator](/sobergirl/sobriety-calculator).',
     keywords: ['how to count sober days', 'how to count days sober', 'when does day 1 of sobriety start', 'sober date', 'days sober count', 'how do you count sobriety'],
-    heroAlt: 'A timeline from a last drink to midnight, then day one, day two and day three ticks',
+    heroAlt:
+      'How to count sober days: last drink on Friday evening, Saturday is day 1 and your sober date, Sunday day 2, Monday day 3. Groups mark 24 hours, 30, 60 and 90 days and 1 year',
+    heroImage: 'how-to-count-sober-days-timeline',
+    heroTitle: 'How to count sober days',
     sections: [
       {
         id: 'day-one',
@@ -560,10 +641,9 @@ export const USECASE_ARTICLES: Article[] = [
       },
       {
         id: 'calc',
-        h2: 'Count yours now',
+        h2: 'How many days sober are you? Count yours now',
         blocks: [
-          { t: 'p', x: 'Enter the date of your last drink. The calculator runs in your browser and stores nothing.' },
-          { t: 'sobcalc' },
+          { t: 'p', x: 'Once you know your sober date, our [sobriety calculator](/sobergirl/sobriety-calculator) turns it into days, months and years sober, with your next milestones. It runs in your browser and stores nothing. If you would rather watch the seconds tick, the [live sobriety counter](/sobergirl/sobriety-counter) does that.' },
         ],
       },
       {
@@ -619,7 +699,7 @@ export const USECASE_ARTICLES: Article[] = [
     kicker: 'Guide',
     metaTitle: 'Sober Mom: Quitting or Cutting Back on Drinking as a Parent',
     metaDescription:
-      'A practical guide for moms who want to drink less or stop: the evening wine habit, kids’ parties, what NIAAA says about women and alcohol, and where to get help.',
+      'A guide for moms who want to drink less or stop: the evening wine habit, kids’ parties, what NIAAA says about women and alcohol, and where to get help.',
     h1: 'Sober mom: drinking less or stopping as a parent',
     dek: 'Wine after bedtime, a glass at the playdate, a drink to get through the evening. If you want to change that, here is a practical plan, with the facts behind it.',
     quickAnswer:

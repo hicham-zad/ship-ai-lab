@@ -10,19 +10,22 @@ export const GOLDEN2_ARTICLES: Article[] = [
   /* ================================================================ non-alcoholic wine */
   page({
     slug: 'non-alcoholic-wine',
-    metaTitle: 'Non-Alcoholic Wine: What the Label Means and Early Sobriety',
+    metaTitle: 'Non-Alcoholic Wine: How Much Alcohol Is Really in It?',
     metaDescription:
-      'Non-alcoholic wine explained: what US labels mean, what “alcohol free” can and cannot claim, and what recent studies say about no-alcohol drinks in recovery.',
+      'Non-alcoholic does not always mean zero alcohol. What US wine labels mean, what to check on the bottle, and whether NA wine fits early sobriety.',
     h1: 'Non-alcoholic wine: what the label means, and whether it fits early sobriety',
     dek: 'It looks like wine, pours like wine and costs like wine. Here is what the words on the bottle promise, what they do not, and what research says about people who are cutting down or quitting.',
     quickAnswer:
       'Non-alcoholic wine is a drink made to resemble wine with little or no alcohol. The US label rules are clearest for beer: TTB says “non-alcoholic” may be used only with the statement “contains less than 0.5 percent (or .5%) alcohol by volume” next to it, and “alcohol free” only on products with no alcohol [[ttbBeer]]. For wine, TTB says wines under 7% alcohol by volume fall outside its labeling provisions and follow FDA food labeling rules [[ttbWine7]]. We found no TTB definition of “non-alcoholic wine” itself, so read the stated percentage. Whether it suits early sobriety is unsettled: a 2026 commentary says no/lo drinks may help people cutting down, and may carry a real risk of relapse for people recovering from alcohol use disorder [[holmes]].',
     keywords: ['non alcoholic wine', 'alcohol free wine', 'is non alcoholic wine alcohol free', 'non alcoholic wine early sobriety', 'non alcoholic wine label', 'zero alcohol wine'],
-    heroAlt: 'A wine glass with a small 0.0 tag beside a label showing the words non-alcoholic and alcohol free',
+    heroAlt:
+      'Non-alcoholic wine label meaning: alcohol free means 0%, non-alcoholic means under 0.5% under the beer rule, and wine under 7% follows FDA food labels',
+    heroImage: 'non-alcoholic-wine-label-meaning',
+    heroTitle: 'Non-alcoholic wine: what the label means',
     sections: [
       {
         id: 'what',
-        h2: 'What it is',
+        h2: 'What non-alcoholic wine is',
         blocks: [
           {
             t: 'p',
@@ -114,7 +117,7 @@ export const GOLDEN2_ARTICLES: Article[] = [
       { q: 'Is non-alcoholic wine safe in pregnancy?', a: 'We did not find a source on this that we could cite. Ask your doctor or midwife, and note that non-alcoholic does not mean zero alcohol.' },
       { q: 'What is the difference between non-alcoholic and alcohol free?', a: 'On US beer labels, non-alcoholic means under 0.5% alcohol by volume with a statement, and alcohol free means no alcohol at all.' },
     ],
-    related: ['what-to-do-instead-of-drinking', 'how-to-count-sober-days', 'best-app-to-quit-drinking', 'non-alcoholic-beer'],
+    related: ['what-to-do-instead-of-drinking', 'how-to-count-sober-days', 'best-app-to-quit-drinking', 'non-alcoholic-beer', 'antabuse'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter, money saved and a check-in', title: 'Count the days you choose', caption: 'You set the sober date and what it means. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and a 10-minute timer', title: 'For the glass-in-hand moment', caption: 'A guided breath and a 10-minute timer. Example data.' },
@@ -126,7 +129,7 @@ export const GOLDEN2_ARTICLES: Article[] = [
     slug: 'alcohol-belly-and-bloating',
     metaTitle: 'Alcohol Belly and Bloating: Causes and When to See a Doctor',
     metaDescription:
-      'Alcohol belly and bloating explained: the calories, what research says about beer and belly fat in women, and the signs of gastritis or fluid that need a doctor.',
+      'Alcohol belly and bloating explained: the calories, what research says about beer and belly fat in women, and the signs of gastritis that need a doctor.',
     h1: 'Alcohol belly and bloating: what causes it, and when it needs a doctor',
     dek: '“Alcohol belly” covers three different things: calories, fat, and swelling. They have different causes and different warning signs.',
     quickAnswer:
@@ -239,7 +242,7 @@ export const GOLDEN2_ARTICLES: Article[] = [
       { q: 'What is a swollen belly from alcohol?', a: 'It can be ascites, fluid in the abdomen, which long-term alcohol overuse can cause by damaging the liver. Persistent swelling, belly pain or breathing problems need a provider.' },
       { q: 'How long does alcohol belly take to go away?', a: 'We found no study that measured it. A month-off study found weight fell on average by 1.5%, but that is not specific to the belly.' },
     ],
-    related: ['alcohol-and-weight', 'what-happens-when-you-stop-drinking-alcohol', 'alcohol-face'],
+    related: ['alcohol-and-weight', 'what-happens-when-you-stop-drinking-alcohol', 'alcohol-face', 'alcohol-weight-loss-calculator', 'alcohol-and-diabetes'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with days sober and a daily check-in to note how you feel', title: 'A daily check-in', caption: 'A daily check-in and, with Plus, journal notes with a mood show patterns memory misses. Example data.' },
       { file: 'journal', alt: 'Sober Girl private journal with short notes and moods', title: 'Private notes (Plus)', caption: 'Short notes about sleep, stomach and mood stay on your phone. Example data.' },
@@ -251,7 +254,7 @@ export const GOLDEN2_ARTICLES: Article[] = [
     slug: 'alcohol-and-hair-loss',
     metaTitle: 'Does Alcohol Cause Hair Loss? What the Meta-Analysis Found',
     metaDescription:
-      'Does alcohol cause hair loss? A 2024 meta-analysis of six studies found a possible link with wide uncertainty. What the numbers mean and what they cannot show.',
+      'Does alcohol cause hair loss? A 2024 meta-analysis of six studies found a possible link with wide uncertainty. What the numbers mean and cannot show.',
     h1: 'Does alcohol cause hair loss? What the research actually found',
     dek: 'Search results say yes with confidence. The best summary of the studies says: maybe, a little, and the data are inconsistent.',
     quickAnswer:
@@ -346,7 +349,7 @@ export const GOLDEN2_ARTICLES: Article[] = [
     slug: 'is-red-wine-good-for-you',
     metaTitle: 'Is Red Wine Good for You? What the Evidence Shows',
     metaDescription:
-      'Is red wine good for you? A review of 87 studies, a resveratrol cohort and the Surgeon General’s cancer advisory, in plain language, with what remains unproven.',
+      'Is red wine good for you? A review of 87 studies, a resveratrol cohort and the Surgeon General’s cancer advisory in plain language, and what is unproven.',
     h1: 'Is red wine good for you? What the evidence shows',
     dek: 'The idea that a glass of red a night is protective is everywhere. Here is where it came from, why it has fallen apart, and what is left.',
     quickAnswer:
@@ -437,7 +440,7 @@ export const GOLDEN2_ARTICLES: Article[] = [
       { q: 'Does red wine cause cancer?', a: 'Alcohol, in any form, is linked with cancers. The US Surgeon General named seven, including breast cancer, and NIAAA says one drink a day can raise a woman’s breast cancer risk by 5% to 15%.' },
       { q: 'What if I already drink red wine every night?', a: 'You do not need to feel guilty, but the health case for it is weak. If you want to cut back, a plan helps more than willpower.' },
     ],
-    related: ['how-to-stop-drinking-wine-every-night', 'benefits-of-quitting-alcohol', 'how-much-alcohol-is-too-much-for-women'],
+    related: ['how-to-stop-drinking-wine-every-night', 'alcohol-and-cholesterol', 'benefits-of-quitting-alcohol', 'how-much-alcohol-is-too-much-for-women', 'alcohol-flush-reaction', 'alcohol-and-gout'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with days without alcohol and money saved', title: 'Count alcohol-free days', caption: 'Days, money saved and a daily check-in. Example data.' },
       { file: 'benefits', alt: 'Sober Girl screen listing what the app tracks: days, money saved, craving SOS and journal', title: 'What the app tracks', caption: 'What Sober Girl tracks for you. Example data.' },
@@ -449,7 +452,7 @@ export const GOLDEN2_ARTICLES: Article[] = [
     slug: 'alcohol-and-adhd',
     metaTitle: 'Alcohol and ADHD: What the Research Shows About the Link',
     metaDescription:
-      'Alcohol and ADHD: what meta-analyses found about childhood ADHD and later alcohol problems, how common ADHD is in people with substance use disorders, and limits.',
+      'Alcohol and ADHD: what meta-analyses found about childhood ADHD and later alcohol problems, and how common ADHD is in people with substance use disorders.',
     h1: 'Alcohol and ADHD: what the research shows about the link',
     dek: 'The link between ADHD and alcohol problems is well documented at group level. What it means for any one person is a different question.',
     quickAnswer:
@@ -552,17 +555,20 @@ export const GOLDEN2_ARTICLES: Article[] = [
     slug: 'alcohol-flush-reaction',
     metaTitle: 'Red Face When Drinking: The Alcohol Flush Reaction Explained',
     metaDescription:
-      'Why your face goes red when you drink: the alcohol flush reaction, the ALDH2 enzyme behind it, who gets it, and why researchers link it to esophageal cancer risk.',
+      'Why your face goes red when you drink: the alcohol flush reaction, the ALDH2 enzyme behind it, who gets it, and its link to esophageal cancer risk.',
     h1: 'Red face when you drink: the alcohol flush reaction explained',
     dek: 'A hot, red face after a drink is not just embarrassing. In many people it is a sign of how the body handles alcohol, and it carries a documented health risk.',
     quickAnswer:
-      'A red, hot face after a drink is the alcohol flushing response, and it is predominantly caused by an inherited deficiency in the enzyme ALDH2 [[brooks]]. About 36% of East Asians (Japanese, Chinese and Koreans) show it, with nausea and a fast heartbeat, and an estimated 540 million people worldwide are ALDH2-deficient [[brooks]]. The review links the deficiency with a much higher risk of esophageal cancer from alcohol, and says doctors should counsel those patients to limit drinking [[brooks]]. Facial redness can also relate to skin conditions such as rosacea [[liuChen]].',
+      'A red, hot face after a drink is the alcohol flush reaction (also called the alcohol flushing response), and it is predominantly caused by an inherited deficiency in the enzyme ALDH2 [[brooks]]. About 36% of East Asians (Japanese, Chinese and Koreans) show it, with nausea and a fast heartbeat, and an estimated 540 million people worldwide are ALDH2-deficient [[brooks]]. The review links the deficiency with a much higher risk of esophageal cancer from alcohol, and says doctors should counsel those patients to limit drinking [[brooks]]. Facial redness can also relate to skin conditions such as rosacea [[liuChen]].',
     keywords: ['red face alcohol', 'red face from drinking', 'alcohol flush reaction', 'asian flush', 'alcohol flushing', 'why does my face go red when i drink'],
-    heroAlt: 'A face with a red flushed cheek beside a simple diagram of alcohol breaking down into acetaldehyde and acetate',
+    heroAlt:
+      'Alcohol flush reaction explained: alcohol breaks down to acetaldehyde, which builds up and reddens the face when the ALDH2 enzyme is weak, then to acetate. About 36% of East Asians flush, 540 million people are ALDH2-deficient, with a higher esophageal cancer risk if they drink',
+    heroImage: 'alcohol-flush-reaction-red-face-explained',
+    heroTitle: 'Why your face goes red when you drink',
     sections: [
       {
         id: 'what',
-        h2: 'What is happening in your body',
+        h2: 'What causes the alcohol flush reaction',
         blocks: [
           {
             t: 'p',
@@ -633,13 +639,17 @@ export const GOLDEN2_ARTICLES: Article[] = [
       },
     ],
     faqs: [
+      {
+        q: 'What is alcohol flush syndrome, and why do I get red cheeks when I drink?',
+        a: 'Alcohol flush syndrome is another name for the alcohol flushing response: a red, warm face and cheeks after a drink, often with nausea or a fast heartbeat. It is commonly caused by an inherited ALDH2 enzyme deficiency. Rosacea can also cause facial redness, so if it happens without alcohol, ask a doctor.',
+      },
       { q: 'Why does my face turn red when I drink alcohol?', a: 'Often because of an inherited deficiency in the ALDH2 enzyme, which lets acetaldehyde build up. This is the alcohol flushing response, which also causes nausea and a fast heartbeat.' },
       { q: 'What is Asian flush?', a: 'A common name for the alcohol flushing response, seen in about 36% of East Asians in one review. It is predominantly due to an inherited ALDH2 deficiency.' },
       { q: 'Is alcohol flush dangerous?', a: 'A review links ALDH2 deficiency with a much higher risk of esophageal cancer from alcohol and recommends doctors counsel patients to limit drinking. It is not just a cosmetic effect.' },
       { q: 'Can you build tolerance to alcohol flush?', a: 'The review does not discuss building tolerance. Its recommendation is that affected people limit alcohol to reduce cancer risk. Ask your doctor.' },
       { q: 'Can rosacea cause a red face with alcohol?', a: 'Alcohol is associated with rosacea in cohort studies, though a 2023 review calls the link controversial. If redness is persistent, ask a doctor or dermatologist.' },
     ],
-    related: ['alcohol-face', 'benefits-of-quitting-alcohol', 'what-happens-when-you-stop-drinking-alcohol'],
+    related: ['alcohol-face', 'benefits-of-quitting-alcohol', 'what-happens-when-you-stop-drinking-alcohol', 'does-alcohol-cause-cancer'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter and daily check-in', title: 'Count your alcohol-free days', caption: 'A daily count shows the pattern. Example data.' },
       { file: 'benefits', alt: 'Sober Girl screen listing the app features', title: 'What the app tracks', caption: 'Days, money saved, craving SOS and a private journal. Example data.' },

@@ -80,8 +80,8 @@ export const SG_ARTICLE_CSS = `
 .sga-sobcalc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;margin:8px 0 24px}
 .sga-sobcalc-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
 .sga-sobcalc label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
-.sga-sobcalc input{font:inherit;font-size:17px;padding:11px 14px;border:2px solid var(--plum-tint);border-radius:12px;width:100%;background:var(--petal);color:var(--ink)}
-.sga-sobcalc input:focus{outline:none;border-color:var(--plum)}
+.sga-sobcalc input,.sga-sobcalc select{font:inherit;font-size:17px;padding:11px 14px;border:2px solid var(--plum-tint);border-radius:12px;width:100%;background:var(--petal);color:var(--ink)}
+.sga-sobcalc input:focus,.sga-sobcalc select:focus{outline:none;border-color:var(--plum)}
 .sga-big{text-align:center;background:linear-gradient(135deg,var(--plum) 0%,#8B3A6E 100%);color:#fff;border-radius:20px;padding:26px 16px;margin-top:20px}
 .sga-big b{display:block;font-family:'Fraunces',serif;font-size:clamp(54px,12vw,88px);line-height:1;letter-spacing:-2px}
 .sga-big span{font-size:15px;opacity:.85}
@@ -125,7 +125,7 @@ export const SG_ARTICLE_CSS = `
 @media (max-width:700px){
   .sga-sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:1px solid var(--line);padding:10px 16px;box-shadow:0 -6px 20px rgba(90,42,76,.10)}
   .sga-sticky span{font-size:14px;font-weight:700;color:var(--plum);line-height:1.3}
-  .sga-sticky .sga-btn{padding:9px 18px;font-size:14px;white-space:nowrap}
+  .sga-sticky .sga-btn{padding:9px 16px;font-size:14px;white-space:nowrap}
   .sga-foot{padding-bottom:84px}
 }
 .sga-figure{margin:26px 0 14px}

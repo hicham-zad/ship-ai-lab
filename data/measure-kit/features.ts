@@ -39,7 +39,7 @@ export const FEATURES: Feature[] = [
     metaTitle: 'Ruler App: On-Screen Ruler in cm, mm & Inches',
     metaDescription:
       'A free ruler app with cm, mm and 1/16-inch scales and two draggable handles. Calibrate it with a bank card for real-size accuracy. No account, no ads.',
-    keywords: ['ruler app', 'on-screen ruler', 'ruler on phone screen', 'inch ruler app', 'cm ruler app', 'mm ruler', 'real size ruler', 'free ruler app'],
+    keywords: ['ruler app', 'inch ruler app', 'cm ruler app', 'free ruler app', 'ruler app for android'],
     h1: ['A ruler app that measures', 'in real size.'],
     lede:
       'Lay a small object on your screen, drag two handles to its edges and read the length in centimetres and inches at the same time. The ruler is free, has no limits and works offline.',
@@ -237,7 +237,7 @@ export const FEATURES: Feature[] = [
     metaTitle: 'Protractor App: Measure Any Angle on Your Phone',
     metaDescription:
       'A free protractor app with two draggable arms, live angle and reflex angle readout, quick 45°, 90° and 135° presets and haptic ticks. No account needed.',
-    keywords: ['protractor app', 'angle measure app', 'angle finder app', 'digital protractor', 'online protractor', 'measure angle with phone', 'free protractor app'],
+    keywords: ['protractor app', 'angle measure app', 'angle finder app', 'digital protractor', 'measure angle with phone', 'free protractor app'],
     h1: ['A protractor app you', 'drag with two fingers.'],
     lede:
       'Place a small object at the centre of the dial and drag both arms to its sides. The angle and the reflex angle appear instantly, and the arms nudge to whole degrees so the number stays clean.',

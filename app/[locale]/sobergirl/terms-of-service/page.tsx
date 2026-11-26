@@ -3,14 +3,14 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Sober Girl',
+  title: 'Terms of Service | Sober Girl Sobriety Tracker',
   description:
     'Terms of Service for the Sober Girl app. Read the terms and conditions governing use of the Sober Girl sobriety app.',
   alternates: {
     canonical: 'https://shipailab.com/sobergirl/terms-of-service',
   },
   openGraph: {
-    title: 'Terms of Service | Sober Girl',
+    title: 'Terms of Service | Sober Girl Sobriety Tracker',
     description:
       'Terms of Service for the Sober Girl app. Read the terms and conditions governing your use.',
     url: 'https://shipailab.com/sobergirl/terms-of-service',

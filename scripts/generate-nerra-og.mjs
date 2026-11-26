@@ -24,6 +24,8 @@ const SHORT = {
   'how-to-inject-wegovy': 'How to inject Wegovy, step by step',
   'best-glp-1-tracker-apps': 'Best GLP-1 tracker apps for iPhone',
   'shotsy-alternative': 'Shotsy alternatives compared',
+  'shotsy-app-cost': 'Is Shotsy free? What it costs',
+  'wegovy-app': 'Wegovy app: WeGoTogether vs trackers',
   'glp-1-side-effects': 'GLP-1 side effects vs placebo',
   'glp-1-hair-loss': 'GLP-1 hair loss: what the labels say',
   'wegovy-pill': 'Wegovy pill: how to take it',

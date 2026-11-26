@@ -4,6 +4,7 @@
 // Inline links use [text](/path) or [text](https://...).
 
 import type { FigureName } from './figures';
+import { GUIDES_OVERVIEW } from './guides-overview';
 import { GUIDES_RECEIVING } from './guides-receiving';
 import { SRC } from './sources';
 
@@ -344,7 +345,7 @@ export const GUIDES: Guide[] = [
       'Tokeny i certyfikaty działają równolegle. Token ma zakres uprawnień ustalony przy jego wygenerowaniu i jest ważny do czasu unieważnienia.',
       'Certyfikat KSeF jest docelową metodą. Certyfikat typu 2 jest też potrzebny do kodu QR na fakturach offline.',
     ],
-    keywords: ['token ksef', 'certyfikat ksef', 'token ksef 2027', 'logowanie ksef', 'certyfikat ksef typu 2', 'aplikacja podatnika ksef'],
+    keywords: ['token ksef', 'certyfikat ksef', 'token ksef 2027', 'logowanie ksef', 'certyfikat ksef typu 2'],
     published: '2026-10-15',
     updated: '2026-10-15',
     sections: [
@@ -423,6 +424,7 @@ export const GUIDES: Guide[] = [
     related: ['certyfikat-ksef', 'ksef-od-kiedy', 'ksef-tryb-offline'],
   },
   ...GUIDES_RECEIVING,
+  ...GUIDES_OVERVIEW,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);

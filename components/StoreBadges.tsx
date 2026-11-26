@@ -2,11 +2,16 @@
 
 import { useEffect, useState } from 'react';
 
-type Lang = 'en' | 'fr' | 'pl';
+type Lang = 'en' | 'fr' | 'pl' | 'de' | 'es' | 'it' | 'nl' | 'pt';
 
 const T: Record<Lang, { play: string; app: string; soonSmall: string; soonBig: string; playAria: string; appAria: string }> = {
   en: { play: 'GET IT ON', app: 'DOWNLOAD ON THE', soonSmall: 'COMING SOON', soonBig: 'Stay tuned', playAria: 'Get it on Google Play', appAria: 'Download on the App Store' },
   fr: { play: 'DISPONIBLE SUR', app: 'TÉLÉCHARGER SUR', soonSmall: 'BIENTÔT', soonBig: 'Disponible bientôt', playAria: 'Disponible sur Google Play', appAria: "Télécharger sur l'App Store" },
+  de: { play: 'JETZT BEI', app: 'LADEN IM', soonSmall: 'BALD', soonBig: 'Bald verfügbar', playAria: 'Jetzt bei Google Play', appAria: 'Laden im App Store' },
+  es: { play: 'DISPONIBLE EN', app: 'DESCARGAR EN EL', soonSmall: 'PRÓXIMAMENTE', soonBig: 'Muy pronto', playAria: 'Disponible en Google Play', appAria: 'Descargar en el App Store' },
+  it: { play: 'DISPONIBILE SU', app: 'SCARICA SU', soonSmall: 'IN ARRIVO', soonBig: 'A breve', playAria: 'Disponibile su Google Play', appAria: "Scarica su App Store" },
+  nl: { play: 'ONTDEK HET OP', app: 'DOWNLOAD IN DE', soonSmall: 'BINNENKORT', soonBig: 'Bijna beschikbaar', playAria: 'Ontdek het op Google Play', appAria: 'Download in de App Store' },
+  pt: { play: 'DISPONÍVEL NO', app: 'BAIXAR NA', soonSmall: 'EM BREVE', soonBig: 'Disponível em breve', playAria: 'Disponível no Google Play', appAria: 'Baixar na App Store' },
   pl: { play: 'DOSTĘPNE W', app: 'POBIERZ W', soonSmall: 'WKRÓTCE', soonBig: 'Już niedługo', playAria: 'Dostępne w Google Play', appAria: 'Pobierz w App Store' },
 };
 

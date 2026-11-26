@@ -1,9 +1,14 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import StoreBadges from '@/components/StoreBadges';
 import { PcosShellBare } from '@/components/PcosLegal';
-import { FEATURES, PCOS_BASE, PCOS_FEATURES_UPDATED, SAMPLE_NOTE, type Feature, type Section, type Shot } from '@/data/pcos/features';
+import { PCOS_APP_LD, PCOS_AUTHOR, PCOS_AUTHOR_LD, PCOS_BASE, PCOS_PLAY_URL, PCOS_FEATURES_UPDATED, SAMPLE_NOTE, pcosDate, type Feature, type Section, type Shot } from '@/data/pcos/features';
 import { pcosStyles } from '@/app/[locale]/pcos/pcos-styles';
+import { pcosCard } from '@/data/pcos/guides';
+import { PCOS_ANSWERS } from '@/data/pcos/answers';
+import { PCOS_INFO_IMAGES, pcosInfoUrl } from '@/data/pcos/info-images';
+import { PcosTool } from './Calculators';
 import CycleBars from './CycleBars';
 import Reveal from './Reveal';
 import ScoreCard, { type ScoreData } from './ScoreCard';
@@ -115,8 +120,24 @@ function SectionBlock({ s }: { s: Section; f?: Feature }) {
 
 export default function FeaturePage({ f }: { f: Feature }) {
   const url = `${PCOS_BASE}/${f.slug}`;
-  const related = f.related.map((slug) => FEATURES.find((x) => x.slug === slug)).filter(Boolean) as Feature[];
+  const related = f.related.map(pcosCard).filter(Boolean) as { slug: string; name: string; short: string }[];
+  const ans = PCOS_ANSWERS[f.slug];
+  const info = PCOS_INFO_IMAGES[f.slug];
+  const modified = ans?.updated ?? PCOS_FEATURES_UPDATED;
   const ld = [
+    PCOS_APP_LD,
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: f.metaTitle,
+      description: f.metaDescription,
+      url,
+      dateModified: modified,
+      image: info
+        ? [{ '@type': 'ImageObject', url: pcosInfoUrl(info.file), width: 1200, height: 900, caption: info.caption }, `https://shipailab.com/pcos/og/${f.slug}.png`]
+        : `https://shipailab.com/pcos/og/${f.slug}.png`,
+      author: PCOS_AUTHOR_LD,
+    },
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -142,7 +163,14 @@ export default function FeaturePage({ f }: { f: Feature }) {
             <div className="pcx-crumbs"><Link href="/pcos">PCOS &amp; Endo Tracker</Link> / {f.name}</div>
             <h1 className="pcx-h1">{f.h1[0]}<em>{f.h1[1]}</em></h1>
             <p className="pcx-lede">{f.lede}</p>
-            <div className="pcx-tags">
+            {ans && (
+              <div className="pcx-answer">
+                <b>{ans.q}</b>
+                {ans.a}
+              </div>
+            )}
+            <StoreBadges playUrl={PCOS_PLAY_URL} />
+            <div className="pcx-tags" style={{ marginTop: 18 }}>
               <span className={`pcx-tag ${f.tier === 'Free' ? 'free' : f.tier === 'Premium' ? 'premium' : ''}`}>{f.tier}</span>
               {f.tags.map((t) => (
                 <span key={t} className="pcx-tag">{t}</span>
@@ -152,6 +180,27 @@ export default function FeaturePage({ f }: { f: Feature }) {
           <PhoneStack shots={f.hero} priority />
         </div>
       </section>
+
+      {info && (
+        <section className="pcx-sec">
+          <div className="pcx-sec-inner">
+            <figure className="pcx-figure" style={{ margin: '0 auto' }}>
+              <Image src={`/pcos/info/${info.file}`} alt={info.alt} width={1200} height={900} sizes="(max-width: 760px) 100vw, 720px" />
+              <figcaption>{info.caption}</figcaption>
+            </figure>
+          </div>
+        </section>
+      )}
+
+      {f.tool && (
+        <section className="pcx-sec alt">
+          <div className="pcx-sec-inner">
+            <h2 className="pcx-h2">How late is my period? Check it here</h2>
+            <p className="pcx-p">The same stages the app uses, worked out from the date your last period started.</p>
+            <PcosTool kind={f.tool} />
+          </div>
+        </section>
+      )}
 
       {f.sections.map((s, i) => (
         <section key={s.h2} className={`pcx-sec${i % 2 ? ' alt' : ''}`}>
@@ -201,7 +250,7 @@ export default function FeaturePage({ f }: { f: Feature }) {
             {f.faq.map((x) => (
               <details key={x.q}><summary>{x.q}</summary><p>{x.a}</p></details>
             ))}
-            <p className="pcx-sample">{SAMPLE_NOTE} Not a medical device. Updated {new Date(PCOS_FEATURES_UPDATED).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}.</p>
+            <p className="pcx-sample">{SAMPLE_NOTE} Not a medical device. By {PCOS_AUTHOR.name}. Updated <time dateTime={modified}>{pcosDate(modified)}</time>.</p>
           </Reveal>
         </div>
       </section>

@@ -12,7 +12,7 @@ const URL = `${SG_BASE}/guides`;
 export const metadata: Metadata = {
   title: 'Sober Girl Guides: Tools, Apps, Cravings, Milestones',
   description:
-    'Every Sober Girl guide in one place: free sobriety tools, app comparisons, help with cravings, and sourced explainers on sober curious, gray area drinking and more.',
+    'Every Sober Girl guide in one place: free sobriety tools, app comparisons, help with cravings, and sourced guides on sober curious and gray area drinking.',
   alternates: { canonical: URL },
   openGraph: {
     title: 'Sober Girl Guides',

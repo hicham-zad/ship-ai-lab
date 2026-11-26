@@ -4,14 +4,17 @@ import { BottomLinks, PCOS_EMAIL, PCOS_UPDATED, PcosContactCard, PcosShell, Sect
 export const metadata: Metadata = {
   title: 'Privacy Policy | PCOS & Endo Tracker',
   description:
-    'Privacy Policy for PCOS & Endo Tracker. Your symptoms, cycle, food and notes stay on your device.',
+    'Privacy Policy for PCOS & Endo Tracker. Your symptoms, cycle, food and notes stay on your device: no account, no tracking, and what the app never collects.',
   alternates: { canonical: 'https://shipailab.com/pcos/privacy-policy' },
   openGraph: {
     title: 'Privacy Policy | PCOS & Endo Tracker',
     description: 'Your symptoms, cycle, food and notes stay on your device.',
     url: 'https://shipailab.com/pcos/privacy-policy',
+    siteName: 'PCOS & Endo Tracker',
     type: 'website',
+    images: [{ url: '/pcos/og/pcos.png', width: 1200, height: 630, alt: 'PCOS & Endo Tracker' }],
   },
+  twitter: { card: 'summary_large_image', title: 'Privacy Policy | PCOS & Endo Tracker', images: ['/pcos/og/pcos.png'] },
 };
 
 const toc = [
