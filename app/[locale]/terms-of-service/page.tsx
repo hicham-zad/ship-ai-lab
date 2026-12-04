@@ -33,7 +33,7 @@ export default function TermsOfService() {
         <div className="bg-white rounded-lg shadow-sm p-8 mb-6">
           <h1 className="text-4xl font-bold text-gray-900 mb-2">Terms of Service</h1>
           <p className="text-gray-600">Ship AI Solutions, LLC</p>
-          <p className="text-sm text-gray-500 mt-2">Last Updated: November 3, 2025</p>
+          <p className="text-sm text-gray-500 mt-2">Last Updated: December 1, 2026</p>
         </div>
 
         {/* Content */}
@@ -180,6 +180,20 @@ export default function TermsOfService() {
                 </p>
               </div>
             </div>
+          </section>
+
+          {/* Images (linked from the image metadata on our pages) */}
+          <section id="images">
+            <h2 className="text-2xl font-semibold text-gray-900 mb-4">Images, Screenshots and Charts</h2>
+            <p className="text-gray-700 leading-relaxed">
+              Images, app screenshots, charts and diagrams published on shipailab.com belong to Ship AI
+              Solutions, LLC or their credited owners. All rights are reserved. To ask for permission to
+              reuse one, email{' '}
+              <a href="mailto:contact@shipailab.com" className="text-blue-600 hover:underline">
+                contact@shipailab.com
+              </a>{' '}
+              with the address of the page and the image.
+            </p>
           </section>
 
           {/* User Responsibilities */}

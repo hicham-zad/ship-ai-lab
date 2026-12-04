@@ -298,13 +298,14 @@ export default function SoberGirlPrivacyPolicy() {
         <div className="sg-legal-body">
           <div className="sg-legal-meta">
             <span className="sg-legal-company">Ship AI Solutions, LLC — Sober Girl</span>
-            <span className="sg-legal-date">Last Updated: September 19, 2026</span>
+            <span className="sg-legal-date">Last Updated: December 2, 2026</span>
           </div>
 
           {/* KEY PROMISE */}
           <div className="sg-legal-highlight">
             🌸 Your sobriety journey is yours. Your journal entries, streak, and personal reasons
             are stored only on your device and are never sent to our servers or shared with anyone.
+            We only receive anonymous usage events (see Section 2).
           </div>
 
           {/* TOC */}
@@ -362,8 +363,22 @@ export default function SoberGirlPrivacyPolicy() {
             <h3 className="sg-legal-h3">What may be collected automatically</h3>
             <p className="sg-legal-p">
               Crash reports and diagnostic data may be collected anonymously by Apple through
-              iOS system tools (if you have opted in to sharing analytics with Apple). We do not
-              independently collect crash data or usage analytics.
+              iOS system tools (if you have opted in to sharing analytics with Apple).
+            </p>
+            <p className="sg-legal-p">
+              To understand how the App is used (for example, where new users stop during
+              onboarding), the App sends anonymous usage events to PostHog. Each event contains:
+            </p>
+            <ul className="sg-legal-ul">
+              <li>The event name, such as &ldquo;screen viewed&rdquo;, &ldquo;onboarding completed&rdquo;, &ldquo;check-in done&rdquo; or &ldquo;purchase started&rdquo;</li>
+              <li>Simple counts or choices, such as the onboarding step number or which plan you picked</li>
+              <li>A random ID created on your device when you install the App (not your name, email, Apple ID or advertising ID)</li>
+              <li>Your platform (iOS or Android), the App version and the time of the event</li>
+            </ul>
+            <p className="sg-legal-p">
+              These events never include anything you type, such as journal entries, notes or your
+              personal reasons. The random ID is not linked to your identity, and we do not use it
+              for advertising or to track you across other apps or websites.
             </p>
           </div>
 
@@ -380,6 +395,7 @@ export default function SoberGirlPrivacyPolicy() {
               <li>Milestone unlock history</li>
               <li>Tree growth state</li>
               <li>Reminder time preference</li>
+              <li>Drink log and alcohol-free day calendar</li>
               <li>Subscription status (cached locally from RevenueCat)</li>
             </ul>
             <p className="sg-legal-p">
@@ -390,12 +406,13 @@ export default function SoberGirlPrivacyPolicy() {
           <div className="sg-legal-section" id="section-4">
             <h2 className="sg-legal-h2">4. How We Use Your Data</h2>
             <p className="sg-legal-p">
-              Because we do not collect your personal or sobriety data, our use of data is limited to:
+              Because we do not collect your personal data, our use of data is limited to:
             </p>
             <ul className="sg-legal-ul">
               <li>Processing your in-app subscription through RevenueCat and Apple</li>
               <li>Responding to support emails you initiate</li>
               <li>Improving the App based on anonymised crash or performance data shared by Apple</li>
+              <li>Improving the App based on the anonymous usage events described in Section 2</li>
             </ul>
           </div>
 
@@ -409,6 +426,17 @@ export default function SoberGirlPrivacyPolicy() {
               not receive your name, email, or sobriety data. See RevenueCat&apos;s Privacy Policy at{' '}
               <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--plum)', fontWeight: 700 }}>
                 revenuecat.com/privacy
+              </a>.
+            </p>
+
+            <h3 className="sg-legal-h3">PostHog</h3>
+            <p className="sg-legal-p">
+              Sober Girl uses PostHog (servers in the United States) for the anonymous usage
+              analytics described in Section 2. PostHog receives only those events and the random
+              install ID, never your journal, reasons or anything you type. See PostHog&apos;s
+              Privacy Policy at{' '}
+              <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--plum)', fontWeight: 700 }}>
+                posthog.com/privacy
               </a>.
             </p>
 

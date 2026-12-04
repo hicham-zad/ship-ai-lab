@@ -1,5 +1,5 @@
 // Builds data/examen-civique/official-qa.json: every official knowledge question (CSP, CR and naturalisation lists) once, with our answer and
-// explanation, for the per-question pages (/fr/examen-civique/question/[slug]) and the two "questions et réponses" hubs.
+// explanation, for the "questions et réponses" hubs and the theme quizzes.
 // Question text is verbatim from the ministry lists (via the app bank ~/Desktop/examen-civique/content); identical questions
 // that appear on both lists are merged and tagged with both. Answers and explanations are ours.
 // Usage: node scripts/build-examen-official-qa.mjs

@@ -34,10 +34,7 @@ const features = [
 const guideLinks: [string, string, string][] = [
   ['/nerra/glp-1-injection-site-rotation', 'Injection site planner', 'Where to inject and a free 12-week rotation plan you can print.'],
   ['/nerra/glp-1-missed-dose', 'Missed dose checker', 'What each label says if you miss a weekly dose.'],
-  ['/nerra/tirzepatide-dose-chart', 'Tirzepatide dose chart', 'Mounjaro and Zepbound label doses, cited.'],
   ['/nerra/semaglutide-dose-chart', 'Semaglutide dose chart', 'Ozempic label doses and timing rules.'],
-  ['/nerra/wegovy-dosing-schedule', 'Wegovy dosing schedule', 'Injection and tablet schedules from the label.'],
-  ['/nerra/nerra-app', 'About Nerra', 'Facts, price model and what Nerra will never do.'],
 ];
 
 const shots: [string, string, string, string][] = [

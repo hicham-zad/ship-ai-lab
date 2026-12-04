@@ -128,7 +128,7 @@ export const WEIGHT_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'For the wider picture, see [alcohol and weight](/sobergirl/alcohol-and-weight) and [alcohol belly and bloating](/sobergirl/alcohol-belly-and-bloating).',
+            x: 'For the wider picture, see [alcohol and weight](/sobergirl/alcohol-and-weight) and alcohol belly and bloating.',
           },
         ],
       },
@@ -156,7 +156,7 @@ export const WEIGHT_ARTICLES: Article[] = [
       { q: 'Why am I not losing weight after quitting alcohol?', a: 'Common reasons are that some of the calories came back as food or sugary drinks, that you were a light drinker with little to lose, or that it is still early: by the Lancet model, only about half the eventual change arrives in the first year.' },
       { q: 'Is this calculator accurate?', a: 'It gives a sense of scale, not a forecast. Calories per drink are NIAAA averages, and the weight rule was worked out for an average adult with overweight. Your body, activity and what you eat instead change the result.' },
     ],
-    related: ['alcohol-and-weight', 'alcohol-belly-and-bloating', 'is-a-bottle-of-wine-a-day-too-much', 'how-much-alcohol-is-too-much-for-women', '30-days-no-alcohol-before-and-after', 'alcohol-and-diabetes'],
+    related: ['alcohol-and-weight', 'is-a-bottle-of-wine-a-day-too-much', 'how-much-alcohol-is-too-much-for-women',],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter, money saved and a daily check-in', title: 'Days and money saved', caption: 'Count the days and the money while the scale catches up. Example data.' },
       { file: 'benefits', alt: 'Sober Girl screen listing what the app tracks: day counter, money saved, craving SOS and private journal', title: 'What Sober Girl tracks', caption: 'What the app tracks for you. Example data.' },

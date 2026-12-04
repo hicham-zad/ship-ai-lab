@@ -53,12 +53,12 @@ export const CHALLENGE_ARTICLES: Article[] = [
           { t: 'h3', x: 'Week 2: get through the dip' },
           {
             t: 'p',
-            x: 'The novelty wears off around now. Shorten your horizon to today. Write down what you have noticed so far, even small things, such as fewer anxious mornings. See [2 weeks sober](/sobergirl/2-weeks-sober).',
+            x: 'The novelty wears off around now. Shorten your horizon to today. Write down what you have noticed so far, even small things, such as fewer anxious mornings. See 2 weeks sober.',
           },
           { t: 'h3', x: 'Week 3: test it' },
           {
             t: 'p',
-            x: 'If you have avoided a social event, try one with a plan: your own drink, a line ready, a time to leave. Our list of [what to do instead of drinking](/sobergirl/what-to-do-instead-of-drinking) has ideas for evenings.',
+            x: 'If you have avoided a social event, try one with a plan: your own drink, a line ready, a time to leave. Our list of what to do instead of drinking has ideas for evenings.',
           },
           { t: 'h3', x: 'Week 4: decide what comes next' },
           {
@@ -102,7 +102,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
       { q: 'What if I drink during the challenge?', a: 'Carry on. One drink does not cancel the rest of the month. Note what led to it and plan for that situation next time.' },
       { q: 'How do I track a 30-day challenge?', a: 'Print the calendar on this page, or use a tracker app. Sober Girl counts your days and money saved and unlocks a badge at 30 days.' },
     ],
-    related: ['30-days-sober', 'sobriety-calendar', 'dry-january-guide', '21-days-without-alcohol'],
+    related: ['30-days-sober', 'sobriety-calendar', 'dry-february'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a day counter and money saved, used to track a 30-day challenge', title: 'Track your 30 days', caption: 'Count the days and the money saved. Example data.' },
       { file: 'milestones', alt: 'Sober Girl milestone badges at 1, 3, 7, 14 and 30 days', title: 'Five badges in a month', caption: 'Five badges unlock during a 30-day challenge. Example data.' },
@@ -191,7 +191,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Dry January is the original and the most studied: it is run by Alcohol Change UK, which reports that seven in ten participants were still drinking less riskily six months later [[acukAbout]]. February has two advantages. It is shorter, and it comes after the January social calendar has quietened down. If January was not the right time, February is not second best. See our [Dry January guide](/sobergirl/dry-january-guide) for the January version.',
+            x: 'Dry January is the original and the most studied: it is run by Alcohol Change UK, which reports that seven in ten participants were still drinking less riskily six months later [[acukAbout]]. February has two advantages. It is shorter, and it comes after the January social calendar has quietened down. If January was not the right time, February is not second best. See our Dry January guide for the January version.',
           },
         ],
       },
@@ -202,206 +202,10 @@ export const CHALLENGE_ARTICLES: Article[] = [
       { q: 'Is Dry February easier than Dry January?', a: 'It is shorter, with 28 days in 2027, and comes after the holiday season. Valentine’s Day is the main social test.' },
       { q: 'What are the benefits of Dry February?', a: 'A month off has measurable effects: in a BMJ Open study, insulin resistance, blood pressure and weight fell after a month without alcohol. Results vary between people.' },
     ],
-    related: ['dry-january-guide', '30-day-no-alcohol-challenge', 'alcohol-free-for-lent'],
+    related: ['30-day-no-alcohol-challenge', 'sober-september', 'sobriety-calendar'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen tracking a 28-day alcohol-free month with money saved', title: 'Track Dry February', caption: 'Count your 28 days and what you saved. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with breathing and a timer', title: 'Craving SOS', caption: 'For the hard evenings: a breath, a timer and your reason. Example data.' },
-    ],
-  }),
-
-  /* ------------------------------------------------------------------ Lent */
-  page({
-    slug: 'alcohol-free-for-lent',
-    metaTitle: 'Giving Up Alcohol for Lent 2027: Dates, Sundays and a Plan',
-    metaDescription:
-      'Giving up alcohol for Lent 2027: Ash Wednesday is 10 February, Easter Sunday 28 March. Whether Sundays count, how to plan 40 or 46 days, what to expect.',
-    h1: 'Giving up alcohol for Lent 2027',
-    dek: 'Lent is one of the oldest reasons people take a break from drinking. Here are the 2027 dates, the Sunday question, and a plan for six and a half weeks.',
-    quickAnswer:
-      'In 2027, Lent runs from Ash Wednesday, 10 February, to Holy Saturday, 27 March, the day before Easter Sunday (28 March), in Western churches. That is 46 days, or 40 if you take the six Sundays off, as many people who give something up for Lent do. Either way it is longer than a month, the best-studied break: in a BMJ Open study, a month without alcohol lowered insulin resistance by 25.9% and systolic blood pressure by 6.6% [[bmj]]. If you drink heavily, speak to a doctor before you stop.',
-    keywords: ['giving up alcohol for lent', 'alcohol free lent', 'lent no alcohol', 'giving up drinking for lent', 'lent 2027', 'do sundays count in lent alcohol'],
-    heroAlt: 'A simple cross of ash beside a calendar from February to an Easter flower in March',
-    sections: [
-      safety,
-      {
-        id: 'dates',
-        h2: 'Lent 2027 dates',
-        blocks: [
-          {
-            t: 'table',
-            caption: 'Western (Catholic and Protestant) calendar. Orthodox Lent follows a different date for Easter.',
-            head: ['', 'Lent 2027'],
-            rows: [
-              ['Starts', 'Ash Wednesday, 10 February 2027'],
-              ['Ends', 'Holy Saturday, 27 March 2027. Easter Sunday is 28 March'],
-              ['Length including Sundays', '46 days'],
-              ['Length without Sundays', '40 days'],
-              ['Overlaps', '19 days of Dry February (10 to 28 February)'],
-            ],
-          },
-          figure(
-            'alcohol-free-for-lent-calendar',
-            'Calendar from Ash Wednesday 10 February 2027 to Holy Saturday 27 March 2027, with the six Sundays shaded and Easter marked',
-            'Lent 2027 calendar',
-            'Lent 2027: 46 days from Ash Wednesday to the day before Easter, with the six Sundays shaded.',
-            1200,
-            760,
-          ),
-        ],
-      },
-      {
-        id: 'sundays',
-        h2: 'Do Sundays count?',
-        blocks: [
-          {
-            t: 'p',
-            x: 'This is the question everyone asks. The 40 days of Lent traditionally leave out Sundays, which is how 46 calendar days become 40. Many people who give something up treat Sundays as a day off from it. Others keep going straight through. There is no wrong answer, but decide before Ash Wednesday.',
-          },
-          {
-            t: 'p',
-            x: 'If your reason for giving up alcohol is your health rather than your faith, going straight through is simpler: one unbroken run of 46 days, and a clean count. If it is about practice and community, follow what your church or tradition does.',
-          },
-        ],
-      },
-      {
-        id: 'plan',
-        h2: 'A plan for six and a half weeks',
-        blocks: [
-          {
-            t: 'ul',
-            items: [
-              '**Before Ash Wednesday:** clear the house, choose the drink that replaces alcohol, and decide about Sundays.',
-              '**Weeks 1 and 2:** treat it like any first fortnight. Plan evenings and weekends. See [1 week sober](/sobergirl/1-week-sober).',
-              '**Around day 30:** you will pass the one-month mark, the best-studied milestone. See [30 days sober](/sobergirl/30-days-sober).',
-              '**Holy Week:** the last week has its own social calendar. Plan Easter Sunday itself, especially if wine is usually on the table.',
-              '**After Easter:** decide whether to carry on. Many people find the end of a fast is a good moment to keep going rather than go back.',
-            ],
-          },
-        ],
-      },
-      {
-        id: 'why',
-        h2: 'Why Lent can be easier than a resolution',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Lent has a clear start and end, a reason bigger than willpower for many people, and others doing something similar at the same time. That shared structure is a lot like what makes organised challenges such as Dry January work: Alcohol Change UK reports that most participants were still drinking less riskily six months later [[acukAbout]].',
-          },
-        ],
-      },
-    ],
-    faqs: [
-      { q: 'When is Lent 2027?', a: 'In Western churches, from Ash Wednesday, 10 February 2027, to Holy Saturday, 27 March 2027. Easter Sunday is 28 March.' },
-      { q: 'How many days is Lent without alcohol?', a: '46 calendar days, or 40 if you take the six Sundays off.' },
-      { q: 'Can I drink on Sundays during Lent?', a: 'Many people treat Sundays as a break from what they have given up, because the 40 days of Lent traditionally exclude Sundays. Others go straight through. Decide before you start.' },
-      { q: 'Is giving up alcohol for Lent good for you?', a: 'A month without alcohol has measurable effects in research, including lower insulin resistance and blood pressure. Lent is longer than a month.' },
-    ],
-    related: ['dry-february', '30-day-no-alcohol-challenge', 'what-to-do-instead-of-drinking'],
-    shots: [
-      { file: 'home', alt: 'Sober Girl home screen with a day counter for a Lent alcohol fast', title: 'Count Lent', caption: 'Count the days from Ash Wednesday. Example data.' },
-      { file: 'tree', alt: 'Sober Girl tree growing through its stages over six weeks', title: 'Your tree over Lent', caption: 'By Easter your tree reaches the Budding stage. Example data.' },
-    ],
-  }),
-
-  /* ------------------------------------------------------------------ Dry July */
-  page({
-    slug: 'dry-july',
-    metaTitle: 'Dry July 2027: What It Is, Dates and How to Do It',
-    metaDescription:
-      'Dry July 2027 runs 1 to 31 July. Where the Australian challenge came from, what it raises money for, a plan for a month off, and a free calendar.',
-    h1: 'Dry July 2027: how to do it',
-    dek: 'Dry July started in Australia in 2008 and now runs in New Zealand too. Here is the history, the 2027 dates and a plan, whether July is winter or summer where you are.',
-    quickAnswer:
-      'Dry July is a month without alcohol in July that raises money for cancer services. It began in Australia in 2008, when three friends gave up alcohol for a month to raise money for their local hospital; the first year raised over $250,000, it expanded to New Zealand in 2012, and the foundation says it has raised more than $90 million [[dryJulyWiki]]. In 2027 it runs from Thursday 1 to Saturday 31 July. A month off is the best-studied break: one study found falls in insulin resistance, blood pressure and weight [[bmj]].',
-    keywords: ['dry july', 'dry july 2027', 'dry july challenge', 'dry july australia', 'dry july nz', 'alcohol free july'],
-    heroAlt: 'A July 2027 calendar under a winter sun with a bloom on the last day',
-    sections: [
-      safety,
-      {
-        id: 'what',
-        h2: 'Where Dry July came from',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Dry July started in Australia in 2008. Phil Grove, Brett Macdonald and Kenny McGilvary pledged to give up alcohol for a month to raise money for their local hospital. More than 1,000 people signed up in the first year and it raised over $250,000. It expanded to New Zealand in 2012 [[dryJulyWiki]].',
-          },
-          {
-            t: 'p',
-            x: 'Participants choose a cancer service to receive their donations, and the Dry July Foundation claimed in 2024 to have raised more than $90 million for people affected by cancer [[dryJulyWiki]]. These figures come from Wikipedia, a secondary source, because the foundation’s own site blocked our automated check. Check dryjuly.com for current figures.',
-          },
-        ],
-      },
-      {
-        id: 'dates',
-        h2: 'Dry July 2027 dates',
-        blocks: [
-          {
-            t: 'table',
-            head: ['', 'Dry July 2027'],
-            rows: [
-              ['Starts', 'Thursday 1 July 2027'],
-              ['Ends', 'Saturday 31 July 2027'],
-              ['Length', '31 days'],
-              ['Weekends', 'Five Saturdays'],
-              ['Season', 'Winter in Australia and New Zealand, summer in the northern hemisphere'],
-            ],
-          },
-          figure(
-            'dry-july-calendar',
-            'July 2027 calendar starting on Thursday 1 July and ending on Saturday 31 July, with weekends shaded',
-            'Dry July 2027 calendar',
-            'July 2027 has five Saturdays, so plan five weekends.',
-            1200,
-            760,
-          ),
-        ],
-      },
-      {
-        id: 'plan',
-        h2: 'A plan for 31 days',
-        blocks: [
-          { t: 'h3', x: 'If July is winter where you are' },
-          {
-            t: 'p',
-            x: 'Cold, dark evenings are when a warming drink feels most like a habit. Plan replacements you actually like, something hot after dinner, and one evening a week out of the house. Our [sleep after quitting alcohol](/sobergirl/sleep-after-quitting-alcohol) guide helps with the long nights.',
-          },
-          { t: 'h3', x: 'If July is summer where you are' },
-          {
-            t: 'p',
-            x: 'Barbecues, holidays and long light evenings are the test. Bring your own drinks to everything, have a line ready, and plan what you will do at the time you would usually have a drink outside. See [what to do instead of drinking](/sobergirl/what-to-do-instead-of-drinking).',
-          },
-          { t: 'h3', x: 'Either way' },
-          {
-            t: 'ul',
-            items: [
-              'Plan the first and last weekends especially. July 2027 starts on a Thursday, so the first weekend arrives on day three.',
-              'If you are fundraising, donate your weekly savings as you go.',
-              'Decide about August before 31 July.',
-            ],
-          },
-        ],
-      },
-      {
-        id: 'evidence',
-        h2: 'What a month off can do',
-        blocks: [
-          {
-            t: 'p',
-            x: 'In a BMJ Open study, 94 people who stopped drinking for a month saw insulin resistance fall 25.9%, systolic blood pressure 6.6% and weight 1.5% [[bmj]]. It was observational and excluded people with alcohol dependence. In a survey of Dry January participants, 86% said they saved money and 70% slept better [[acuk]].',
-          },
-        ],
-      },
-    ],
-    faqs: [
-      { q: 'When is Dry July 2027?', a: 'From Thursday 1 July to Saturday 31 July 2027: 31 days.' },
-      { q: 'Who started Dry July?', a: 'Three friends in Australia in 2008, who gave up alcohol for a month to raise money for their local hospital. It expanded to New Zealand in 2012.' },
-      { q: 'What does Dry July raise money for?', a: 'Cancer services. Participants choose a cancer organisation to receive their donations.' },
-      { q: 'Can I do Dry July outside Australia?', a: 'Yes. Anyone can take July off alcohol. The official fundraiser is focused on Australia and New Zealand.' },
-    ],
-    related: ['30-day-no-alcohol-challenge', 'sober-september', 'sober-october'],
-    shots: [
-      { file: 'home', alt: 'Sober Girl home screen tracking a month off alcohol with days and money saved', title: 'Track Dry July', caption: 'Count 31 days and the money saved. Example data.' },
-      { file: 'milestones', alt: 'Sober Girl milestone badges up to 30 days unlocked', title: 'Badges during July', caption: 'Five badges unlock by 31 July. Example data.' },
     ],
   }),
 
@@ -494,7 +298,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Sober September leads straight into Sober October, so you can turn one month into two. Sixty-one days takes you past the [60-day milestone](/sobergirl/60-days-sober), which is around the point habit research suggests new routines start to feel automatic, on average [[bpsHabit]]. See our [Sober October guide](/sobergirl/sober-october) for the second month.',
+            x: 'Sober September leads straight into Sober October, so you can turn one month into two. Sixty-one days takes you past the 60-day milestone, which is around the point habit research suggests new routines start to feel automatic, on average [[bpsHabit]]. See our Sober October guide for the second month.',
           },
         ],
       },
@@ -505,7 +309,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
       { q: 'What is the difference between Sober September and Sober October?', a: 'Only the month. Sober October is linked to Macmillan’s Go Sober for October fundraiser in the UK. You can do both back to back for 61 days.' },
       { q: 'What are the benefits of Sober September?', a: 'A month without alcohol has measurable effects in research, including lower insulin resistance and blood pressure, and many people report saving money and sleeping better.' },
     ],
-    related: ['sober-october', '30-day-no-alcohol-challenge', 'dry-july'],
+    related: ['30-day-no-alcohol-challenge', 'dry-february', 'sobriety-calendar'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen tracking a month without alcohol', title: 'Track Sober September', caption: 'Count your 30 days. Example data.' },
       { file: 'tree', alt: 'Sober Girl tree growing through stages over a month', title: 'Grow your tree', caption: 'By 30 September your tree reaches the Budding stage. Example data.' },
@@ -683,7 +487,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
               'A handwritten card. Often the thing people keep.',
             ],
           },
-          { t: 'p', x: 'For ideas by milestone and budget, and what to avoid, see our [sobriety gifts](/sobergirl/sobriety-gifts) guide.' },
+          { t: 'p', x: 'For ideas by milestone and budget, and what to avoid, see our sobriety gifts guide.' },
         ],
       },
     ],
@@ -697,7 +501,7 @@ export const CHALLENGE_ARTICLES: Article[] = [
       { q: 'What is a good gift for a sobriety anniversary?', a: 'An experience, something for their new routine, a handwritten card, or a coin if they are in a twelve-step group.' },
       { q: 'Which sobriety milestones are usually celebrated?', a: 'Many groups mark 24 hours, 30, 60 and 90 days, then each year. Sober Girl has badges at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days.' },
     ],
-    related: ['1-year-sober', '90-days-sober', 'sobriety-milestones', 'sobriety-quotes', 'sobriety-gifts'],
+    related: ['1-year-sober', '90-days-sober', 'sobriety-quotes',],
     shots: [
       { file: 'share', alt: 'Sober Girl milestone card reading Day 90 sober, ready to share', title: 'Shareable milestone card', caption: 'A milestone card you can save or share (Plus). Example data.' },
       { file: 'milestones', alt: 'Sober Girl milestone badges from 1 to 365 days', title: 'Nine milestones', caption: 'Nine milestones worth a message. Example data.' },

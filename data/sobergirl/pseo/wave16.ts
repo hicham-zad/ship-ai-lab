@@ -126,7 +126,7 @@ export const WAVE16_ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Mark the slip, write down what led to it, and tick the next day. Deleting the streak treats one drink as if it cancels everything. A record lets you look for a pattern, such as a Friday after work or a particular friend. That is the useful part of a tracker. There is more on this in [lapse vs relapse](/sobergirl/lapse-vs-relapse).',
+            x: 'Mark the slip, write down what led to it, and tick the next day. Deleting the streak treats one drink as if it cancels everything. A record lets you look for a pattern, such as a Friday after work or a particular friend. That is the useful part of a tracker. There is more on this in lapse vs relapse.',
           },
         ],
       },
@@ -141,7 +141,7 @@ export const WAVE16_ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'A web page is fine on the first day, but a month is long. Sober Girl is a free sobriety tracker that keeps your count, your money saved and your notes on your phone, with no account and no ads. The Craving SOS screen has a breathing circle and a 10-minute timer for the hard hour. If you want to compare other choices first, see the [best apps for Dry January](/sobergirl/dry-january-app).',
+            x: 'A web page is fine on the first day, but a month is long. Sober Girl is a free sobriety tracker that keeps your count, your money saved and your notes on your phone, with no account and no ads. The Craving SOS screen has a breathing circle and a 10-minute timer for the hard hour. If you want to compare other choices first, see the best apps for Dry January.',
           },
           { t: 'cta', title: 'Start your count on 1 January', x: 'Free on iPhone. Your data stays on your phone.' },
         ],
@@ -169,7 +169,7 @@ export const WAVE16_ARTICLES: Article[] = [
         a: 'Log it, note what led to it and carry on the next day. Alcohol Change UK reports that six months after the campaign, seven in ten participants were still drinking less riskily than before, so an imperfect month can still count.',
       },
     ],
-    related: ['dry-january-guide', 'dry-january-app', 'dry-february', 'sobriety-calendar', 'sobriety-calculator', 'lapse-vs-relapse', 'alcohol-free-days'],
+    related: [ 'dry-february', 'sobriety-calendar', 'sobriety-calculator', 'alcohol-free-days'],
     shots: [SHOT_HOME, SHOT_SOS],
   },
 ];

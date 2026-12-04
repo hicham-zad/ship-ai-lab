@@ -1,7 +1,4 @@
 import { MetadataRoute } from 'next';
-import locations from '@/data/locations';
-import { localizedSeoPages } from '@/data/localized-seo';
-import { gccCities } from '@/data/gcc-cities';
 import { FEATURES as PCOS_FEATURES } from '@/data/pcos/features';
 import { GUIDES as PCOS_GUIDES, PCOS_GUIDES_UPDATED } from '@/data/pcos/guides';
 import { PCOS_ANSWERS } from '@/data/pcos/answers';
@@ -11,15 +8,14 @@ import { TOOLS as MK_TOOLS } from '@/data/measure-kit/tools';
 import { FEATURES as EC_FEATURES } from '@/data/examen-civique/features';
 import { GUIDES as EC_GUIDES } from '@/data/examen-civique/guides';
 import { EC_INFO_IMAGES, infoUrl as ecInfoUrl } from '@/data/examen-civique/info-images';
-import { OFFICIAL_QA, QA_LISTS, QA_UPDATED, qaPath } from '@/data/examen-civique/official-qa';
+import { QA_LISTS, QA_UPDATED } from '@/data/examen-civique/official-qa';
 import { THEME_QUIZZES } from '@/data/examen-civique/theme-quizzes';
 import { ARTICLES as SOBERGIRL_ARTICLES } from '@/data/sobergirl/articles';
 import { articleUrl, updatedOf } from '@/data/sobergirl/config';
 import { DE_ARTICLES } from '@/data/sobergirl/de';
-import { routing } from '@/i18n/routing';
-import { generateLanguageAlternates, getLocalizedUrl } from '@/lib/seo';
+import { getLocalizedUrl } from '@/lib/seo';
 
-// Only canonical URLs belong here. English-only pages (legal, app pages, location pages)
+// Only canonical URLs belong here. English-only pages (legal, app pages)
 // also render under other locale prefixes, but those canonicalize to the English URL.
 // Sober Girl guides that get the higher priority (they carry the app's main search terms).
 const SOBERGIRL_TOP = ['best-sober-tracker-apps', 'sobriety-calculator'];
@@ -28,14 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://shipailab.com';
     const lastModified = new Date('2026-09-30');
 
-    // 1. Homepage — translated in every locale, with hreflang alternates
-    const homeRoutes = routing.locales.map((locale) => ({
-        url: getLocalizedUrl(locale),
-        lastModified,
-        changeFrequency: 'weekly' as const,
-        priority: 1.0,
-        alternates: { languages: generateLanguageAlternates(routing.locales) },
-    }));
+    // 1. Homepage (English only; the translated homepages redirect here)
+    const homeRoutes = [{ url: getLocalizedUrl('en'), lastModified, changeFrequency: 'weekly' as const, priority: 1.0 }];
 
     // 2. English-only pages
     const englishRoutes = [
@@ -52,26 +42,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: '/nerra/guides', priority: 0.8 },
         { path: '/nerra/glp-1-injection-site-rotation', priority: 0.8 },
         { path: '/nerra/zepbound-injection-sites', priority: 0.8 },
-        { path: '/nerra/mounjaro-injection-sites', priority: 0.8 },
         { path: '/nerra/ozempic-injection-sites', priority: 0.8 },
-        { path: '/nerra/tirzepatide-dose-chart', priority: 0.8 },
         { path: '/nerra/semaglutide-dose-chart', priority: 0.8 },
-        { path: '/nerra/wegovy-dosing-schedule', priority: 0.8 },
         { path: '/nerra/glp-1-missed-dose', priority: 0.8 },
-        { path: '/nerra/nerra-app', priority: 0.8 },
         { path: '/nerra/how-to-inject-ozempic', priority: 0.8 },
         { path: '/nerra/how-to-inject-wegovy', priority: 0.8 },
-        { path: '/nerra/best-glp-1-tracker-apps', priority: 0.8 },
         { path: '/nerra/shotsy-alternative', priority: 0.8 },
-        { path: '/nerra/glp-1-side-effects', priority: 0.8 },
-        { path: '/nerra/glp-1-hair-loss', priority: 0.8 },
         { path: '/nerra/wegovy-pill', priority: 0.8 },
-        { path: '/nerra/best-time-to-take-glp-1', priority: 0.8 },
-        { path: '/nerra/wegovy-vs-ozempic', priority: 0.8 },
-        { path: '/nerra/mounjaro-vs-ozempic', priority: 0.8 },
-        { path: '/nerra/semaglutide-vs-tirzepatide', priority: 0.8 },
-        { path: '/nerra/shotsy-app-cost', priority: 0.8 },
-        { path: '/nerra/wegovy-app', priority: 0.8 },
         { path: '/pcos', priority: 0.7, updated: '2026-11-10' },
         ...PCOS_FEATURES.map((f) => ({ path: `/pcos/${f.slug}`, priority: 0.8, updated: PCOS_ANSWERS[f.slug]?.updated ?? '2026-11-10', images: PCOS_INFO_IMAGES[f.slug] ? [pcosInfoUrl(PCOS_INFO_IMAGES[f.slug].file)] : undefined })),
         ...PCOS_GUIDES.map((g) => ({
@@ -101,7 +78,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ...EC_GUIDES.map((g) => ({ path: `/fr/examen-civique/${g.slug}`, priority: 0.9, updated: g.updated?.[0] ?? '2026-10-22', images: EC_INFO_IMAGES[g.id]?.map((im) => ecInfoUrl(im.file)) })),
         ...THEME_QUIZZES.map((t) => ({ path: `/fr/examen-civique/${t.slug}`, priority: 0.85, updated: QA_UPDATED })),
         ...Object.values(QA_LISTS).map((l) => ({ path: `/fr/examen-civique/${l.hub}`, priority: 0.9, updated: QA_UPDATED })),
-        ...OFFICIAL_QA.map((x) => ({ path: qaPath(x), priority: 0.6, updated: QA_UPDATED })),
         { path: '/fr/examen-civique/examen-civique-pdf', priority: 0.85, updated: '2026-11-26', images: ['examen-civique-40-questions-corrigees','examen-civique-csp-questions-reponses','examen-civique-carte-de-resident-questions-reponses','examen-civique-naturalisation-questions-reponses'].map((f) => `https://shipailab.com/examen-civique/pdf/${f}.webp`) },
         { path: '/fr/examen-civique/test-examen-civique-gratuit', priority: 0.9, updated: '2026-11-26', images: [ecInfoUrl('examen-civique-2026-format-40-questions-45-minutes')] },
         { path: '/fr/examen-civique/support', priority: 0.3 },
@@ -121,36 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ...(images ? { images } : {}),
     }));
 
-    // 3. Location pages (English only)
-    const locationRoutes = locations.map((location) => ({
-        url: `${baseUrl}/${location.slug}`,
-        lastModified,
-        changeFrequency: 'monthly' as const,
-        priority: 0.8,
-    }));
-
-    // 4. Localized SEO pages (one per locale, linked to each other via hreflang)
-    const seoLanguages: Record<string, string> = {};
-    localizedSeoPages.forEach((p) => {
-        seoLanguages[p.locale] = `${baseUrl}/${p.locale}/${p.slug}`;
-    });
-    const seoRoutes = localizedSeoPages.map((page) => ({
-        url: `${baseUrl}/${page.locale}/${page.slug}`,
-        lastModified,
-        changeFrequency: 'monthly' as const,
-        priority: 0.9,
-        alternates: { languages: seoLanguages },
-    }));
-
-    // 5. GCC Arabic city pages (Arabic locale only)
-    const gccRoutes = gccCities.map((city) => ({
-        url: `${baseUrl}/ar/${city.slug}`,
-        lastModified,
-        changeFrequency: 'monthly' as const,
-        priority: 0.9,
-    }));
-
-    // 6. Sober Girl guides written in German, paired with their English page via hreflang (both entries carry the pair).
+    // 3. Sober Girl guides written in German, paired with their English page via hreflang (both entries carry the pair).
     const sgDeRoutes = DE_ARTICLES.map((a) => {
         const languages: Record<string, string> = { de: articleUrl(a) };
         const en = SOBERGIRL_ARTICLES.find((e) => e.slug === a.enSlug);
@@ -168,5 +115,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
         };
     });
 
-    return [...homeRoutes, ...englishRoutes, ...locationRoutes, ...seoRoutes, ...gccRoutes, ...sgDeRoutes];
+    return [...homeRoutes, ...englishRoutes, ...sgDeRoutes];
 }

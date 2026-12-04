@@ -9,7 +9,12 @@ export const routing = defineRouting({
     defaultLocale: 'en',
 
     // Don't use locale prefix for default locale (English)
-    localePrefix: 'as-needed'
+    localePrefix: 'as-needed',
+
+    // The homepage is English only, so never send "/" to a language prefix from a cookie or browser setting.
+    localeDetection: false,
+    // Translated pages declare their own hreflang tags; the header would advertise redirected URLs.
+    alternateLinks: false
 });
 
 // Lightweight wrappers around Next.js' navigation APIs

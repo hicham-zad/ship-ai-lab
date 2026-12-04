@@ -199,7 +199,7 @@ export default function ThemeQuiz({ items, theme, storageKey }: { items: QuizIte
                 {qs.map((x, k) =>
                   picks[k] === x.right ? null : (
                     <li key={x.slug}>
-                      <Link href={`/fr/examen-civique/question/${x.slug}`}>{x.q}</Link>
+                      <strong>{x.q}</strong>
                       <p>
                         <b>{x.choices[x.right]}.</b> {x.why}
                       </p>
@@ -258,8 +258,7 @@ export const themeQuizCss = `
 .ecf-body h3.tq-h { font-size: 17px; margin: 26px 0 10px; color: var(--navy); }
 .tq-miss { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .tq-miss li { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; background: var(--bg); }
-.tq-miss a { color: var(--navy); font-weight: 700; text-decoration: none; }
-.tq-miss a:hover { color: var(--brand); }
+.tq-miss strong { color: var(--navy); font-weight: 700; text-decoration: none; }
 .ecf-body .tq-miss p { margin: 5px 0 0; font-size: 15px; line-height: 1.55; }
 .tq-miss b { color: #14512F; }
 @media (max-width: 640px) {

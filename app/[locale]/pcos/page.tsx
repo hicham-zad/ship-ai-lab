@@ -68,28 +68,27 @@ const compare: [string, string, string][] = [
 const hub: { h3: string; slugs: string[] }[] = [
   {
     h3: 'Quizzes and calculators',
-    slugs: ['do-i-have-pcos-quiz', 'endometriosis-quiz', 'late-period-check', 'pcos-pregnancy-test', 'homa-ir-calculator', 'lh-fsh-ratio-calculator', 'free-androgen-index-calculator', 'ferriman-gallwey-score', 'period-blood-clots', 'period-every-2-weeks'],
+    slugs: ['do-i-have-pcos-quiz', 'endometriosis-quiz', 'late-period-check', 'homa-ir-calculator', 'lh-fsh-ratio-calculator', 'free-androgen-index-calculator', 'ferriman-gallwey-score'],
   },
   {
     h3: 'PCOS explained',
-    slugs: ['pcos-new-name-pmos', 'polycystic-ovaries-meaning', 'is-pcos-genetic', 'pcos-hair-loss', 'pcos-facial-hair', 'best-diet-for-pcos', 'getting-pregnant-with-pcos'],
+    slugs: ['is-pcos-genetic', 'pcos-facial-hair'],
   },
-  { h3: 'Endometriosis', slugs: ['pcos-vs-endometriosis', 'endometriosis-flare-up', 'adenomyosis-vs-fibroids', 'endometriosis-pain-tracker'] },
-  { h3: 'PCOS apps compared', slugs: ['best-pcos-apps', 'pcos-pal-alternative', 'cysterhood-alternative', 'pcos-polly-alternative'] },
+  { h3: 'Endometriosis', slugs: ['pcos-vs-endometriosis'] },
 ];
 
-// Same figures as /pcos/best-pcos-apps (US App Store, checked November 10, 2026). Re-check both together.
+// US App Store prices, checked November 10, 2026.
 const apps: { app: string; bestFor: string; price: string; href?: string }[] = [
   { app: 'PCOS & Endo Tracker', bestFor: 'Irregular cycles, symptoms, endometriosis pain, doctor report', price: 'Logging free, no account; Premium optional' },
-  { app: 'PCOS Pal', bestFor: 'Meal plans, weight, community', price: 'Annual $69.99; Lifetime $69 or $199', href: '/pcos/pcos-pal-alternative' },
-  { app: 'Cysterhood', bestFor: 'Guided weight loss program by a dietitian', price: 'Monthly $27.99 to $29.99; annual $149.99 to $214.99', href: '/pcos/cysterhood-alternative' },
-  { app: 'PCOS Polly', bestFor: 'Habits, recipes, workouts, AI chat', price: '$9.99 to $79.99', href: '/pcos/pcos-polly-alternative' },
+  { app: 'PCOS Pal', bestFor: 'Meal plans, weight, community', price: 'Annual $69.99; Lifetime $69 or $199' },
+  { app: 'Cysterhood', bestFor: 'Guided weight loss program by a dietitian', price: 'Monthly $27.99 to $29.99; annual $149.99 to $214.99' },
+  { app: 'PCOS Polly', bestFor: 'Habits, recipes, workouts, AI chat', price: '$9.99 to $79.99' },
   { app: 'AskPCOS', bestFor: 'Free information from the guideline team (Monash University)', price: 'Free' },
 ];
 
 const faq: { q: string; a: string }[] = [
   { q: 'Is there a free PCOS tracker app?', a: 'Yes. PCOS & Endo Tracker lets you log periods, symptoms, pain, meals and blood sugar for free, with no limit on days and no account. Premium is optional and adds longer trends, insights, unlimited food scans and the PDF report.' },
-  { q: 'What is the best app for PCOS?', a: 'It depends on what you need. For meal plans, PCOS Pal or Cysterhood (both paid). For free information, AskPCOS. For a private record of irregular cycles, symptoms and pain to show your doctor, PCOS & Endo Tracker. Prices from the store listings are compared on our best PCOS apps page.' },
+  { q: 'What is the best app for PCOS?', a: 'It depends on what you need. For meal plans, PCOS Pal or Cysterhood (both paid). For free information, AskPCOS. For a private record of irregular cycles, symptoms and pain to show your doctor, PCOS & Endo Tracker. Prices in the table above are from the store listings.' },
   { q: 'Why not just use a normal period app?', a: 'Most period apps predict your next date from your last cycle. With PCOS, cycles of 30, 41, then 33 days make those predictions wrong more often than right. This app lists every cycle as it happened, marks the ones outside 21 to 35 days, and only shows an estimate after three completed cycles.' },
   { q: 'Can an app tell me if I have PCOS?', a: 'No. Only a doctor can diagnose PCOS. Our free PCOS quiz maps your answers to the 2023 international criteria so you know which tests to ask for, and the app keeps the record your doctor will want to see.' },
   { q: 'Does it work for endometriosis too?', a: 'Yes. You can log pain from 0 to 10 with where it is, bleeding, clots and flare-ups, and the doctor report summarises pain days and heavy days.' },
@@ -137,7 +136,7 @@ export default function PcosLanding() {
           <Reveal>
             <span className="nr-section-tag">Free tools and guides</span>
             <h2 className="pcx-h2">PCOS and endometriosis quizzes, calculators and guides</h2>
-            <p className="pcx-p">Check your symptoms against the criteria doctors use, read a blood test, time a pregnancy test, or compare PCOS apps with prices copied from their store listings. Every tool runs in your browser and every page lists its sources.</p>
+            <p className="pcx-p">Check your symptoms against the criteria doctors use, read a blood test or check a late period. Every tool runs in your browser and every page lists its sources.</p>
             {hub.map((grp) => (
               <div key={grp.h3}>
                 <h3 className="pcx-h3" style={{ marginTop: 28 }}>{grp.h3}</h3>
@@ -181,8 +180,7 @@ export default function PcosLanding() {
               </table>
             </div>
             <p className="pcx-p" style={{ marginTop: 14 }}>
-              General period apps like Flo and Clue predict the next date from the last cycle, which is a weak spot with PCOS.{' '}
-              <Link href="/pcos/best-pcos-apps" style={{ color: 'var(--peach-strong)', fontWeight: 700 }}>Full comparison with ratings →</Link>
+              General period apps like Flo and Clue predict the next date from the last cycle, which is a weak spot with PCOS.
             </p>
           </Reveal>
         </div>
@@ -202,9 +200,6 @@ export default function PcosLanding() {
                 <ScoreCard key={x.name} s={x} />
               ))}
             </div>
-            <p className="pcx-p" style={{ marginTop: 18 }}>
-              <Link href="/pcos/pcos-food-scanner" style={{ color: 'var(--peach-strong)', fontWeight: 700 }}>How the scoring works →</Link>
-            </p>
           </Reveal>
         </div>
       </section>
@@ -223,8 +218,7 @@ export default function PcosLanding() {
                   can mean and when to mention it to your doctor.
                 </p>
                 <p className="pcx-p">
-                  <Link href="/pcos/period-cycle-tracker" style={{ color: 'var(--peach-strong)', fontWeight: 700 }}>Cycle tracker →</Link>{' '}
-                  <Link href="/pcos/late-period-check" style={{ color: 'var(--peach-strong)', fontWeight: 700, marginLeft: 14 }}>Late period check →</Link>
+                  <Link href="/pcos/late-period-check" style={{ color: 'var(--peach-strong)', fontWeight: 700 }}>Late period check →</Link>
                 </p>
                 <p className="pcx-sample">Sample cycle lengths from the screenshots.</p>
               </div>
@@ -280,8 +274,8 @@ export default function PcosLanding() {
         <div className="pcx-sec-inner">
           <Reveal>
             <span className="nr-section-tag">Features</span>
-            <h2 className="pcx-h2">Every feature, one page each</h2>
-            <p className="pcx-p">What it does, how it works, what it does not do, and whether it is free.</p>
+            <h2 className="pcx-h2">Cycle check</h2>
+            <p className="pcx-p">How a late or irregular period reads with PCOS.</p>
             <div className="pcx-more">
               {FEATURES.map((f) => (
                 <Link key={f.slug} href={`/pcos/${f.slug}`}>
@@ -332,9 +326,6 @@ export default function PcosLanding() {
             <p className="pcx-p">
               Your log is stored in a database on your phone. The only thing that goes online about your activity is the barcode
               number when you scan a product, to look it up on Open Food Facts. The app runs no analytics, advertising or tracking SDKs.
-            </p>
-            <p className="pcx-p">
-              <Link href="/pcos/private-no-account" style={{ color: 'var(--peach-strong)', fontWeight: 700 }}>What stays and what does not →</Link>
             </p>
             <p className="pcx-sample">
               This app is not a medical device and does not replace professional medical advice. It records what you enter and

@@ -14,7 +14,8 @@ import { createRequire } from 'node:module';
 const args = process.argv.slice(2);
 const arg = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : d; };
 const SEEDS_FILE = arg('--seeds', 'research/seeds-ads.json');
-const GEO = arg('--geo', '2840'); // 2840 US, 2826 UK
+const GEO = arg('--geo', '2840'); // 2840 US, 2826 UK, 2682 Saudi Arabia
+const LANG = arg('--lang', '1000'); // 1000 English, 1019 Arabic
 const ELIXRANK = path.join(os.homedir(), 'Desktop/ElixRank/elixrank/package.json');
 
 const need = ['GOOGLE_ADS_CUSTOMER_ID', 'GOOGLE_ADS_DEVELOPER_TOKEN', 'GOOGLE_ADS_REFRESH_TOKEN', 'GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET'];
@@ -51,7 +52,7 @@ for (const [cluster, seeds] of Object.entries(clusters)) {
           customer_id: customerId,
           keyword_plan_network: 2,
           geo_target_constants: [`geoTargetConstants/${GEO}`],
-          language: 'languageConstants/1000',
+          language: `languageConstants/${LANG}`,
           include_adult_keywords: false,
           keyword_seed: { keywords: batch },
           page_size: 1000,

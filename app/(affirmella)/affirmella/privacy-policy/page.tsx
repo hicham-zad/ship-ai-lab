@@ -49,7 +49,7 @@ export default function AffirmellaPrivacy() {
         <h2>Who we are</h2>
         <p>
           {AFF_NAME} (the “App”) is made by {AFF_PUBLISHER} (“we”, “us”). We are responsible for the App and this website. Contact:{' '}
-          <a href={`mailto:${AFF_EMAIL}`}>{AFF_EMAIL}</a>.
+          <a href={`mailto:${AFF_EMAIL}`} title={`Email ${AFF_EMAIL}`}>{AFF_EMAIL}</a>.
         </p>
       </section>
 
@@ -121,13 +121,13 @@ export default function AffirmellaPrivacy() {
         </p>
         <ul>
           <li>
-            <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat privacy policy</a>
+            <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" title="RevenueCat privacy policy">RevenueCat privacy policy</a>
           </li>
           <li>
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" title="Google privacy policy">Google privacy policy</a>
           </li>
           <li>
-            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple privacy policy</a>
+            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer" title="Apple privacy policy">Apple privacy policy</a>
           </li>
         </ul>
       </section>
@@ -174,7 +174,7 @@ export default function AffirmellaPrivacy() {
         <p>
           Depending on where you live (for example under the GDPR in the EU and UK, or the CCPA in California), you may have the right to access, correct or delete
           your personal data, or to object to its use. Because the App keeps your data on your phone, you control it directly. For anything we or RevenueCat hold,
-          email <a href={`mailto:${AFF_EMAIL}`}>{AFF_EMAIL}</a>. You can also complain to your local data protection authority.
+          email <a href={`mailto:${AFF_EMAIL}`} title={`Email ${AFF_EMAIL}`}>{AFF_EMAIL}</a>. You can also complain to your local data protection authority.
         </p>
       </section>
 
@@ -183,7 +183,7 @@ export default function AffirmellaPrivacy() {
         <p>If we change this policy, we will update this page and the date at the top. If the App ever starts to collect new data, we will say so here first.</p>
         <div className="aff-contact">
           <p>
-            Questions: <a href={`mailto:${AFF_EMAIL}`}>{AFF_EMAIL}</a>
+            Questions: <a href={`mailto:${AFF_EMAIL}`} title={`Email ${AFF_EMAIL}`}>{AFF_EMAIL}</a>
           </p>
         </div>
       </section>

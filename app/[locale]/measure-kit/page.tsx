@@ -22,14 +22,8 @@ export const metadata: Metadata = {
 };
 
 const featureSlug: Record<string, string> = {
-  'Ruler': 'ruler-app',
-  'Bubble level': 'bubble-level-app',
   'Compass': 'compass-app',
   'Protractor': 'protractor-app',
-  'Decibel meter': 'decibel-meter-app',
-  'AR tape measure': 'ar-tape-measure-app',
-  'Magnetic field detector': 'magnetic-field-detector-app',
-  'History & export': 'measurement-history-export',
 };
 
 const features = [
@@ -162,15 +156,15 @@ export default function MeasureKitLanding() {
             <div className="mk-features">
               {features.map(([t, d]) => (
                 <div key={t} className="mk-feature">
-                  <h3 className="mk-feature-title">
-                    <Link href={`/measure-kit/${featureSlug[t]}`} style={{ color: 'inherit', textDecoration: 'none' }}>{t}</Link>
-                  </h3>
+                  <h3 className="mk-feature-title">{t}</h3>
                   <p className="mk-feature-desc">{d}</p>
-                  <p className="mk-feature-desc" style={{ marginTop: 10 }}>
-                    <Link href={`/measure-kit/${featureSlug[t]}`} style={{ color: 'var(--peach-strong)', fontWeight: 700, textDecoration: 'none' }}>
-                      Full guide →
-                    </Link>
-                  </p>
+                  {featureSlug[t] && (
+                    <p className="mk-feature-desc" style={{ marginTop: 10 }}>
+                      <Link href={`/measure-kit/${featureSlug[t]}`} style={{ color: 'var(--peach-strong)', fontWeight: 700, textDecoration: 'none' }}>
+                        Full guide →
+                      </Link>
+                    </p>
+                  )}
                 </div>
               ))}
             </div>

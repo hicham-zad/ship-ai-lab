@@ -9,6 +9,8 @@ const intlMiddleware = createMiddleware(routing);
 const SUBDOMAIN_APPS: Record<string, string> = {
     ksef: '/ksef',
     affirmella: '/affirmella',
+    nurseprep: '/nurseprep',
+    tiltjoy: '/tiltjoy',
 };
 
 // Per-subdomain robots.txt, sitemap.xml and llms.txt (route handlers in app/<name>-robots.txt etc.).

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Outfit } from 'next/font/google';
 import '../globals.css';
+import '../guide-article.css';
 import './affirmella.css';
 import { AFF_BASE, AFF_NAME, AFF_PUBLISHER } from '@/data/affirmella/config';
 

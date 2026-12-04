@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import GumroadStyleLanding from "@/components/GumroadStyleLanding";
-import { routing } from "@/i18n/routing";
-import { generateLanguageAlternates, getLocalizedUrl } from "@/lib/seo";
+import { getLocalizedUrl } from "@/lib/seo";
 
 const OG_IMAGE = "https://res.cloudinary.com/dyovzofma/image/upload/v1762178102/Screenshot_2025-11-03_at_14.54.49_ugkbl8.png";
 
@@ -18,10 +17,7 @@ export async function generateMetadata(
     return {
         title: { absolute: title },
         description,
-        alternates: {
-            canonical,
-            languages: generateLanguageAlternates(routing.locales),
-        },
+        alternates: { canonical },
         openGraph: {
             title,
             description,

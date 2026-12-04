@@ -99,7 +99,7 @@ export const QUIZ_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'If you are not sure whether your drinking is a problem, our guide to [gray area drinking](/sobergirl/gray-area-drinking) covers the space in between. To check your weekly numbers against official limits, see [how much alcohol is too much for a woman](/sobergirl/how-much-alcohol-is-too-much-for-women). If you decide to quit, [how to quit drinking on your own](/sobergirl/how-to-quit-drinking-on-your-own) covers the safe steps.',
+            x: 'If you are not sure whether your drinking is a problem, our guide to [gray area drinking](/sobergirl/gray-area-drinking) covers the space in between. To check your weekly numbers against official limits, see [how much alcohol is too much for a woman](/sobergirl/how-much-alcohol-is-too-much-for-women). If you decide to quit, how to quit drinking on your own covers the safe steps.',
           },
           { t: 'cta', title: 'Count your alcohol-free days', x: 'Day counter, money saved, daily check-in and a Craving SOS with a 10-minute timer. Free to start, and no account needed.' },
         ],
@@ -117,7 +117,7 @@ export const QUIZ_ARTICLES: Article[] = [
       { q: 'Why is the cut-off lower for women?', a: 'Because the same amount of alcohol tends to have a stronger effect on a woman’s body. NIAAA’s binge-drinking definitions follow the same pattern, 4 drinks for a woman and 5 for a man.' },
       { q: 'What is the difference between this quiz and gray area drinking?', a: 'The quiz gives you a score on a standard screen. Gray area drinking describes the space between light drinking and a serious problem, and our guide to it covers what that means and what to do.' },
     ],
-    related: ['gray-area-drinking', 'alcohol-free-days', 'how-much-alcohol-is-too-much-for-women', 'how-to-quit-drinking-on-your-own', 'sobriety-calculator', 'alcohol-tolerance'],
+    related: ['gray-area-drinking', 'alcohol-free-days', 'how-much-alcohol-is-too-much-for-women', 'sobriety-calculator',],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a day counter, money saved and a daily check-in', title: 'A free daily count', caption: 'Days, hours and money saved. Example data.' },
       { file: 'private', alt: 'Sober Girl privacy screen: stored only on your phone, no account, works offline, no ads', title: 'No account, stored on your phone', caption: 'Sober Girl’s privacy screen. Example data.' },

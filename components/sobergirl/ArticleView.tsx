@@ -17,6 +17,7 @@ import StoreButtons from './StoreButtons';
 import WeightCalculator from './WeightCalculator';
 import DrinkCalculator from './DrinkCalculator';
 import { SG_ARTICLE_CSS } from './styles';
+import { IMAGE_LICENSE } from '@/lib/seo';
 
 // Interface text per page language. German pages are written in German; the app itself is English for now.
 const UI = {
@@ -231,11 +232,12 @@ export function articleJsonLd(a: Article) {
         citation: a.sources.map((id) => SOURCES[id].url),
       },
       ...(a.heroImage
-        ? [{ '@type': 'ImageObject', contentUrl: `${SG_SITE}/sobergirl/pseo/${a.heroImage}.webp`, url: `${SG_SITE}/sobergirl/pseo/${a.heroImage}.webp`, name: a.heroTitle ?? a.h1, description: a.heroAlt, width: 1200, height: 630 }]
+        ? [{ '@type': 'ImageObject', ...IMAGE_LICENSE, contentUrl: `${SG_SITE}/sobergirl/pseo/${a.heroImage}.webp`, url: `${SG_SITE}/sobergirl/pseo/${a.heroImage}.webp`, name: a.heroTitle ?? a.h1, description: a.heroAlt, width: 1200, height: 630 }]
         : []),
       ...figures.map((f) => ({
         '@type': 'ImageObject',
         contentUrl: `${SG_SITE}${f.src}`,
+        ...IMAGE_LICENSE,
         url: `${SG_SITE}${f.src}`,
         name: f.title,
         description: f.alt,
@@ -246,6 +248,7 @@ export function articleJsonLd(a: Article) {
       ...(a.shots ?? []).map((sh) => ({
         '@type': 'ImageObject',
         contentUrl: `${SG_BASE}/screens/${sh.file}.png`,
+        ...IMAGE_LICENSE,
         url: `${SG_BASE}/screens/${sh.file}.png`,
         name: sh.title,
         description: sh.alt,

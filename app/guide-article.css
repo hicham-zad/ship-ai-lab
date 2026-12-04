@@ -1,0 +1,63 @@
+/* Guide pages on the app subdomains: same reading format as the TikoNote blog posts
+   (~/Desktop/tiko-note/seo-batch/posts/<slug>/post.html): one 740px column, plain dark text, orange quick-answer box,
+   hand-drawn 16:9 figures wider than the text, plain tables, dark text-only CTA, FAQ as <details>, "how this was made" note. */
+.guide-article { max-width: 740px; margin: 0 auto; padding: 36px 24px 80px; background: #fff; color: #1e293b; font: 19px/1.7 -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+.guide-wrap { background: #fff; }
+.guide-article .crumb { font-size: 15px; color: #64748b; margin-bottom: 10px; }
+.guide-article .crumb a { color: #64748b; text-decoration: none; }
+.guide-article h1 { font-size: 44px; line-height: 1.12; letter-spacing: -1px; margin: 0 0 14px; color: #1e293b; font-weight: 800; }
+.guide-article .byline { font-size: 15px; color: #64748b; margin: 0 0 22px; }
+.guide-article h2 { font-size: 30px; line-height: 1.2; margin: 46px 0 12px; letter-spacing: -0.5px; color: #1e293b; font-weight: 800; scroll-margin-top: 80px; }
+.guide-article h3 { font-size: 22px; margin: 28px 0 6px; color: #1e293b; font-weight: 700; }
+.guide-article p { margin: 0 0 18px; }
+.guide-article ul { list-style: disc; padding-left: 24px; margin: 0 0 18px; }
+.guide-article ol { list-style: decimal; padding-left: 24px; margin: 0 0 18px; }
+.guide-article li { margin: 0 0 8px; }
+.guide-article a { color: #e66231; }
+.guide-article .answer { background: #fff3ea; border-left: 6px solid #e66231; border-radius: 10px; padding: 18px 22px; margin: 0 0 28px; }
+.guide-article .answer strong { font-size: 15px; }
+.guide-article .answer b { display: block; font-size: 23px; line-height: 1.35; margin: 6px 0 0; }
+.guide-article figure { margin: 28px -80px; }
+.guide-article figure img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; border-radius: 12px; border: 1px solid #eee; background: #fffef9; }
+.guide-article figcaption { font-size: 15px; color: #64748b; margin: 8px 80px 0; }
+@media (max-width: 900px) { .guide-article figure { margin: 28px 0; } .guide-article figcaption { margin: 8px 0 0; } }
+.guide-article table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 10px 0 18px; background: none; border-radius: 0; }
+.guide-article th, .guide-article td { padding: 10px 8px; border-bottom: 1px solid #e5e7eb; text-align: left; vertical-align: top; color: #1e293b; }
+.guide-article th { background: #f8fafc; font-size: 14px; font-weight: 700; }
+.guide-article .cta { background: #1e293b; color: #fff; border-radius: 14px; padding: 22px 26px; margin: 34px 0; }
+.guide-article .cta p { margin: 6px 0 0; color: #e2e8f0; }
+.guide-article .cta a { color: #ffb38a; font-weight: 700; }
+.guide-article details { border-bottom: 1px solid #e5e7eb; padding: 10px 0; }
+.guide-article summary { cursor: pointer; font-weight: 700; }
+.guide-article details p { margin: 8px 0 4px; }
+.guide-article .made { font-size: 15px; color: #475569; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px 18px; margin: 30px 0 0; }
+.guide-article .src li { font-size: 16px; }
+@media (max-width: 600px) { .guide-article h1 { font-size: 34px; } .guide-article h2 { font-size: 25px; } .guide-article { font-size: 18px; } }
+.guide-article .aff-answer { background: #fff3ea; border-left: 6px solid #e66231; border-radius: 10px; padding: 18px 22px; margin: 0 0 28px; }
+.guide-article .aff-answer p { margin: 0; font-size: 21px; line-height: 1.4; font-weight: 700; }
+.guide-article .aff-answer strong { display: block; font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+.guide-article .np-answer { background: #fff3ea; border-left: 6px solid #e66231; border-radius: 10px; padding: 18px 22px; margin: 0 0 28px; font-size: 21px; line-height: 1.4; font-weight: 700; }
+.guide-article .np-answer strong { display: block; font-size: 15px; margin-bottom: 6px; }
+.guide-article .downloads li { margin-bottom: 10px; }
+.np-site .guide-article { border-radius: 16px; margin-top: 8px; }
+.np-site .guide-article .np-table { background: none; border-radius: 0; margin-top: 10px; }
+.np-site .guide-article .np-table th, .np-site .guide-article .np-table td { border-top: 0; padding: 10px 8px; font-size: 16px; width: auto; }
+.np-site .guide-article .np-table th { background: #f8fafc; }
+/* Site CSS sets plum headings on .aff-site; guides use the plain dark slate of the blog format. */
+.aff-site .guide-article h1, .aff-site .guide-article h2, .aff-site .guide-article h3 { color: #1e293b; letter-spacing: -0.5px; }
+.aff-site .guide-article h1 { letter-spacing: -1px; }
+/* SNLE Prep follows the system theme: no white card, figures stay inside the column. */
+.np-site .guide-article { background: transparent; color: var(--np-ink); border-radius: 0; padding-left: 0; padding-right: 0; }
+.np-site .guide-article h1, .np-site .guide-article h2, .np-site .guide-article h3, .np-site .guide-article th, .np-site .guide-article td { color: var(--np-ink); }
+.np-site .guide-article figure { margin: 28px 0; }
+.np-site .guide-article .np-table td:last-child { text-align: left; }
+.np-site .guide-article .np-table th { background: var(--np-card); }
+.np-site .guide-article .made, .np-site .guide-article .crumb, .np-site .guide-article .crumb a, .np-site .guide-article .byline { color: var(--np-muted); }
+.np-site .guide-article .made { background: var(--np-card); border-color: var(--np-line); }
+.np-site .guide-article details, .np-site .guide-article th, .np-site .guide-article td { border-color: var(--np-line); }
+.np-site .guide-article a { color: var(--np-accent-ink); }
+@media (prefers-color-scheme: dark) {
+  .np-site .guide-article .np-answer { background: #3a2a1c; color: var(--np-ink); }
+  .np-site .guide-article .cta { background: var(--np-card); }
+}
+@media (max-width: 560px) { .guide-article table { display: block; max-width: 100%; overflow-x: auto; font-size: 14px; } .guide-article th, .guide-article td { padding: 8px 8px; } }

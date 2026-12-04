@@ -7,6 +7,7 @@ import { SOURCES } from '@/data/nerra/sources';
 import MissedDoseChecker from './MissedDoseChecker';
 import RotationPlanner from './RotationPlanner';
 import { NR_ARTICLE_CSS } from './styles';
+import { IMAGE_LICENSE } from '@/lib/seo';
 
 export function formatDate(iso: string) {
   return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -156,6 +157,7 @@ export function articleJsonLd(a: Article) {
     graph.push({
       '@type': 'ImageObject',
       contentUrl: `${NR_SITE}/nerra/${sh.file}.png`,
+      ...IMAGE_LICENSE,
       url: `${NR_SITE}/nerra/${sh.file}.png`,
       name: sh.title,
       description: sh.alt,

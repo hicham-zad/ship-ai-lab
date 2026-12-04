@@ -150,7 +150,7 @@ export const WAVE15_ARTICLES: Article[] = [
       { q: 'How many grams of alcohol is one standard drink?', a: 'It depends on the country: 14 g in the US, 13.45 g in Canada, 10 g in Australia. The UK uses 8 g units instead.' },
       { q: 'Is one drink an hour safe?', a: 'Not as a rule. NIAAA says the less alcohol, the better, and how fast alcohol clears differs between people. Counting standard drinks tells you how much you had, not that it was safe.' },
     ],
-    related: ['how-much-alcohol-is-too-much-for-women', 'is-a-bottle-of-wine-a-day-too-much', 'alcohol-free-days', 'mindful-drinking', 'money-saved-not-drinking-calculator', 'best-app-to-quit-drinking'],
+    related: ['how-much-alcohol-is-too-much-for-women', 'is-a-bottle-of-wine-a-day-too-much', 'alcohol-free-days', 'money-saved-not-drinking-calculator', 'best-app-to-quit-drinking'],
     shots: [SHOT_HOME, SHOT_SOS],
   },
 ];

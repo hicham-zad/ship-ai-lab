@@ -160,3 +160,25 @@
 .aff-doc table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; background: var(--card); border-radius: 16px; overflow: hidden; }
 .aff-doc th, .aff-doc td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .aff-doc th { color: var(--plum); font-weight: 600; }
+
+/* Guide pages */
+.aff-appcta { display: flex; gap: 22px; align-items: center; background: var(--t-lilac); border-radius: var(--radius); padding: 22px; margin: 36px 0; }
+.aff-appcta-shot { width: 120px; height: auto; border-radius: 18px; box-shadow: 0 0 0 4px #fff; flex: none; }
+.aff-appcta strong { color: var(--plum); font-size: 19px; }
+.aff-appcta p { margin: 6px 0 14px; }
+@media (max-width: 560px) { .aff-appcta { flex-direction: column; align-items: flex-start; } }
+.aff-answer { background: var(--card); border-left: 4px solid var(--rose); border-radius: 14px; padding: 16px 20px; margin: 20px 0 8px; }
+.aff-answer p { margin: 0; }
+.aff-templates { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
+.aff-templates figure { margin: 0; background: var(--card); border-radius: 18px; padding: 12px; }
+.aff-templates img { width: 100%; height: auto; border-radius: 10px; display: block; }
+.aff-templates figcaption { font-size: 15px; margin-top: 8px; }
+.aff-related { background: var(--card); border-radius: 18px; padding: 16px 22px; margin-top: 40px; font-size: 16px; }
+.aff-related ul { margin: 6px 0 0; }
+.aff-doc .aff-related a, .aff-doc .aff-appcta a.aff-pill { text-decoration: none; }
+.aff-doc .aff-appcta a.aff-pill { color: #fff; }
+/* .aff-doc's own padding was overriding .aff-narrow's side padding (text touched the screen edge on phones). */
+.aff-narrow.aff-doc { padding: 40px 20px 0; }
+.aff-doc ol { list-style: decimal; }
+.aff-doc ul { list-style: disc; }
+.aff-doc .aff-toc ol, .aff-doc .aff-related ul { list-style: none; padding-left: 0; }

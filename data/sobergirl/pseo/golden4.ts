@@ -136,7 +136,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'When a craving comes, NIAAA suggests riding it out, reminding yourself of your reasons, or distracting yourself with a healthy activity [[niaaaUrges]]. Our [wine every night guide](/sobergirl/how-to-stop-drinking-wine-every-night) has a fuller plan.',
+            x: 'When a craving comes, NIAAA suggests riding it out, reminding yourself of your reasons, or distracting yourself with a healthy activity [[niaaaUrges]]. Our wine every night guide has a fuller plan.',
           },
         ],
       },
@@ -150,237 +150,10 @@ export const GOLDEN4_ARTICLES: Article[] = [
       { q: 'How long after stopping wine does the liver recover?', a: 'We did not find a reliable timeline. The research says fatty liver can be reversed when drinking stops, while more advanced disease can stabilise. A doctor can check your liver.' },
       { q: 'How many calories is a bottle of wine a day?', a: 'About 500 calories from the alcohol in a 12% bottle, so about 3,500 a week, before any sugar in the wine.' },
     ],
-    related: ['standard-drink-calculator', 'how-to-stop-drinking-wine-every-night', 'gray-area-drinking', 'how-much-alcohol-is-too-much-for-women', 'alcohol-weight-loss-calculator', 'hangover-cure', 'alcohol-poisoning-symptoms', 'does-alcohol-cause-cancer'],
+    related: ['standard-drink-calculator', 'gray-area-drinking', 'how-much-alcohol-is-too-much-for-women', 'alcohol-weight-loss-calculator',],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with alcohol-free days, money saved and a daily check-in', title: 'Count the nights off', caption: 'Each night without the bottle adds a day and the money you kept. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and a 10-minute timer', title: 'For the moment you reach for the bottle', caption: 'A breath, a timer and your own reason. Example data.' },
-    ],
-  }),
-
-  /* ================================================================ 5 days sober */
-  page({
-    slug: '5-days-sober',
-    kicker: 'Milestone',
-    metaTitle: '5 Days Sober: Days 4 to 6 Without Alcohol, What Is Normal',
-    metaDescription:
-      'Days 4, 5 and 6 without alcohol: past the usual withdrawal peak, why sleep can still be rough, the late warning signs, and how to reach your first week.',
-    h1: '5 days sober: days 4 to 6 without alcohol',
-    dek: 'You are past the 72-hour mark and not yet at a week. For many people this is the stretch where the body settles and the habit pushes back hardest.',
-    quickAnswer:
-      'By days 4 to 6 without alcohol you are usually past the worst of withdrawal: MedlinePlus says symptoms tend to peak by 24 to 72 hours, though they may go on for weeks [[medline]]. Two things still matter. Delirium tremens most often starts 48 to 96 hours after the last drink, so day 4 is still inside that window, and it can start as late as 7 to 10 days [[medlineDT]]. And sleep is often still poor: across studies, 36% to 91% of people in treatment report insomnia while drinking or within several weeks of stopping [[sleep]]. At 14 drinks a week, five days is 10 drinks skipped.',
-    keywords: ['5 days sober', '5 days no alcohol', 'no alcohol for 5 days', 'day 5 no alcohol', 'what happens after 5 days of not drinking'],
-    heroAlt: 'A seedling growing taller beside five ticked calendar days and a sixth almost ticked',
-    sections: [
-      {
-        id: 'body',
-        h2: 'What is happening on days 4, 5 and 6',
-        blocks: [
-          {
-            t: 'table',
-            caption: 'Timing from MedlinePlus [[medline]] [[medlineDT]] and a review of sleep research [[sleep]]. Not everyone has withdrawal symptoms.',
-            head: ['Day', 'Where you are', 'What to watch'],
-            rows: [
-              ['Day 4', 'Past the usual 24 to 72 hour peak of withdrawal symptoms', 'Still inside the 48 to 96 hour window when delirium tremens most often starts'],
-              ['Day 5', 'For most people, physical symptoms easing', 'Broken sleep and vivid dreams are common'],
-              ['Day 6', 'One day from the first week', 'Severe withdrawal can, less often, start as late as 7 to 10 days'],
-            ],
-          },
-          {
-            t: 'p',
-            x: 'If you felt rough on days two and three and you are feeling a little clearer now, that is the usual pattern. If you are feeling worse, not better, that is the signal to call a doctor today. MedlinePlus says to get emergency help for seizures, fever, severe confusion, hallucinations or an irregular heartbeat [[medline]].',
-          },
-          figure(
-            '5-days-sober-card',
-            'Day 5 card showing a Seedling tree and a path from the 3-day badge to the 7-day badge with day 5 marked',
-            'Day 5: between the 3-day and 1-week badges',
-            'In Sober Girl the tree stays a Seedling until the 7-day badge. Example illustration.',
-          ),
-        ],
-      },
-      {
-        id: 'sleep',
-        h2: 'Why sleep can still be rough',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Sleep is the complaint that outlasts the rest. A review of sleep research found that between 36% and 91% of patients report insomnia while drinking or within several weeks of stopping, and that insomnia and vivid dreams are common complaints after people stop [[sleep]]. Night five of lying awake does not mean something is wrong. It means your brain is relearning how to sleep without a sedative.',
-          },
-          {
-            t: 'ul',
-            items: [
-              'Get up at the same time every day, even after a bad night.',
-              'Keep caffeine to the morning; it is tempting to swap one crutch for another.',
-              'If dreams about drinking wake you, write them down. They are common and they do not mean you want to drink.',
-              'Read [sleep after quitting alcohol](/sobergirl/sleep-after-quitting-alcohol) for more.',
-            ],
-          },
-        ],
-      },
-      {
-        id: 'habit',
-        h2: 'Why days 4 to 6 can feel harder than day 1',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Day one runs on resolve. By day five, the resolve has worn thin and the routine is still there: the same kitchen at 6 pm, the same Friday, the same stressful call. Many people find the first weekend lands in this stretch. NIAAA suggests reminding yourself of your reasons, distracting yourself with a healthy activity, or riding the urge out, accepting it as normal and temporary [[niaaaUrges]].',
-          },
-          {
-            t: 'ol',
-            items: [
-              '**Name the hour.** Write down the time the urge is strongest. Put something specific in that slot for days 5, 6 and 7.',
-              '**Plan the weekend first.** If day 5 or 6 is a Friday or Saturday, decide tonight where you will be and what you will drink instead.',
-              '**Use ten minutes.** Set a timer and do something with your hands. Most urges crest and fall inside it. See [urge surfing](/sobergirl/urge-surfing).',
-              '**Tell one person** you are on day five. Saying it out loud makes day six more likely.',
-            ],
-          },
-        ],
-      },
-      {
-        id: 'numbers',
-        h2: 'What five days adds up to',
-        blocks: [
-          moneyTable(5, '5 days'),
-          drinksTable(5, '5 days'),
-          figure(
-            '5-days-sober-savings',
-            'Bar chart of money saved after five days without alcohol at 25, 50 and 100 dollars a week',
-            'Money saved by day 5',
-            'Weekly spend divided by seven, times five. Illustrative.',
-            1200,
-            600,
-          ),
-          {
-            t: 'p',
-            x: 'Five days is a small number on a money chart and a big one in practice: it is the first point where most people can say “most of a week”. Your [first full week](/sobergirl/1-week-sober) is two days away.',
-          },
-        ],
-      },
-      {
-        id: 'safety',
-        h2: 'When to get help',
-        blocks: [{ t: 'callout', kind: 'safety', title: 'If you drank heavily before day one', x: SAFETY_WITHDRAWAL }],
-      },
-    ],
-    faqs: [
-      { q: 'What happens after 5 days of not drinking?', a: 'For most people, withdrawal symptoms have passed their peak, which MedlinePlus puts at 24 to 72 hours. Sleep is often still broken, and urges can feel stronger as the routine pushes back.' },
-      { q: 'Is 4 days without alcohol enough to detox?', a: 'There is no fixed detox length. Physical symptoms often ease after 72 hours, but delirium tremens can start 48 to 96 hours after the last drink, and sometimes 7 to 10 days. If you drank heavily, a doctor should guide this stage.' },
-      { q: 'Why can I not sleep 5 days after quitting alcohol?', a: 'Insomnia is one of the most common complaints after stopping. A review found 36% to 91% of people in treatment report insomnia while drinking or within several weeks of stopping. It usually improves; tell a doctor if it does not.' },
-      { q: 'Does Sober Girl have a 5-day badge?', a: 'No. The badges are at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days. Day 5 is between the 3-day and 7-day badges, and the counter shows every day.' },
-    ],
-    related: ['3-days-sober', '1-week-sober', '10-days-sober', 'sleep-after-quitting-alcohol', '6-days-without-alcohol'],
-    shots: [
-      { file: 'home', alt: 'Sober Girl home screen with a five-day streak, money saved and a check-in', title: 'Day 5 on the counter', caption: 'Days, hours and money saved. Example data.' },
-      { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and a 10-minute timer', title: 'The 6 pm urge', caption: 'A guided breath and a 10-minute timer. Example data.' },
-    ],
-  }),
-
-  /* ================================================================ 10 days sober */
-  page({
-    slug: '10-days-sober',
-    kicker: 'Milestone',
-    metaTitle: '10 Days Sober: Days 8 to 12 Without Alcohol',
-    metaDescription:
-      'Days 8 to 12 without alcohol: what is usually settled, what is not (sleep, mood, cravings), the last late withdrawal window, and how to reach two weeks.',
-    h1: '10 days sober: days 8 to 12 without alcohol',
-    dek: 'Past the first week and before the two-week badge. Many people feel better here, and many feel strangely flat. Both are common.',
-    quickAnswer:
-      'At 8 to 12 days without alcohol, most people are past acute withdrawal: MedlinePlus says symptoms tend to peak by 24 to 72 hours [[medline]], and delirium tremens, which most often starts within 48 to 96 hours, can occasionally appear as late as 7 to 10 days [[medlineDT]]. What often lingers is sleep: sleep problems can persist for months after stopping [[sleep]], and MedlinePlus notes some withdrawal symptoms can last a year or more [[medlineDT]]. At 14 drinks a week, ten days is 20 standard drinks and about 280 g of alcohol skipped [[niaaaStandard]].',
-    keywords: ['10 days sober', '10 days no alcohol', '8 days no alcohol', '9 days no alcohol', '11 days no alcohol', '12 days no alcohol', 'day 10 no alcohol', 'day 8 no alcohol', 'what happens after 10 days of not drinking'],
-    heroAlt: 'A sapling with new leaves beside a calendar with ten days ticked and the two-week mark ahead',
-    sections: [
-      {
-        id: 'where',
-        h2: 'Where you are at days 8 to 12',
-        blocks: [
-          {
-            t: 'table',
-            caption: 'Timing from MedlinePlus [[medline]] [[medlineDT]] and a sleep research review [[sleep]]. Individual experience varies a lot.',
-            head: ['Day', 'Usually settled', 'Often still going on'],
-            rows: [
-              ['8 and 9', 'Acute withdrawal for most people', 'Broken sleep, vivid dreams, evening urges'],
-              ['10', 'The late window for delirium tremens (7 to 10 days) closing', 'Low mood or flatness as the novelty fades'],
-              ['11 and 12', 'Routine starting to bend around not drinking', 'Weekend and social situations testing the plan'],
-            ],
-          },
-          {
-            t: 'p',
-            x: 'The physical side is usually quieter by now. That is why the second week often feels like it should be easy, and why it is surprising when it is not. The work at this stage is mostly about habits and evenings, not withdrawal.',
-          },
-          figure(
-            '10-days-sober-card',
-            'Day 10 card showing a Sapling tree and a path from the 1-week badge to the 2-week badge with day 10 marked',
-            'Day 10: between the 1-week and 2-week badges',
-            'In Sober Girl the tree is a Sapling from day 7 and a Young tree at day 14. Example illustration.',
-          ),
-        ],
-      },
-      {
-        id: 'flat',
-        h2: 'Why day 10 can feel flat',
-        blocks: [
-          {
-            t: 'p',
-            x: 'A common description of the second week is “fine, but grey”. The relief of the first week has worn off and the benefits people talk about at a month have not fully arrived. Sleep is part of it: a review found sleep problems can persist even after several months of abstinence, and that insomnia can interfere with recovery [[sleep]]. Tired people feel flat.',
-          },
-          {
-            t: 'p',
-            x: 'Flat is not the same as failing. If low mood is heavy, lasts, or comes with thoughts of harming yourself, talk to a doctor, and in the US you can call or text 988 at any hour [[lifeline988]]. Our page on [alcohol and depression](/sobergirl/alcohol-and-depression) covers the research.',
-          },
-        ],
-      },
-      {
-        id: 'plan',
-        h2: 'A plan for days 8 to 14',
-        blocks: [
-          {
-            t: 'ol',
-            items: [
-              '**Replace, do not just remove.** By now you know your hardest hour. Fill it on purpose: a walk, a call, a [mocktail](/sobergirl/easy-mocktails), a class.',
-              '**Rehearse the offer.** Week two is often the first social invitation. Decide your line before you go. NIAAA lists leaving a tempting situation quickly as a valid option [[niaaaUrges]].',
-              '**Write down one change.** Morning clarity, a lower bank balance shock, one fewer argument. Small changes are easy to forget by day 30.',
-              '**Protect sleep.** Same wake time, cool room, no late caffeine.',
-              '**Aim at day 14.** Two weeks is the next badge in the app and a natural checkpoint.',
-            ],
-          },
-          {
-            t: 'callout',
-            kind: 'safety',
-            title: 'If you were a heavy drinker',
-            x: SAFETY_WITHDRAWAL,
-          },
-        ],
-      },
-      {
-        id: 'numbers',
-        h2: 'What ten days adds up to',
-        blocks: [
-          moneyTable(10, '10 days'),
-          drinksTable(10, '10 days'),
-          figure(
-            '10-days-sober-savings',
-            'Bar chart of money saved after ten days without alcohol at 25, 50 and 100 dollars a week',
-            'Money saved by day 10',
-            'Weekly spend divided by seven, times ten. Illustrative.',
-            1200,
-            600,
-          ),
-          {
-            t: 'p',
-            x: 'Ten days is the first double-digit number on the counter. People often say it is the first time the count feels like theirs rather than a dare. Next stop: [2 weeks sober](/sobergirl/2-weeks-sober).',
-          },
-        ],
-      },
-    ],
-    faqs: [
-      { q: 'What happens after 10 days of not drinking?', a: 'Most people are past acute withdrawal, which tends to peak by 24 to 72 hours. Sleep, mood and evening urges are what usually remain, and they tend to improve with time.' },
-      { q: 'Can withdrawal start after 7 days?', a: 'Rarely, yes. MedlinePlus says delirium tremens most often begins 48 to 96 hours after the last drink but may occur 7 to 10 days after. Confusion, fever, hallucinations or a seizure need emergency care.' },
-      { q: 'Why do I feel worse at day 10 than day 5?', a: 'Often because the novelty has gone and sleep is still catching up. A review found sleep problems can persist for months after stopping. If low mood is heavy or lasts, talk to a doctor.' },
-      { q: 'Does Sober Girl have a 10-day badge?', a: 'No. Day 10 sits between the 7-day and 14-day badges. The counter shows every day, and the tree is a Sapling until the 14-day badge.' },
-    ],
-    related: ['1-week-sober', '2-weeks-sober', '5-days-sober', 'alcohol-and-depression'],
-    shots: [
-      { file: 'tree', alt: 'Sober Girl tree screen showing a young tree growing with each check-in', title: 'The tree at week two', caption: 'Each daily check-in waters the tree. Example data.' },
-      { file: 'journal', alt: 'Sober Girl private journal with short entries and a mood for each day', title: 'Note one change', caption: 'A private journal for the small changes. Plus. Example data.' },
     ],
   }),
 
@@ -437,7 +210,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Funny works best as a caption, a reply in the group chat or a line on a card. For a card at a milestone, see our [soberversary messages](/sobergirl/sobriety-anniversary-messages), and for what each milestone means, [sobriety milestones](/sobergirl/sobriety-milestones).',
+            x: 'Funny works best as a caption, a reply in the group chat or a line on a card. For a card at a milestone, see our [soberversary messages](/sobergirl/sobriety-anniversary-messages), and for what each milestone means, sobriety milestones.',
           },
           {
             t: 'ul',
@@ -475,7 +248,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'If today is day one after a slip, our page on [lapse vs relapse](/sobergirl/lapse-vs-relapse) is worth reading before tonight.',
+            x: 'If today is day one after a slip, our page on lapse vs relapse is worth reading before tonight.',
           },
         ],
       },
@@ -529,7 +302,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'For milestone cards and messages to send someone else, see [sobriety anniversary messages](/sobergirl/sobriety-anniversary-messages) and the [milestones series](/sobergirl/sobriety-milestones).',
+            x: 'For milestone cards and messages to send someone else, see [sobriety anniversary messages](/sobergirl/sobriety-anniversary-messages) and the milestones series.',
           },
         ],
       },
@@ -605,7 +378,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
       { q: 'Do affirmations help with sobriety?', a: 'We did not find a trial of affirmations for drinking. NIAAA does suggest reminding yourself of your reasons for changing when an urge hits, which is what a well-chosen line can do.' },
       { q: 'What is a funny sober quote?', a: '“My hangover and I broke up. It is not getting the house.” There are ten more in the funny section above.' },
     ],
-    related: ['sobriety-anniversary-messages', 'sober-journal-prompts', 'urge-surfing', 'sobriety-milestones'],
+    related: ['sobriety-anniversary-messages', 'sober-journal-prompts', 'urge-surfing',],
     shots: [
       { file: 'sos', alt: 'Sober Girl craving SOS showing your own written reason for staying sober', title: 'Your own line, during an urge', caption: 'Write your reason once; it shows in Craving SOS. Example data.' },
       { file: 'share', alt: 'Sober Girl milestone card with a rosette badge and a share button', title: 'Milestone cards to share', caption: 'Plus members can save or share a card for each badge. Example data.' },

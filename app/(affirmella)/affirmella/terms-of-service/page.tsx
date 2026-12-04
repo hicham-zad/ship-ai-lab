@@ -44,7 +44,7 @@ export default function AffirmellaTerms() {
         <h2>Agreement</h2>
         <p>
           These terms are between you and {AFF_PUBLISHER} (“we”, “us”), the maker of {AFF_NAME} (the “App”). By using the App you agree to them. If you do not agree,
-          please do not use the App. The <Link href="/privacy-policy">privacy policy</Link> explains how data is handled.
+          please do not use the App. The <Link href="/privacy-policy" title="privacy policy">privacy policy</Link> explains how data is handled.
         </p>
       </section>
 
@@ -88,11 +88,11 @@ export default function AffirmellaTerms() {
         </p>
         <p>
           Refunds are handled by the store under its own policies (
-          <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">
+          <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer" title="Google Play refunds">
             Google Play refunds
           </a>
           ,{' '}
-          <a href="https://support.apple.com/118223" target="_blank" rel="noopener noreferrer">
+          <a href="https://support.apple.com/118223" target="_blank" rel="noopener noreferrer" title="Apple refunds">
             Apple refunds
           </a>
           ). This does not limit any rights you have under the law of your country.
@@ -158,7 +158,7 @@ export default function AffirmellaTerms() {
         </p>
         <div className="aff-contact">
           <p>
-            Questions: <a href={`mailto:${AFF_EMAIL}`}>{AFF_EMAIL}</a>
+            Questions: <a href={`mailto:${AFF_EMAIL}`} title={`Email ${AFF_EMAIL}`}>{AFF_EMAIL}</a>
           </p>
         </div>
       </section>

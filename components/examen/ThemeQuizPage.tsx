@@ -6,7 +6,7 @@ import StoreBadges from '@/components/StoreBadges';
 import StructuredData from '@/components/StructuredData';
 import ThemeQuiz, { themeQuizCss } from '@/components/examen/ThemeQuiz';
 import { EXAMEN_BASE } from '@/data/examen-civique/features';
-import { OFFICIAL_QA, QA_LISTS, QA_TOPICS, QA_UPDATED, QA_UPDATED_LABEL, qaPath } from '@/data/examen-civique/official-qa';
+import { OFFICIAL_QA, QA_LISTS, QA_TOPICS, QA_UPDATED, QA_UPDATED_LABEL } from '@/data/examen-civique/official-qa';
 import { THEME_QUIZZES, type ThemeQuiz as TQ } from '@/data/examen-civique/theme-quizzes';
 import { APP, LANDING, PLAY_URL } from '@/app/[locale]/examen-civique/content';
 import { examenFeatureCss, examenStyles } from '@/app/[locale]/examen-civique/examen-styles';
@@ -66,7 +66,6 @@ export function ThemeQuizPage({ t }: { t: TQ }) {
         '@type': 'Question',
         eduQuestionType: 'Multiple choice',
         text: x.q,
-        url: `${EXAMEN_BASE}${qaPath(x)}`,
         acceptedAnswer: { '@type': 'Answer', text: x.choices[0] },
       })),
     },
@@ -130,14 +129,14 @@ export function ThemeQuizPage({ t }: { t: TQ }) {
 
           <h2>Les {items.length} questions officielles du thème</h2>
           <p>
-            Chaque question ouvre sa page avec la bonne réponse et l’explication. Elles viennent des listes officielles{' '}
+            Les réponses et explications sont sur les pages des listes officielles{' '}
             <Link href={`${BASE}/${QA_LISTS.csp.hub}#${t.topic}`} style={link}>CSP</Link> et{' '}
             <Link href={`${BASE}/${QA_LISTS.cr.hub}#${t.topic}`} style={link}>carte de résident</Link>.
           </p>
           <ol className="tz-list">
             {items.map((x) => (
               <li key={x.slug}>
-                <Link href={qaPath(x)}>{x.q}</Link>
+                {x.q}
               </li>
             ))}
           </ol>

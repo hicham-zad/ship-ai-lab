@@ -2,27 +2,10 @@
 import { Code, Smartphone, Brain, ArrowRight, ArrowLeft, Star, Zap, Shield, ChevronDown, Check } from 'lucide-react';
 import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
-import LanguageSwitcher from './LanguageSwitcher';
 import ClientReviews from './ClientReviews';
 import ReviewSchema from './ReviewSchema';
 import StructuredData from './StructuredData';
 import { generateFAQSchema, generateImageSchema } from '@/lib/seo';
-import locations from '@/data/locations';
-import { localizedSeoPages } from '@/data/localized-seo';
-import { gccCities } from '@/data/gcc-cities';
-
-// Crawlable links to the city / localized landing pages for the current locale
-function getLocalPageLinks(locale: string) {
-  if (locale === 'en') {
-    return locations.map((l) => ({ href: `/${l.slug}`, label: `AI App Development in ${l.name}` }));
-  }
-  if (locale === 'ar') {
-    return gccCities.map((c) => ({ href: `/ar/${c.slug}`, label: `تطوير تطبيقات الذكاء الاصطناعي في ${c.cityName}` }));
-  }
-  return localizedSeoPages
-    .filter((p) => p.locale === locale)
-    .map((p) => ({ href: `/${p.locale}/${p.slug}`, label: p.seoTitle.split(/ [|—] /)[0] }));
-}
 
 type Props = {
   heroTitle?: string;
@@ -113,7 +96,6 @@ export default function GumroadLandingWithProjects({
         </div>
 
         <div className="flex items-center gap-2">
-          <LanguageSwitcher />
           <a
             href="https://calendly.com/hzaydi24/codeblend"
             target="_blank"
@@ -572,28 +554,18 @@ export default function GumroadLandingWithProjects({
             <p className="text-xs text-gray-400">{t('footer.address')}</p>
             <p className="text-xs text-gray-400">{t('footer.contact')}</p>
           </div>
-          <nav aria-label="Locations" className="flex flex-col gap-2 items-center md:items-start">
-            {getLocalPageLinks(locale).map((link) => (
-              <a key={link.href} href={link.href} className="text-xs text-gray-500 hover:text-black transition-colors">{link.label}</a>
-            ))}
-          </nav>
           <div className="flex flex-col gap-3 md:items-end items-center">
             <a href="/sobergirl" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">Sober Girl</a>
             <a href="/nerra" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">Nerra</a>
             <a href="/pcos" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">PCOS &amp; Endo</a>
             <a href="/measure-kit" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">Measure Kit</a>
             <a href="/examen-civique" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">Examen Civique</a>
+            <a href={locale === 'fr' ? 'https://tcf.shipailab.com/fr' : 'https://tcf.shipailab.com'} className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">{locale === 'fr' ? 'Préparation TCF Canada' : 'TCF Canada Practice'}</a>
             <a href="/privacy-policy" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">{t('footer.privacyPolicy')}</a>
             <a href="/terms-of-service" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">{t('footer.termsOfService')}</a>
           </div>
         </div>
         
-        {/* DanielLaunches Badge */}
-        <div className="flex justify-center mt-12">
-          <a href="https://daniellaunches.com" target="_blank" rel="noopener noreferrer" className="hover:opacity-90 transition-opacity">
-            <img src="https://daniellaunches.com/badge-light.svg" alt="Featured on DanielLaunches" width="140" height="31" className="w-[140px] h-auto" />
-          </a>
-        </div>
       </footer>
     </main>
   );

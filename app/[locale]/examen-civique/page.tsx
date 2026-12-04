@@ -3,7 +3,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Blocks, ExamenFooter, Nav, basePath, langOf, pageMeta } from '@/components/ExamenLegal';
 import StoreBadges from '@/components/StoreBadges';
-import { FEATURES } from '@/data/examen-civique/features';
 import { GUIDES } from '@/data/examen-civique/guides';
 import { examenStyles } from './examen-styles';
 import { APP, BRAND, LANDING, PLAY_URL } from './content';
@@ -134,27 +133,6 @@ export default async function ExamenLanding({ params }: Props) {
           </div>
         </section>
 
-        <section className="ec-sec ec-sec-alt">
-          <div className="ec-sec-inner">
-            <span className="ec-section-tag">{lang === 'fr' ? 'Guides par fonction' : 'Guides by feature'}</span>
-            <h2 className="ec-section-title">{lang === 'fr' ? 'Chaque fonction en détail' : 'Every feature in detail'}</h2>
-            <div className="ec-features">
-              {FEATURES[lang].map((f) => (
-                <div key={f.id} className="ec-feature">
-                  <h3 className="ec-feature-title">
-                    <Link href={`${b}/${f.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>{f.name}</Link>
-                  </h3>
-                  <p className="ec-feature-desc">{f.short}</p>
-                  <p className="ec-feature-desc" style={{ marginTop: 10 }}>
-                    <Link href={`${b}/${f.slug}`} style={{ color: 'var(--brand)', fontWeight: 700, textDecoration: 'none' }}>
-                      {lang === 'fr' ? 'Voir le guide →' : 'Full guide →'}
-                    </Link>
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
 
         <section className="ec-sec">
           <div className="ec-sec-inner">

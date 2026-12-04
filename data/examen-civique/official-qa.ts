@@ -1,9 +1,9 @@
-// Every official knowledge question of the examen civique (CSP, carte de résident and naturalisation lists), one page each
-// under /fr/examen-civique/question/[slug], plus three hub pages listing them with answers. Built by
-// scripts/build-examen-official-qa.mjs from the Examen Civique Prépa app bank. Question wording is verbatim from the
-// ministry lists (formation-civique.interieur.gouv.fr for CSP/CR, the immigration.interieur.gouv.fr PDF for naturalisation); the ministry publishes no answers, so answers and explanations are ours.
+// Every official knowledge question of the examen civique (CSP, carte de résident and naturalisation lists), listed with
+// answers on three hub pages and used by the theme quizzes. Built by scripts/build-examen-official-qa.mjs from the
+// Examen Civique Prépa app bank. Question wording is verbatim from the ministry lists (formation-civique.interieur.gouv.fr
+// for CSP/CR, the immigration.interieur.gouv.fr PDF for naturalisation); the ministry publishes no answers, so answers and
+// explanations are ours.
 import raw from './official-qa.json';
-import { EXAMEN_BASE } from './features';
 
 export type QaTopic = 'principes' | 'institutions' | 'droits' | 'histoire' | 'societe';
 export type QaList = 'csp' | 'cr' | 'nat';
@@ -61,25 +61,3 @@ export const QA_LISTS: Record<QaList, { name: string; short: string; hub: string
   cr: { name: 'Carte de résident', short: 'CR', hub: 'questions-reponses-examen-civique-carte-de-resident' },
   nat: { name: 'Naturalisation', short: 'naturalisation', hub: 'questions-reponses-examen-civique-naturalisation' },
 };
-
-export const getQa = (slug: string) => OFFICIAL_QA.find((x) => x.slug === slug);
-export const qaPath = (x: OfficialQa) => `/fr/examen-civique/question/${x.slug}`;
-export const qaUrl = (x: OfficialQa) => `${EXAMEN_BASE}${qaPath(x)}`;
-
-/** Four neighbours from the same theme and list, so related links differ from page to page. */
-export function relatedQa(x: OfficialQa, n = 4): OfficialQa[] {
-  const pool = OFFICIAL_QA.filter((y) => y.topic === x.topic && y.lists[0] === x.lists[0]);
-  const i = pool.findIndex((y) => y.slug === x.slug);
-  const out: OfficialQa[] = [];
-  for (let k = 1; out.length < n && k < pool.length; k++) out.push(pool[(i + k) % pool.length]);
-  return out;
-}
-
-/** Deterministic display order for a question's choices (right answer not always first). */
-export function displayChoices(x: OfficialQa): { text: string; right: boolean }[] {
-  const h = [...x.slug].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const k = h % x.choices.length;
-  const rest = x.choices.slice(1).map((text) => ({ text, right: false }));
-  rest.splice(k, 0, { text: x.choices[0], right: true });
-  return rest;
-}

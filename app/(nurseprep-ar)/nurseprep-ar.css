@@ -1,0 +1,15 @@
+/* Arabic (RTL) overrides for nurseprep. Loaded only by app/(nurseprep-ar)/layout.tsx. */
+.np-ar { font-family: 'SF Arabic', 'Geeza Pro', 'Noto Sans Arabic', 'Noto Naskh Arabic', Tahoma, var(--font-np), system-ui, sans-serif; font-size: 18px; line-height: 1.85; }
+.np-ar .np-brand { margin-right: 0; margin-left: auto; }
+.np-ar .np-foot span:first-child { margin-right: 0; margin-left: auto; }
+.np-ar .guide-article ul, .np-ar .guide-article ol { padding-left: 0; padding-right: 24px; }
+.np-ar .guide-article th, .np-ar .guide-article td, .np-ar .np-table th, .np-ar .np-table td { text-align: right; }
+.np-ar .np-site .guide-article .np-table td:last-child, .np-ar .guide-article .np-table td:last-child { text-align: right; }
+.np-ar .guide-article .np-answer { border-left: 0; border-right: 6px solid #e66231; }
+.np-ar .guide-article h1, .np-ar .guide-article h2, .np-ar .guide-article h3 { line-height: 1.45; }
+.np-ar .guide-article [dir='ltr'] { font-family: var(--font-np), system-ui, sans-serif; }
+.np-ar bdi { white-space: nowrap; }
+
+@media (max-width: 560px) {
+  .np-table th, .np-table td { padding: 10px 8px; font-size: 14px; overflow-wrap: anywhere; }
+}

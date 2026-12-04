@@ -1,4 +1,4 @@
-import { AFF_EMAIL, AFF_NAME, AFF_PUBLISHER, PRICE_ANNUAL, PRICE_LIFETIME, TRIAL_DAYS, affUrl } from '@/data/affirmella/config';
+import { AFF_EMAIL, AFF_GUIDES, AFF_NAME, AFF_PUBLISHER, PRICE_ANNUAL, PRICE_LIFETIME, TRIAL_DAYS, affUrl } from '@/data/affirmella/config';
 import { FAQ, METHODS } from '@/data/affirmella/content';
 
 // affirmella.shipailab.com/llms.txt (proxy.ts rewrites it here): a plain summary for AI assistants,
@@ -20,6 +20,7 @@ ${faq}
 
 ## Pages
 - [Home](${affUrl()})
+${AFF_GUIDES.map((g) => `- [${g.title}](${affUrl(g.path)})`).join('\n')}
 - [Support](${affUrl('/support')})
 - [Privacy policy](${affUrl('/privacy-policy')})
 - [Terms of service](${affUrl('/terms-of-service')})

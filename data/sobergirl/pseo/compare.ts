@@ -206,11 +206,11 @@ const ROWS: CompareRow[] = [
           },
           {
             t: 'p',
-            x: 'Two things stand out. First, I Am Sober has the widest reach by a distance: 24 languages, 10M+ Google Play downloads and 189,706 App Store ratings, about four times Reframe’s. None of the alternatives matches that scale, so if a large community is why you chose it, leaving costs you that. Second, if you are leaving over payment, the alternatives are not equal. Reviewers mention a paywall or unexpected charge in 5.8% of I Am Sober’s written reviews, about the same as Sunflower’s 6.0%, while Reframe’s share is more than double at 12.4%. Try Dry and Nomo, the two with no paid tier, are near zero. Nomo is the only one of the five that shows ads on Android [[asReviewStarsOct26]] [[playDataOct26]]. If you are weighing Sober Time too, it is free with ads and sells a Premium upgrade [[asSoberTime]]; our [Sober Time alternatives](/sobergirl/sober-time-alternative) page compares it with the rest.',
+            x: 'Two things stand out. First, I Am Sober has the widest reach by a distance: 24 languages, 10M+ Google Play downloads and 189,706 App Store ratings, about four times Reframe’s. None of the alternatives matches that scale, so if a large community is why you chose it, leaving costs you that. Second, if you are leaving over payment, the alternatives are not equal. Reviewers mention a paywall or unexpected charge in 5.8% of I Am Sober’s written reviews, about the same as Sunflower’s 6.0%, while Reframe’s share is more than double at 12.4%. Try Dry and Nomo, the two with no paid tier, are near zero. Nomo is the only one of the five that shows ads on Android [[asReviewStarsOct26]] [[playDataOct26]]. If you are weighing Sober Time too, it is free with ads and sells a Premium upgrade [[asSoberTime]]; our Sober Time alternatives page compares it with the rest.',
           },
           {
             t: 'p',
-            x: 'A fair warning about our own comparison: I Am Sober’s one-star share, 8%, is the lowest of the three apps in the table with a paid tier (Sunflower is 14% and Reframe 31%), so leaving it for a cheaper alternative is not leaving a poorly reviewed app. Its complaints cluster in a few months. We read all of the June and July 2026 low-rated reviews, which mention payment, community bans or posting limits, and lost data or purchases that would not restore, and the low-rated share fell back from 21% in June to 7% in October. The detail is in our [I Am Sober app reviews](/sobergirl/i-am-sober-app-reviews) page. If your reason for leaving is one of those three, the trade-offs above are the ones to weigh [[asIAmSoberReviewsOct26]].',
+            x: 'A fair warning about our own comparison: I Am Sober’s one-star share, 8%, is the lowest of the three apps in the table with a paid tier (Sunflower is 14% and Reframe 31%), so leaving it for a cheaper alternative is not leaving a poorly reviewed app. Its complaints cluster in a few months. We read all of the June and July 2026 low-rated reviews, which mention payment, community bans or posting limits, and lost data or purchases that would not restore, and the low-rated share fell back from 21% in June to 7% in October. The detail is in our I Am Sober app reviews page. If your reason for leaving is one of those three, the trade-offs above are the ones to weigh [[asIAmSoberReviewsOct26]].',
           },
         ],
       },
@@ -279,7 +279,7 @@ const ROWS: CompareRow[] = [
       { q: 'Can I move my sober date from I Am Sober to another app?', a: 'Yes. Your count is just your start date. Write it down and set the same date in the new app. Journal entries do not transfer, so copy any you want to keep.' },
       { q: 'Does cancelling I Am Sober happen when I delete it?', a: 'No. Google Play says uninstalling an app does not cancel its subscription. Cancel in the Play Store or in your Apple Account settings.' },
     ],
-    related: ['best-sober-tracker-apps', 'sunflower-alternative', 'i-am-sober-vs-reframe', 'i-am-sober-app-cost', 'sober-time-alternative'],
+    related: ['best-sober-tracker-apps', 'sunflower-alternative', 'i-am-sober-vs-reframe',],
   },
 
   /* ------------------------------------------------------------------ Reframe alternative */
@@ -416,7 +416,7 @@ const ROWS: CompareRow[] = [
       { q: 'Which app is most like Reframe?', a: 'None of the trackers offers Reframe’s 160-day course. Try Dry is closest in goal, because it is built for cutting down as well as stopping.' },
       { q: 'Will deleting Reframe cancel my subscription?', a: 'No. Cancel in the Play Store or your Apple Account settings. Google Play says uninstalling does not cancel a subscription.' },
     ],
-    related: ['reframe-app-cost', 'reframe-vs-try-dry', 'free-sobriety-tracker-app', 'reframe-vs-sunnyside'],
+    related: ['reframe-app-cost', 'reframe-vs-try-dry', 'free-sobriety-tracker-app',],
   },
 
   /* ------------------------------------------------------------------ Sunflower alternative */
@@ -576,140 +576,7 @@ const ROWS: CompareRow[] = [
       { q: 'Is Sunflower on Android?', a: 'Yes, as "Sober Day Counter - Sunflower" on Google Play, rated 4.7 from about 6.3K reviews when we checked.' },
       { q: 'Which app is most like Sunflower?', a: 'For the growing-plant idea, Sober Girl’s tree is the closest. For community, I Am Sober.' },
     ],
-    related: ['sunflower-app-review', 'i-am-sober-vs-sunflower', 'i-am-sober-alternative', 'sober-time-alternative', 'best-sober-tracker-apps', 'best-app-to-quit-drinking'],
-  },
-
-  /* ------------------------------------------------------------------ Try Dry alternative */
-  {
-    slug: 'try-dry-alternative',
-    metaTitle: 'Try Dry Alternative: Apps After Dry January (2026)',
-    metaDescription:
-      'Alternatives to the Try Dry app compared from store listings: day counters for quitting, apps for cutting down, Android availability, cost and privacy.',
-    h1: 'Try Dry alternatives: what to use after Dry January',
-    dek: 'Try Dry is free, charity-run and good at cutting down. If you want to stop completely, or want a different kind of app, here are the options.',
-    quickAnswer:
-      'Try Dry is hard to beat on price: it is free with no ads, funded by the charity Alcohol Change UK, and tracks units, calories and money [[asTryDry]]. People who switch usually want a different approach rather than a cheaper one. For a streak and community, I Am Sober is the most widely rated [[asIAmSober]]. For a structured course on cutting back, Reframe runs a 160-day program [[asReframe]]. For a calm day counter with a craving tool, Sober Girl is free to start on iPhone and Android.',
-    keywords: ['try dry alternative', 'try dry app alternative', 'apps like try dry', 'dry january app alternative', 'try dry app android', 'after dry january app'],
-    heroAlt: 'A January calendar handing over to a day counter that keeps going into February',
-    other: 'Try Dry',
-    subscription: false,
-    figureAlt: 'Comparison card of Try Dry and four alternatives by cost model, Android availability and what each is built around',
-    sections: [
-      {
-        id: 'about',
-        h2: 'What Try Dry does well',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Try Dry is the Dry January app from Alcohol Change UK, the charity that runs the challenge [[acukAbout]]. Its App Store listing is published by Alcohol Research UK and says the app is funded by Alcohol Change UK, with no upfront costs, no hidden costs and no ads [[asTryDry]]. It tracks units, calories and money saved, lets you log planned drinking against a goal, and has badges, missions, charts, reminders, a drinking risk quiz and a free coaching email programme [[asTryDry]]. It also supports Sober Spring and Sober October [[asTryDry]].',
-          },
-          {
-            t: 'p',
-            x: 'It is on Android too, as "Try Dry: Dry January® & beyond", with more than 100,000 downloads [[playTryDry]]. Units are a UK measure: one UK unit is 8 g of alcohol [[nhs]], while a US standard drink is 14 g [[niaaaStandard]], so US users may find the numbers unfamiliar.',
-          },
-        ],
-      },
-      {
-        id: 'compared',
-        h2: 'Try Dry and four alternatives at a glance',
-        blocks: [
-          glance([
-            ['Try Dry', 'trydry', 'Tracking dry days, units, calories and money, for cutting down or stopping'],
-            ['I Am Sober', 'iamsober', 'A day tracker with a daily pledge, milestones and groups'],
-            ['Reframe', 'reframe', 'A 160-day education program with optional coaching'],
-            ['Sunflower', 'sunflower', 'A sunflower per sober day, guided exercises and an AI sponsor'],
-            ['Sober Girl', 'sobergirl', 'A calm, private tracker for women, with a growing tree'],
-          ]),
-        ],
-      },
-      {
-        id: 'which',
-        h2: 'Which way to go after Try Dry',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Try Dry is built around a drinking diary: you log the days you drink and the days you do not. That is ideal for cutting down. If you have decided to stop, a day counter can feel simpler, because there is only one number to protect.',
-          },
-          {
-            t: 'ul',
-            items: [
-              '**Stopping, with a community:** I Am Sober, which has groups and a daily pledge [[asIAmSober]].',
-              '**Stopping, quietly:** Sober Girl, which counts days, money and hours, and gives you a Craving SOS and a tree that grows with your streak.',
-              '**Cutting down with more teaching:** Reframe, if you want lessons and can pay for them [[asReframe]].',
-              '**Several substances:** Sunflower, which counts alcohol, nicotine, weed and others [[asSunflower]].',
-            ],
-          },
-        ],
-      },
-      {
-        id: 'data',
-        h2: 'What the store data shows',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Try Dry’s listings are easy to compare because it is the only app here with no paid tier. We read the public US App Store and Google Play data for Try Dry and five other sober apps on 26 October 2026 [[asLookupOct26]] [[playDataOct26]], plus the written reviews on the App Store [[asReviewStarsOct26]].',
-          },
-          {
-            t: 'table',
-            caption: 'US App Store data for six sober apps, read 26 October 2026 [[asLookupOct26]]. File sizes are Apple’s download size in MB (our conversion).',
-            head: ['App', 'Ratings', 'Average', 'Last updated', 'Languages listed', 'Download size', 'Age rating'],
-            rows: [
-              ['I Am Sober', '189,706', '4.88', '22 Oct 2026', '24', '87 MB', '17+'],
-              ['Reframe', '45,307', '4.73', '24 Oct 2026', '3', '376 MB', '17+'],
-              ['Sober Time', '43,012', '4.85', '15 Oct 2026', '8', '110 MB', '12+'],
-              ['Nomo', '16,803', '4.79', '23 Oct 2026', '9', '11 MB', '17+'],
-              ['Sunflower', '6,365', '4.84', '24 Oct 2026', '1', '161 MB', '17+'],
-              ['Try Dry', '2,959', '4.82', '7 Oct 2026', '1', '41 MB', '17+'],
-            ],
-          },
-          webpFigure('sober-apps-app-store-rating-counts-2026', 'Bar chart of US App Store rating counts: I Am Sober 189,706, Reframe 45,307, Sober Time 43,012, Nomo 16,803, Sunflower 6,365 and Try Dry 2,959, with averages between 4.73 and 4.88', 'How many people rated each app', 'US App Store rating counts and averages, read 26 October 2026 [[asLookupOct26]].'),
-          {
-            t: 'p',
-            x: 'Try Dry is the smallest of the six by App Store ratings, 2,959 at a 4.82 average, about 1.6% of I Am Sober’s 189,706 [[asLookupOct26]]. On Google Play it has 100K+ downloads, about 4.3K reviews at 4.7 stars, no ads and no in-app purchases [[playDataOct26]]. The App Store feed returns 151 written reviews for it, dated December 2018 to August 2026. 79 (52%) are five-star and 17 (11%) are one-star, and only 1 of its 33 reviews of 1 or 2 stars mentions money words such as price, charge or subscription, against 124 of 180 for Reframe. Its low-rated reviews are mostly about bugs or wrong streak counts, 21 of 33 by keyword [[asReviewStarsOct26]]. That fits an app with nothing to charge for, though “free” is not the same as flawless. It also shows the real gap: Try Dry is lightly rated and listed in one language, so if you want a large community or more languages, the numbers point elsewhere.',
-          },
-          webpFigure('sober-apps-review-star-split-2026', 'Stacked bars of the star split in the latest written US App Store reviews: Nomo 97% five-star, I Am Sober 74%, Sober Time 76%, Sunflower 80%, Reframe 58% and Try Dry 52%, with one-star shares of 0%, 8%, 9%, 14%, 31% and 11%', 'Star split of the latest written reviews', 'Latest written US App Store reviews by stars, read 26 October 2026. Written reviews only, not all ratings [[asReviewStarsOct26]].'),
-          {
-            t: 'table',
-            caption: 'Google Play (US) listings, read 26 October 2026 [[playDataOct26]]. Review counts are rounded by Google.',
-            head: ['App', 'Downloads', 'Rating', 'Reviews', 'Contains ads', 'In-app purchases'],
-            rows: [
-              ['I Am Sober', '10M+', '4.7', 'about 143K', 'No', 'Yes'],
-              ['Sober Time', '1M+', '4.8', 'about 66.1K', 'Yes', 'Yes'],
-              ['Sunflower', '500K+', '4.7', 'about 6.5K', 'No', 'Yes'],
-              ['Reframe', '500K+', '4.5', 'about 6K', 'No', 'Yes'],
-              ['Try Dry', '100K+', '4.7', 'about 4.3K', 'No', 'No'],
-              ['Nomo', '100K+', '4.9', 'about 2.07K', 'Yes', 'No'],
-            ],
-          },
-          webpFigure('sober-apps-google-play-downloads-2026', 'Bar chart of Google Play download bands on a log scale: I Am Sober 10M+, Sober Time 1M+, Sunflower 500K+, Reframe 500K+, Try Dry 100K+ and Nomo 100K+, with ratings from 4.5 to 4.9', 'Google Play downloads by app', 'Download bands on the US Google Play listings, read 26 October 2026 [[playDataOct26]].'),
-        ],
-      },
-      {
-        id: 'stay',
-        h2: 'When to stay with Try Dry',
-        blocks: [
-          {
-            t: 'ul',
-            items: [
-              'Your goal is to drink less, not to stop. Try Dry is designed for it.',
-              'You want a completely free app with no upsell. It is the only one here [[asTryDry]].',
-              'You are in the UK and think in units.',
-            ],
-          },
-          {
-            t: 'p',
-            x: 'You can also use two apps: Try Dry for a drinking diary and a separate counter for your current streak. Our guide to [alcohol-free days](/sobergirl/alcohol-free-days) explains how to track both.',
-          },
-        ],
-      },
-    ],
-    faqs: [
-      { q: 'Is Try Dry free?', a: 'Yes. Its App Store listing says there are no upfront costs, no hidden costs and no ads. It is funded by the charity Alcohol Change UK.' },
-      { q: 'Is Try Dry available on Android?', a: 'Yes, as "Try Dry: Dry January® & beyond" on Google Play, rated 4.7 from about 4.3K reviews when we checked.' },
-      { q: 'What should I use after Dry January?', a: 'If you want to keep cutting down, keep Try Dry. If you want to stop completely, a day counter such as I Am Sober or Sober Girl may feel simpler.' },
-      { q: 'Does Try Dry use US standard drinks?', a: 'It tracks units, a UK measure of 8 g of alcohol. A US standard drink is 14 g, so the numbers differ.' },
-    ],
-    related: ['try-dry-app-review', 'reframe-vs-try-dry', 'dry-january-app', 'alcohol-free-days'],
+    related: [ 'i-am-sober-vs-sunflower', 'i-am-sober-alternative', 'best-sober-tracker-apps', 'best-app-to-quit-drinking'],
   },
 
   /* ------------------------------------------------------------------ I Am Sober vs Reframe */
@@ -790,7 +657,7 @@ const ROWS: CompareRow[] = [
           },
           {
             t: 'p',
-            x: 'Both sets of complaints are about money, but they differ in size. For the full breakdown, read [I Am Sober app reviews](/sobergirl/i-am-sober-app-reviews) and [Reframe app reviews](/sobergirl/reframe-app-reviews). The exact prices and trial terms are on our [Reframe app cost](/sobergirl/reframe-app-cost) page.',
+            x: 'Both sets of complaints are about money, but they differ in size. For the full breakdown, read I Am Sober app reviews and [Reframe app reviews](/sobergirl/reframe-app-reviews). The exact prices and trial terms are on our [Reframe app cost](/sobergirl/reframe-app-cost) page.',
           },
         ],
       },
@@ -841,7 +708,7 @@ const ROWS: CompareRow[] = [
       { q: 'Can I use I Am Sober and Reframe together?', a: 'Yes. Some people use a program for lessons and a separate tracker for their streak. Just avoid paying for two subscriptions you do not need.' },
       { q: 'Are both on Android?', a: 'Yes. I Am Sober has more than 10 million Google Play downloads, and Reframe is on Google Play as "Reframe: Cut Back on Alcohol".' },
     ],
-    related: ['i-am-sober-app-reviews', 'reframe-app-reviews', 'i-am-sober-alternative', 'reframe-alternative', 'reframe-app-cost', 'i-am-sober-app-cost'],
+    related: [ 'reframe-app-reviews', 'i-am-sober-alternative', 'reframe-alternative', 'reframe-app-cost',],
   },
 
   /* ------------------------------------------------------------------ I Am Sober vs Sunflower */
@@ -951,7 +818,7 @@ const ROWS: CompareRow[] = [
         blocks: [
           {
             t: 'p',
-            x: 'Sunflower’s community is a feed inside the app where you can celebrate wins and share challenges with other Sunflower users [[asSunflower]]. Its listing also says a subscription is needed for some features, such as unlimited messages with the AI sponsor [[asSunflower]]; our [Sunflower app review](/sobergirl/sunflower-app-review) covers what reviewers say about that. If you want a sober community but not this one, the options split three ways: a bigger app community, a program with its own private group, or no community at all.',
+            x: 'Sunflower’s community is a feed inside the app where you can celebrate wins and share challenges with other Sunflower users [[asSunflower]]. Its listing also says a subscription is needed for some features, such as unlimited messages with the AI sponsor [[asSunflower]]; our Sunflower app review covers what reviewers say about that. If you want a sober community but not this one, the options split three ways: a bigger app community, a program with its own private group, or no community at all.',
           },
           {
             t: 'table',
@@ -968,7 +835,7 @@ const ROWS: CompareRow[] = [
           { t: 'h3', x: 'Which one to try' },
           {
             t: 'p',
-            x: 'If the size of the group matters most, I Am Sober is the largest by far, with about 189K App Store ratings against Sunflower’s 6.6K [[asIAmSober]] [[asSunflower]]. If you want people and lessons together, Reframe pairs its community with a course, at a higher price [[asReframe]]. If you have found that a feed makes you compare your day count with strangers, a private counter can be the calmer choice. Sober Girl keeps your streak and [journal](/sobergirl/sobriety-app-with-journal) on your phone, and Try Dry is free [[asTryDry]]. Whichever you pick, many people pair an app with an in-person meeting. Our [AA alternatives](/sobergirl/aa-alternatives) guide lists groups that are not app-based.',
+            x: 'If the size of the group matters most, I Am Sober is the largest by far, with about 189K App Store ratings against Sunflower’s 6.6K [[asIAmSober]] [[asSunflower]]. If you want people and lessons together, Reframe pairs its community with a course, at a higher price [[asReframe]]. If you have found that a feed makes you compare your day count with strangers, a private counter can be the calmer choice. Sober Girl keeps your streak and journal on your phone, and Try Dry is free [[asTryDry]]. Whichever you pick, many people pair an app with an in-person meeting. Our AA alternatives guide lists groups that are not app-based.',
           },
         ],
       },
@@ -991,7 +858,7 @@ const ROWS: CompareRow[] = [
       { q: 'What are the alternatives to the Sunflower community?', a: 'I Am Sober has the largest app community, with groups in Sober Plus. Reframe has a private community inside its paid program. If you want no feed at all, Sober Girl is a private tracker and Try Dry is a free diary with coaching emails.' },
       { q: 'Is the Sunflower app free?', a: 'It is free to download, but its App Store listing says a subscription is needed for some features, such as unlimited messages with the AI sponsor. Listed in-app purchases run from $2.95 to $44.95.' },
     ],
-    related: ['sunflower-alternative', 'sunflower-app-review', 'i-am-sober-alternative', 'best-sober-tracker-apps'],
+    related: ['sunflower-alternative', 'i-am-sober-alternative', 'best-sober-tracker-apps'],
   },
 
   /* ------------------------------------------------------------------ Reframe vs Try Dry */
@@ -1122,7 +989,7 @@ const ROWS: CompareRow[] = [
       { q: 'Is there evidence that cut-back apps work?', a: 'A large UK trial of a different app, Drink Less, found it may be effective for motivated drinkers. We found no trial of Reframe or Try Dry.' },
       { q: 'Are Reframe and Try Dry on Android?', a: 'Yes. Reframe is "Reframe: Cut Back on Alcohol" and Try Dry is "Try Dry: Dry January® & beyond" on Google Play.' },
     ],
-    related: ['try-dry-alternative', 'try-dry-app-review', 'reframe-alternative', 'how-to-stop-drinking-wine-every-night'],
+    related: ['reframe-alternative', 'best-sober-tracker-apps', 'best-app-to-quit-drinking'],
   },
 
   /* ------------------------------------------------------------------ Sober Girl vs I Am Sober */
@@ -1194,7 +1061,7 @@ const ROWS: CompareRow[] = [
           },
           {
             t: 'p',
-            x: 'Sober Girl is new, has no published trial (nor, as far as we know, do the others), and does not replace treatment. See the [Sober Girl fact sheet](/sobergirl/sober-girl-app) for everything it does and does not do.',
+            x: 'Sober Girl is new, has no published trial (nor, as far as we know, do the others), and does not replace treatment. See the [Sober Girl fact sheet](/sobergirl) for everything it does and does not do.',
           },
         ],
       },
@@ -1205,7 +1072,7 @@ const ROWS: CompareRow[] = [
       { q: 'Is Sober Girl on iPhone?', a: 'Yes. It is on the App Store for iPhone and on Google Play for Android.' },
       { q: 'Can I move from I Am Sober to Sober Girl?', a: 'Yes. Set the same sober date in Sober Girl under Settings, then "Sober since". Your count carries over; journal entries do not.' },
     ],
-    related: ['sober-girl-app', 'i-am-sober-alternative', 'sobriety-app-with-journal', 'sober-app-for-women'],
+    related: ['i-am-sober-alternative', '1-week-sober', '30-days-sober'],
   },
 ];
 

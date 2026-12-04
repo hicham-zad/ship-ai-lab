@@ -43,15 +43,15 @@ const QA: { id: string; q: string; a: React.ReactNode; text: string }[] = [
     a: (
       <p>
         Payments go through the store, so refunds do too. On Google Play you can request one from your{' '}
-        <a href="https://play.google.com/store/account/orderhistory" target="_blank" rel="noopener noreferrer">
+        <a href="https://play.google.com/store/account/orderhistory" target="_blank" rel="noopener noreferrer" title="order history">
           order history
         </a>{' '}
         or the{' '}
-        <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">
+        <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer" title="Google Play refund page">
           Google Play refund page
         </a>
         . On iPhone use{' '}
-        <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">
+        <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer" title="reportaproblem.apple.com">
           reportaproblem.apple.com
         </a>
         .
@@ -66,7 +66,7 @@ const QA: { id: string; q: string; a: React.ReactNode; text: string }[] = [
       <>
         <ol>
           <li>On the old phone: Settings → Your data → <strong>Back up</strong>. Save the file somewhere you can reach from the new phone, like Google Drive or email.</li>
-          <li>On the new phone: install {AFF_NAME}, then Settings → Your data → <strong>Restore from backup</strong> and pick the file.</li>
+          <li>On the new phone: install {AFF_NAME}, then Settings → Your data → <strong>Restore from backup</strong>{' '}and pick the file.</li>
           <li>Tap Restore purchases to bring Pro back.</li>
         </ol>
         <p>The backup holds your cards, voice recordings, vision board, scripts and streaks. Restoring replaces what is on the new phone.</p>
@@ -130,7 +130,7 @@ export default function AffirmellaSupport() {
     >
       <div className="aff-contact">
         <p>
-          Email: <a href={`mailto:${AFF_EMAIL}?subject=${encodeURIComponent(`${AFF_NAME} help`)}`}>{AFF_EMAIL}</a>. Tell us your phone model and what you tapped
+          Email: <a href={`mailto:${AFF_EMAIL}?subject=${encodeURIComponent(`${AFF_NAME} help`)}`} title={`Email ${AFF_EMAIL}`}>{AFF_EMAIL}</a>. Tell us your phone model and what you tapped
           before the problem.
         </p>
       </div>

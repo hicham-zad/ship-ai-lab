@@ -212,6 +212,15 @@ export function generateLanguageAlternates(locales: readonly string[], path: str
   return languages;
 }
 
+/** Licence fields Google's image metadata report asks for. The terms they point to are in the Terms of Service. */
+export const IMAGE_LICENSE = {
+  license: 'https://shipailab.com/terms-of-service#images',
+  acquireLicensePage: 'https://shipailab.com/terms-of-service#images',
+  creator: { '@type': 'Organization', name: 'ShipAI Lab', url: 'https://shipailab.com' },
+  creditText: 'ShipAI Lab',
+  copyrightNotice: '© ShipAI Lab',
+};
+
 /**
  * Generate ImageObject Schema
  */
@@ -226,6 +235,7 @@ export function generateImageSchema(params: {
     '@type': 'ImageObject',
     contentUrl: params.url.startsWith('http') ? params.url : `${SITE_URL}${params.url}`,
     caption: params.caption,
+    ...IMAGE_LICENSE,
     width: params.width || 800,
     height: params.height || 600,
   };

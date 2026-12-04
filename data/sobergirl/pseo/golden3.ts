@@ -104,7 +104,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
           ),
           {
             t: 'p',
-            x: 'If Halloween is part of a Sober October for you, our [Sober October guide](/sobergirl/sober-october) covers the rest of the month, and [sober holidays](/sobergirl/sober-holidays) covers the parties that follow.',
+            x: 'If Halloween is part of a Sober October for you, our Sober October guide covers the rest of the month, and sober holidays covers the parties that follow.',
           },
         ],
       },
@@ -122,7 +122,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'At a party, the hardest moment is usually the offer of a drink. Arriving with your own bottle of ginger beer or sparkling juice means you already have an answer. Our page on [what to do instead of drinking](/sobergirl/what-to-do-instead-of-drinking) has more for the evening itself.',
+            x: 'At a party, the hardest moment is usually the offer of a drink. Arriving with your own bottle of ginger beer or sparkling juice means you already have an answer. Our page on what to do instead of drinking has more for the evening itself.',
           },
         ],
       },
@@ -148,7 +148,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
       { q: 'Are mocktails OK if I am newly sober?', a: 'It depends on you. Some people find they keep the ritual without the alcohol. Others find a drink that imitates alcohol is a cue. A 2026 commentary says the evidence is limited and the risk may be higher for people recovering from alcohol use disorder. If you are in recovery, ask your clinician.' },
       { q: 'What are good Halloween mocktails?', a: 'A green witch’s brew of lime and apple juice with soda, a blood orange and cranberry punch, or a cherry and cola fizz. All three need no special ingredients.' },
     ],
-    related: ['what-to-do-instead-of-drinking', 'non-alcoholic-wine', 'sober-october', 'sober-holidays'],
+    related: ['non-alcoholic-wine', 'non-alcoholic-beer', 'alcohol-flush-reaction'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with alcohol-free days, money saved and a daily check-in', title: 'Count the evenings', caption: 'Every mocktail evening adds a day to the counter. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and a 10-minute timer', title: 'For the 6 pm craving', caption: 'A guided breath and a 10-minute timer while you make the drink. Example data.' },
@@ -264,125 +264,10 @@ export const GOLDEN3_ARTICLES: Article[] = [
       { q: 'Can alcoholics drink non-alcoholic beer?', a: 'There is no single answer, and it is worth asking your clinician. A 2026 commentary warned that no and low alcohol drinks may carry a significant relapse risk for people recovering from alcohol use disorder, and a study of 198 Japanese men treated for alcohol dependence found lower one-year abstinence among those who drank non-alcoholic beer.' },
       { q: 'What is the difference between 0.0 and 0.5 beer?', a: 'A 0.5% label in the US is under the non-alcoholic rule and can contain a trace of alcohol. 0.0 is a marketing claim of essentially none; only “alcohol free” on a US label promises no alcohol.' },
     ],
-    related: ['non-alcoholic-wine', 'does-kombucha-have-alcohol', 'easy-mocktails', 'how-to-count-sober-days', 'lapse-vs-relapse', 'antabuse'],
+    related: ['non-alcoholic-wine', 'easy-mocktails', 'alcohol-flush-reaction'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with a sober days counter set from your own date', title: 'Your date, your rule', caption: 'You choose the sober date and what counts. Example data.' },
       { file: 'sos', alt: 'Sober Girl craving SOS with a breathing circle and your own reason for stopping', title: 'When the taste brings a craving', caption: 'Craving SOS: a breath, a timer and your reason. Example data.' },
-    ],
-  }),
-
-  /* ================================================================ alcohol and menopause */
-  page({
-    slug: 'alcohol-and-menopause',
-    metaTitle: 'Alcohol and Menopause: Hot Flashes, Sleep and Risk',
-    metaDescription:
-      'Does alcohol make hot flashes worse? What studies of midlife women found (they disagree), plus what alcohol does to sleep and breast cancer risk in women.',
-    h1: 'Alcohol and menopause: hot flashes, sleep and what the studies actually say',
-    dek: 'Many women notice their drinking feels different in their 40s and 50s. The research on hot flashes is split, and we show both sides. On sleep and breast cancer risk it is clearer.',
-    quickAnswer:
-      'The evidence on alcohol and hot flashes is mixed. In 4,164 Korean women aged 42 to 52, drinking was linked to more bothersome hot flashes and night sweats, with odds 3.52 times higher at 40 g a day or more than in lifelong non-drinkers [[kwon]]. A US study of midlife women found the opposite, with current drinking linked to a lower risk of hot flashes [[schilling]]. Both are observational. Clearer: alcohol fragments sleep in the second half of the night [[sleep]], and even one drink a day can raise a woman’s breast cancer risk by 5% to 15% [[niaaaWomen]].',
-    keywords: ['alcohol menopause', 'alcohol and menopause', 'does alcohol make hot flashes worse', 'alcohol hot flashes', 'menopause and alcohol intolerance', 'alcohol night sweats menopause', 'perimenopause alcohol'],
-    heroAlt: 'A thermometer, a crescent moon and a small wine glass with a question mark, beside a bloom',
-    sections: [
-      {
-        id: 'hot-flashes',
-        h2: 'Does alcohol make hot flashes worse?',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Two good-sized studies point in opposite directions, and we would rather show you both than pick the one that makes a tidier headline.',
-          },
-          {
-            t: 'table',
-            caption: 'Odds of moderately to severely bothersome hot flashes or night sweats, compared with lifelong non-drinkers, adjusted. Kwon et al. 2022, 4,164 premenopausal Korean women [[kwon]].',
-            head: ['Alcohol per day', 'Roughly, in US standard drinks', 'Odds ratio (95% CI)'],
-            rows: [
-              ['Under 10 g', 'Under 1 drink', '1.42 (1.02 to 1.99)'],
-              ['10 to 19 g', 'About 1 drink', '1.99 (1.27 to 3.12)'],
-              ['20 to 39 g', 'About 1.5 to 3 drinks', '2.06 (1.19 to 3.57)'],
-              ['40 g or more', 'About 3 or more drinks', '3.52 (1.72 to 7.20)'],
-            ],
-          },
-          {
-            t: 'p',
-            x: 'In the Korean study, women were 42 to 52 and still premenopausal, and the more they drank, the more likely they were to report bothersome symptoms. In the follow-up group of 2,394 women without symptoms at the start, the risk of new symptoms was higher only at 20 g a day or more. The authors suggest that not drinking may help prevent bothersome symptoms [[kwon]]. The standard-drink column is our conversion at 14 g per US standard drink [[niaaaStandard]].',
-          },
-          {
-            t: 'p',
-            x: 'A study of midlife women in Maryland found current alcohol use was associated with a lower risk of hot flashes, and that this was not explained by differences in sex hormone levels [[schilling]]. The two studies differ in country, age, menopausal stage and how they measured drinking, and neither can prove cause.',
-          },
-          figure(
-            'alcohol-and-menopause-card',
-            'Chart of odds ratios for bothersome hot flashes rising from 1.42 under 10 grams a day to 3.52 at 40 grams or more, beside a note that a US study found the opposite',
-            'Alcohol and hot flashes: two studies, two answers',
-            'Odds ratios from Kwon et al. 2022, with a US study that found lower risk shown alongside.',
-          ),
-          {
-            t: 'p',
-            x: '**What to do with mixed evidence:** your own body is a better guide than an average. Two or three alcohol-free weeks, with a note each night about flushes and sleep, will tell you more about you than either study can.',
-          },
-        ],
-      },
-      {
-        id: 'sleep',
-        h2: 'Alcohol, night sweats and sleep',
-        blocks: [
-          {
-            t: 'p',
-            x: 'Menopause already disrupts sleep for many women. Alcohol adds its own pattern: it can make you drowsy at first, then fragment sleep in the second half of the night, and it can reduce REM sleep [[sleep]]. If you wake at 3 am hot and wide awake, a glass of wine at 9 pm may be part of the picture, whatever its effect on flushes.',
-          },
-          {
-            t: 'p',
-            x: 'Our guide to [sleep after quitting alcohol](/sobergirl/sleep-after-quitting-alcohol) covers what to expect in the first weeks without it.',
-          },
-        ],
-      },
-      {
-        id: 'risk',
-        h2: 'Why alcohol hits differently in midlife',
-        blocks: [
-          {
-            t: 'ul',
-            items: [
-              '**Body water.** Alcohol sits mainly in body water, and pound for pound women have less water than men, so the same drink gives a higher concentration [[niaaaWomen]].',
-              '**Breast cancer.** NIAAA says even one drink a day can raise a woman’s breast cancer risk by 5% to 15% [[niaaaWomen]]. The 2025 Surgeon General advisory named breast cancer in women among seven cancers linked to alcohol [[surgeon]].',
-              '**Mood.** Many women notice low mood or anxiety around menopause. A review of the research judged that alcohol use more plausibly raises the risk of depression than the reverse [[boden]].',
-            ],
-          },
-          {
-            t: 'p',
-            x: 'None of this means you must stop. It does explain why a habit that felt harmless at 35 can feel heavier at 50, and why many women choose this stage to cut back or take a break. See [how much is too much for women](/sobergirl/how-much-alcohol-is-too-much-for-women) for the current guideline numbers.',
-          },
-        ],
-      },
-      {
-        id: 'try',
-        h2: 'A simple two-week experiment',
-        blocks: [
-          {
-            t: 'ol',
-            items: [
-              '**Pick 14 days** with no big events in them.',
-              '**Each morning, note three things:** how many flushes you remember, how you slept (1 to 5), and your mood (1 to 5).',
-              '**Replace the evening drink** with something you look forward to: a [mocktail](/sobergirl/easy-mocktails), a bath, a walk.',
-              '**Compare** the second week with your usual weeks. If nothing changes, that is useful too.',
-              '**Talk to your doctor** about symptoms that disrupt your life. There are treatments for menopause symptoms, and alcohol is only one factor.',
-            ],
-          },
-        ],
-      },
-    ],
-    faqs: [
-      { q: 'Does alcohol make menopause symptoms worse?', a: 'For hot flashes the studies disagree: a Korean study of 4,164 women linked drinking to more bothersome symptoms, while a US study linked current drinking to fewer. Alcohol does fragment sleep, and many women notice they tolerate it less.' },
-      { q: 'Why can’t I tolerate alcohol in perimenopause?', a: 'We did not find a study that explains this directly. Women have less body water than men, so the same drink gives a higher concentration, and alcohol disrupts sleep that menopause may already be disturbing.' },
-      { q: 'Does alcohol cause night sweats?', a: 'In the Korean study, higher drinking was linked to more bothersome hot flashes or night sweats. It is an association, not proof, and another study found the opposite for hot flashes.' },
-      { q: 'How much alcohol is safe during menopause?', a: 'We did not find a menopause-specific limit. NIAAA says even one drink a day can raise breast cancer risk by 5% to 15%. Ask your doctor about your own risks.' },
-      { q: 'Will quitting alcohol help hot flashes?', a: 'It might, and it is easy to test. Try two alcohol-free weeks and note flushes and sleep each morning. The research cannot tell you how you personally will respond.' },
-    ],
-    related: ['how-much-alcohol-is-too-much-for-women', 'sleep-after-quitting-alcohol', 'alcohol-and-depression', 'sober-app-for-women'],
-    shots: [
-      { file: 'journal', alt: 'Sober Girl private journal with short daily entries and a mood for each day', title: 'Note flushes, sleep and mood', caption: 'A private journal for a two-week experiment. Plus. Example data.' },
-      { file: 'home', alt: 'Sober Girl home screen with alcohol-free days and a daily check-in', title: 'Count the alcohol-free days', caption: 'Days, money saved and a one-tap check-in. Example data.' },
     ],
   }),
 
@@ -433,7 +318,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'Alcohol also changes sleep, making it lighter and more broken in the second half of the night [[sleep]], and poor sleep is hard on mood. Our page on [alcohol and depression](/sobergirl/alcohol-and-depression) covers the research in more depth.',
+            x: 'Alcohol also changes sleep, making it lighter and more broken in the second half of the night [[sleep]], and poor sleep is hard on mood. Our page on alcohol and depression covers the research in more depth.',
           },
         ],
       },
@@ -464,7 +349,7 @@ export const GOLDEN3_ARTICLES: Article[] = [
         blocks: [
           {
             t: 'p',
-            x: 'You are not alone, and you do not need to be ashamed to raise it. Prescribers ask about alcohol because it matters to the treatment, not to judge you. If you want to cut down, counting alcohol-free days is a gentle place to start, and it gives you a concrete number to bring to your next appointment. See [alcohol-free days](/sobergirl/alcohol-free-days) and [how to quit drinking on your own](/sobergirl/how-to-quit-drinking-on-your-own).',
+            x: 'You are not alone, and you do not need to be ashamed to raise it. Prescribers ask about alcohol because it matters to the treatment, not to judge you. If you want to cut down, counting alcohol-free days is a gentle place to start, and it gives you a concrete number to bring to your next appointment. See [alcohol-free days](/sobergirl/alcohol-free-days) and how to quit drinking on your own.',
           },
           {
             t: 'p',
@@ -480,122 +365,10 @@ export const GOLDEN3_ARTICLES: Article[] = [
       { q: 'Should I skip my antidepressant if I am going to drink?', a: 'No. Do not stop or skip an antidepressant to drink without talking to your prescriber first.' },
       { q: 'Does alcohol make depression worse?', a: 'NIAAA lists increased feelings of depression or hopelessness as a possible reaction when alcohol is mixed with depression medicines, and a research review judged that alcohol use more plausibly raises the risk of depression than the reverse.' },
     ],
-    related: ['alcohol-and-depression', 'alcohol-free-days', 'how-to-quit-drinking-on-your-own', 'hangxiety'],
+    related: ['alcohol-free-days', 'hangxiety', 'non-alcoholic-beer'],
     shots: [
       { file: 'home', alt: 'Sober Girl home screen with alcohol-free days and a daily check-in', title: 'A number for your appointment', caption: 'Alcohol-free days, counted for you. Example data.' },
       { file: 'journal', alt: 'Sober Girl private journal with short entries and a mood for each day', title: 'Notes on mood', caption: 'A private journal to track mood alongside your days. Plus. Example data.' },
-    ],
-  }),
-
-  /* ================================================================ moderation management */
-  page({
-    slug: 'moderation-management',
-    metaTitle: 'Moderation Management: Limits, 30 Days and Evidence',
-    metaDescription:
-      'Moderation Management explained: its drinking limits for women and men, the optional 30-day break, what a randomised trial found, and who it is not for.',
-    h1: 'Moderation Management: what it is, its limits, and what the evidence says',
-    dek: 'Not everyone who wants to change their drinking wants to quit for good. Moderation Management is the best-known peer group built for that goal. Here is what it asks, in its own words, and what one trial found.',
-    quickAnswer:
-      'Moderation Management (MM) is a nonprofit peer-support community for people who want to change their relationship with alcohol, with free online meetings [[mmHome]]. Its guidelines for women are no more than 9 drinks a week, no more than 3 per occasion and drinking on no more than 3 to 4 days a week; for men, 14 a week and 4 per occasion [[mmGuidelines]]. Some members start with a 30-day alcohol-free period, but it is not required, and MM says it suits people without signs of physical withdrawal [[mmHome]]. In a trial of 80 problem drinkers, adding a web program to MM resources raised alcohol-free days more than MM resources alone, though both groups improved [[hester]].',
-    keywords: ['moderation management', 'moderation management guidelines', 'moderation management 30 days', 'moderation management limits', 'moderate drinking program', 'mm moderation management', 'drink moderately'],
-    heroAlt: 'A calendar week with three drinking days and four alcohol-free days marked with blooms',
-    sections: [
-      {
-        id: 'what',
-        h2: 'What Moderation Management is',
-        blocks: [
-          {
-            t: 'p',
-            x: 'MM describes itself as a nonprofit that provides a non-judgmental, compassionate peer-support community, with online support around the clock through virtual meetings and online communities [[mmHome]]. Its programs are free. Researchers describe it as a mutual-help group for drinkers who want to learn to moderate, offering meetings, a forum, drinking-limit guidelines and an online drinking log, and note it tends to attract heavy drinkers who have not sought treatment before [[hester]].',
-          },
-          {
-            t: 'p',
-            x: 'The key difference from groups built around lifelong abstinence is the goal. MM leaves room for drinking within limits. It also says plainly that if moderation does not prove sustainable, a person should consider abstinence or professional treatment [[mmHome]].',
-          },
-        ],
-      },
-      {
-        id: 'limits',
-        h2: 'The MM drinking limits',
-        blocks: [
-          {
-            t: 'table',
-            caption: 'From Moderation Management’s guidelines page, retrieved 13 October 2026. MM calls these limits, not targets.',
-            head: ['', 'Women', 'Men'],
-            rows: [
-              ['Per week', 'No more than 9 drinks [[mmGuidelines]]', 'No more than 14 drinks [[mmGuidelines]]'],
-              ['Per occasion', 'No more than 3 [[mmGuidelines]]', 'No more than 4 [[mmGuidelines]]'],
-              ['Drinking days', 'No more than 3 to 4 days a week [[mmGuidelines]]', 'No more than 3 to 4 days a week [[mmGuidelines]]'],
-            ],
-          },
-          {
-            t: 'p',
-            x: 'MM also says blood alcohol charts are more accurate than counting drinks, because they account for weight, sex and how fast you drink, and it notes that NIAAA sets a lower weekly figure for women, 7 drinks with the same 3 per occasion [[mmGuidelines]]. A drink means a US standard drink, 14 g of alcohol [[niaaaStandard]]: a 5 oz glass of wine, not a large pour.',
-          },
-          figure(
-            'moderation-management-card',
-            'A week calendar with three drinking days of up to three drinks each and four alcohol-free days, adding up to nine drinks for women',
-            'What the MM limits look like across a week',
-            'Women’s limits: up to 9 a week, 3 per occasion, drinking on 3 to 4 days at most.',
-          ),
-        ],
-      },
-      {
-        id: 'thirty',
-        h2: 'The optional 30-day break',
-        blocks: [
-          {
-            t: 'p',
-            x: 'MM says some members choose a 30-day alcohol-free period early in the process, and that there is no requirement to start or end with full abstinence [[mmHome]]. A month off gives you a clean baseline: you see how you sleep, what you miss and which situations pull hardest, before you set your limits. It also tests whether stopping is harder than you expected, which is useful to know.',
-          },
-          {
-            t: 'p',
-            x: 'If you want structure for those 30 days, our [30-day no alcohol challenge](/sobergirl/30-day-no-alcohol-challenge) has a day-by-day plan, and a [printable sobriety calendar](/sobergirl/sobriety-calendar) gives you a box to tick each day.',
-          },
-        ],
-      },
-      {
-        id: 'evidence',
-        h2: 'Does it work? One trial',
-        blocks: [
-          {
-            t: 'p',
-            x: 'The clearest trial we found randomly assigned 80 non-dependent problem drinkers either to MM’s online resources plus a web program called Moderate Drinking, or to MM resources alone, with follow-ups at 3, 6 and 12 months. Both groups drank less and had fewer alcohol-related problems than at the start. The group with the added web program did better on the share of days they did not drink: from about 15% to 44%, against about 15% to 23% for MM resources alone [[hester]]. The authors called this partial evidence.',
-          },
-          {
-            t: 'p',
-            x: 'Two limits. Both arms used MM, so the trial does not test MM against nothing. And it included only non-dependent drinkers, which matches MM’s own advice that it suits people without signs of physical withdrawal [[mmHome]].',
-          },
-          {
-            t: 'callout',
-            kind: 'safety',
-            title: 'Moderation is not for everyone',
-            x: SAFETY_WITHDRAWAL,
-          },
-        ],
-      },
-      {
-        id: 'track',
-        h2: 'Tracking a moderation plan',
-        blocks: [
-          {
-            t: 'p',
-            x: 'A moderation plan lives or dies on counting. MM’s own resources include a drinking log [[hester]]. Sober Girl does not log individual drinks; it counts alcohol-free days in a row and money saved, with a one-tap daily check-in, and on Google Play it is listed as “Drink Less: Alcohol Free Days”. That fits the “4 alcohol-free days a week” half of the plan, or the optional 30 days. For logging each drink, a drink diary or an app built for it is the better tool. See [mindful drinking](/sobergirl/mindful-drinking) and [alcohol-free days](/sobergirl/alcohol-free-days).',
-          },
-        ],
-      },
-    ],
-    faqs: [
-      { q: 'What are the Moderation Management limits?', a: 'For women, no more than 9 drinks a week and 3 per occasion; for men, 14 a week and 4 per occasion; and drinking on no more than 3 to 4 days a week for both.' },
-      { q: 'Does Moderation Management require 30 days of abstinence?', a: 'No. MM says some members choose a 30-day alcohol-free period early on, but there is no requirement to start or end with full abstinence.' },
-      { q: 'Is Moderation Management free?', a: 'MM says its programs are free, with online meetings and communities. A few programs may have a fee, but it says fees are not required to take part.' },
-      { q: 'Who is Moderation Management not for?', a: 'MM says it is best suited to people who are concerned about their drinking and are not experiencing signs of physical withdrawal. If moderation does not prove sustainable, it suggests abstinence or professional treatment.' },
-      { q: 'Does Moderation Management work?', a: 'In a trial of 80 non-dependent problem drinkers, both groups using MM resources drank less after a year, and adding a web program raised alcohol-free days further. The authors called it partial evidence.' },
-    ],
-    related: ['mindful-drinking', 'alcohol-free-days', '30-day-no-alcohol-challenge', 'gray-area-drinking', 'sinclair-method', 'how-to-taper-off-alcohol', 'drinkcontrol-app-review'],
-    shots: [
-      { file: 'home', alt: 'Sober Girl home screen with a run of alcohol-free days, money saved and a check-in', title: 'Count the alcohol-free days', caption: 'Days in a row and money saved. Example data.' },
-      { file: 'milestones', alt: 'Sober Girl milestones screen with sobriety badges', title: 'The 30-day badge', caption: 'The milestone list includes a 30-day badge for an optional month off. Example data.' },
     ],
   }),
 ];

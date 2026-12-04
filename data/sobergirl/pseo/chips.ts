@@ -141,7 +141,7 @@ export const CHIP_ARTICLES: Article[] = [
           },
           {
             t: 'p',
-            x: 'In Sober Girl, the badge for each milestone is awarded automatically, and the tree grows a stage at the same days. Plus adds shareable milestone cards. See what to expect around each one in [sobriety milestones](/sobergirl/sobriety-milestones), or work out your day count with the [sobriety calculator](/sobergirl/sobriety-calculator).',
+            x: 'In Sober Girl, the badge for each milestone is awarded automatically, and the tree grows a stage at the same days. Plus adds shareable milestone cards. See what to expect around each one in sobriety milestones, or work out your day count with the [sobriety calculator](/sobergirl/sobriety-calculator).',
           },
           { t: 'cta', title: 'Earn every badge automatically', x: 'Day counter, money saved, daily check-in and a Craving SOS with a 10-minute timer. Free to start.' },
         ],
@@ -159,7 +159,7 @@ export const CHIP_ARTICLES: Article[] = [
       { q: 'When do you get your first sobriety chip?', a: 'Usually at 24 hours, then at 30, 60 and 90 days, then at 6 and 9 months and each year. AA counts from the first full day without a drink.' },
       { q: 'Does Sober Girl give out chips?', a: 'Sober Girl has milestone badges at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days, plus a tree that grows with your count. It is not affiliated with AA, and the badges are its own.' },
     ],
-    related: ['sobriety-milestones', 'sobriety-calculator', '30-days-sober', '90-days-sober', '1-year-sober', 'sobriety-gifts'],
+    related: [ 'sobriety-calculator', '30-days-sober', '90-days-sober', '1-year-sober',],
     shots: [
       { file: 'milestones', alt: 'Sober Girl milestones screen showing the badges from 1 day up to 365 days', title: 'Badges that arrive on their own', caption: 'Badges at 1, 3, 7, 14, 30, 60, 90, 180 and 365 days. Example data.' },
       { file: 'share', alt: 'Sober Girl shareable milestone card with a day count', title: 'A card to share', caption: 'Shareable milestone cards are part of Plus. Example data.' },

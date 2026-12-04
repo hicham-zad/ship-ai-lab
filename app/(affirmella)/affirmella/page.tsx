@@ -91,8 +91,8 @@ export default function AffirmellaHome() {
             </p>
           </div>
           <div className="aff-phones">
-            <Image className="aff-phone" src="/affirmella/screen-affirm.webp" alt="Affirmations screen: record each card in your own voice, loop with rain and a sleep timer" width={460} height={1000} priority />
-            <Image className="aff-phone tilt" src="/affirmella/screen-m369.webp" alt="369 method screen with morning, afternoon and night counters and a 33-day grid" width={460} height={1000} priority />
+            <Image className="aff-phone" src="/affirmella/screen-affirm.webp" alt="Affirmations screen: record each card in your own voice, loop with rain and a sleep timer" title="Affirmations screen: record each card in your own voice, loop with rain and a sleep timer" width={460} height={1000} priority />
+            <Image className="aff-phone tilt" src="/affirmella/screen-m369.webp" alt="369 method screen with morning, afternoon and night counters and a 33-day grid" title="369 method screen with morning, afternoon and night counters and a 33-day grid" width={460} height={1000} priority />
           </div>
         </section>
 
@@ -141,7 +141,7 @@ export default function AffirmellaHome() {
             </ul>
           </div>
           <div className="aff-feature-shot t-sage">
-            <Image src="/affirmella/screen-affirm.webp" alt="Affirmella affirmations list with record buttons and loop controls" width={460} height={1000} />
+            <Image src="/affirmella/screen-affirm.webp" alt="Affirmella affirmations list with record buttons and loop controls" title="Affirmella affirmations list with record buttons and loop controls" width={460} height={1000} />
           </div>
         </section>
 
@@ -156,7 +156,7 @@ export default function AffirmellaHome() {
             </ul>
           </div>
           <div className="aff-feature-shot t-peach">
-            <Image src="/affirmella/screen-board.webp" alt="Affirmella vision board with 2027, self love and money tiles" width={460} height={1000} />
+            <Image src="/affirmella/screen-board.webp" alt="Affirmella vision board with 2027, self love and money tiles" title="Affirmella vision board with 2027, self love and money tiles" width={460} height={1000} />
           </div>
         </section>
 
@@ -179,7 +179,7 @@ export default function AffirmellaHome() {
             ))}
           </div>
           <div className="aff-feature-shot t-lilac">
-            <Image src="/affirmella/screen-today.webp" alt="Affirmella home screen with today's affirmation and all methods" width={460} height={1000} />
+            <Image src="/affirmella/screen-today.webp" alt="Affirmella home screen with today's affirmation and all methods" title="Affirmella home screen with today's affirmation and all methods" width={460} height={1000} />
           </div>
         </section>
 
