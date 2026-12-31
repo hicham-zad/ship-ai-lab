@@ -53,9 +53,20 @@ const toolStyles = `
 .mkt-bar div { height: 100%; background: linear-gradient(90deg, #6bbf8a, #f3c64a, #e8743b); transition: width .1s linear; }
 .mkt-offset { display: block; font-size: 15px; color: var(--ink-soft); margin-top: 8px; }
 .mkt-offset input { display: block; width: 100%; max-width: 420px; margin-top: 6px; }
+.mkt-shot { margin: 8px 0 24px; text-align: center; }
+.mkt-shot img { max-width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); }
+.mkt-shot figcaption { font-size: 14px; color: var(--ink-soft); margin-top: 8px; }
 .mkt-cta { max-width: 780px; margin: 0 auto 8px; padding: 0 24px; }
 .mkt-cta p { font-size: 16px; color: var(--ink-soft); margin: 0 0 12px; }
 `;
+
+// App screenshots in public/measure-kit for each tool. Square footage has none.
+const TOOL_SHOT: Record<string, { file: string; alt: string }> = {
+  'online-ruler': { file: 'ruler.png', alt: 'Measure Kit ruler with two draggable lines showing 5.0 cm' },
+  'online-protractor': { file: 'protractor.png', alt: 'Measure Kit protractor with two arms set to an angle' },
+  'online-decibel-meter': { file: 'decibel.png', alt: 'Measure Kit decibel meter showing a live level with min, average and max' },
+  'online-compass': { file: 'compass.png', alt: 'Measure Kit compass showing a heading in degrees' },
+};
 
 const TOOL_VIEW: Record<string, () => React.ReactNode> = {
   'online-ruler': () => <OnlineRuler />,
@@ -72,6 +83,7 @@ export default async function MeasureKitToolPage({ params }: { params: Promise<{
   const url = `${MK_TOOLS_BASE}/${t.slug}`;
   const feature = getFeature(t.feature);
   const others = TOOLS.filter((o) => o.slug !== t.slug);
+  const shot = TOOL_SHOT[t.slug];
 
   const jsonLd = [
     {
@@ -174,6 +186,13 @@ export default async function MeasureKitToolPage({ params }: { params: Promise<{
               </li>
             ))}
           </ol>
+
+          {shot && (
+            <figure className="mkt-shot">
+              <Image src={`/measure-kit/${shot.file}`} alt={shot.alt} width={260} height={565} />
+              <figcaption>The same tool in the Measure Kit app.</figcaption>
+            </figure>
+          )}
 
           <h2>{t.limitsH2}</h2>
           <ul className="mkf-limits">

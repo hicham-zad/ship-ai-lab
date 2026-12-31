@@ -48,3 +48,19 @@ export const FEATURED_SLUGS = [
   'urge-surfing',
   'sober-curious',
 ];
+
+// "Keep reading" links added on top of each guide's own `related`, so guides that few pages linked to are reachable.
+export const EXTRA_RELATED: Record<string, string[]> = {
+  'i-am-sober-alternative': ['sober-girl-vs-i-am-sober', 'i-am-sober-vs-sunflower'],
+  'sunflower-alternative': ['i-am-sober-vs-sunflower', 'private-sobriety-tracker'],
+  'reframe-alternative': ['reframe-app-reviews'],
+  'i-am-sober-vs-reframe': ['reframe-app-reviews', 'sober-girl-vs-i-am-sober'],
+  'best-sober-tracker-apps': ['private-sobriety-tracker', 'sober-girl-vs-i-am-sober'],
+  'how-much-alcohol-is-too-much-for-women': ['drinking-problem-quiz', 'alcohol-and-weight', 'alcohol-and-antidepressants'],
+  'alcohol-weight-loss-calculator': ['alcohol-and-weight'],
+  'is-a-bottle-of-wine-a-day-too-much': ['alcohol-and-antidepressants', 'drinking-problem-quiz'],
+  'dry-february': ['dry-january-tracker', '30-day-no-alcohol-challenge'],
+  '30-day-no-alcohol-challenge': ['dry-january-tracker', 'dry-february'],
+  'non-alcoholic-wine': ['non-alcoholic-beer'],
+  'non-alcoholic-beer': ['non-alcoholic-wine'],
+};

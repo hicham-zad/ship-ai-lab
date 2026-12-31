@@ -5,12 +5,12 @@ export const AFF_BASE = 'https://affirmella.shipailab.com';
 export const AFF_NAME = 'Affirmella';
 export const AFF_EMAIL = 'contact@shipailab.com';
 export const AFF_PUBLISHER = 'Ship AI Solutions LLC';
-export const AFF_UPDATED = 'November 23, 2026';
-export const AFF_UPDATED_ISO = '2026-11-23';
+export const AFF_UPDATED = 'December 17, 2026';
+export const AFF_UPDATED_ISO = '2026-12-17';
 
 export const AFF_PACKAGE = 'app.affirmella.manifest';
-// Flip PLAY_LIVE to true once the Play listing is public: the badge then links instead of showing "coming soon".
-export const PLAY_LIVE = false;
+// The Play listing is public (checked 2026-12-10). PLAY_LIVE = false would show a "coming soon" badge instead of the link.
+export const PLAY_LIVE = true;
 export const PLAY_URL = `https://play.google.com/store/apps/details?id=${AFF_PACKAGE}`;
 export const playUrl = PLAY_LIVE ? PLAY_URL : undefined;
 
@@ -43,7 +43,7 @@ export const AFF_GUIDES: { path: string; title: string; short: string; published
 
 // Pages for the sitemap.
 export const AFF_PAGES: { path: string; priority: number; lastmod?: string }[] = [
-  { path: '/', priority: 1.0 },
+  { path: '/', priority: 1.0, lastmod: '2026-12-10' },
   { path: '/support', priority: 0.4 },
   { path: '/privacy-policy', priority: 0.2 },
   { path: '/terms-of-service', priority: 0.2 },

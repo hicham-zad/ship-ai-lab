@@ -6,6 +6,7 @@ import { SG_ARTICLE_CSS } from '@/components/sobergirl/styles';
 import { ARTICLES } from '@/data/sobergirl/articles';
 import { SG_BASE, SG_UPDATED } from '@/data/sobergirl/config';
 import { GUIDE_GROUPS } from '@/data/sobergirl/groups';
+import { MOVED_TO_SOBRIETYCALC, guideHref, sobrietyCalcUrl } from '@/data/sobergirl/moved';
 
 const URL = `${SG_BASE}/guides`;
 
@@ -43,7 +44,7 @@ export default function GuidesHub() {
         isPartOf: { '@type': 'WebSite', name: 'Sober Girl', url: SG_BASE },
         mainEntity: {
           '@type': 'ItemList',
-          itemListElement: ARTICLES.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.h1, url: `${SG_BASE}/${a.slug}` })),
+          itemListElement: ARTICLES.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.h1, url: MOVED_TO_SOBRIETYCALC.has(a.slug) ? sobrietyCalcUrl(a.slug) : `${SG_BASE}/${a.slug}` })),
         },
       },
       {
@@ -78,7 +79,7 @@ export default function GuidesHub() {
           <h1>Sober Girl guides</h1>
           <p className="sga-dek">
             {ARTICLES.length} plain-language guides and tools. Every figure links to its source, and where the evidence is thin the guide says so.
-            Written by the Sober Girl team at ShipAI Lab. General information, not medical advice.
+            Written by the ShipAI Solutions team. General information, not medical advice.
           </p>
           <div className="sga-body">
             {groups.map((g) => (
@@ -90,7 +91,7 @@ export default function GuidesHub() {
                     const a = bySlug.get(slug);
                     if (!a) return null;
                     return (
-                      <Link key={slug} href={`/sobergirl/${slug}`}>
+                      <Link key={slug} href={guideHref(`/sobergirl/${slug}`)}>
                         {a.h1}
                         <span style={{ display: 'block', fontFamily: 'Nunito, sans-serif', fontWeight: 400, fontSize: 14, color: 'var(--ink-soft)', marginTop: 4 }}>{a.dek}</span>
                       </Link>

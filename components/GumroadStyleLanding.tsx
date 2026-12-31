@@ -559,8 +559,6 @@ export default function GumroadLandingWithProjects({
             <a href="/nerra" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">Nerra</a>
             <a href="/pcos" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">PCOS &amp; Endo</a>
             <a href="/measure-kit" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">Measure Kit</a>
-            <a href="/examen-civique" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">Examen Civique</a>
-            <a href={locale === 'fr' ? 'https://tcf.shipailab.com/fr' : 'https://tcf.shipailab.com'} className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">{locale === 'fr' ? 'Préparation TCF Canada' : 'TCF Canada Practice'}</a>
             <a href="/privacy-policy" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">{t('footer.privacyPolicy')}</a>
             <a href="/terms-of-service" className="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition-colors">{t('footer.termsOfService')}</a>
           </div>

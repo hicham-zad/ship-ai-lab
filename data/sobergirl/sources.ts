@@ -636,6 +636,16 @@ export const SOURCES: Record<string, Source> = {
     url: 'https://www.ttb.gov/regulated-commodities/beverage-alcohol/beer/labeling/malt-beverage-alcohol-content',
     note: 'Covers malt beverages (beer). It does not cover wine.',
   },
+  fdaWine: {
+    title: 'CPG Sec 510.400 Dealcoholized Wine and Malt Beverages: Labeling',
+    publisher: 'US Food and Drug Administration, compliance policy guide, updated 29 November 2005, read 31 December 2026',
+    url: 'https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-510400-dealcoholized-wine-and-malt-beverages-labeling',
+  },
+  dga2025: {
+    title: 'Dietary Guidelines for Americans, 2025–2030',
+    publisher: 'US Departments of Health and Human Services and Agriculture, read 31 December 2026',
+    url: 'https://www.realfood.gov/documents/DGA.pdf',
+  },
   ttbWine7: {
     title: 'Wine Labeling: Overview of Labeling Requirements for Domestic Wines, Less than 7 Percent Alcohol by Volume',
     publisher: 'US Alcohol and Tobacco Tax and Trade Bureau (TTB), updated 18 November 2025',
@@ -807,6 +817,18 @@ export const SOURCES: Record<string, Source> = {
     publisher: 'Apple App Store listing, retrieved 23 October 2026',
     url: 'https://apps.apple.com/us/app/reframe-drink-less-thrive/id1485756576',
     note: 'The listing gave 4.7 from 45K ratings and a 7-day free trial. In-app purchases include Reframe Access $13.99 monthly and $79.99 yearly, and plans up to $119.99 a year.',
+  },
+  asLookupDec10: {
+    title: 'App Store listings for I Am Sober, Reframe, Sunflower and Try Dry (US), December 2026',
+    publisher: 'Apple iTunes search API (country US), read 10 December 2026',
+    url: 'https://itunes.apple.com/lookup?id=672904239,1485756576,1547099435,1441293755&country=us',
+    note: 'Rating counts, averages, version numbers, update dates, release notes and languages as returned by Apple on 10 December 2026. Ratings move daily.',
+  },
+  asReviewsDec10: {
+    title: 'US App Store customer reviews feed: reviews since 26 October 2026',
+    publisher: 'Apple customer reviews RSS feed (sorted most recent), read 10 December 2026',
+    url: 'https://itunes.apple.com/us/rss/customerreviews/page=1/id=1485756576/sortby=mostrecent/json',
+    note: 'Written reviews dated after 26 October 2026 only. Money words are our keyword count (charge, subscription, cancel, refund, paywall, trial, money, pay). Reviewers’ claims are not verified.',
   },
   asLookupOct26: {
     title: 'App Store listings for I Am Sober, Reframe, Sunflower, Sober Time, Nomo and Try Dry (US)',

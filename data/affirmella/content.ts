@@ -47,7 +47,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Does it work offline?',
-    a: 'Yes. Everything works in airplane mode. The only time the app goes online is when you buy or restore Pro through Google Play.',
+    a: 'Yes. Everything works in airplane mode. It goes online only for purchases, updates and anonymous usage statistics.',
   },
   {
     q: 'Do I need an account?',

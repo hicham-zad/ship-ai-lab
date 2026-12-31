@@ -9,6 +9,9 @@ import { type Lang, type Block, type Section as SectionData, APP, BRAND, EMAIL, 
 export const langOf = (locale: string): Lang => (locale === 'fr' ? 'fr' : 'en');
 export const basePath = (lang: Lang) => (lang === 'fr' ? '/fr/examen-civique' : '/examen-civique');
 
+// The app's home moved to civinu.com (redirects in next.config.ts): link there directly.
+export const EXAMEN_HOME = 'https://civinu.com/fr/';
+
 /** Tiny inline renderer: [label](https://url) becomes a link, everything else is plain text. */
 function Inline({ text }: { text: string }) {
   const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
@@ -90,12 +93,12 @@ function Nav({ lang }: { lang: Lang }) {
   const b = basePath(lang);
   return (
     <nav className="ec-nav">
-      <Link href={b} className="ec-brand"><Image src="/examen-civique-icon.png" alt="" width={32} height={32} style={{ borderRadius: 9 }} /><span className="ec-wordmark">{APP.short}</span></Link>
+      <Link href={EXAMEN_HOME} className="ec-brand"><Image src="/examen-civique-icon.png" alt="" width={32} height={32} style={{ borderRadius: 9 }} /><span className="ec-wordmark">{APP.short}</span></Link>
       <div className="ec-nav-links">
         <Link href={`${b}/support`} className="ec-nav-link">{UI.support[lang]}</Link>
         <Link href={`${b}/privacy-policy`} className="ec-nav-link">{UI.privacy[lang]}</Link>
         <Link href={`${b}/terms-of-service`} className="ec-nav-link">{UI.terms[lang]}</Link>
-        <Link href={lang === 'fr' ? '/examen-civique' : '/fr/examen-civique'} className="ec-nav-link ec-keep" hrefLang={lang === 'fr' ? 'en' : 'fr'}>
+        <Link href={EXAMEN_HOME} className="ec-nav-link ec-keep" hrefLang={lang === 'fr' ? 'en' : 'fr'}>
           {lang === 'fr' ? 'English' : 'Français'}
         </Link>
       </div>

@@ -10,13 +10,14 @@ export const GOLDEN4_ARTICLES: Article[] = [
   /* ================================================================ bottle a day */
   page({
     slug: 'is-a-bottle-of-wine-a-day-too-much',
+    updated: '2026-12-31',
     metaTitle: 'Is a Bottle of Wine a Day Too Much? Yes: 5–6 Drinks Daily',
     metaDescription:
       'Yes. A 750 mL bottle is 5 to 6 US standard drinks, about 35 to 40 a week, against a heavy-drinking line of 8 for women. How to cut back safely.',
     h1: 'Is a bottle of wine a day too much?',
     dek: 'It is a very common habit and a question many women type quietly at night. Here is the plain answer with the numbers behind it, and what to do next without stopping dangerously.',
     quickAnswer:
-      'Yes, by US guidelines. A 750 mL bottle of 12% wine is about 5 standard drinks, and closer to 6 at 13.5% [[niaaaStandard]]. NIAAA defines heavy drinking for women as 4 or more drinks on any day or 8 or more in a week [[niaaaPatterns]], so a bottle a day passes the daily line every day and the weekly line by the second evening, at about 35 to 40 drinks a week. NIAAA also says even one drink a day can raise a woman’s breast cancer risk by 5% to 15% [[niaaaWomen]]. If you drink this much every day, do not stop suddenly without talking to a doctor.',
+      'Yes, by NIAAA’s definition of heavy drinking. A 750 mL bottle of 12% wine is about 5 standard drinks, and closer to 6 at 13.5% [[niaaaStandard]]. NIAAA defines heavy drinking for women as 4 or more drinks on any day or 8 or more in a week [[niaaaPatterns]], so a bottle a day passes the daily line every day and the weekly line by the second evening, at about 35 to 40 drinks a week. NIAAA also says even one drink a day can raise a woman’s breast cancer risk by 5% to 15% [[niaaaWomen]]. If you drink this much every day, do not stop suddenly without talking to a doctor.',
     keywords: ['is a bottle of wine a day too much', 'bottle of wine a day', 'drinking a bottle of wine every night', 'is drinking a bottle of wine a day bad', 'how much wine is too much', 'is 2 glasses of wine a day too much', 'am i an alcoholic if i drink a bottle of wine a day'],
     heroAlt:
       'Is a bottle of wine a day too much: bar chart of standard drinks a week, from 7 for one glass a night to 35 for a bottle of 12% wine and 43 at 14.5%, against the heavy drinking line of 8 a week for women',
@@ -142,7 +143,7 @@ export const GOLDEN4_ARTICLES: Article[] = [
       },
     ],
     faqs: [
-      { q: 'Is a bottle of wine a day too much?', a: 'Yes, by US guidelines. A bottle is about 5 to 6 standard drinks, and NIAAA defines heavy drinking for women as 4 or more drinks on any day or 8 or more in a week.' },
+      { q: 'Is a bottle of wine a day too much?', a: 'Yes, by NIAAA’s definition of heavy drinking. A bottle is about 5 to 6 standard drinks, and NIAAA defines heavy drinking for women as 4 or more drinks on any day or 8 or more in a week.' },
       { q: 'Is 2 glasses of wine a night too much?', a: 'It depends on the glass. Two 5 oz glasses of 12% wine is 2 standard drinks a day and 14 a week, which is over the 8-a-week heavy-drinking line for women. Two large 8 oz glasses of a strong red is about 25 a week.' },
       { q: 'Is 3 bottles of wine a week too much?', a: 'By US guidelines, yes for a woman. Three 12% bottles is about 15 standard drinks, almost double NIAAA’s weekly heavy-drinking line of 8. In UK units it is 27, nearly double the NHS limit of 14.' },
       { q: 'How many units are in a bottle of wine?', a: 'A 750 mL bottle at 12% is 9 UK units, and at 13.5% it is about 10. The NHS limit is 14 units a week, so one bottle is most of it.' },

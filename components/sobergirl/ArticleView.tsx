@@ -4,6 +4,8 @@ import type { ReactNode } from 'react';
 import { ARTICLES, type Article, type Block, type Shot } from '@/data/sobergirl/articles';
 import { SG_BASE, SG_SITE, SG_UPDATED, articleUrl, updatedOf } from '@/data/sobergirl/config';
 import { DE_ARTICLES } from '@/data/sobergirl/de';
+import { EXTRA_RELATED } from '@/data/sobergirl/groups';
+import { guideHref } from '@/data/sobergirl/moved';
 import { SOURCES } from '@/data/sobergirl/sources';
 import Chart, { chartSourceId } from './Charts';
 import GetAppButton from './GetAppButton';
@@ -22,7 +24,7 @@ import { IMAGE_LICENSE } from '@/lib/seo';
 // Interface text per page language. German pages are written in German; the app itself is English for now.
 const UI = {
   en: {
-    quick: 'Quick answer', by: 'By the Sober Girl team at ShipAI Lab', updated: 'Updated', cited: (n: number) => `${n} sources cited`,
+    quick: 'Quick answer', by: 'By the ShipAI Solutions team', updated: 'Updated', cited: (n: number) => `${n} sources cited`,
     noSources: 'No external sources needed', notAdvice: 'General information, not medical advice', toc: 'In this guide',
     faq: 'Frequently asked questions', sources: 'Sources', related: 'Keep reading',
     method: 'Every figure above links to the source it came from, and we label self-reported and observational results as such. Where we could not find a source we trust, the page says so instead of filling the gap. Sober Girl is made by ShipAI Lab and this is not medical advice. Sources were checked on 6 October 2026. If you spot an error, email us at integrateopenai@gmail.com.',
@@ -35,7 +37,7 @@ const UI = {
     fitNo: ['want a community feed, live coaching or an AI chat', 'want a structured multi-week education program', 'need medical help for heavy drinking or withdrawal. An app is not treatment, so see the safety notes above'],
   },
   de: {
-    quick: 'Kurze Antwort', by: 'Vom Sober-Girl-Team bei ShipAI Lab', updated: 'Aktualisiert', cited: (n: number) => `${n} Quellen`,
+    quick: 'Kurze Antwort', by: 'Vom Team von ShipAI Solutions', updated: 'Aktualisiert', cited: (n: number) => `${n} Quellen`,
     noSources: 'Keine externen Quellen nötig', notAdvice: 'Allgemeine Informationen, keine medizinische Beratung', toc: 'In diesem Artikel',
     faq: 'Häufige Fragen', sources: 'Quellen', related: 'Weiterlesen',
     method: 'Jede Zahl oben verlinkt auf die Quelle, aus der sie stammt, und Selbstauskünfte oder Beobachtungsstudien sind als solche gekennzeichnet. Wo wir keine Quelle gefunden haben, der wir vertrauen, steht das auf der Seite, statt die Lücke zu füllen. Sober Girl wird von ShipAI Lab entwickelt, und dies ist keine medizinische Beratung. Quellen geprüft am 19. Oktober 2026. Wenn dir ein Fehler auffällt, schreib uns an integrateopenai@gmail.com.',
@@ -77,7 +79,7 @@ function renderInline(text: string, article: Article): ReactNode[] {
         </sup>,
       );
     } else if (m[2]) {
-      out.push(<Link key={i++} href={m[3]}>{m[2]}</Link>);
+      out.push(<Link key={i++} href={guideHref(m[3])}>{m[2]}</Link>);
     } else if (m[4]) out.push(<strong key={i++}>{renderInline(m[4], article)}</strong>);
     else if (m[5]) out.push(<em key={i++}>{m[5]}</em>);
     last = m.index + m[0].length;
@@ -147,7 +149,7 @@ function renderBlock(b: Block, k: number, article: Article): ReactNode {
       return (
         <figure key={k} className="sga-figure">
           <img src={b.src} alt={b.alt} title={b.title} width={b.w} height={b.h} loading="lazy" decoding="async" />
-          <figcaption>{b.caption}</figcaption>
+          <figcaption>{renderInline(b.caption, article)}</figcaption>
         </figure>
       );
     case 'cta':
@@ -225,7 +227,7 @@ export function articleJsonLd(a: Article) {
         ],
         datePublished: SG_UPDATED,
         dateModified: updatedOf(a),
-        author: { '@type': 'Organization', name: 'Sober Girl by ShipAI Lab', url: SG_BASE },
+        author: { '@type': 'Organization', name: 'ShipAI Solutions team', url: SG_SITE },
         abstract: a.quickAnswer.replace(/\[\[\w+\]\]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'),
         publisher: { '@type': 'Organization', name: 'ShipAI Lab', url: SG_SITE },
         mainEntityOfPage: url,
@@ -295,7 +297,8 @@ export function articleJsonLd(a: Article) {
 export default function ArticleView({ article }: { article: Article }) {
   const t = ui(article);
   const de = article.lang === 'de';
-  const related = article.related
+  const relatedSlugs = de ? article.related : [...new Set([...article.related, ...(EXTRA_RELATED[article.slug] ?? [])])];
+  const related = relatedSlugs
     .map((s) => (de ? DE_ARTICLES : ARTICLES).find((x) => x.slug === s))
     .filter((x): x is Article => Boolean(x));
 
@@ -323,9 +326,13 @@ export default function ArticleView({ article }: { article: Article }) {
             <span>sober girl</span>
           </Link>
           <div className="sga-nav-links">
-            {!de && ARTICLES.slice(0, 3).map((a) => (
-              <Link key={a.slug} href={`/sobergirl/${a.slug}`}>{a.kicker === 'Comparison' ? 'Compare apps' : a.slug === 'sobriety-milestones' ? 'Milestones' : 'Sober October'}</Link>
-            ))}
+            {!de && (
+              <>
+                <Link href="/sobergirl/sobriety-calculator">Calculator</Link>
+                <Link href="/sobergirl/best-sober-tracker-apps">Compare apps</Link>
+                <Link href="/sobergirl/guides">Guides</Link>
+              </>
+            )}
             <Link href="/sobergirl/support">{t.support}</Link>
           </div>
           <GetAppButton campaign={`${article.slug}-nav`} lang={article.lang} />
@@ -399,7 +406,7 @@ export default function ArticleView({ article }: { article: Article }) {
                 <h2>{t.related}</h2>
                 <div className="sga-related">
                   {related.map((r) => (
-                    <Link key={r.slug} href={`${de ? '/de' : ''}/sobergirl/${r.slug}`}>{r.h1}</Link>
+                    <Link key={r.slug} href={guideHref(`${de ? '/de' : ''}/sobergirl/${r.slug}`)}>{r.h1}</Link>
                   ))}
                 </div>
               </>

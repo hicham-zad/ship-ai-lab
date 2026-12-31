@@ -2,15 +2,15 @@ import type { Metadata } from 'next';
 import { DocShell } from '@/components/affirmella/Shell';
 import { AFF_EMAIL, AFF_NAME, AFF_PUBLISHER, AFF_UPDATED, AFF_UPDATED_ISO, affUrl } from '@/data/affirmella/config';
 
-// Facts checked against manifest-app on 2026-11-23: no analytics/ads/crash SDK, no backend, no account.
-// Only network use = Google Play Billing + RevenueCat (react-native-purchases, anonymous app user ID).
+// Facts checked against manifest-app on 2026-12-17: PostHog usage events (lib/analytics.ts), no ads/crash SDK, no account.
+// Network use = store billing + RevenueCat (anonymous app user ID), app updates, PostHog (random per-install ID).
 // Android permissions: notifications, microphone (expo-audio), photos (expo-image-picker), save to gallery
 // (expo-media-library), media playback foreground service. AD_ID, location and exact alarms are blocked in app.json.
 // Keep the Play Console Data safety form in line with this page.
 
 const url = affUrl('/privacy-policy');
 const title = `Privacy Policy | ${AFF_NAME}`;
-const description = `How ${AFF_NAME} handles your data: no account, no analytics, no ads. Affirmations, recordings, journal and vision boards stay on your phone.`;
+const description = `How ${AFF_NAME} handles your data: no account, no ads, anonymous usage statistics only. Affirmations, recordings, journal and vision boards stay on your phone.`;
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -26,6 +26,7 @@ const toc = [
   { id: 'on-device', label: 'Data on your phone' },
   { id: 'permissions', label: 'Permissions' },
   { id: 'purchases', label: 'Purchases' },
+  { id: 'usage', label: 'Usage statistics' },
   { id: 'backup', label: 'Backups and sharing' },
   { id: 'not-collected', label: 'What we never collect' },
   { id: 'delete', label: 'Deleting your data' },
@@ -57,8 +58,8 @@ export default function AffirmellaPrivacy() {
         <h2>The short version</h2>
         <ul>
           <li>The App has no accounts and no server of ours. What you create stays on your phone.</li>
-          <li>The App has no analytics, no advertising, no tracking and no AI services.</li>
-          <li>The App works offline. It goes online only to buy or restore Pro, through Google Play (or the App Store) and our payment provider RevenueCat.</li>
+          <li>The App collects anonymous usage statistics to help us improve it. It has no advertising, no tracking across other apps or websites, and no AI services.</li>
+          <li>The App works offline. It goes online to buy or restore Pro (through Google Play or the App Store and our payment provider RevenueCat), to fetch app updates and to send usage statistics.</li>
           <li>We do not sell or share your personal data.</li>
         </ul>
       </section>
@@ -132,6 +133,21 @@ export default function AffirmellaPrivacy() {
         </ul>
       </section>
 
+      <section id="usage">
+        <h2>Usage statistics</h2>
+        <p>
+          The App sends usage events to PostHog, Inc., our analytics provider, on servers in the United States: for example that the App was opened, which screens and
+          methods were used, setup steps, the life areas and feelings picked during setup, reminder choices, and paywall and purchase steps. Each install gets a random
+          ID, and events include the platform and app version. PostHog also receives your IP address, which can show your approximate location. We never send your
+          affirmations, journal, recordings or photos. We use this only to improve the App, not for advertising.
+        </p>
+        <ul>
+          <li>
+            <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer" title="PostHog privacy policy">PostHog privacy policy</a>
+          </li>
+        </ul>
+      </section>
+
       <section id="backup">
         <h2>Backups and sharing</h2>
         <p>
@@ -143,8 +159,8 @@ export default function AffirmellaPrivacy() {
       <section id="not-collected">
         <h2>What we never collect</h2>
         <p>
-          We do not collect your name, email, phone number, location, contacts, health data, the content of your affirmations or journal, your recordings or your
-          photos. The App contains no analytics, crash reporting or advertising SDKs.
+          We do not collect your name, email, phone number, precise location, contacts, health data, the content of your affirmations or journal, your recordings or your
+          photos. The App contains no crash reporting or advertising SDKs.
         </p>
       </section>
 
@@ -152,7 +168,7 @@ export default function AffirmellaPrivacy() {
         <h2>Deleting your data</h2>
         <p>
           Uninstalling the App deletes everything it stored. On Android you can also go to Settings → Apps → {AFF_NAME} → Storage → Clear storage. Make a backup
-          first if you want to keep your data. To ask for the purchase data held by RevenueCat to be deleted, email us and we will forward the request.
+          first if you want to keep your data. To ask for the purchase data held by RevenueCat or the usage statistics held by PostHog to be deleted, email us.
         </p>
       </section>
 
@@ -173,7 +189,7 @@ export default function AffirmellaPrivacy() {
         <h2>Your rights</h2>
         <p>
           Depending on where you live (for example under the GDPR in the EU and UK, or the CCPA in California), you may have the right to access, correct or delete
-          your personal data, or to object to its use. Because the App keeps your data on your phone, you control it directly. For anything we or RevenueCat hold,
+          your personal data, or to object to its use. Because the App keeps your data on your phone, you control it directly. For anything we, RevenueCat or PostHog hold,
           email <a href={`mailto:${AFF_EMAIL}`} title={`Email ${AFF_EMAIL}`}>{AFF_EMAIL}</a>. You can also complain to your local data protection authority.
         </p>
       </section>

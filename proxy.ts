@@ -11,6 +11,7 @@ const SUBDOMAIN_APPS: Record<string, string> = {
     affirmella: '/affirmella',
     nurseprep: '/nurseprep',
     tiltjoy: '/tiltjoy',
+    menopause: '/menopause',
 };
 
 // Per-subdomain robots.txt, sitemap.xml and llms.txt (route handlers in app/<name>-robots.txt etc.).

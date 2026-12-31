@@ -68,12 +68,12 @@ Sourced guides and free tools (47 in English, 1 in German; every figure links to
 
 ### Free tools (run in the browser, nothing stored)
 
-- [Gray Area Drinking: Meaning, Signs and a Free Test](https://shipailab.com/sobergirl/gray-area-drinking): What gray area drinking means, the measurable lines for women, and a free 3-question gray area drinking test (AUDIT-C, used in clinics) in your browser.
+- [Gray Area Drinking: Meaning, Signs and a Free Test](https://sobrietycalc.com/gray-area-drinking): What gray area drinking means, the measurable lines for women, and a free 3-question gray area drinking test (AUDIT-C, used in clinics) in your browser.
 - [Sobriety Date Calculator: How Many Days Sober Am I?](https://shipailab.com/sobergirl/sobriety-calculator): Free sobriety date calculator: enter your last drink to see days, weeks and months sober, money saved and your next milestone. Stores nothing.
-- [Printable Sobriety Calendar: 30, 60, 90, 100, 365 Days](https://shipailab.com/sobergirl/sobriety-calendar): Free printable sobriety calendar. Pick 30, 60, 90, 100 or 365 days, add your start date, and print or save as PDF. Runs in your browser, stores nothing.
-- [Money Saved Not Drinking Calculator: Free, No Sign-Up](https://shipailab.com/sobergirl/money-saved-not-drinking-calculator): Free calculator: how much money you save by not drinking, by week, month and year. Enter your weekly spend. Runs in your browser and stores nothing.
+- [Printable Sobriety Calendar: 30, 60, 90, 100, 365 Days](https://sobrietycalc.com/sobriety-calendar): Free printable sobriety calendar. Pick 30, 60, 90, 100 or 365 days, add your start date, and print or save as PDF. Runs in your browser, stores nothing.
+- [Money Saved Not Drinking Calculator: Free, No Sign-Up](https://sobrietycalc.com/money-saved-not-drinking-calculator): Free calculator: how much money you save by not drinking, by week, month and year. Enter your weekly spend. Runs in your browser and stores nothing.
 - [30-Day No Alcohol Challenge: Rules, Plan and Free Calendar](https://shipailab.com/sobergirl/30-day-no-alcohol-challenge): Start a 30-day no alcohol challenge any day: set your rules, follow a week-by-week plan, print a free calendar, and see what a month off did in a study.
-- [Sobriety Chip Colors: 24 Hours to 1 Year + Free Virtual Chip](https://shipailab.com/sobergirl/sobriety-chips): Make a free virtual sobriety chip: enter your sober date and download a PNG. AA chip colors too: silver 24 hours, red 30 days, green 90, bronze 1 year.
+- [Sobriety Chip Colors: 24 Hours to 1 Year + Free Virtual Chip](https://sobrietycalc.com/sobriety-chips): Make a free virtual sobriety chip: enter your sober date and download a PNG. AA chip colors too: silver 24 hours, red 30 days, green 90, bronze 1 year.
 - [Drinking Problem Quiz: Free 3-Question AUDIT-C Screen](https://shipailab.com/sobergirl/drinking-problem-quiz): Take the 3-question AUDIT-C alcohol screen used in clinics. See your score out of 12, what the cut-offs of 3 for women and 4 for men mean, and next steps.
 - [Quit Drinking Weight Loss Calculator: How Much Will I Lose?](https://shipailab.com/sobergirl/alcohol-weight-loss-calculator): Free calculator: enter your weekly drinks to see the calories and how much weight you could lose after 1 year and long term. NIAAA calories, Lancet model.
 - [Dry January 2027 Tracker: Free Calendar and Money Saved](https://shipailab.com/sobergirl/dry-january-tracker): Free Dry January 2027 tracker: a 31-day calendar from Friday 1 January, a live day counter and a money-saved calculator. Plus what to log each week.
@@ -81,19 +81,19 @@ Sourced guides and free tools (47 in English, 1 in German; every figure links to
 ### Guides
 
 - [Best Sobriety Apps 2026: 6 Sober Trackers Compared by Use](https://shipailab.com/sobergirl/best-sober-tracker-apps): Best sobriety apps 2026 compared: I Am Sober, Reframe, Try Dry, Sunflower and Sober Girl on cost, ratings and privacy, with a quick pick for each goal.
-- [Sober Curious: Meaning, Origins and How to Start](https://shipailab.com/sobergirl/sober-curious): What sober curious means, where the term comes from, why more Americans are drinking less, and how to run a low-pressure experiment. With sources.
-- [Is Reframe Free? 7-Day Trial, Then $13.99/mo or $79.99/yr](https://shipailab.com/sobergirl/reframe-app-cost): Is Reframe free? Free to download, 7-day trial, then $13.99 a month or $79.99 a year (US App Store, 27 Nov 2026). Versus I Am Sober, how to cancel.
+- [Sober Curious: Meaning, Origins and How to Start](https://sobrietycalc.com/sober-curious): What sober curious means, where the term comes from, why more Americans are drinking less, and how to run a low-pressure experiment. With sources.
+- [Is Reframe Free? 7-Day Trial, Then $13.99/mo or $79.99/yr](https://sobrietycalc.com/reframe-app-cost): Is Reframe free? Free to download, 7-day trial, then $13.99 a month or $79.99 a year (US App Store, 27 Nov 2026). Versus I Am Sober, how to cancel.
 - [Best App to Quit Drinking or Cut Back (2026): Pick by Goal](https://shipailab.com/sobergirl/best-app-to-quit-drinking): No one app fits everyone. Which kind suits quitting, cutting down or a month off, what a large trial found, and when an app is not enough.
-- [What Is an Alcohol-Free Day? How Many a Week (NHS, NIAAA)](https://shipailab.com/sobergirl/alcohol-free-days): An alcohol-free day has no drinks at all. How many to aim for each week per NHS and NIAAA guidance, and a simple way to track them, with or without an app.
-- [Urge Surfing: 6 Steps to Ride Out an Alcohol Craving](https://shipailab.com/sobergirl/urge-surfing): Urge surfing: notice the craving, find it in your body, breathe, watch it change, set a 10-minute timer. How to do it, and what the evidence shows.
-- [Sober Journal Prompts: 30 Questions for Early Sobriety](https://shipailab.com/sobergirl/sober-journal-prompts): 30 sober journal prompts for early sobriety, grouped by moment: day one, cravings, social events, mood and milestones. Plus how to make the habit stick.
-- [Hangxiety: Why You Feel Anxious After Drinking](https://shipailab.com/sobergirl/hangxiety): What hangxiety is, what a UCL and Exeter study found about next-day anxiety, how it differs from withdrawal, what to do, and when to get help.
+- [What Is an Alcohol-Free Day? How Many a Week (NHS, NIAAA)](https://sobrietycalc.com/alcohol-free-days): An alcohol-free day has no drinks at all. How many to aim for each week per NHS and NIAAA guidance, and a simple way to track them, with or without an app.
+- [Urge Surfing: 6 Steps to Ride Out an Alcohol Craving](https://sobrietycalc.com/urge-surfing): Urge surfing: notice the craving, find it in your body, breathe, watch it change, set a 10-minute timer. How to do it, and what the evidence shows.
+- [Sober Journal Prompts: 30 Questions for Early Sobriety](https://sobrietycalc.com/sober-journal-prompts): 30 sober journal prompts for early sobriety, grouped by moment: day one, cravings, social events, mood and milestones. Plus how to make the habit stick.
+- [Hangxiety: Why You Feel Anxious After Drinking](https://sobrietycalc.com/hangxiety): What hangxiety is, what a UCL and Exeter study found about next-day anxiety, how it differs from withdrawal, what to do, and when to get help.
 - [How Much Alcohol Is Too Much for a Woman? Limits](https://shipailab.com/sobergirl/how-much-alcohol-is-too-much-for-women): For women, NIAAA calls 4 or more drinks (shots, wine or beers) in about two hours binge drinking, and 8 or more a week heavy drinking. NHS limits too.
 - [Alcohol and Weight: Calories, Gain and Quitting](https://shipailab.com/sobergirl/alcohol-and-weight): How many calories are in a standard drink, what research says about alcohol and weight gain, and what a month without alcohol did to weight in one study.
-- [1 Week Sober: What Changes After 7 Days Without Alcohol](https://shipailab.com/sobergirl/1-week-sober): One week without alcohol: what research says about sleep, what people report, what is still hard, and how to mark your first seven days. Sourced.
-- [30 Days Sober: What a Month Without Alcohol Actually Changes](https://shipailab.com/sobergirl/30-days-sober): 30 days without alcohol: what a BMJ Open study measured after a month off, what people self-report, what it does not show, and how to mark day 30.
-- [90 Days Sober (3 Months): Why It Is Such a Big Milestone](https://shipailab.com/sobergirl/90-days-sober): 90 days without alcohol: why three months is a recognised milestone, what NIAAA’s recovery stages say, what is known about the liver, and how to mark it.
-- [1 Year Sober: What Changes, What You Saved, How to Celebrate](https://shipailab.com/sobergirl/1-year-sober): One year sober: about 730 drinks and 71,500 kcal skipped at 14 drinks a week, what NIAAA’s sustained remission means, and how to mark your soberversary.
+- [1 Week Sober: What Changes After 7 Days Without Alcohol](https://sobrietycalc.com/1-week-sober): One week without alcohol: what research says about sleep, what people report, what is still hard, and how to mark your first seven days. Sourced.
+- [30 Days Sober: What a Month Without Alcohol Actually Changes](https://sobrietycalc.com/30-days-sober): 30 days without alcohol: what a BMJ Open study measured after a month off, what people self-report, what it does not show, and how to mark day 30.
+- [90 Days Sober (3 Months): Why It Is Such a Big Milestone](https://sobrietycalc.com/90-days-sober): 90 days without alcohol: why three months is a recognised milestone, what NIAAA’s recovery stages say, what is known about the liver, and how to mark it.
+- [1 Year Sober: What Changes, What You Saved, How to Celebrate](https://sobrietycalc.com/1-year-sober): One year sober: about 730 drinks and 71,500 kcal skipped at 14 drinks a week, what NIAAA’s sustained remission means, and how to mark your soberversary.
 - [I Am Sober Alternatives: 4 Free & Private Sober Apps (2026)](https://shipailab.com/sobergirl/i-am-sober-alternative): 4 I Am Sober alternatives compared: Try Dry (free, no ads), Sunflower (AI sponsor), Reframe (160-day course), Sober Girl (private). Prices and ratings.
 - [Reframe Alternative: Cheaper and Free Apps Compared (2026)](https://shipailab.com/sobergirl/reframe-alternative): Reframe alternatives compared from store listings: free and cheaper apps to cut back or quit, what each costs, Android availability and privacy labels.
 - [Sunflower App Alternatives: 4 Sober Apps With or Without AI](https://shipailab.com/sobergirl/sunflower-alternative): Sunflower alternatives compared on price and privacy: I Am Sober (groups), Try Dry (free, no ads), Reframe (160-day program) and Sober Girl (quiet, no AI).
@@ -104,18 +104,18 @@ Sourced guides and free tools (47 in English, 1 in German; every figure links to
 - [Free Sobriety Tracker Apps: What Is Actually Free (2026)](https://shipailab.com/sobergirl/free-sobriety-tracker-app): Which sobriety tracker apps are free, and what each puts behind a paywall. Taken from store listings, with how to avoid being charged after a free trial.
 - [Private Sobriety Tracker: Apps and Their Privacy Labels](https://shipailab.com/sobergirl/private-sobriety-tracker): What “private” means for a sobriety app, how to read App Store privacy labels and Google Play Data safety, and what five sober apps declare. Sourced.
 - [Dry February 2027: Rules, Dates and How to Do Dry Feb](https://shipailab.com/sobergirl/dry-february): Dry February 2027 runs 1 to 28 February. What Dry Feb is, who runs it in Canada, how it differs from Dry January, a plan for the month and a free calendar.
-- [Sober September 2027: How to Do It, and What to Expect](https://shipailab.com/sobergirl/sober-september): Sober September 2027 runs 1 to 30 September. What it is, what we could not verify about its origin, a back-to-routine plan, and a free calendar.
-- [Sobriety Anniversary Messages, Speech Tips and Ideas](https://shipailab.com/sobergirl/sobriety-anniversary-messages): Happy soberversary messages for 30 days, 90 days, 1 year and beyond, how to give a short sobriety anniversary speech, what not to say, and gift ideas.
-- [100 Days Sober: What Changes and How to Mark It](https://shipailab.com/sobergirl/100-days-sober): 100 days without alcohol: where day 100 sits between the 90-day and 6-month marks, what research says, the drinks and money skipped, and how to mark it.
-- [Years Sober: 4, 7 and 10 Years Without Alcohol](https://shipailab.com/sobergirl/years-sober): Years sober from 4 to 10: what NIAAA’s stable stage means, how common long-term recovery is, how groups mark each year, and how to mark yours.
+- [Sober September 2027: How to Do It, and What to Expect](https://sobrietycalc.com/sober-september): Sober September 2027 runs 1 to 30 September. What it is, what we could not verify about its origin, a back-to-routine plan, and a free calendar.
+- [Sobriety Anniversary Messages, Speech Tips and Ideas](https://sobrietycalc.com/sobriety-anniversary-messages): Happy soberversary messages for 30 days, 90 days, 1 year and beyond, how to give a short sobriety anniversary speech, what not to say, and gift ideas.
+- [100 Days Sober: What Changes and How to Mark It](https://sobrietycalc.com/100-days-sober): 100 days without alcohol: where day 100 sits between the 90-day and 6-month marks, what research says, the drinks and money skipped, and how to mark it.
+- [Years Sober: 4, 7 and 10 Years Without Alcohol](https://sobrietycalc.com/years-sober): Years sober from 4 to 10: what NIAAA’s stable stage means, how common long-term recovery is, how groups mark each year, and how to mark yours.
 - [Non-Alcoholic Wine: How Much Alcohol Is Really in It?](https://shipailab.com/sobergirl/non-alcoholic-wine): Non-alcoholic does not always mean zero alcohol. What US wine labels mean, what to check on the bottle, and whether NA wine fits early sobriety.
 - [Red Face When Drinking: The Alcohol Flush Reaction Explained](https://shipailab.com/sobergirl/alcohol-flush-reaction): Why your face goes red when you drink: the alcohol flush reaction, the ALDH2 enzyme behind it, who gets it, and its link to esophageal cancer risk.
 - [Easy Mocktails: 12 Alcohol-Free Drinks in 5 Minutes](https://shipailab.com/sobergirl/easy-mocktails): Twelve easy mocktail recipes with things you already have: a virgin mojito, margarita and daiquiri, a Shirley Temple, plus Halloween and holiday mocktails.
 - [Non-Alcoholic Beer: Is 0.5% Really Alcohol Free?](https://shipailab.com/sobergirl/non-alcoholic-beer): What non-alcoholic, alcohol free and 0.0 mean on a US beer label, how much alcohol NA beer can contain, and what studies say about NA beer in recovery.
 - [Alcohol and Antidepressants: Is It Safe to Drink?](https://shipailab.com/sobergirl/alcohol-and-antidepressants): What NIAAA, MedlinePlus and the NHS say about drinking on antidepressants such as sertraline: drowsiness, worse depression, MAOI warnings, and what to ask.
 - [Is a Bottle of Wine a Day Too Much? Yes: 5–6 Drinks Daily](https://shipailab.com/sobergirl/is-a-bottle-of-wine-a-day-too-much): Yes. A 750 mL bottle is 5 to 6 US standard drinks, about 35 to 40 a week, against a heavy-drinking line of 8 for women. How to cut back safely.
-- [Funny and Short Sobriety Quotes: 60 Original Lines](https://shipailab.com/sobergirl/sobriety-quotes): 60 original sobriety quotes, free to share: short and funny lines, day one, cravings, milestones, proud-of-you messages and affirmations, with image cards.
-- [White Knuckling Sobriety: What It Means, What to Do](https://shipailab.com/sobergirl/white-knuckling-sobriety): White knuckling is gritting through cravings on willpower alone. What relapse research says triggers a drink, and a toolkit that does not run on willpower.
+- [Funny and Short Sobriety Quotes: 60 Original Lines](https://sobrietycalc.com/sobriety-quotes): 60 original sobriety quotes, free to share: short and funny lines, day one, cravings, milestones, proud-of-you messages and affirmations, with image cards.
+- [White Knuckling Sobriety: What It Means, What to Do](https://sobrietycalc.com/white-knuckling-sobriety): White knuckling is gritting through cravings on willpower alone. What relapse research says triggers a drink, and a toolkit that does not run on willpower.
 - [Reframe App Reviews: What 500 Recent Reviewers Say (2026)](https://shipailab.com/sobergirl/reframe-app-reviews): Reframe is rated 4.7, yet 36% of its 500 latest reviews are 1 or 2 stars. Month-by-month trend, what reviewers praise, billing complaints and who it fits.
 - [Standard Drink Calculator: US, UK Units, Australia, Canada](https://shipailab.com/sobergirl/standard-drink-calculator): Free standard drink calculator: enter size and ABV to get US standard drinks, UK units and AU/CA drinks. Plus how many are in a bottle of wine or vodka.
 
@@ -123,20 +123,12 @@ Sourced guides and free tools (47 in English, 1 in German; every figure links to
 
 - [14 Tage ohne Alkohol: Leberwerte und was sich messen lässt](https://shipailab.com/de/sobergirl/14-tage-ohne-alkohol): Zwei Wochen ohne Alkohol: was Studien zu Leberwerten (GGT) nach 2 bis 3 Wochen zeigen, warum der Schlaf noch holpern kann und wann sich ein Bluttest lohnt.
 
-## Nerra (GLP-1 companion app and guides)
+## Nerra (GLP-1 companion app)
 
-Nerra is a private GLP-1 companion app for iPhone, made by Hicham Zaidi. It tracks the doses you enter, injection sites with rotation, weight and body measurements, and daily check-ins for nausea, appetite and energy. No account and no cloud, so data stays on the device. Core logging is free; Nerra Lifetime is a one-time purchase with no subscription. It is not a medical device and never calculates or suggests a dose. Coming soon to the App Store, in English and German. Nerra's guides cite the manufacturers' US prescribing information for Ozempic, Wegovy, Mounjaro and Zepbound.
+Nerra is a private GLP-1 companion app for Android, with iPhone coming soon, made by Hicham Zaidi. It tracks the doses you enter, injection sites, weight and check-ins, with no account and no cloud.
 
-- [Nerra guides hub](https://shipailab.com/nerra/guides): All Nerra GLP-1 guides and free tools.
-- [GLP-1 Injection Site Rotation: Free Planner + What the Labels Say](https://shipailab.com/nerra/glp-1-injection-site-rotation): Where to inject Ozempic, Wegovy, Mounjaro and Zepbound, what each label says about rotating sites, and a free printable 12-week site rotation planner.
-- [Zepbound Injection Sites: Where to Inject and How to Rotate](https://shipailab.com/nerra/zepbound-injection-sites): The Zepbound label says to inject the abdomen, thigh or back of the upper arm (with help) and to rotate with each dose. What that means in practice, with a free rotation planner.
-- [Ozempic Injection Sites: Where to Inject and How to Rotate](https://shipailab.com/nerra/ozempic-injection-sites): Where to inject Ozempic: abdomen, thigh or upper arm, with a different spot each week. What the label says, plus a free rotation planner and semaglutide timing rules.
-- [Semaglutide Dose Chart: Ozempic Doses From the Label](https://shipailab.com/nerra/semaglutide-dose-chart): Ozempic dose schedule from the label: 0.25 mg for 4 weeks, then 0.5 mg, with 1 mg and 2 mg steps after at least 4 weeks. Plus timing rules and where Wegovy differs.
-- [Missed a GLP-1 Dose? Ozempic, Wegovy, Mounjaro, Zepbound Rules](https://shipailab.com/nerra/glp-1-missed-dose): What each label says if you miss a weekly GLP-1 injection: 4 days for Mounjaro and Zepbound, 5 days for Ozempic, the 2-day rule for Wegovy. Free missed dose checker.
-- [How to Inject Ozempic: Step-by-Step From the Official Instructions](https://shipailab.com/nerra/how-to-inject-ozempic): How to inject Ozempic with the pen, step by step, from Novo Nordisk’s FDA-approved Instructions for Use: new needle, flow check, dose, 6-second count, disposal and storage.
-- [How to Inject Wegovy: FlexTouch Pen Steps From the Official Instructions](https://shipailab.com/nerra/how-to-inject-wegovy): How to inject Wegovy with the 2.4 mg FlexTouch pen from Novo Nordisk’s Instructions for Use: injection sites, 6-second count, flow check, disposal and how long a pen lasts.
-- [Shotsy Alternatives (2026): GLP-1 Trackers Compared](https://shipailab.com/nerra/shotsy-alternative): Looking for a Shotsy alternative? What Shotsy costs and does, and five other GLP-1 trackers (MeAgain, GlucoPal, Glippy, GLP-1 Logbook, Nerra) compared from their App Store listings.
-- [Wegovy Pill (Oral Wegovy): How to Take It, Doses and the Label Rules](https://shipailab.com/nerra/wegovy-pill): The Wegovy tablet from the US label: 1.5 mg to 25 mg daily doses, take on an empty stomach with water, wait 30 minutes, missed dose rule, switching from the injection.
+- [Nerra](https://shipailab.com/nerra)
+- [Support](https://shipailab.com/nerra/support)
 
 ## Measure Kit (measuring toolkit app)
 
@@ -168,48 +160,9 @@ PCOS calculators and app comparisons:
 - [Is PCOS Genetic? What Twin and Gene Studies Show](https://shipailab.com/pcos/is-pcos-genetic): Dutch twin study (identical 0.71 vs 0.38) and 2018 GWAS (10,074 cases, 14 loci); no genetic test for diagnosis.
 - [PCOS Facial Hair: How to Reduce Chin and Face Hair Growth](https://shipailab.com/pcos/pcos-facial-hair): guideline order: cosmetic removal, laser (more sessions with PCOS), COCP, anti-androgens after 6 months with contraception.
 
-## Examen Civique 2026 : Prépa (French civic exam practice app)
+## Examen Civique 2026 (French civic exam practice)
 
-Examen Civique Prépa is an independent app (not affiliated with the French State) with 392 practice questions, scenarios and 40-question, 45-minute mock exams in French, English and Arabic. Free to start, one payment to unlock everything, no subscription. Android now, iPhone soon.
-
-- [Examen Civique 2026 Prep (English)](https://shipailab.com/examen-civique)
-- [Examen Civique 2026 : Prépa (français)](https://shipailab.com/fr/examen-civique)
-
-One page per feature (updated 2026-10-16), English first, then French:
-
-- [French Civic Exam Score by Topic: Find Your Weak Areas](https://shipailab.com/examen-civique/civic-exam-score-by-topic): After each mock exam, Examen Civique Prépa shows your percentage, the number of correct answers out of 40, a pass or fail result against the 80% mark and a breakdown for each of the five topics, so you can see which topic to revise first.
-- [Civic Exam Readiness Score, Streak & Exam Countdown](https://shipailab.com/examen-civique/civic-exam-readiness-score): The readiness score in Examen Civique Prépa is the share of the question bank for your goal whose latest answer is correct. The home screen also shows a daily study streak and, if you set your exam date, a countdown in days. Everything is stored on your device.
-
-Français:
-
-
-- [Examen civique PDF gratuit](https://shipailab.com/fr/examen-civique/examen-civique-pdf): 3 PDF à imprimer : examen blanc de 40 questions corrigées (28 officielles + 12 mises en situation), listes officielles CSP (190) et carte de résident (177) avec réponses expliquées.
-- [Quiz valeurs de la République](https://shipailab.com/fr/examen-civique/quiz-valeurs-de-la-republique): 20 questions officielles corrigées + fiche sur les symboles de la République et la laïcité.
-- [Quiz droits et devoirs](https://shipailab.com/fr/examen-civique/quiz-droits-et-devoirs): 20 questions officielles corrigées + fiche droits et devoirs du citoyen.
-- [Quiz histoire de France](https://shipailab.com/fr/examen-civique/quiz-histoire-de-france): 20 questions d’histoire, géographie et culture avec réponses + frise des dates clés.
-- [Quiz institutions françaises](https://shipailab.com/fr/examen-civique/quiz-institutions-francaises): 20 questions sur le président, le Parlement, la justice, le vote et l’UE + fiche.
-- [Quiz vivre en France](https://shipailab.com/fr/examen-civique/quiz-vivre-en-france): 20 questions pratiques (urgences, santé, travail, famille) + fiche.
-- [Test examen civique gratuit](https://shipailab.com/fr/examen-civique/test-examen-civique-gratuit): examen blanc en ligne de 40 questions (listes officielles CSP ou carte de résident + 12 mises en situation), 45 minutes, seuil 32/40, score par thème et correction expliquée. Gratuit, sans inscription.
-
-- [Examen civique CSP : questions officielles et réponses](https://shipailab.com/fr/examen-civique/questions-reponses-examen-civique-csp): les 190 questions de la liste officielle CSP, avec réponse et explication, par thème.
-- [Examen civique carte de résident : questions et réponses](https://shipailab.com/fr/examen-civique/questions-reponses-examen-civique-carte-de-resident): les 177 questions de la liste officielle CR, avec réponse et explication.
-- [Examen civique naturalisation : questions officielles et réponses](https://shipailab.com/fr/examen-civique/questions-reponses-examen-civique-naturalisation): les 258 questions de la liste officielle naturalisation (ministère de l’Intérieur), avec réponse et explication, par thème. PDF : https://shipailab.com/examen-civique/pdf/examen-civique-naturalisation-questions-reponses.pdf
-
-### Guides de l’examen civique (français, sources officielles)
-- [Timbre fiscal titre de séjour 2026](https://shipailab.com/fr/examen-civique/timbre-fiscal-titre-de-sejour): montants 2026 vérifiés sur Service-Public.fr (350 € première carte, 250 € renouvellement, tarifs étudiant), achat en ligne, remise, remboursement.
-- [Renouvellement de la carte de résident](https://shipailab.com/fr/examen-civique/renouvellement-carte-de-resident): renouveler la carte de 10 ans en 2026 : ANEF 4 à 2 mois avant la fin, timbre de 250 € (350 € carte permanente), pas d’examen civique sauf pour la carte de résident permanent (examen + B1, sauf après 65 ans). Sources : Service-Public.fr, ministère de l’Intérieur.
-- [Attestation de réussite à l’examen civique](https://shipailab.com/fr/examen-civique/attestation-examen-civique): télécharger l’attestation (coffre-fort numérique, 24-48 h ouvrées à la CCIP), contenu, mention CSP / carte de résident / naturalisation (la mention CR vaut pour la CSP), validité illimitée, pas exigée au renouvellement, que faire si elle manque.
-- [Contrat d’intégration républicaine (CIR)](https://shipailab.com/fr/examen-civique/contrat-integration-republicaine): qui signe, formation civique OFII de 24 heures, 600 heures de français, lien avec l’examen civique depuis 2026.
-- [Examen civique 2026](https://shipailab.com/fr/examen-civique/examen-civique-2026): Qui doit le passer, le format, le seuil de 32 sur 40 et l’inscription.
-- [Examen civique et naturalisation](https://shipailab.com/fr/examen-civique/examen-civique-naturalisation): Obligatoire depuis 2026 avant de déposer une demande de naturalisation ou de réintégration.
-- [Examen civique pour la carte de résident et la CSP](https://shipailab.com/fr/examen-civique/examen-civique-carte-de-resident): Première CSP ou carte de résident : qui doit passer l’examen et quelle mention.
-- [Inscription à l’examen civique](https://shipailab.com/fr/examen-civique/inscription-examen-civique): Organismes agréés, test-civique.fr, centres et ce que l’on sait du tarif.
-- [Livret du citoyen](https://shipailab.com/fr/examen-civique/livret-du-citoyen): Le document officiel pour préparer l’examen civique, et comment l’utiliser.
-- [Questions de l’examen civique](https://shipailab.com/fr/examen-civique/questions-examen-civique): 40 questions officielles avec la bonne réponse et une explication, par thème.
-- [Prix de l’examen civique](https://shipailab.com/fr/examen-civique/prix-examen-civique): Qui fixe le tarif, pourquoi il varie d’un centre à l’autre, et ce qui n’est pas remboursé.
-- [Centres d’examen civique](https://shipailab.com/fr/examen-civique/centre-examen-civique): Trouver un centre agréé CCIP ou FEI, passer l’examen depuis l’étranger, le jour J.
-- [Résultat et attestation de l’examen civique](https://shipailab.com/fr/examen-civique/resultat-examen-civique): Délai des résultats, attestation numérique, validité, échec et recours.
-- [Dispense de l’examen civique](https://shipailab.com/fr/examen-civique/dispense-examen-civique): Plus de 65 ans, handicap ou santé, renouvellements, déclaration : qui n’a pas à le passer.
+The French civic exam guides and practice tests moved to [civinu.com](https://civinu.com/fr/). App support: https://shipailab.com/examen-civique/support
 
 ## KSeF invoices app (Polish)
 

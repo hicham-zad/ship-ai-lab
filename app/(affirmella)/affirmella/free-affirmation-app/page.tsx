@@ -48,7 +48,7 @@ const FAQ = [
   },
   {
     q: 'Do affirmation apps need an internet connection?',
-    a: 'Many do, because they load content from a server. Affirmella works fully offline; it only goes online when you buy or restore Pro.',
+    a: 'Many do, because they load content from a server. Affirmella works fully offline; your words and recordings are never uploaded.',
   },
 ];
 

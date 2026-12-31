@@ -83,7 +83,7 @@ export default function AffirmellaHome() {
             </h1>
             <p className="lede aff-lede">
               Record affirmations in your own voice and play them on loop. Build your vision board from your own photos. Follow the 369 method, scripting and 9
-              more methods step by step. No account, no ads, nothing leaves your phone.
+              more methods step by step. No account, no ads, your words never leave your phone.
             </p>
             <StoreBadges playUrl={playUrl} />
             <p className="aff-hero-note">

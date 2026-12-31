@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { BottomLinks, ExamenShell, Section, Toc, basePath, langOf, pageMeta } from '@/components/ExamenLegal';
+import { EXAMEN_HOME, BottomLinks, ExamenShell, Section, Toc, basePath, langOf, pageMeta } from '@/components/ExamenLegal';
 import { APP, PRIVACY, UI, UPDATED } from '../content';
 
 type Props = { params: Promise<{ locale: string }> };
@@ -24,7 +24,7 @@ export default async function ExamenPrivacy({ params }: Props) {
       {sections.map((s) => <Section key={s.id} section={s} lang={lang} />)}
       <BottomLinks
         links={[
-          { href: b, label: `← ${APP.short}` },
+          { href: EXAMEN_HOME, label: `← ${APP.short}` },
           { href: `${b}/terms-of-service`, label: `${UI.terms[lang]} →` },
         ]}
       />

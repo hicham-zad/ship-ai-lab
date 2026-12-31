@@ -391,7 +391,7 @@ export const GUIDES: Guide[] = [
       { label: 'Recommendations from the 2023 International Evidence-based Guideline for PCOS (rec. 1.1 to 1.5, Algorithm 1), Fertility and Sterility via ASRM', url: 'https://www.asrm.org/globalassets/_asrm/practice-guidance/practice-guidelines/pdf/recommendations_from_the_2023_int_evidence-based_guideline_on_pcos.pdf' },
       { label: 'Rotterdam ESHRE/ASRM consensus on PCOS diagnostic criteria (2004), Hum Reprod', url: 'https://pubmed.ncbi.nlm.nih.gov/14688154/' },
     ],
-    related: ['ferriman-gallwey-score', 'free-androgen-index-calculator', 'homa-ir-calculator', 'lh-fsh-ratio-calculator',],
+    related: ['ferriman-gallwey-score', 'free-androgen-index-calculator', 'homa-ir-calculator', 'lh-fsh-ratio-calculator', 'is-pcos-genetic'],
   },
 
   {
@@ -742,7 +742,7 @@ export const GUIDES: Guide[] = [
     sources: [
       { label: 'Recommendations from the 2023 International Evidence-based Guideline for PCOS (rec. 1.3.1, 3.1, 4.2.1, 4.4.1, 4.6.1, 4.6.3, 4.6.5, 4.8.1 to 4.8.5), Fertility and Sterility via ASRM', url: 'https://www.asrm.org/globalassets/_asrm/practice-guidance/practice-guidelines/pdf/recommendations_from_the_2023_int_evidence-based_guideline_on_pcos.pdf' },
     ],
-    related: ['ferriman-gallwey-score', 'free-androgen-index-calculator', 'do-i-have-pcos-quiz'],
+    related: ['ferriman-gallwey-score', 'free-androgen-index-calculator', 'do-i-have-pcos-quiz', 'is-pcos-genetic'],
   },
 ];
 

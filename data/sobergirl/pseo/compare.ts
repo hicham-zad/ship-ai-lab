@@ -74,11 +74,19 @@ const F = {
   },
 };
 
+const SHORT: Record<keyof typeof F, [string, string]> = {
+  iamsober: ['Free; Plus from $9.99 a month [[asIAmSober]]', 'iPhone, Android'],
+  reframe: ['7-day trial, then $13.99 a month or $79.99 a year [[asReframe]]', 'iPhone, Android'],
+  sunflower: ['Free to start; $8.95 monthly listed [[asSunflower]]', 'iPhone, Android'],
+  trydry: ['Free, no in-app purchases [[asTryDry]]', 'iPhone, Android'],
+  sobergirl: ['Core tools free; Plus price shown in the app', 'iPhone, Android'],
+};
+
 const glance = (rows: [string, keyof typeof F, string][]): Block => ({
   t: 'table',
   caption: `From each app’s store listings, read ${CHECKED_ON}. Check the listing before you pay.`,
-  head: ['App', 'Built around', 'Cost', 'Devices', 'Store rating'],
-  rows: rows.map(([name, k, around]) => [name, around, F[k].price, F[k].devices, F[k].rating]),
+  head: ['App', 'Built around', 'Cost', 'Phones'],
+  rows: rows.map(([name, k, around]) => [name, around, ...SHORT[k]]),
 });
 
 interface CompareRow {
@@ -105,7 +113,7 @@ const ROWS: CompareRow[] = [
   /* ------------------------------------------------------------------ I Am Sober alternative */
   {
     slug: 'i-am-sober-alternative',
-    updated: '2026-11-09',
+    updated: '2026-12-10',
     metaTitle: 'I Am Sober Alternatives: 4 Free & Private Sober Apps (2026)',
     metaDescription:
       '4 I Am Sober alternatives compared: Try Dry (free, no ads), Sunflower (AI sponsor), Reframe (160-day course), Sober Girl (private). Prices and ratings.',
@@ -206,12 +214,31 @@ const ROWS: CompareRow[] = [
           },
           {
             t: 'p',
-            x: 'Two things stand out. First, I Am Sober has the widest reach by a distance: 24 languages, 10M+ Google Play downloads and 189,706 App Store ratings, about four times Reframe’s. None of the alternatives matches that scale, so if a large community is why you chose it, leaving costs you that. Second, if you are leaving over payment, the alternatives are not equal. Reviewers mention a paywall or unexpected charge in 5.8% of I Am Sober’s written reviews, about the same as Sunflower’s 6.0%, while Reframe’s share is more than double at 12.4%. Try Dry and Nomo, the two with no paid tier, are near zero. Nomo is the only one of the five that shows ads on Android [[asReviewStarsOct26]] [[playDataOct26]]. If you are weighing Sober Time too, it is free with ads and sells a Premium upgrade [[asSoberTime]]; our Sober Time alternatives page compares it with the rest.',
+            x: 'Two things stand out. First, I Am Sober has the widest reach by a distance: 24 languages, 10M+ Google Play downloads and 189,706 App Store ratings, about four times Reframe’s. None of the alternatives matches that scale, so if a large community is why you chose it, leaving costs you that. Second, if you are leaving over payment, the alternatives are not equal. Reviewers mention a paywall or unexpected charge in 5.8% of I Am Sober’s written reviews, about the same as Sunflower’s 6.0%, while Reframe’s share is more than double at 12.4%. Try Dry and Nomo, the two with no paid tier, are near zero. Nomo is the only one of the five that shows ads on Android [[asReviewStarsOct26]] [[playDataOct26]]. If you are weighing Sober Time too, it is free with ads and sells a Premium upgrade [[asSoberTime]].',
           },
           {
             t: 'p',
-            x: 'A fair warning about our own comparison: I Am Sober’s one-star share, 8%, is the lowest of the three apps in the table with a paid tier (Sunflower is 14% and Reframe 31%), so leaving it for a cheaper alternative is not leaving a poorly reviewed app. Its complaints cluster in a few months. We read all of the June and July 2026 low-rated reviews, which mention payment, community bans or posting limits, and lost data or purchases that would not restore, and the low-rated share fell back from 21% in June to 7% in October. The detail is in our I Am Sober app reviews page. If your reason for leaving is one of those three, the trade-offs above are the ones to weigh [[asIAmSoberReviewsOct26]].',
+            x: 'A fair warning about our own comparison: I Am Sober’s one-star share, 8%, is the lowest of the three apps in the table with a paid tier (Sunflower is 14% and Reframe 31%), so leaving it for a cheaper alternative is not leaving a poorly reviewed app. Its complaints cluster in a few months. We read all of the June and July 2026 low-rated reviews, which mention payment, community bans or posting limits, and lost data or purchases that would not restore, and the low-rated share fell back from 21% in June to 7% in October. If your reason for leaving is one of those three, the trade-offs above are the ones to weigh [[asIAmSoberReviewsOct26]].',
           },
+        ],
+      },
+      {
+        id: 'december',
+        h2: 'What changed by December 2026',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Apple’s US lookup data and customer review feed, read 10 December 2026 [[asLookupDec10]] [[asReviewsDec10]]. Star and keyword counts are ours, from written reviews dated after 26 October.',
+            head: ['', 'I Am Sober', 'Try Dry', 'Sunflower', 'Reframe'],
+            rows: [
+              ['Latest App Store update', '8.8.9, 7 December', '1.10.0, 5 December', '1.7.1, 3 December', '4.0.7, 8 December'],
+              ['App Store ratings', '193,196', '3,025', '6,876', '46,047'],
+              ['New written reviews since 26 October', '77', '2', '14', '130'],
+              ['Of those, 1 or 2 stars', '7', '0', '2', '44'],
+            ],
+          },
+          { t: 'p', x: 'All four apps shipped an update in the first eight days of December, so none of them looks abandoned. I Am Sober’s recent reviews are mostly happy: 64 of 77 are five-star. Its 7 low ones raise paid features, community moderation, data tied to a subscription, a new day-tracker screen and the 18+ age limit, among other things.' },
+          { t: 'p', x: 'Try Dry’s notes for version 1.10.0 mention a new sign-up and sign-in flow and a biometrics option. That is worth knowing if you are leaving I Am Sober to avoid accounts: check the sign-up screen first.' },
         ],
       },
       {
@@ -223,7 +250,7 @@ const ROWS: CompareRow[] = [
             caption: 'US App Store prices as listed when we last checked (retrieved 6 October 2026). They change, so check the live listing.',
             head: ['App', 'Free to download', 'Paid plans listed'],
             rows: [
-              ['I Am Sober', 'Yes', 'Sober Plus $9.99 a month, $27.49 for 6 months, $39.99 a year [[asIAmSober]]'],
+              ['I Am Sober', 'Yes', 'Sober Plus $9.99 a month, $27.49 for 6 months, $29.99 or $39.99 a year [[asIAmSober]]'],
               ['Try Dry', 'Yes', 'None listed, no in-app purchases [[asTryDry]]'],
               ['Sunflower', 'Yes', 'Several, including $8.95 monthly [[asSunflower]]'],
               ['Reframe', 'Yes, 7-day trial', 'Reframe Access $13.99 a month or $79.99 a year, plus coaching tiers [[asReframe]]'],
@@ -285,6 +312,7 @@ const ROWS: CompareRow[] = [
   /* ------------------------------------------------------------------ Reframe alternative */
   {
     slug: 'reframe-alternative',
+    updated: '2026-12-10',
     metaTitle: 'Reframe Alternative: Cheaper and Free Apps Compared (2026)',
     metaDescription:
       'Reframe alternatives compared from store listings: free and cheaper apps to cut back or quit, what each costs, Android availability and privacy labels.',
@@ -370,19 +398,6 @@ const ROWS: CompareRow[] = [
             t: 'p',
             x: 'Price is only one reason to look elsewhere. We pulled the public US App Store data for Reframe and five other sober apps on 26 October 2026 [[asLookupOct26]], plus the latest written reviews for each [[asReviewStarsOct26]].',
           },
-          {
-            t: 'table',
-            caption: 'US App Store data for six sober apps, read 26 October 2026 [[asLookupOct26]]. File sizes are Apple’s download size in MB (our conversion).',
-            head: ['App', 'Ratings', 'Average', 'Last updated', 'Languages listed', 'Download size', 'Age rating'],
-            rows: [
-              ['I Am Sober', '189,706', '4.88', '22 Oct 2026', '24', '87 MB', '17+'],
-              ['Reframe', '45,307', '4.73', '24 Oct 2026', '3', '376 MB', '17+'],
-              ['Sober Time', '43,012', '4.85', '15 Oct 2026', '8', '110 MB', '12+'],
-              ['Nomo', '16,803', '4.79', '23 Oct 2026', '9', '11 MB', '17+'],
-              ['Sunflower', '6,365', '4.84', '24 Oct 2026', '1', '161 MB', '17+'],
-              ['Try Dry', '2,959', '4.82', '7 Oct 2026', '1', '41 MB', '17+'],
-            ],
-          },
           webpFigure('sober-apps-review-star-split-2026', 'Stacked bars of the star split in the latest written US App Store reviews: Nomo 97% five-star, I Am Sober 74%, Sober Time 76%, Sunflower 80%, Reframe 58% and Try Dry 52%, with one-star shares of 0%, 8%, 9%, 14%, 31% and 11%', 'Star split of the latest written reviews', 'Latest written US App Store reviews by stars, read 26 October 2026. Written reviews only, not all ratings [[asReviewStarsOct26]].'),
           {
             t: 'p',
@@ -392,6 +407,25 @@ const ROWS: CompareRow[] = [
             t: 'p',
             x: 'Two other facts from the listing data: Reframe is the largest download of the six at 376 MB, about 35 times Nomo’s 11 MB, and it lists 3 languages against 24 for I Am Sober [[asLookupOct26]]. Neither says anything about quality. They matter if your phone is short on space or you want the app in another language.',
           },
+        ],
+      },
+      {
+        id: 'december',
+        h2: 'Reframe reviews since late October',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Apple’s US lookup data and customer review feed, read 10 December 2026 [[asLookupDec10]] [[asReviewsDec10]]. Star and keyword counts are ours, from written reviews dated after 26 October.',
+            head: ['Written reviews dated after 26 October', 'Count'],
+            rows: [
+              ['All new reviews', '130'],
+              ['Five stars', '72 (55%)'],
+              ['One star', '44 (34%)'],
+              ['1 or 2 stars that mention money words', '38 of 44'],
+            ],
+          },
+          { t: 'p', x: 'The split has stayed sharp: most reviewers give five stars or one, with little in between. The recent low ones describe being charged after cancelling or deleting the app, trouble getting a refund, and a long question flow before the price. We cannot verify any of these.' },
+          { t: 'p', x: 'If you are leaving for one of those reasons, do two things before you move: cancel the subscription in your Apple Account or Google Play, then check that it shows an end date and not a renewal date.' },
         ],
       },
       {
@@ -422,6 +456,7 @@ const ROWS: CompareRow[] = [
   /* ------------------------------------------------------------------ Sunflower alternative */
   {
     slug: 'sunflower-alternative',
+    updated: '2026-12-10',
     metaTitle: 'Sunflower App Alternatives: 4 Sober Apps With or Without AI',
     metaDescription:
       'Sunflower alternatives compared on price and privacy: I Am Sober (groups), Try Dry (free, no ads), Reframe (160-day program) and Sober Girl (quiet, no AI).',
@@ -491,24 +526,10 @@ const ROWS: CompareRow[] = [
             t: 'p',
             x: 'We pulled the public US App Store data for Sunflower and five other sober apps on 26 October 2026 [[asLookupOct26]], plus the written reviews for each [[asReviewStarsOct26]].',
           },
-          {
-            t: 'table',
-            caption: 'US App Store data for six sober apps, read 26 October 2026 [[asLookupOct26]]. File sizes are Apple’s download size in MB (our conversion).',
-            head: ['App', 'Ratings', 'Average', 'Last updated', 'Languages listed', 'Download size', 'Age rating'],
-            rows: [
-              ['I Am Sober', '189,706', '4.88', '22 Oct 2026', '24', '87 MB', '17+'],
-              ['Reframe', '45,307', '4.73', '24 Oct 2026', '3', '376 MB', '17+'],
-              ['Sober Time', '43,012', '4.85', '15 Oct 2026', '8', '110 MB', '12+'],
-              ['Nomo', '16,803', '4.79', '23 Oct 2026', '9', '11 MB', '17+'],
-              ['Sunflower', '6,365', '4.84', '24 Oct 2026', '1', '161 MB', '17+'],
-              ['Try Dry', '2,959', '4.82', '7 Oct 2026', '1', '41 MB', '17+'],
-            ],
-          },
           webpFigure('sober-apps-app-store-rating-counts-2026', 'Bar chart of US App Store rating counts: I Am Sober 189,706, Reframe 45,307, Sober Time 43,012, Nomo 16,803, Sunflower 6,365 and Try Dry 2,959, with averages between 4.73 and 4.88', 'How many people rated each app', 'US App Store rating counts and averages, read 26 October 2026 [[asLookupOct26]].'),
-          webpFigure('sober-apps-review-star-split-2026', 'Stacked bars of the star split in the latest written US App Store reviews: Nomo 97% five-star, I Am Sober 74%, Sober Time 76%, Sunflower 80%, Reframe 58% and Try Dry 52%, with one-star shares of 0%, 8%, 9%, 14%, 31% and 11%', 'Star split of the latest written reviews', 'Latest written US App Store reviews by stars, read 26 October 2026. Written reviews only, not all ratings [[asReviewStarsOct26]].'),
           {
             t: 'p',
-            x: 'Sunflower is the youngest and smallest by ratings here: 6,365, about 3% of I Am Sober’s 189,706, at a 4.84 average [[asLookupOct26]]. It lists one language. Its 268 written reviews are 80% five-star and 14% one-star. Of its 43 reviews of 1 or 2 stars, 25 (58%) mention money words such as charge, subscription, cancel or paywall, and 7 mention the AI or chat feature [[asReviewStarsOct26]]. These are reviewers’ own claims, counted by keyword, and we could not verify them. If you want a day counter without a subscription question at all, Nomo lists no in-app purchases and has 97% five-star reviews among its latest 500 [[asNomo]] [[asReviewStarsOct26]].',
+            x: 'Sunflower had 6,365 ratings on 26 October, about 3% of I Am Sober’s 189,706, at a 4.84 average; only Try Dry had fewer of the six apps we read [[asLookupOct26]]. It listed one language then. Its 268 written reviews are 80% five-star and 14% one-star. Of its 43 reviews of 1 or 2 stars, 25 (58%) mention money words such as charge, subscription, cancel or paywall, and 7 mention the AI or chat feature [[asReviewStarsOct26]]. These are reviewers’ own claims, counted by keyword, and we could not verify them. If you want a day counter without a subscription question at all, Nomo lists no in-app purchases and has 97% five-star reviews among its latest 500 [[asNomo]] [[asReviewStarsOct26]].',
           },
         ],
       },
@@ -553,6 +574,24 @@ const ROWS: CompareRow[] = [
         ],
       },
       {
+        id: 'december',
+        h2: 'What changed by December 2026',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Apple’s US lookup data on both dates, and the customer review feed read 10 December 2026 [[asLookupOct26]] [[asLookupDec10]] [[asReviewsDec10]].',
+            head: ['Sunflower', '26 October', '10 December'],
+            rows: [
+              ['App Store ratings', '6,365', '6,876'],
+              ['Average', '4.84', '4.83'],
+              ['Languages listed', '1', '5'],
+              ['Latest version', 'updated 24 October', '1.7.1, 3 December'],
+            ],
+          },
+          { t: 'p', x: 'Of 14 written reviews dated after 26 October, 12 are five-star and 2 are low. One of the two says the app kept signing the person out during check-ins and started them over. The other says they were locked out after years of use and met a paywall. Two reviews are too few to show a pattern, but they are a reason to write your sober date down somewhere outside the app.' },
+        ],
+      },
+      {
         id: 'stay',
         h2: 'When to stay with Sunflower',
         blocks: [
@@ -582,7 +621,7 @@ const ROWS: CompareRow[] = [
   /* ------------------------------------------------------------------ I Am Sober vs Reframe */
   {
     slug: 'i-am-sober-vs-reframe',
-    updated: '2026-11-09',
+    updated: '2026-12-10',
     metaTitle: 'I Am Sober vs Reframe (2026): Free or $79.99 Program?',
     metaDescription:
       'I Am Sober is a free day tracker (Plus from $9.99/mo). Reframe is a 160-day course at $79.99/yr. Ratings, privacy, and which fits stopping or cutting back.',
@@ -641,27 +680,6 @@ const ROWS: CompareRow[] = [
         ],
       },
       {
-        id: 'reviews',
-        h2: 'What recent reviewers say',
-        blocks: [
-          {
-            t: 'table',
-            caption: 'The 500 most recent written US App Store reviews of each app, read 22 October 2026 [[asReframeReviews]] [[asIAmSoberReviews]]. Percentages are ours and rounded. A sample of reviews people chose to write, not every rating.',
-            head: ['', 'I Am Sober', 'Reframe'],
-            rows: [
-              ['Overall rating', '4.9 from about 189,000 ratings', '4.7 from about 45,000 ratings'],
-              ['5 stars in the sample', '74%', '57%'],
-              ['1 or 2 stars in the sample', '11%', '36%'],
-              ['Most common complaint', 'Paywall or subscription, then lost data and community moderation', 'Charges, trials, cancelling or refunds'],
-            ],
-          },
-          {
-            t: 'p',
-            x: 'Both sets of complaints are about money, but they differ in size. For the full breakdown, read I Am Sober app reviews and [Reframe app reviews](/sobergirl/reframe-app-reviews). The exact prices and trial terms are on our [Reframe app cost](/sobergirl/reframe-app-cost) page.',
-          },
-        ],
-      },
-      {
         id: 'data',
         h2: 'What the store data shows',
         blocks: [
@@ -670,24 +688,28 @@ const ROWS: CompareRow[] = [
             x: 'Beyond price, the public App Store data shows how differently people receive the two apps. We read it on 26 October 2026 [[asLookupOct26]] [[asReviewStarsOct26]].',
           },
           {
+            t: 'p',
+            x: 'I Am Sober has about four times as many ratings as Reframe (189,706 against 45,307), and a higher average, 4.88 against 4.73 [[asLookupOct26]]. In written reviews the gap is wider: 74% of I Am Sober’s latest 500 are five-star and 8% are one-star, against 58% and 31% of Reframe’s latest 500 [[asReviewStarsOct26]]. For reviews of 1 or 2 stars, 69% of Reframe’s mention money words (124 of 180), against 45% of I Am Sober’s (25 of 55). The reviews are unverified claims, counted by keyword. They do not say Reframe’s course does not work; they say which complaints are most common. For the full breakdown, read [Reframe app reviews](/sobergirl/reframe-app-reviews) and [Reframe app cost](/sobergirl/reframe-app-cost).',
+          },
+        ],
+      },
+      {
+        id: 'december',
+        h2: 'Since late October',
+        blocks: [
+          {
             t: 'table',
-            caption: 'US App Store data for six sober apps, read 26 October 2026 [[asLookupOct26]]. File sizes are Apple’s download size in MB (our conversion).',
-            head: ['App', 'Ratings', 'Average', 'Last updated', 'Languages listed', 'Download size', 'Age rating'],
+            caption: 'Apple’s US lookup data and customer review feed, read 10 December 2026 [[asLookupDec10]] [[asReviewsDec10]]. Star and keyword counts are ours, from written reviews dated after 26 October.',
+            head: ['', 'I Am Sober', 'Reframe'],
             rows: [
-              ['I Am Sober', '189,706', '4.88', '22 Oct 2026', '24', '87 MB', '17+'],
-              ['Reframe', '45,307', '4.73', '24 Oct 2026', '3', '376 MB', '17+'],
-              ['Sober Time', '43,012', '4.85', '15 Oct 2026', '8', '110 MB', '12+'],
-              ['Nomo', '16,803', '4.79', '23 Oct 2026', '9', '11 MB', '17+'],
-              ['Sunflower', '6,365', '4.84', '24 Oct 2026', '1', '161 MB', '17+'],
-              ['Try Dry', '2,959', '4.82', '7 Oct 2026', '1', '41 MB', '17+'],
+              ['New written reviews', '77', '130'],
+              ['Five stars', '64 (83%)', '72 (55%)'],
+              ['1 or 2 stars', '7 (9%)', '44 (34%)'],
+              ['Low reviews that mention money words', '3 of 7', '38 of 44'],
+              ['Latest version', '8.8.9, 7 December', '4.0.7, 8 December'],
             ],
           },
-          webpFigure('sober-apps-app-store-rating-counts-2026', 'Bar chart of US App Store rating counts: I Am Sober 189,706, Reframe 45,307, Sober Time 43,012, Nomo 16,803, Sunflower 6,365 and Try Dry 2,959, with averages between 4.73 and 4.88', 'How many people rated each app', 'US App Store rating counts and averages, read 26 October 2026 [[asLookupOct26]].'),
-          webpFigure('sober-apps-review-star-split-2026', 'Stacked bars of the star split in the latest written US App Store reviews: Nomo 97% five-star, I Am Sober 74%, Sober Time 76%, Sunflower 80%, Reframe 58% and Try Dry 52%, with one-star shares of 0%, 8%, 9%, 14%, 31% and 11%', 'Star split of the latest written reviews', 'Latest written US App Store reviews by stars, read 26 October 2026. Written reviews only, not all ratings [[asReviewStarsOct26]].'),
-          {
-            t: 'p',
-            x: 'I Am Sober has about four times as many ratings as Reframe (189,706 against 45,307), and a higher average, 4.88 against 4.73 [[asLookupOct26]]. In written reviews the gap is wider: 74% of I Am Sober’s latest 500 are five-star and 8% are one-star, against 58% and 31% of Reframe’s latest 500 [[asReviewStarsOct26]]. For reviews of 1 or 2 stars, 69% of Reframe’s mention money words (124 of 180), against 45% of I Am Sober’s (25 of 55). The reviews are unverified claims, counted by keyword. They do not say Reframe’s course does not work; they say which complaints are most common.',
-          },
+          { t: 'p', x: 'The gap we saw in October is still there. If billing worries you, start with I Am Sober’s free tracker. If you want Reframe’s course, note the day your trial ends before you start it.' },
         ],
       },
       {
@@ -704,7 +726,7 @@ const ROWS: CompareRow[] = [
     faqs: [
       { q: 'Is I Am Sober or Reframe better?', a: 'Neither is better overall. I Am Sober is a free day tracker suited to stopping; Reframe is a paid 160-day program suited to cutting back and learning. Pick by your goal.' },
       { q: 'Is Reframe more expensive than I Am Sober?', a: 'Yes, on the US listings. Reframe Access is $79.99 a year; I Am Sober’s annual Sober Plus is listed at $29.99 or $39.99, and its core tracker is free.' },
-      { q: 'Which has better reviews, I Am Sober or Reframe?', a: 'I Am Sober, in the 500 most recent US App Store reviews we read: 74% are 5 stars and 11% are 1 or 2 stars, against 57% and 36% for Reframe. Reviewers’ complaints about Reframe are mostly about charges and cancelling. These are unverified claims by reviewers.' },
+      { q: 'Which has better reviews, I Am Sober or Reframe?', a: 'I Am Sober, in the 500 most recent US App Store reviews we read: 74% are 5 stars and 11% are 1 or 2 stars, against 58% and 36% for Reframe, as of 26 October 2026. Reviewers’ complaints about Reframe are mostly about charges and cancelling. These are unverified claims by reviewers.' },
       { q: 'Can I use I Am Sober and Reframe together?', a: 'Yes. Some people use a program for lessons and a separate tracker for their streak. Just avoid paying for two subscriptions you do not need.' },
       { q: 'Are both on Android?', a: 'Yes. I Am Sober has more than 10 million Google Play downloads, and Reframe is on Google Play as "Reframe: Cut Back on Alcohol".' },
     ],
@@ -714,7 +736,7 @@ const ROWS: CompareRow[] = [
   /* ------------------------------------------------------------------ I Am Sober vs Sunflower */
   {
     slug: 'i-am-sober-vs-sunflower',
-    updated: '2026-11-09',
+    updated: '2026-12-10',
     metaTitle: 'I Am Sober vs Sunflower (2026): Community or AI Sponsor?',
     metaDescription:
       'I Am Sober vs Sunflower: people and a daily pledge, or Sam the AI sponsor? Ratings, prices, privacy labels, and alternatives if you want a sober community.',
@@ -760,7 +782,7 @@ const ROWS: CompareRow[] = [
           { t: 'h3', x: 'Scale' },
           {
             t: 'p',
-            x: 'I Am Sober has about 189K App Store ratings and more than 10 million Google Play downloads [[asIAmSober]] [[playIAmSober]]. Sunflower has about 6.2K App Store ratings and more than 500,000 Play downloads [[asSunflower]] [[playSunflower]]. Both have high average ratings. A bigger app means a bigger community, which matters most if you want groups.',
+            x: 'I Am Sober has about 189K App Store ratings and more than 10 million Google Play downloads [[asIAmSober]] [[playIAmSober]]. Sunflower has about 6.9K App Store ratings and more than 500,000 Play downloads [[asSunflower]] [[playSunflower]]. Both have high average ratings. A bigger app means a bigger community, which matters most if you want groups.',
           },
           { t: 'h3', x: 'What the privacy labels say' },
           {
@@ -777,21 +799,6 @@ const ROWS: CompareRow[] = [
             t: 'p',
             x: 'Prices and features only go so far, so here is what the public data says about the two apps, read on 26 October 2026 [[asLookupOct26]] [[playDataOct26]] [[asReviewStarsOct26]].',
           },
-          {
-            t: 'table',
-            caption: 'US App Store data for six sober apps, read 26 October 2026 [[asLookupOct26]]. File sizes are Apple’s download size in MB (our conversion).',
-            head: ['App', 'Ratings', 'Average', 'Last updated', 'Languages listed', 'Download size', 'Age rating'],
-            rows: [
-              ['I Am Sober', '189,706', '4.88', '22 Oct 2026', '24', '87 MB', '17+'],
-              ['Reframe', '45,307', '4.73', '24 Oct 2026', '3', '376 MB', '17+'],
-              ['Sober Time', '43,012', '4.85', '15 Oct 2026', '8', '110 MB', '12+'],
-              ['Nomo', '16,803', '4.79', '23 Oct 2026', '9', '11 MB', '17+'],
-              ['Sunflower', '6,365', '4.84', '24 Oct 2026', '1', '161 MB', '17+'],
-              ['Try Dry', '2,959', '4.82', '7 Oct 2026', '1', '41 MB', '17+'],
-            ],
-          },
-          webpFigure('sober-apps-app-store-rating-counts-2026', 'Bar chart of US App Store rating counts: I Am Sober 189,706, Reframe 45,307, Sober Time 43,012, Nomo 16,803, Sunflower 6,365 and Try Dry 2,959, with averages between 4.73 and 4.88', 'How many people rated each app', 'US App Store rating counts and averages, read 26 October 2026 [[asLookupOct26]].'),
-          webpFigure('sober-apps-review-star-split-2026', 'Stacked bars of the star split in the latest written US App Store reviews: Nomo 97% five-star, I Am Sober 74%, Sober Time 76%, Sunflower 80%, Reframe 58% and Try Dry 52%, with one-star shares of 0%, 8%, 9%, 14%, 31% and 11%', 'Star split of the latest written reviews', 'Latest written US App Store reviews by stars, read 26 October 2026. Written reviews only, not all ratings [[asReviewStarsOct26]].'),
           {
             t: 'table',
             caption: 'Google Play (US) listings, read 26 October 2026 [[playDataOct26]]. Review counts are rounded by Google.',
@@ -813,12 +820,30 @@ const ROWS: CompareRow[] = [
         ],
       },
       {
+        id: 'december',
+        h2: 'Reviews about support and lost progress, since late October',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Apple’s US lookup data and customer review feed, read 10 December 2026 [[asLookupDec10]] [[asReviewsDec10]]. Star and keyword counts are ours, from written reviews dated after 26 October.',
+            head: ['', 'I Am Sober', 'Sunflower'],
+            rows: [
+              ['New written reviews', '77', '14'],
+              ['1 or 2 stars', '7', '2'],
+              ['Latest version', '8.8.9, 7 December', '1.7.1, 3 December'],
+              ['Languages listed', '24', '5'],
+            ],
+          },
+          { t: 'p', x: 'For the people-or-AI choice, the low reviews point to different risks. Among I Am Sober’s, one person says they were banned from posting and one says they lost their count because keeping data needed a subscription. Among Sunflower’s two, one says repeated sign-outs started them over and one says they were locked out behind a paywall. These are single accounts we cannot verify. Whichever you choose, keep your sober date written down outside the app.' },
+        ],
+      },
+      {
         id: 'community',
         h2: 'Alternatives to the Sunflower community',
         blocks: [
           {
             t: 'p',
-            x: 'Sunflower’s community is a feed inside the app where you can celebrate wins and share challenges with other Sunflower users [[asSunflower]]. Its listing also says a subscription is needed for some features, such as unlimited messages with the AI sponsor [[asSunflower]]; our Sunflower app review covers what reviewers say about that. If you want a sober community but not this one, the options split three ways: a bigger app community, a program with its own private group, or no community at all.',
+            x: 'Sunflower’s community is a feed inside the app where you can celebrate wins and share challenges with other Sunflower users [[asSunflower]]. Its listing also says a subscription is needed for some features, such as unlimited messages with the AI sponsor [[asSunflower]]. [Sunflower alternatives](/sobergirl/sunflower-alternative) covers what reviewers say about that. If you want a sober community but not this one, the options split three ways: a bigger app community, a program with its own private group, or no community at all.',
           },
           {
             t: 'table',
@@ -835,7 +860,7 @@ const ROWS: CompareRow[] = [
           { t: 'h3', x: 'Which one to try' },
           {
             t: 'p',
-            x: 'If the size of the group matters most, I Am Sober is the largest by far, with about 189K App Store ratings against Sunflower’s 6.6K [[asIAmSober]] [[asSunflower]]. If you want people and lessons together, Reframe pairs its community with a course, at a higher price [[asReframe]]. If you have found that a feed makes you compare your day count with strangers, a private counter can be the calmer choice. Sober Girl keeps your streak and journal on your phone, and Try Dry is free [[asTryDry]]. Whichever you pick, many people pair an app with an in-person meeting. Our AA alternatives guide lists groups that are not app-based.',
+            x: 'If the size of the group matters most, I Am Sober is the largest by far, with about 189K App Store ratings against Sunflower’s 6.9K [[asIAmSober]] [[asSunflower]]. If you want people and lessons together, Reframe pairs its community with a course, at a higher price [[asReframe]]. If you have found that a feed makes you compare your day count with strangers, a private counter can be the calmer choice. Sober Girl keeps your streak and journal on your phone, and Try Dry is free [[asTryDry]]. Whichever you pick, many people pair an app with an in-person meeting.',
           },
         ],
       },
@@ -995,7 +1020,7 @@ const ROWS: CompareRow[] = [
   /* ------------------------------------------------------------------ Sober Girl vs I Am Sober */
   {
     slug: 'sober-girl-vs-i-am-sober',
-    updated: '2026-11-09',
+    updated: '2026-12-10',
     metaTitle: 'Sober Girl vs I Am Sober (2026): Which Sober App to Pick?',
     metaDescription:
       'Sober Girl vs I Am Sober: I Am Sober has 189K ratings, groups and Apple Watch; Sober Girl is a private tracker for women. Price, privacy, which to pick.',
@@ -1032,6 +1057,24 @@ const ROWS: CompareRow[] = [
         ],
       },
       {
+        id: 'free',
+        h2: 'What you get without paying',
+        blocks: [
+          {
+            t: 'table',
+            caption: 'Sober Girl from our own app. I Am Sober from its US App Store listing: anything it lists under Sober Plus is shown as paid [[asIAmSober]].',
+            head: ['You want', 'Sober Girl', 'I Am Sober'],
+            rows: [
+              ['A day counter and money saved', 'Free', 'Free'],
+              ['A journal', 'Plus', 'Listed among its features'],
+              ['Groups you create', 'Not offered', 'Sober Plus'],
+              ['A Face ID or Touch ID lock and cloud backup', 'No cloud backup; free export to a file', 'Sober Plus'],
+            ],
+          },
+          { t: 'p', x: 'The practical difference: if a free journal matters to you, check I Am Sober first, because ours is part of Plus. I Am Sober has 193,196 App Store ratings and released version 8.8.9 on 7 December 2026 [[asLookupDec10]].' },
+        ],
+      },
+      {
         id: 'pick-iamsober',
         h2: 'Pick I Am Sober if',
         blocks: [
@@ -1053,7 +1096,7 @@ const ROWS: CompareRow[] = [
           {
             t: 'ul',
             items: [
-              'You are on Android and want something calm, designed with women in mind.',
+              'You want something calm, designed with women in mind.',
               'You would rather your streak and journal stayed on your phone, with no account.',
               'You want a craving tool you can open in one tap: a guided breath, a timer and your own words.',
               'You like seeing progress as something growing, not only as a number.',
@@ -1084,7 +1127,7 @@ function build(r: CompareRow): Article {
     ...sections[tableAt],
     blocks: [...sections[tableAt].blocks, figure(`${r.slug}-card`, r.figureAlt, r.h1, `Summary of the listings, ${CHECKED_ON}. Full details and sources in the table above.`)],
   };
-  sections.push(switching(r.other.includes(' or ') ? 'another app' : r.other, r.subscription));
+  if (!r.sections.some((x) => x.id === 'switch')) sections.push(switching(r.other.includes(' or ') ? 'another app' : r.other, r.subscription));
   return {
     slug: r.slug,
     ...(r.updated ? { updated: r.updated } : {}),

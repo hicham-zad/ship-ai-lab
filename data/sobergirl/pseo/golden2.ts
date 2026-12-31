@@ -10,13 +10,14 @@ export const GOLDEN2_ARTICLES: Article[] = [
   /* ================================================================ non-alcoholic wine */
   page({
     slug: 'non-alcoholic-wine',
+    updated: '2026-12-31',
     metaTitle: 'Non-Alcoholic Wine: How Much Alcohol Is Really in It?',
     metaDescription:
       'Non-alcoholic does not always mean zero alcohol. What US wine labels mean, what to check on the bottle, and whether NA wine fits early sobriety.',
     h1: 'Non-alcoholic wine: what the label means, and whether it fits early sobriety',
     dek: 'It looks like wine, pours like wine and costs like wine. Here is what the words on the bottle promise, what they do not, and what research says about people who are cutting down or quitting.',
     quickAnswer:
-      'Non-alcoholic wine is a drink made to resemble wine with little or no alcohol. The US label rules are clearest for beer: TTB says “non-alcoholic” may be used only with the statement “contains less than 0.5 percent (or .5%) alcohol by volume” next to it, and “alcohol free” only on products with no alcohol [[ttbBeer]]. For wine, TTB says wines under 7% alcohol by volume fall outside its labeling provisions and follow FDA food labeling rules [[ttbWine7]]. We found no TTB definition of “non-alcoholic wine” itself, so read the stated percentage. Whether it suits early sobriety is unsettled: a 2026 commentary says no/lo drinks may help people cutting down, and may carry a real risk of relapse for people recovering from alcohol use disorder [[holmes]].',
+      'Non-alcoholic wine is a drink made to resemble wine with little or no alcohol. The US label rules are clearest for beer: TTB says “non-alcoholic” may be used only with the statement “contains less than 0.5 percent (or .5%) alcohol by volume” next to it, and “alcohol free” only on products with no alcohol [[ttbBeer]]. For wine, FDA guidance says it does not object to “non-alcoholic” on dealcoholized wine, meaning less than 0.5% alcohol by volume, and that “alcohol-free” may be used only when there is no detectable alcohol [[fdaWine]]. Whether it suits early sobriety is unsettled: a 2026 commentary says no/lo drinks may help people cutting down, and may carry a real risk of relapse for people recovering from alcohol use disorder [[holmes]].',
     keywords: ['non alcoholic wine', 'alcohol free wine', 'is non alcoholic wine alcohol free', 'non alcoholic wine early sobriety', 'non alcoholic wine label', 'zero alcohol wine'],
     heroAlt:
       'Non-alcoholic wine label meaning: alcohol free means 0%, non-alcoholic means under 0.5% under the beer rule, and wine under 7% follows FDA food labels',
@@ -39,19 +40,22 @@ export const GOLDEN2_ARTICLES: Article[] = [
         blocks: [
           {
             t: 'table',
-            caption: 'Beer rules are from TTB’s malt beverage page. TTB’s wine page covers a different threshold and does not define these terms for wine.',
+            caption: 'Beer rules are from TTB’s malt beverage page. Wine wording is from FDA’s compliance policy guide on dealcoholized wine, which covers wine under 7% alcohol by volume.',
             head: ['Label wording', 'What the rule says', 'Applies to'],
             rows: [
               ['“Non-alcoholic”', 'May be used only with the statement “contains less than 0.5 percent (or .5%) alcohol by volume” immediately adjacent [[ttbBeer]]', 'Malt beverages (beer)'],
               ['“Alcohol free”', 'May be used only on products containing no alcohol [[ttbBeer]]', 'Malt beverages (beer)'],
               ['“Low alcohol” or “reduced alcohol”', 'May be used only on products containing less than 2.5% alcohol by volume [[ttbBeer]]', 'Malt beverages (beer)'],
+              ['“Non-alcoholic”', 'Allowed as an extra claim on dealcoholized wine; FDA treats less than 0.5% alcohol by volume as “non-alcoholic” [[fdaWine]]', 'Wine'],
+              ['“Alcohol-free”', 'May be used only when the product contains no detectable alcohol [[fdaWine]]', 'Wine'],
+              ['“Dealcoholized” or “alcohol-removed”', 'Should be followed by “contains less than 0.5 percent alcohol by volume” [[fdaWine]]', 'Wine'],
               ['Wine under 7% alcohol by volume', 'The labeling provisions of the Federal Alcohol Administration Act do not apply, and FDA food labeling and packaging requirements apply instead [[ttbWine7]]', 'Wine'],
               ['Health warning statement', 'Required on wines containing at least 0.5% alcohol by volume that are intended for human consumption [[ttbWine7]]', 'Wine'],
             ],
           },
           {
             t: 'p',
-            x: 'In plain terms: a beer labelled “non-alcoholic” can still contain up to just under 0.5% alcohol, and only “alcohol free” promises none [[ttbBeer]]. For wine, we could not find a TTB definition of “non-alcoholic”, and we will not present the beer rule as if it applied. If it matters to you, the percentage printed on the bottle is the number to read.',
+            x: 'In plain terms: a beer labelled “non-alcoholic” can still contain up to just under 0.5% alcohol, and only “alcohol free” promises none [[ttbBeer]]. Wine works the same way under FDA guidance: “non-alcoholic” is not the same as “alcohol-free”, and FDA says so directly [[fdaWine]]. If any alcohol matters to you, look for “alcohol-free” and read the percentage on the bottle.',
           },
           figure(
             'non-alcoholic-wine-card',
@@ -111,11 +115,11 @@ export const GOLDEN2_ARTICLES: Article[] = [
       },
     ],
     faqs: [
-      { q: 'Is non-alcoholic wine really alcohol-free?', a: 'Not necessarily. Under TTB’s beer rules, “non-alcoholic” means less than 0.5% alcohol by volume with a statement beside it, and only “alcohol free” means none. We found no TTB definition of non-alcoholic wine, so check the stated percentage.' },
+      { q: 'Is non-alcoholic wine really alcohol-free?', a: 'Not necessarily. Under TTB’s beer rules, “non-alcoholic” means less than 0.5% alcohol by volume with a statement beside it, and only “alcohol free” means none. FDA guidance draws the same line for dealcoholized wine, so check the label and the stated percentage.' },
       { q: 'Can I drink non-alcoholic wine in early sobriety?', a: 'The evidence is unsettled. A 2026 commentary says no/lo drinks may carry a real risk of relapse for people recovering from alcohol use disorder, and may help some people who are cutting down. Ask your clinician if you are in recovery.' },
       { q: 'Does non-alcoholic wine break sobriety?', a: 'That is a personal rule. Some people accept drinks under 0.5% alcohol by volume; others use only drinks labelled alcohol free. Decide before you start and keep to it.' },
       { q: 'Is non-alcoholic wine safe in pregnancy?', a: 'We did not find a source on this that we could cite. Ask your doctor or midwife, and note that non-alcoholic does not mean zero alcohol.' },
-      { q: 'What is the difference between non-alcoholic and alcohol free?', a: 'On US beer labels, non-alcoholic means under 0.5% alcohol by volume with a statement, and alcohol free means no alcohol at all.' },
+      { q: 'What is the difference between non-alcoholic and alcohol free?', a: 'On US beer and dealcoholized wine labels, non-alcoholic allows up to just under 0.5% alcohol by volume, while alcohol free means no alcohol.' },
     ],
     related: ['best-app-to-quit-drinking', 'non-alcoholic-beer', 'easy-mocktails'],
     shots: [

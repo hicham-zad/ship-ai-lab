@@ -1798,7 +1798,7 @@ export const ARTICLES: Article[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: 'how-much-alcohol-is-too-much-for-women',
-    updated: '2026-11-07',
+    updated: '2026-12-31',
     metaTitle: 'How Much Alcohol Is Too Much for a Woman? Limits',
     metaDescription:
       'For women, NIAAA calls 4 or more drinks (shots, wine or beers) in about two hours binge drinking, and 8 or more a week heavy drinking. NHS limits too.',
@@ -1812,7 +1812,7 @@ export const ARTICLES: Article[] = [
       'How much alcohol is too much for a woman: NIAAA binge drinking is 4 or more drinks in about 2 hours and heavy drinking is 4 or more a day or 8 or more a week. The binge line is 4 shots, 4 small glasses of wine, 3 large glasses, four-fifths of a bottle, 4 cans or 3 pints of beer',
     heroImage: 'how-much-alcohol-is-too-much-for-a-woman',
     heroTitle: 'How much alcohol is too much for a woman?',
-    sources: ['niaaaStandard', 'niaaaPatterns', 'niaaaBasics', 'nhs', 'surgeon', 'nsduh', 'navigator', 'samhsa'],
+    sources: ['niaaaStandard', 'niaaaPatterns', 'niaaaBasics', 'dga2025', 'nhs', 'surgeon', 'nsduh', 'navigator', 'samhsa'],
     sections: [
       {
         id: 'standard',
@@ -1855,6 +1855,10 @@ export const ARTICLES: Article[] = [
           {
             t: 'p',
             x: 'NIAAA also states that the less alcohol, the better [[niaaaBasics]]. So these are lines to stay under, not targets, and being under them does not mean drinking is risk-free.',
+          },
+          {
+            t: 'p',
+            x: 'The Dietary Guidelines for Americans, 2025–2030, give no daily number for women or men. They say to “consume less alcohol for better overall health”, and that some people should avoid it completely, including pregnant women, people recovering from alcohol use disorder or unable to control how much they drink, and people whose medicines or medical conditions can interact with alcohol [[dga2025]].',
           },
         ],
       },
@@ -2081,7 +2085,7 @@ const REFRESHED_2026_11_13 = new Set([
   'i-am-sober-vs-reframe', 'sobriety-chips', 'sobriety-quotes', 'sobriety-anniversary-messages', 'sobriety-calculator',
   'best-app-to-quit-drinking', 'easy-mocktails', 'non-alcoholic-beer', 'non-alcoholic-wine', 'is-a-bottle-of-wine-a-day-too-much', 'gray-area-drinking', 'dry-february',
 ]);
-for (const a of ARTICLES) if (!a.lang && REFRESHED_2026_11_13.has(a.slug)) a.updated = '2026-11-13';
+for (const a of ARTICLES) if (!a.lang && REFRESHED_2026_11_13.has(a.slug)) a.updated = a.updated && a.updated > '2026-11-13' ? a.updated : '2026-11-13';
 
 /** Which source each chart cites. Charts.tsx holds the data; this keeps numbering in sync. */
 export const CHART_SOURCE: Record<string, string> = { gallup: 'gallup', bmj: 'bmj', dryjan: 'acuk' };

@@ -16,6 +16,8 @@ COPY --from=builder --chown=node:node /app/.next ./.next
 COPY --from=builder --chown=node:node /app/public ./public
 COPY --from=builder --chown=node:node /app/messages ./messages
 COPY --from=builder --chown=node:node /app/next.config.ts ./
+# next.config.ts is loaded again at start, so every file it imports must be here too.
+COPY --from=builder --chown=node:node /app/data/sobergirl/moved.ts ./data/sobergirl/
 USER node
 EXPOSE 3000
 CMD ["node_modules/.bin/next", "start"]

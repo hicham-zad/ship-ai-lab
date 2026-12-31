@@ -5,14 +5,10 @@ import { PCOS_ANSWERS } from '@/data/pcos/answers';
 import { PCOS_INFO_IMAGES, pcosInfoUrl } from '@/data/pcos/info-images';
 import { FEATURES as MK_FEATURES } from '@/data/measure-kit/features';
 import { TOOLS as MK_TOOLS } from '@/data/measure-kit/tools';
-import { FEATURES as EC_FEATURES } from '@/data/examen-civique/features';
-import { GUIDES as EC_GUIDES } from '@/data/examen-civique/guides';
-import { EC_INFO_IMAGES, infoUrl as ecInfoUrl } from '@/data/examen-civique/info-images';
-import { QA_LISTS, QA_UPDATED } from '@/data/examen-civique/official-qa';
-import { THEME_QUIZZES } from '@/data/examen-civique/theme-quizzes';
 import { ARTICLES as SOBERGIRL_ARTICLES } from '@/data/sobergirl/articles';
 import { articleUrl, updatedOf } from '@/data/sobergirl/config';
 import { DE_ARTICLES } from '@/data/sobergirl/de';
+import { MOVED_TO_SOBRIETYCALC } from '@/data/sobergirl/moved';
 import { getLocalizedUrl } from '@/lib/seo';
 
 // Only canonical URLs belong here. English-only pages (legal, app pages)
@@ -25,30 +21,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const lastModified = new Date('2026-09-30');
 
     // 1. Homepage (English only; the translated homepages redirect here)
-    const homeRoutes = [{ url: getLocalizedUrl('en'), lastModified, changeFrequency: 'weekly' as const, priority: 1.0 }];
+    const homeRoutes = [{ url: getLocalizedUrl('en'), lastModified: new Date('2026-12-10'), changeFrequency: 'weekly' as const, priority: 1.0 }];
 
     // 2. English-only pages
     const englishRoutes = [
         { path: '/sobergirl', priority: 0.7, updated: '2026-11-13' },
         // Translated landing pages (data/sobergirl/landing-copy.ts); hreflang is in each page's <head>.
-        ...['de', 'es', 'fr', 'it', 'nl', 'pt'].map((l) => ({ path: `/${l}/sobergirl`, priority: 0.7, updated: '2026-11-13' })),
+        ...['de', 'es', 'fr', 'it', 'nl', 'pt'].map((l) => ({ path: `/${l}/sobergirl`, priority: 0.7, updated: l === 'de' ? '2026-12-10' : '2026-11-13' })),
         { path: '/sobergirl/guides', priority: 0.8 },
-        ...SOBERGIRL_ARTICLES.map((a) => ({
+        ...SOBERGIRL_ARTICLES.filter((a) => !MOVED_TO_SOBRIETYCALC.has(a.slug)).map((a) => ({
             path: `/sobergirl/${a.slug}`,
             priority: SOBERGIRL_TOP.includes(a.slug) ? 0.9 : 0.8,
             updated: updatedOf(a),
         })),
-        { path: '/nerra', priority: 0.7 },
-        { path: '/nerra/guides', priority: 0.8 },
-        { path: '/nerra/glp-1-injection-site-rotation', priority: 0.8 },
-        { path: '/nerra/zepbound-injection-sites', priority: 0.8 },
-        { path: '/nerra/ozempic-injection-sites', priority: 0.8 },
-        { path: '/nerra/semaglutide-dose-chart', priority: 0.8 },
-        { path: '/nerra/glp-1-missed-dose', priority: 0.8 },
-        { path: '/nerra/how-to-inject-ozempic', priority: 0.8 },
-        { path: '/nerra/how-to-inject-wegovy', priority: 0.8 },
-        { path: '/nerra/shotsy-alternative', priority: 0.8 },
-        { path: '/nerra/wegovy-pill', priority: 0.8 },
+        { path: '/nerra', priority: 0.7, updated: '2026-12-10' },
         { path: '/pcos', priority: 0.7, updated: '2026-11-10' },
         ...PCOS_FEATURES.map((f) => ({ path: `/pcos/${f.slug}`, priority: 0.8, updated: PCOS_ANSWERS[f.slug]?.updated ?? '2026-11-10', images: PCOS_INFO_IMAGES[f.slug] ? [pcosInfoUrl(PCOS_INFO_IMAGES[f.slug].file)] : undefined })),
         ...PCOS_GUIDES.map((g) => ({
@@ -68,18 +54,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: '/pcos/support', priority: 0.3 },
         { path: '/pcos/privacy-policy', priority: 0.2 },
         { path: '/pcos/terms-of-service', priority: 0.2 },
-        { path: '/examen-civique', priority: 0.7 },
+        // Examen Civique content lives on civinu.com (redirects in next.config.ts); only the app's legal pages stay here.
         { path: '/examen-civique/support', priority: 0.3 },
         { path: '/examen-civique/privacy-policy', priority: 0.2 },
         { path: '/examen-civique/terms-of-service', priority: 0.2 },
-        { path: '/fr/examen-civique', priority: 0.7 },
-        ...EC_FEATURES.en.map((f) => ({ path: `/examen-civique/${f.slug}`, priority: 0.8, updated: '2026-10-16' })),
-        ...EC_FEATURES.fr.map((f) => ({ path: `/fr/examen-civique/${f.slug}`, priority: 0.8, updated: '2026-10-16' })),
-        ...EC_GUIDES.map((g) => ({ path: `/fr/examen-civique/${g.slug}`, priority: 0.9, updated: g.updated?.[0] ?? '2026-10-22', images: EC_INFO_IMAGES[g.id]?.map((im) => ecInfoUrl(im.file)) })),
-        ...THEME_QUIZZES.map((t) => ({ path: `/fr/examen-civique/${t.slug}`, priority: 0.85, updated: QA_UPDATED })),
-        ...Object.values(QA_LISTS).map((l) => ({ path: `/fr/examen-civique/${l.hub}`, priority: 0.9, updated: QA_UPDATED })),
-        { path: '/fr/examen-civique/examen-civique-pdf', priority: 0.85, updated: '2026-11-26', images: ['examen-civique-40-questions-corrigees','examen-civique-csp-questions-reponses','examen-civique-carte-de-resident-questions-reponses','examen-civique-naturalisation-questions-reponses'].map((f) => `https://shipailab.com/examen-civique/pdf/${f}.webp`) },
-        { path: '/fr/examen-civique/test-examen-civique-gratuit', priority: 0.9, updated: '2026-11-26', images: [ecInfoUrl('examen-civique-2026-format-40-questions-45-minutes')] },
         { path: '/fr/examen-civique/support', priority: 0.3 },
         { path: '/fr/examen-civique/privacy-policy', priority: 0.2 },
         { path: '/fr/examen-civique/terms-of-service', priority: 0.2 },

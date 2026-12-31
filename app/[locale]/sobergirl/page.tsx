@@ -7,10 +7,11 @@ import { APP_STORE_URL, PLAY_STORE_URL } from '@/data/sobergirl/config';
 import { ARTICLES } from '@/data/sobergirl/articles';
 import { DE_ARTICLES } from '@/data/sobergirl/de';
 import { FEATURED_SLUGS } from '@/data/sobergirl/groups';
+import { guideHref } from '@/data/sobergirl/moved';
 import { LANDING, LANDING_LANGS, OG_LOCALE, landingLang, landingUrl } from '@/data/sobergirl/landing-copy';
 
 // German guides featured on /de/sobergirl: the day and liver pages that rank in Germany.
-const DE_FEATURED = ['1-jahr-ohne-alkohol', '3-monate-ohne-alkohol', '1-monat-ohne-alkohol', 'leberwerte-ohne-alkohol', '3-wochen-ohne-alkohol', '1-woche-ohne-alkohol'];
+const DE_FEATURED = ['1-jahr-ohne-alkohol', '3-monate-ohne-alkohol', '1-monat-ohne-alkohol', 'leberwerte-ohne-alkohol', '3-wochen-ohne-alkohol', '1-woche-ohne-alkohol', '14-tage-ohne-alkohol'];
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -37,7 +38,7 @@ export default async function SoberGirlPage({ params }: { params: Promise<{ loca
   const home = lang === 'en' ? '/sobergirl' : `/${lang}/sobergirl`;
   const guides =
     lang === 'en'
-      ? FEATURED_SLUGS.map((slug) => ARTICLES.find((x) => x.slug === slug)).filter((a): a is (typeof ARTICLES)[number] => Boolean(a)).map((a) => ({ href: `/sobergirl/${a.slug}`, h1: a.h1, dek: a.dek }))
+      ? FEATURED_SLUGS.map((slug) => ARTICLES.find((x) => x.slug === slug)).filter((a): a is (typeof ARTICLES)[number] => Boolean(a)).map((a) => ({ href: guideHref(`/sobergirl/${a.slug}`), h1: a.h1, dek: a.dek }))
       : lang === 'de'
         ? DE_FEATURED.map((slug) => DE_ARTICLES.find((x) => x.slug === slug)).filter((a): a is (typeof DE_ARTICLES)[number] => Boolean(a)).map((a) => ({ href: `/de/sobergirl/${a.slug}`, h1: a.h1, dek: a.dek }))
         : [];

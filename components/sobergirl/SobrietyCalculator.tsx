@@ -1,5 +1,6 @@
 'use client';
 
+import { guideHref } from '@/data/sobergirl/moved';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import StoreButtons from './StoreButtons';
@@ -40,21 +41,21 @@ function breakdown(years: number, months: number, days: number) {
 
 // Milestones are our own markers, not a clinical schedule. `slug` links to the guide for that stage.
 const MARKERS: { label: string; at: (s: Date) => Date; slug?: string }[] = [
-  { label: '1 day', at: (s) => addDays(s, 1), slug: '24-hours-sober' },
+  { label: '1 day', at: (s) => addDays(s, 1) },
   { label: '1 week', at: (s) => addDays(s, 7), slug: '1-week-sober' },
-  { label: '2 weeks', at: (s) => addDays(s, 14), slug: '2-weeks-sober' },
+  { label: '2 weeks', at: (s) => addDays(s, 14) },
   { label: '30 days', at: (s) => addDays(s, 30), slug: '30-days-sober' },
-  { label: '60 days', at: (s) => addDays(s, 60), slug: '60-days-sober' },
+  { label: '60 days', at: (s) => addDays(s, 60) },
   { label: '90 days', at: (s) => addDays(s, 90), slug: '90-days-sober' },
   { label: '100 days', at: (s) => addDays(s, 100), slug: '100-days-sober' },
-  { label: '6 months', at: (s) => addMonths(s, 6), slug: '6-months-sober' },
+  { label: '6 months', at: (s) => addMonths(s, 6) },
   { label: '9 months', at: (s) => addMonths(s, 9) },
   { label: '1 year', at: (s) => addMonths(s, 12), slug: '1-year-sober' },
   { label: '18 months', at: (s) => addMonths(s, 18) },
-  { label: '2 years', at: (s) => addMonths(s, 24), slug: '2-years-sober' },
+  { label: '2 years', at: (s) => addMonths(s, 24), slug: 'years-sober' },
   { label: '1,000 days', at: (s) => addDays(s, 1000) },
-  { label: '3 years', at: (s) => addMonths(s, 36), slug: '3-years-sober' },
-  { label: '5 years', at: (s) => addMonths(s, 60), slug: '5-years-sober' },
+  { label: '3 years', at: (s) => addMonths(s, 36), slug: 'years-sober' },
+  { label: '5 years', at: (s) => addMonths(s, 60), slug: 'years-sober' },
   { label: '10 years', at: (s) => addMonths(s, 120) },
 ];
 
@@ -179,7 +180,7 @@ export default function SobrietyCalculator() {
             <ul className="sga-upcoming">
               {upcoming.map((m) => {
                 const at = m.at(start);
-                const label = m.slug ? <Link href={`/sobergirl/${m.slug}`}>{m.label}</Link> : m.label;
+                const label = m.slug ? <Link href={guideHref(`/sobergirl/${m.slug}`)}>{m.label}</Link> : m.label;
                 return <li key={m.label}>{label}: {fmtDate(at)}, in {plural(daysBetween(today, at), 'day')}</li>;
               })}
             </ul>

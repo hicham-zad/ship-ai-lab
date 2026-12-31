@@ -12,6 +12,7 @@ const jiti = require('jiti')(ROOT + '/', { alias: { '@': ROOT } });
 const { ARTICLES } = jiti('./data/sobergirl/articles.ts');
 const { DE_ARTICLES } = jiti('./data/sobergirl/de.ts');
 const { articleUrl } = jiti('./data/sobergirl/config.ts');
+const { MOVED_TO_SOBRIETYCALC, sobrietyCalcUrl } = jiti('./data/sobergirl/moved.ts');
 
 const TOOL_BLOCKS = new Set(['calc', 'sobcalc', 'sobcal', 'counter', 'chipmaker', 'quiz', 'weightcalc']);
 const isTool = (a) => a.sections.some((s) => s.blocks.some((b) => TOOL_BLOCKS.has(b.t)));
@@ -21,7 +22,7 @@ const latest = [...ARTICLES, ...DE_ARTICLES].map((a) => a.updated ?? '').sort().
 
 function section(full) {
   const line = (a) => {
-    const head = `- [${a.metaTitle}](${articleUrl(a)}): ${plain(a.metaDescription)}`;
+    const head = `- [${a.metaTitle}](${!a.lang && MOVED_TO_SOBRIETYCALC.has(a.slug) ? sobrietyCalcUrl(a.slug) : articleUrl(a)}): ${plain(a.metaDescription)}`;
     return full ? `${head}\n  Answer: ${plain(a.quickAnswer)}` : head;
   };
   const tools = ARTICLES.filter(isTool);

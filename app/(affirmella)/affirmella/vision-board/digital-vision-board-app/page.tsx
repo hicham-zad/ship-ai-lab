@@ -102,7 +102,7 @@ export default function Page() {
             <strong>Can I save the board as an image for free?</strong>{' '}If not, you cannot set it as your wallpaper.
           </li>
           <li>
-            <strong>Do I need an account?</strong>{' '}Your board holds personal goals. Without an account, nothing leaves your phone.
+            <strong>Do I need an account?</strong>{' '}Your board holds personal goals. There is no account, and your board never leaves your phone.
           </li>
           <li>
             <strong>Does it work offline?</strong>{' '}Handy on a plane, and a sign your photos are not uploaded.
